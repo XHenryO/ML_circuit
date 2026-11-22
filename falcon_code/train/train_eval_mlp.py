@@ -6,6 +6,8 @@ import time
 
 
 def train(model, dataloader, optimizer, device):
+    # 这里的train指的是pytorch的train
+    # 只是告诉后面进入train mode
     model.train()
     total_loss = 0
     total_preds, total_labels = [], []
@@ -14,6 +16,7 @@ def train(model, dataloader, optimizer, device):
     for x, y in tqdm(dataloader, desc="Training", leave=False):
         x, y = x.to(device), y.to(device)
 
+        # 清除上一轮计算留下的参数梯度（Gradient）
         optimizer.zero_grad()
         out = model(x)
 
@@ -22,9 +25,12 @@ def train(model, dataloader, optimizer, device):
         total_labels.extend(y.cpu().numpy())
         
         loss = F.cross_entropy(out, y)
+        # backward只计算梯度
         loss.backward()
+        # 更新权重
         optimizer.step()
 
+        # 算epoch的total loss
         total_loss += loss.item()
 
     avg_loss = total_loss / len(dataloader)

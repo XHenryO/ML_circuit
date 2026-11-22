@@ -20,20 +20,31 @@ def evaluate(model, val_loader, scalers, global_perf_dict):
     true_all = [[] for _ in range(num_metrics)]
     pred_all = [[] for _ in range(num_metrics)]
     sample_errors = []
+
+    # 字典:每个performance metric是一个key, 对应value是一个数组,包含了对应sample里的rel err
     rel_errors_by_metric = {name: [] for name in global_perf_dict}
 
     with torch.no_grad():
         for batch in tqdm(val_loader, desc="Evaluating Test", leave=False):
+            # mask是那个标志着有没有对应的perf metrics， 有=1， 没有=0
+            # 这里的y_true / pred, 是数组形式
             y_pred, y_true, mask = forward_and_extract(model, batch)
+            # 把 GNN 预测的 Performance 从标准化数值恢复成真实物理数值
+            # 把有效的预测值和真实值分别收集起来，方便后面计算误差指标
             y_pred, y_true, true_all, pred_all = unnormalize_and_store(
                 y_pred, y_true, mask, scalers, true_all, pred_all
             )
 
+            # batch_rel,包含rel error的数组;    [256,16]
+            # valid就是mask
+            # batch_sample_errors = sum rel / num    [256,1]
             batch_rel, batch_valid, batch_sample_errors = compute_relative_errors(y_pred, y_true, mask)
             sample_errors.extend(batch_sample_errors)
 
+            # 把当前 Batch 的二维误差矩阵，按照性能指标拆分，并累积到一个字典中
             update_per_metric_rel_errors(rel_errors_by_metric, batch_rel, batch_valid, global_perf_dict)
 
+    # 是一个 List（列表），其中每个元素都是字典,保存了各个perf metric对应的unit，R2, MAE,RMSE,Rel err
     metrics = aggregate_metrics(true_all, pred_all, sample_errors, global_perf_dict, rel_errors_by_metric)
     return pd.DataFrame(metrics), sample_errors, rel_errors_by_metric
 

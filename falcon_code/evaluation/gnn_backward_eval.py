@@ -14,6 +14,7 @@ from torch.optim.lr_scheduler import ReduceLROnPlateau
 from utils.backward_utils import *
 
 
+# 读取每一种电路拓扑对应的器件参数上下限
 with open("./config/clamp_bounds.json", "r") as f:
     CLAMP_BOUNDS_BY_TOPOLOGY = convert_list_to_tuple(json.load(f))
 
@@ -33,9 +34,11 @@ def invert_performance_to_params(model, graph_data, idx, param_templates,
                                  results_dict, global_perf_dict, scalers=None,
                                  lr=1e-2, num_steps=500, verbose=False):
     model.eval()
+    # next(...)：取出第一个参数。
     device = next(model.parameters()).device
     graph_data = copy(graph_data).to(device)
 
+    # 创建一组初始器件参数, 首先取参数范围的中点，再添加约 ±10% 的随机扰动
     x_params = initialize_param_vector(CLAMP_BOUNDS_BY_TOPOLOGY, graph_data, device)
     optimizer = torch.optim.Adam([x_params], lr=lr)
     scheduler = ReduceLROnPlateau(optimizer, mode='min', factor=0.2, patience=50)
@@ -54,12 +57,18 @@ def invert_performance_to_params(model, graph_data, idx, param_templates,
     for step in range(num_steps):
         optimizer.zero_grad()
         loss, out, _ = run_optimization_step(model, graph_data, x_params, param_templates)
+        # 计算梯度, loss对x_param的梯度
         loss.backward()
+        # 更新器件参数
         optimizer.step()
+        # 记录
         loss_history.append(loss.item())
+        # 根据情况调整学习率
         scheduler.step(loss.item())
 
+        # 限制器件参数, 如果超过,就截断
         clamp_params(CLAMP_BOUNDS_BY_TOPOLOGY, x_params, graph_data)
+        # 输出优化日志
         log_step_info(step, loss, x_params, verbose, num_steps)
 
         if loss.item() < best_loss - 1e-6:
@@ -74,6 +83,7 @@ def invert_performance_to_params(model, graph_data, idx, param_templates,
             # print(f"{RED}[Early Stop] No improvement for {patience} steps. Stopping...", f"{RESET}")
             break
 
+    # success标准是 误差小于20% & 估算布局面积不超过该拓扑规定的面积上限
     best_perf_pred, rel_error, area, success = log_final_info(
         graph_data, best_params, best_param_perf, best_loss, scalers, idx, results_dict, global_perf_dict
     )
@@ -93,6 +103,7 @@ def main():
     finished = []
 
     test_dataset, scalers, global_perf_dict = load_data(loader=False, heldout=False)
+    # 还是原来的GNN模型
     model = load_model(device)
 
     for i, sample in enumerate(test_dataset):
@@ -123,7 +134,9 @@ def main():
         # print(metrics)
 
         if success:
+            # 每种拓扑成功优化的样本数量
             success_dict[sample.circuit_type] = success_dict.get(sample.circuit_type, 0) + 1
+            # 每种拓扑已经尝试优化的样本总数量,all_dict 记录的是某一种电路拓扑已经尝试过的样本数量
             all_dict[sample.circuit_type] = all_dict.get(sample.circuit_type, 0) + 1
             best_losses.append(best_loss)
             relative_errors.append(rel_error)

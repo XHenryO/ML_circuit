@@ -60,6 +60,7 @@ model.apply(init_weights)
 #     model.apply(init_weights)
 
 optimizer = torch.optim.Adam(model.parameters(), lr=lr)
+# 当 GNN 的 Validation Loss 长时间没有改善时，自动降低学习率，让模型以更小的步长继续优化。
 scheduler = ReduceLROnPlateau(
     optimizer, mode='min', factor=0.5, patience=3, min_lr=1e-6
 )

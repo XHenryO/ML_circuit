@@ -10,14 +10,17 @@ class CircuitGNN(MessagePassing):
     def __init__(self, hidden_dim, out_dim, param_templates, str_params_templates, num_layers=4):
         super(CircuitGNN, self).__init__(aggr='add')
 
+        # 把电路图中原始的节点信息和器件信息，分别转换成GNN能够处理的特征向量。
         self.edge_encoder = EdgeEncoder(hidden_dim, param_templates, str_params_templates)
         self.node_encoder = nn.Linear(in_features=1, out_features=hidden_dim)
 
+        # 创建一个专门用来存放神经网络层的容器
         self.gnn_layers = nn.ModuleList()
         for _ in range(num_layers):
+            # 初始值num = 4, 每层定义了两个Linear，但不代表实际计算时两个都会执行
             self.gnn_layers.append(
                 nn.ModuleList([
-                    nn.Linear(hidden_dim, hidden_dim),
+                    nn.Linear(hidden_dim, hidden_dim),     # 分别是输入和输出dimension
                     nn.Linear(hidden_dim, hidden_dim)
                 ])
             )
@@ -29,13 +32,20 @@ class CircuitGNN(MessagePassing):
         #     nn.Sigmoid()  # optional, to bound weights between 0 and 1
         # )
 
+        # 这里是 FALCON 的 GNN 最后一个模块：Output MLP，
+        # 它的作用是将 GNN 提取的电路图特征转换为 16 个 Performance Metrics 的预测值
+
+        # nn.Sequential()是PyTorch提供的一个容器。
+        # 它的作用是：把多个神经网络层按照定义顺序连接起来，输入依次经过这些层。
         self.output_mlp = nn.Sequential(
             nn.Linear(hidden_dim, hidden_dim),
-            nn.BatchNorm1d(hidden_dim),
-            nn.ReLU(),
+            nn.BatchNorm1d(hidden_dim),   # 进行标准化的同时，会有一个平移加缩放， 后两个是可学习的
+            nn.ReLU(),                    # 激活函数，《=0：=0， 》0，不变
             nn.Linear(hidden_dim, out_dim)
         )
+        # 最后的线性层的weight用normal distribution初始化
         nn.init.normal_(self.output_mlp[3].weight, mean=0.0, std=1e-3)
+        # 最后的线性层的偏置向量， bias全设为0
         nn.init.zeros_(self.output_mlp[3].bias)
 
     def forward(self, data):

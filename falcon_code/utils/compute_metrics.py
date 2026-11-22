@@ -18,10 +18,15 @@ def compute_classification_metrics(y_true, y_pred, class_names=None):
 
     # Overall scores
     metrics["Accuracy"] = accuracy_score(y_true, y_pred) * 100
+    # Balanced Accuracy = average recall
     metrics["Balanced Accuracy"] = balanced_accuracy_score(y_true, y_pred) * 100
+    # 分别的precision的求和再除类别数量
     metrics["Macro Precision"] = precision_score(y_true, y_pred, average="macro", zero_division=0) * 100
+    # macro recall = balanced accuracy, 至少对于这种单标签多分类任务是这样
     metrics["Macro Recall"] = recall_score(y_true, y_pred, average="macro", zero_division=0) * 100
+    # F1 = 2PR/(P+R)    分别计算每种类别的指标，再平均
     metrics["Macro F1"] = f1_score(y_true, y_pred, average="macro", zero_division=0) * 100
+    # 汇总完一起算， 应该 = acc
     metrics["Micro F1"] = f1_score(y_true, y_pred, average="micro", zero_division=0) * 100
 
     # Per-class scores

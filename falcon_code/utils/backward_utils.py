@@ -160,10 +160,18 @@ def initialize_param_vector(clamp_bounds_dict, graph_data, device):
     )
 
 def run_optimization_step(model, graph_data, x_params, param_templates):
+    # 把当前优化得到的 x_params 代入原来的电路图，重新生成对应的 Edge Features
     batch_updated = inject_params(graph_data, x_params, param_templates)
+    # 预测新的 Performance Metrics
     out = model(batch_updated)
+
+    # 计算两个的MSE误差
     performance_loss = masked_mse_loss(out, graph_data.y_normalized, graph_data.performance_mask)
+
+    # 根据当前的器件参数，估算整个电路的布局面积
     area_mm2 = compute_total_layout_area(graph_data.flat_edge_attrs, x_params, graph_data.param_names)
+
+    # 根据前两者算loss, 但是两项各自的权重会根据自己的大小调整, 尽量使两者同时小
     loss = compute_aggregated_loss(performance_loss, area_mm2)
     return loss, out, area_mm2
 
