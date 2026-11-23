@@ -51,7 +51,10 @@ model = CircuitGNN(
     str_params_templates=str_params_templates
 ).to(device)
 
+
+# 只会初始化 CircuitGNN 中所有的 nn.linear 部分
 model.apply(init_weights)
+
 # pretrained_path = "./checkpoints/best_gnn_model_v4.pt"
 # if pretrained_path:
 #     print(f"[INFO] Loading pretrained weights from {pretrained_path}")
@@ -76,6 +79,7 @@ for epoch in range(1, num_epochs + 1):
     print(f"\n🎯 Epoch {epoch}/{num_epochs}")
 
     train_loss = train(model, train_loader, optimizer, device)
+    # loss is marked mse
     val_loss = evaluate(model, val_loader, device)
     scheduler.step(val_loss)
 
