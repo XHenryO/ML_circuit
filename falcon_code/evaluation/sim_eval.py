@@ -1,5 +1,8 @@
-import os, sys, pathlib
-sys.path.insert(0, os.path.dirname(pathlib.Path(__file__).parent.absolute()))
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 import pandas as pd
 import numpy as np
@@ -8,7 +11,8 @@ from utils.io_tools import load_yaml
 from utils.visual_utils import plot_relative_error_distribution_with_stats
 
 # Global list of all 16 standard performance metrics
-ALL_PERF_KEYS = list(load_yaml("./config/data_config.yaml")["Performance"].keys())
+config = load_yaml(PROJECT_ROOT / "config" / "data_config.yaml")
+ALL_PERF_KEYS = list(config["Performance"].keys())
 
 def compute_relative_error(pred, true):
     if true == 0:
@@ -74,27 +78,32 @@ def convert_df_to_16d(df):
     }, idxs
 
 
-CLASSES = load_yaml("./config/data_config.yaml")["Classes"]
+CLASSES = config["Classes"]
+sim_dir = PROJECT_ROOT / "results" / "sim"
 rel_errs = []
 all_good = []
 rel_dict = {}
 for k, v in CLASSES.items():
-    try:
-        df = pd.read_csv(f"./results/sim/{v}_{k}_simulated.csv")
-        results, idxs = convert_df_to_16d(df)
-        df['rel_error_pred_16d'] = list(results['rel_error_pred_16d'])
-        df['rel_error_mean'] = compute_nonzero_mean(df['rel_error_pred_16d'])
-        rel_errs.extend(list(df['rel_error_mean'][idxs]))
-    except:
+    csv_path = sim_dir / f"{v}_{k}_simulated.csv"
+    if not csv_path.is_file():
         continue
+    df = pd.read_csv(csv_path)
+    results, idxs = convert_df_to_16d(df)
+    df['rel_error_pred_16d'] = list(results['rel_error_pred_16d'])
+    df['rel_error_mean'] = compute_nonzero_mean(df['rel_error_pred_16d'])
+    rel_errs.extend(list(df['rel_error_mean'][idxs]))
 
-plot_relative_error_distribution_with_stats(rel_errs, save_path="./results/aggregated.pdf")
+
+if not rel_errs:
+    raise SystemExit(f"No eligible simulation results in {sim_dir}. Expected <id>_<topology>_simulated.csv with rel_error_pred < 10.")
+
+plot_relative_error_distribution_with_stats(rel_errs, save_path=sim_dir.parent / "aggregated.pdf")
 print(np.mean(rel_errs))
 print(len(rel_errs))
 success = len([r for r in rel_errs if r < 0.2])
 print(round(success/len(rel_errs)*100, 2))
 
-# df = pd.read_csv(f"./results/sim/16_IFVCO_simulated.csv")
+# df = pd.read_csv(sim_dir / "16_IFVCO_simulated.csv")
 # results, idxs = convert_df_to_16d(df)
 # df['rel_error_pred_16d'] = list(results['rel_error_pred_16d'])
 # df['rel_error_mean'] = compute_nonzero_mean(df['rel_error_pred_16d'])

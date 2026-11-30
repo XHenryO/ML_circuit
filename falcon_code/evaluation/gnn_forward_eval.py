@@ -1,5 +1,8 @@
-import os, sys, pathlib
-sys.path.insert(0, os.path.dirname(pathlib.Path(__file__).parent.absolute()))
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 import torch
 import pandas as pd
@@ -51,30 +54,36 @@ def evaluate(model, val_loader, scalers, global_perf_dict):
 
 def main():
 
+    test_plots = PROJECT_ROOT / "plots" / "test_rel_err"
+    heldout_plots = PROJECT_ROOT / "plots" / "heldout_rel_err"
+    results_dir = PROJECT_ROOT / "results"
+    for directory in (test_plots, heldout_plots, results_dir):
+        directory.mkdir(parents=True, exist_ok=True)
+
     test_loader, heldout_loader, scalers, global_perf_list = load_data()
     model = load_model(device)
 
     df, errs, rel_errors_by_metric = evaluate(model, test_loader, scalers, global_perf_list)
-    plot_relative_error_distribution_with_stats(errs, save_path=f'./plots/test_rel_err/test_rel_err.pdf')
+    plot_relative_error_distribution_with_stats(errs, save_path=test_plots / "test_rel_err.pdf")
     for k in list(rel_errors_by_metric.keys()):
-        plot_relative_error_distribution_with_stats(rel_errors_by_metric[k], title=f'{k}', save_path=f'./plots/test_rel_err/{k}.pdf')
+        plot_relative_error_distribution_with_stats(rel_errors_by_metric[k], title=f'{k}', save_path=test_plots / f"{k}.pdf")
     
     df_heldout, errs_heldout, heldout_rel_errors_by_metric = evaluate(model, heldout_loader, scalers, global_perf_list)
-    plot_relative_error_distribution_with_stats(errs_heldout, save_path="./plots/heldout_rel_err/heldout_rel_err.pdf")
+    plot_relative_error_distribution_with_stats(errs_heldout, save_path=heldout_plots / "heldout_rel_err.pdf")
     for k in list(heldout_rel_errors_by_metric.keys()):
         if not heldout_rel_errors_by_metric[k]:
             continue
-        plot_relative_error_distribution_with_stats(heldout_rel_errors_by_metric[k], title=f'{k}', save_path=f'./plots/heldout_rel_err/{k}.pdf')
+        plot_relative_error_distribution_with_stats(heldout_rel_errors_by_metric[k], title=f'{k}', save_path=heldout_plots / f"{k}.pdf")
 
     # Display and save
     print("\n📊 GNN Evaluation on Test Set")
-    print(df.to_markdown(index=False))
-    df.to_csv("./results/gnn_test_metrics.csv", index=False)
+    print(df.to_string(index=False))
+    df.to_csv(results_dir / "gnn_test_metrics.csv", index=False)
 
     # Display and save
     print("\n📊 GNN Evaluation on Heldout Set")
-    print(df_heldout.to_markdown(index=False))
-    df_heldout.to_csv("./results/gnn_heldout_metrics.csv", index=False)
+    print(df_heldout.to_string(index=False))
+    df_heldout.to_csv(results_dir / "gnn_heldout_metrics.csv", index=False)
 
 if __name__ == "__main__":
     main()

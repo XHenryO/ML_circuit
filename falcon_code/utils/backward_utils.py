@@ -120,7 +120,7 @@ def build_param_scale_vector_from_scaling_dict(param_names, scale_factors, devic
     return torch.nn.Parameter(torch.tensor(init_vals, dtype=torch.float32, device=device))
 
 
-topologies = load_yaml("./config/data_config.yaml")["Classes"]
+topologies = load_yaml(pathlib.Path(__file__).resolve().parents[1] / "config" / "data_config.yaml")["Classes"]
 # Set limits: DLNA and DohPA get 1.5, others get 1.0
 area_thresholds = {
     name: 1.5 if name in ["DLNA", "DohPA", "ClassBPA"] else 1.0

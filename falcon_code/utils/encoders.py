@@ -85,11 +85,23 @@ class EdgeEncoder(nn.Module):
         #     }
         # ]
 
-        # 得到对应 type 的 id
-        type_ids = torch.tensor([element_to_idx.get(e['type'], 0) for e in edge_features], device='cpu')
+        # ===== 设备修正：嵌入表的索引必须和对应的权重位于同一设备 =====
+        # ***************************************************************************************************************************************************************************
+        # 原代码在 forward 内新建 CPU 索引。此时 batch.to(device) 已执行，
+        # 因此 GPU 训练时，下面两张嵌入表在 GPU 上，原索引却留在 CPU 上。
+        # type_ids = torch.tensor([element_to_idx.get(e['type'], 0) for e in edge_features], device='cpu')
         # region_ids = torch.tensor([self.region_to_idx.get(e['region'], 0) if e['region'] else 0 for e in edge_features], device='cpu')
-        # 得到对应 source 的 id
-        source_ids = torch.tensor([self.source_to_idx.get(e['source_type'], 0) if e['source_type'] else 0 for e in edge_features], device='cpu')
+        # source_ids = torch.tensor([self.source_to_idx.get(e['source_type'], 0) if e['source_type'] else 0 for e in edge_features], device='cpu')
+
+        # 新代码：直接在各自嵌入表所在的设备上创建整数索引，CPU 和 GPU 均适用。
+        type_ids = torch.tensor(
+            [element_to_idx.get(e['type'], 0) for e in edge_features],
+            dtype=torch.long, device=self.type_embed.weight.device,
+        )
+        source_ids = torch.tensor(
+            [self.source_to_idx.get(e['source_type'], 0) if e['source_type'] else 0 for e in edge_features],
+            dtype=torch.long, device=self.source_embed.weight.device,
+        )
 
         # 我们在初始化的时候已经有了一个对应14个id映射完的14个256维向量，这里是取出对应的那个向量
         type_emb = self.type_embed(type_ids)

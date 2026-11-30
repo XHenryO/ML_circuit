@@ -1,5 +1,9 @@
-import os, sys, pathlib
-sys.path.insert(0, os.path.dirname(pathlib.Path(__file__).parent.absolute()))
+import os
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 import numpy as np
 import torch
@@ -13,8 +17,8 @@ from utils.io_tools import load_yaml
 
 if __name__ == "__main__":
 
-    root_dir = "dataset"
-    config = load_yaml(os.path.join("config", "data_config.yaml"))
+    root_dir = PROJECT_ROOT / "dataset"
+    config = load_yaml(PROJECT_ROOT / "config" / "data_config.yaml")
     global_perf_list = list(config["Performance"].keys())
     circuit_to_code = config["Classes"]
 

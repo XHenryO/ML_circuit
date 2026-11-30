@@ -1,5 +1,8 @@
-import os, sys, pathlib
-sys.path.insert(0, os.path.dirname(pathlib.Path(__file__).parent.absolute()))
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 from torch_geometric.loader import DataLoader
 from collections import Counter
@@ -20,11 +23,13 @@ seed_everything(42)
 # -------------------------------
 # Config
 # -------------------------------
-data_config = load_yaml('./config/data_config.yaml')
+data_config = load_yaml(PROJECT_ROOT / "config" / "data_config.yaml")
 global_perf_list = list(data_config['Performance'].keys())
 circuit_to_code = data_config['Classes']
 
-root_dir = "dataset"
+dataset_path = PROJECT_ROOT / "dataset" / "performance_class_data.pt"
+checkpoint_path = PROJECT_ROOT / "checkpoints" / "best_mlp_model.pt"
+loss_plot_path = PROJECT_ROOT / "plots" / "mlp" / "MLPLoss.pdf"
 # batch size代表模型在每个epoch内一次拿多少样本训练,更新参数
 # 一个 Batch 内的 256 个样本使用同一组模型参数进行计算，直到这个 Batch 的 Loss 和梯度计算完成，才统一更新一次参数
 batch_size = 256
@@ -39,7 +44,7 @@ lr = 0.0001
 # -------------------------------
 print("[INFO] Loading Splitted dataset...")
 
-data = torch.load("./dataset/performance_class_data.pt", weights_only=True)
+data = torch.load(dataset_path, weights_only=True)
 train_dataset = data["train"]
 val_dataset = data["val"]
 test_dataset = data["test"]
@@ -65,6 +70,7 @@ print(f"{YELLOW}[DEBUG] Test class distribution:", dict(sorted(Counter(test_labe
 # -------------------------------
 print("[INFO] Creating model...")
 # cuda是显卡， cpu是处理器
+print("torch.cuda.is_available()",torch.cuda.is_available())
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 input_dim = len(global_perf_list)
 output_dim = len(circuit_to_code)
@@ -97,9 +103,11 @@ for epoch in range(epochs):
         best_model = deepcopy(model)
         best_loss = val_loss
 
-torch.save(best_model.state_dict(), "checkpoints/best_mlp_model.pt")
+checkpoint_path.parent.mkdir(parents=True, exist_ok=True)
+torch.save(best_model.state_dict(), checkpoint_path)
 print("💾 Saved best model.")
-plot_loss_curves(train_losses, val_losses, title="MLP Training Loss", save_path='./plots/mlp/MLPLoss.pdf', log_scale=False)
+loss_plot_path.parent.mkdir(parents=True, exist_ok=True)
+plot_loss_curves(train_losses, val_losses, title="MLP Training Loss", save_path=loss_plot_path, log_scale=False)
 
 test_loss, test_acc, test_preds, test_labels = evaluate(best_model, test_loader, device, return_preds=True)
 print(f"[RESULT] Test Loss: {test_loss:.4f} | Test Accuracy: {test_acc:.4f}")

@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 import torch
 import pandas as pd
 from torch_geometric.data import Dataset, Data
@@ -12,7 +13,8 @@ import math
 from utils.io_tools import load_yaml
 
 
-CATEGORICAL_KEYS = load_yaml("config/data_config.yaml")["Categorical_Attr"]  # exclude from param templates
+_CONFIG_PATH = Path(__file__).resolve().parents[1] / "config" / "data_config.yaml"
+CATEGORICAL_KEYS = load_yaml(_CONFIG_PATH)["Categorical_Attr"]  # exclude from param templates
 
 
 def separate_parameters_and_performance(csv_path, performance_names):

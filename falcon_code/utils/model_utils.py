@@ -1,9 +1,14 @@
+from pathlib import Path
+
 import torch
 from torch_geometric.loader import DataLoader
 import numpy as np
 
 from models.circuit_gnn import CircuitGNN  # adjust path
 from utils.io_tools import load_yaml
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
 def init_weights(m):
@@ -21,8 +26,8 @@ def init_weights(m):
 def load_model(device, perf_dim=16):
 
     # Load trained model
-    param_templates = load_yaml('./dataset/param_templates.yaml')
-    str_params_templates = load_yaml('./dataset/str_params_templates.yaml')
+    param_templates = load_yaml(PROJECT_ROOT / "dataset" / "param_templates.yaml")
+    str_params_templates = load_yaml(PROJECT_ROOT / "dataset" / "str_params_templates.yaml")
     hidden_dim = 256
 
     model = CircuitGNN(
@@ -31,7 +36,7 @@ def load_model(device, perf_dim=16):
     param_templates=param_templates,
     str_params_templates=str_params_templates
     ).to(device)
-    model.load_state_dict(torch.load("./checkpoints/best_gnn_model.pt", map_location="cpu", weights_only=True))
+    model.load_state_dict(torch.load(PROJECT_ROOT / "checkpoints" / "best_gnn_model.pt", map_location="cpu", weights_only=True))
     model.eval()
 
     return model
@@ -40,15 +45,15 @@ def load_model(device, perf_dim=16):
 def load_data(loader=True, heldout=True):
 
     # Load dataset and wrap in DataLoader
-    root_dir = "dataset"
-    test_dataset = torch.load(f"{root_dir}/gnn_test_data.pt", weights_only=False)["test"]
+    root_dir = PROJECT_ROOT / "dataset"
+    test_dataset = torch.load(root_dir / "gnn_test_data.pt", weights_only=False)["test"]
     scalers = test_dataset.scaler
 
-    config = load_yaml("./config/data_config.yaml")
+    config = load_yaml(PROJECT_ROOT / "config" / "data_config.yaml")
     global_perf_dict = config["Performance"]
 
     if heldout:
-        heldout_dataset = torch.load(f"{root_dir}/gnn_heldout_data.pt", weights_only=False)["test"]
+        heldout_dataset = torch.load(root_dir / "gnn_heldout_data.pt", weights_only=False)["test"]
 
     if loader:
         test_loader = DataLoader(test_dataset, batch_size=256, shuffle=False)
@@ -65,6 +70,7 @@ def load_data(loader=True, heldout=True):
 
 
 def forward_and_extract(model, batch):
+    batch = batch.to(next(model.parameters()).device)
     out = model(batch)
     y_pred = out.detach().cpu().numpy()
     y_true = batch.y_performance.cpu().numpy()

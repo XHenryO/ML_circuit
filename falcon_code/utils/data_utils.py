@@ -2,15 +2,28 @@ from sklearn.preprocessing import StandardScaler
 import numpy as np
 import torch
 from torch.utils.data import Dataset
-from tqdm import tqdm
+from time import monotonic
+
+
+def progress_indices(indices, stage):
+    total = len(indices)
+    start = last_report = monotonic()
+    print(f"[{stage}] 0/{total:,}", flush=True)
+    for count, idx in enumerate(indices, 1):
+        yield idx
+        now = monotonic()
+        if now - last_report >= 30 or count == total:
+            remaining = (now - start) * (total - count) / count
+            print(f"[{stage}] {count:,}/{total:,} ({100 * count / total:.1f}%)"
+                  f" | ETA {remaining / 60:.1f} min", flush=True)
+            last_report = now
 
 
 def fit_performance_scaler_ignore_zeros(full_dataset, indices, perf_dim=16):
     # 一个包含 16 个空列表的列表
     perf_values = [[] for _ in range(perf_dim)]
 
-    # tqdm()只是显示循环进度条
-    for i in tqdm(indices, desc="Creating Scalers", leave=False):
+    for i in progress_indices(indices, "Collecting training metrics for scalers"):
         # y_performance是个一行16列的二维tensor， 包含所有perf metric的值， view和numpy负责降维和处理数据类型
         perf = full_dataset[i].y_performance.view(-1).numpy()
         for j in range(perf_dim):
@@ -31,7 +44,7 @@ def fit_performance_scaler_ignore_zeros(full_dataset, indices, perf_dim=16):
 
 
 class PerformanceToClassWithPerMetricScaler(Dataset):
-    def __init__(self, base_dataset, indices, scaler=None):
+    def __init__(self, base_dataset, indices, scaler=None, split_name="dataset"):
         self.indices = indices
         self.scaler = scaler
 
@@ -40,7 +53,7 @@ class PerformanceToClassWithPerMetricScaler(Dataset):
             self.scaler = fit_performance_scaler_ignore_zeros(base_dataset, indices)
 
         self.samples = []
-        for idx in self.indices:
+        for idx in progress_indices(self.indices, f"Normalizing {split_name}"):
             sample = base_dataset[idx]
 
             y = sample.y_performance.clone().view(-1)  # [16]

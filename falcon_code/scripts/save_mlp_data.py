@@ -1,5 +1,9 @@
-import os, sys, pathlib
-sys.path.insert(0, os.path.dirname(pathlib.Path(__file__).parent.absolute()))
+import os
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 import numpy as np
 import torch
@@ -11,8 +15,8 @@ from utils.io_tools import load_yaml
 
 
 if __name__ == "__main__":
-    root_dir = "dataset"
-    config = load_yaml(os.path.join("config", "data_config.yaml"))
+    root_dir = PROJECT_ROOT / "dataset"
+    config = load_yaml(PROJECT_ROOT / "config" / "data_config.yaml")
     global_perf_list = list(config["Performance"].keys())   # 只拿key
     circuit_to_code = config["Classes"]  # 全拿，是个字典
 
@@ -28,7 +32,7 @@ if __name__ == "__main__":
     print("[INFO] Loaded split indices from data_splits.npz")
 
     print("[INFO] Creating + fitting scaler on train set...")
-    train_dataset = PerformanceToClassWithPerMetricScaler(full_dataset, train_idx)
+    train_dataset = PerformanceToClassWithPerMetricScaler(full_dataset, train_idx, split_name="train")
     # 这里的scalar包含对于train_dataset的mean, var, std/scale, number of items
     scaler = train_dataset.scaler
     # 就是单纯保存文件到performance_scaler_mlp.pkl
@@ -36,8 +40,8 @@ if __name__ == "__main__":
     print("[INFO] Saved scaler to performance_scaler_mlp.pkl")
 
     print("[INFO] Creating validation and test sets...")
-    val_dataset = PerformanceToClassWithPerMetricScaler(full_dataset, val_idx, scaler=scaler)
-    test_dataset = PerformanceToClassWithPerMetricScaler(full_dataset, test_idx, scaler=scaler)
+    val_dataset = PerformanceToClassWithPerMetricScaler(full_dataset, val_idx, scaler=scaler, split_name="validation")
+    test_dataset = PerformanceToClassWithPerMetricScaler(full_dataset, test_idx, scaler=scaler, split_name="test")
 
     # Convert to tensors
     # 对应单个样本，这里的x,y分别是标准化后的16个perf metrics 和对应的circuit_type_code
@@ -45,6 +49,7 @@ if __name__ == "__main__":
     val_samples = [(x, y) for x, y in val_dataset]
     test_samples = [(x, y) for x, y in test_dataset]
 
+    print("[INFO] Writing performance_class_data.pt...", flush=True)
     torch.save({
         "train": train_samples,
         "val": val_samples,

@@ -1,5 +1,8 @@
-import os, sys, pathlib
-sys.path.insert(0, os.path.dirname(pathlib.Path(__file__).parent.absolute()))
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 import torch
 from torch.utils.data import Subset
@@ -15,10 +18,13 @@ from utils.model_utils import init_weights
 
 seed_everything(42)
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+# device = torch.device("cpu")
+print("torch.cuda.is_available()",torch.cuda.is_available())
 
-
-root_dir = "./dataset" 
-data_config = load_yaml('./config/data_config.yaml')
+dataset_dir = PROJECT_ROOT / "dataset"
+checkpoint_path = PROJECT_ROOT / "checkpoints" / "best_gnn_model.pt"
+loss_plot_path = PROJECT_ROOT / "plots" / "gnn" / "GNNLoss.pdf"
+data_config = load_yaml(PROJECT_ROOT / "config" / "data_config.yaml")
 global_perf_list = list(data_config['Performance'].keys())
 circuit_to_code = data_config['Classes']
 
@@ -29,7 +35,7 @@ lr = 1e-3
 hidden_dim = 256
 
 # Load dataset and wrap in DataLoader
-gnn_data = torch.load(f"{root_dir}/gnn_data.pt", weights_only=False)
+gnn_data = torch.load(dataset_dir / "gnn_data.pt", weights_only=False)
 
 train_data = gnn_data["train"]
 val_data = gnn_data["val"]
@@ -40,8 +46,8 @@ print(f"[INFO] {len(train_data)} train samples, {len(val_data)} validation sampl
 train_loader = DataLoader(train_data, batch_size=batch_size, shuffle=True)
 val_loader = DataLoader(val_data, batch_size=batch_size, shuffle=False)
 
-param_templates = load_yaml('./Dataset/param_templates.yaml')
-str_params_templates = load_yaml('./Dataset/str_params_templates.yaml')
+param_templates = load_yaml(dataset_dir / "param_templates.yaml")
+str_params_templates = load_yaml(dataset_dir / "str_params_templates.yaml")
 
 # ==== Model ====
 model = CircuitGNN(
@@ -55,7 +61,7 @@ model = CircuitGNN(
 # 只会初始化 CircuitGNN 中所有的 nn.linear 部分
 model.apply(init_weights)
 
-# pretrained_path = "./checkpoints/best_gnn_model_v4.pt"
+# pretrained_path = PROJECT_ROOT / "checkpoints" / "best_gnn_model_v4.pt"
 # if pretrained_path:
 #     print(f"[INFO] Loading pretrained weights from {pretrained_path}")
 #     model.load_state_dict(torch.load(pretrained_path, map_location=device, weights_only=True))
@@ -70,6 +76,7 @@ scheduler = ReduceLROnPlateau(
 
 # ==== Training Loop ====
 best_val_loss = float("inf")
+checkpoint_path.parent.mkdir(parents=True, exist_ok=True)
 # best_val_loss = evaluate(model, val_loader, device)
 patience_counter = 0
 train_losses = []
@@ -92,7 +99,7 @@ for epoch in range(1, num_epochs + 1):
     if val_loss < best_val_loss:
         best_val_loss = val_loss
         patience_counter = 0
-        torch.save(model.state_dict(), "./checkpoints/best_gnn_model.pt")
+        torch.save(model.state_dict(), checkpoint_path)
         print("  💾 Saved best model.")
     else:
         patience_counter += 1
@@ -100,4 +107,5 @@ for epoch in range(1, num_epochs + 1):
             print("  ⏹️ Early stopping triggered.")
             break
 
-plot_loss_curves(train_losses, val_losses, title="GNN Training Loss", save_path='./plots/gnn/GNNLoss.pdf', log_scale=False)
+loss_plot_path.parent.mkdir(parents=True, exist_ok=True)
+plot_loss_curves(train_losses, val_losses, title="GNN Training Loss", save_path=loss_plot_path, log_scale=False)

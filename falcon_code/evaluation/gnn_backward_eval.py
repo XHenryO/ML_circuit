@@ -1,9 +1,11 @@
-import os, sys, pathlib
-sys.path.insert(0, os.path.dirname(pathlib.Path(__file__).parent.absolute()))
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 import torch
 import numpy as np
-import os
 from copy import copy
 import json
 
@@ -15,7 +17,7 @@ from utils.backward_utils import *
 
 
 # 读取每一种电路拓扑对应的器件参数上下限
-with open("./config/clamp_bounds.json", "r") as f:
+with open(PROJECT_ROOT / "config" / "clamp_bounds.json", "r") as f:
     CLAMP_BOUNDS_BY_TOPOLOGY = convert_list_to_tuple(json.load(f))
 
 YELLOW = "\033[93m"
@@ -27,7 +29,8 @@ MAGENTA = "\033[95m"
 CYAN = "\033[96m"
 WHITE = "\033[97m"
 seed_everything(42)
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+# 反向优化包含 CPU/NumPy 上的后处理，整条反向评估流程固定使用 CPU。
+device = torch.device("cpu")
 
 
 def invert_performance_to_params(model, graph_data, idx, param_templates,
@@ -106,6 +109,9 @@ def main():
     # 还是原来的GNN模型
     model = load_model(device)
 
+    circuits_dir = PROJECT_ROOT / "results" / "circuits"
+    circuits_dir.mkdir(parents=True, exist_ok=True)
+    param_templates = load_yaml(PROJECT_ROOT / "dataset" / "param_templates.yaml")
     for i, sample in enumerate(test_dataset):
         # Step 1: Get data
         # if i >= 5: ########### For test
@@ -123,7 +129,7 @@ def main():
             global_perf_dict=global_perf_dict,
             results_dict=results_dict,
             scalers=scalers,
-            param_templates=load_yaml('./dataset/param_templates.yaml'),
+            param_templates=param_templates,
             lr=1e-6,
             num_steps=1000,
             verbose=False
@@ -144,7 +150,7 @@ def main():
             df = results_dict.get(sample.circuit_type)
             if df is not None and len(df) == 500 and sample.circuit_type not in finished:
                 finished.append(sample.circuit_type)
-                df.to_csv(f"./results/circuits/{topologies[sample.circuit_type]}_{sample.circuit_type}.csv", index=False)
+                df.to_csv(circuits_dir / f"{topologies[sample.circuit_type]}_{sample.circuit_type}.csv", index=False)
         else:
             success_dict[sample.circuit_type] = success_dict.get(sample.circuit_type, 0)
             all_dict[sample.circuit_type] = all_dict.get(sample.circuit_type, 0) + 1
@@ -155,7 +161,7 @@ def main():
     # plot_relative_error_distribution(relative_errors, save_path="./plots/backward_pred_rel_err.pdf")
     # for circuit_type, df in results_dict.items():
     #     if circuit_type not in finished:
-    #         df.to_csv(f"./results/circuits/{topologies[circuit_type]}_{circuit_type}.csv", index=False)
+    #         df.to_csv(circuits_dir / f"{topologies[circuit_type]}_{circuit_type}.csv", index=False)
 
     # ratios = {}
     # for key, total in all_dict.items():
