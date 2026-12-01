@@ -1,0 +1,5 @@
+Retry: 2
+Total tokens: 24244
+Total prompt tokens: 8287
+Total completion tokens: 3979
+Status: Failed

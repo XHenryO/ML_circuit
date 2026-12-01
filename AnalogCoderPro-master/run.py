@@ -963,9 +963,12 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
             else:
                 break
         except openai.APIStatusError as e:
-            print("Encountered an APIStatusError. Details:")
-            print(e)
-            time.sleep(30)
+            # print("Encountered an APIStatusError. Details:")
+            # print(e)
+            # time.sleep(30)
+            print("API Status Code:", e.status_code)
+            print("API Error Details:", e.response.text)
+            raise
 
     if "gpt" in args.model or "gemini" in args.model or "deepseek" in args.model or "qwen" in args.model.lower() or "claude" in args.model.lower() or "o1" in args.model:
         answer = completion.choices[0].message.content

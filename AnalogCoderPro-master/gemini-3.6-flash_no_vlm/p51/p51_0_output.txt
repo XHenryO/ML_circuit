@@ -1,0 +1,210 @@
+### Task 1
+
+#### Components Needed
+- **NMOS Transistors**:
+  - **M1**: Main input amplifying transistor (Common-Source stage).
+  - **M2**: NMOS cascode transistor to boost output impedance.
+- **PMOS Transistors**:
+  - **M3**: PMOS cascode active load transistor.
+  - **M4**: PMOS current source transistor.
+- **Power Supplies & Biasing Sources**:
+  - **Vdd**: Main DC supply voltage (1.2V).
+  - **Vin**: Input signal and bias voltage source for M1 (0.42V).
+  - **Vbias1**: DC bias voltage source for NMOS cascode transistor M2 (0.67V).
+  - **Vbias2**: DC bias voltage source for PMOS cascode transistor M3 (0.53V).
+  - **Vbias3**: DC bias voltage source for PMOS load transistor M4 (0.78V).
+
+#### Circuit Configuration
+To maximize the voltage gain in a single stage without positive feedback, a **telescopic/cascode single-stage amplifier** topology is chosen. By using cascode transistors on both the driver side (NMOS) and the load side (PMOS), the overall output impedance is increased significantly (by a factor of $g_m r_o$), yielding maximum intrinsic voltage gain $A_v \approx g_{m1} \cdot [ (g_{m2} r_{o2} r_{o1}) \parallel (g_{m3} r_{o3} r_{o4}) ]$.
+
+1. **Input & NMOS Cascode Branch**:
+   - **M1** (NMOS): Gate connected to **Vin**, Source and Bulk connected to ground (`gnd`), Drain connected to intermediate node **N1**.
+   - **M2** (NMOS): Gate connected to **Vbias1**, Source and Bulk connected to **N1**, Drain connected to output node **Vout**.
+
+2. **PMOS Cascode Active Load Branch**:
+   - **M4** (PMOS): Source and Bulk connected to **Vdd**, Gate connected to **Vbias3**, Drain connected to intermediate node **N2**.
+   - **M3** (PMOS): Source and Bulk connected to **N2**, Gate connected to **Vbias2**, Drain connected to output node **Vout**.
+
+---
+
+### Task 2
+
+```python
+from PySpice.Spice.Netlist import Circuit
+from PySpice.Unit import *
+from model import nmos_params, pmos_params
+
+circuit = Circuit('High-Gain Cascode Single-Stage Amplifier')
+
+# Define MOSFET models
+circuit.model('nmos_model', 'nmos', **nmos_params)
+circuit.model('pmos_model', 'pmos', **pmos_params)
+
+# DC Voltage Sources (Vth = 0.22V, Vdd = 1.2V)
+circuit.V('dd', 'Vdd', circuit.gnd, 1.2)
+circuit.V('in', 'Vin', circuit.gnd, 0.42)        # Vth + Vov = 0.22 + 0.2 = 0.42V
+circuit.V('bias1', 'Vbias1', circuit.gnd, 0.67)  # V_N1 + Vth + Vov = 0.25 + 0.22 + 0.2 = 0.67V
+circuit.V('bias2', 'Vbias2', circuit.gnd, 0.53)  # Vdd - V_N2_drop - Vth - Vov = 1.2 - 0.25 - 0.22 - 0.2 = 0.53V
+circuit.V('bias3', 'Vbias3', circuit.gnd, 0.78)  # Vdd - |Vth| - Vov = 1.2 - 0.22 - 0.2 = 0.78V
+
+# NMOS Transistors (Driver & Cascode)
+# parameters: name, drain, gate, source, bulk, model, w, l
+circuit.MOSFET('1', 'N1', 'Vin', circuit.gnd, circuit.gnd, model='nmos_model', w=5e-6, l=0.045e-6)
+circuit.MOSFET('2', 'Vout', 'Vbias1', 'N1', 'N1', model='nmos_model', w=5e-6, l=0.045e-6)
+
+# PMOS Transistors (Cascode Active Load)
+circuit.MOSFET('3', 'Vout', 'Vbias2', 'N2', 'N2', model='pmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('4', 'N2', 'Vbias3', 'Vdd', 'Vdd', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# Analysis Part
+simulator = circuit.simulator()
+```
+----------
+### Task 1
+
+#### Topology Selection & Structural Analysis
+To maximize the voltage gain in a single-stage amplifier while preventing positive feedback, a **Telescopic (Cascode) Single-Stage Amplifier with Active Cascode Load** is the optimal topology. 
+
+Compared to a basic Common-Source amplifier, adding cascode transistors (M2 for NMOS driver and M3 for PMOS load) increases the output resistance from $R_{out} \approx r_{o1} \parallel r_{o4}$ to $R_{out} \approx (g_{m2} r_{o2} r_{o1}) \parallel (g_{m3} r_{o3} r_{o4})$, resulting in maximum intrinsic voltage gain without requiring multiple stages or positive feedback loops.
+
+#### Components Needed
+- **NMOS Transistors**:
+  - **M1**: Main input amplifying transistor (Common-Source driver).
+  - **M2**: NMOS cascode transistor to boost output impedance of the driver.
+- **PMOS Transistors**:
+  - **M3**: PMOS cascode load transistor to boost output impedance of the active load.
+  - **M4**: PMOS current source transistor.
+- **DC Voltage Sources**:
+  - **Vdd**: Main DC power supply (1.2V).
+  - **Vin**: Input signal and bias voltage source (0.42V, set to $V_{th} + V_{ov}$).
+  - **Vbias1**: Gate bias voltage source for NMOS cascode transistor M2 (0.67V).
+  - **Vbias2**: Gate bias voltage source for PMOS cascode transistor M3 (0.53V).
+  - **Vbias3**: Gate bias voltage source for PMOS main load M4 (0.78V).
+
+#### Interconnectivity & Node Map
+1. **NMOS Driver Section**:
+   - **M1**: Gate $\rightarrow$ `Vin`, Source $\rightarrow$ `gnd`, Bulk $\rightarrow$ `gnd`, Drain $\rightarrow$ `N1`.
+   - **M2**: Gate $\rightarrow$ `Vbias1`, Source $\rightarrow$ `N1`, Bulk $\rightarrow$ `N1` (bulk tied to source), Drain $\rightarrow$ `Vout`.
+2. **PMOS Active Load Section**:
+   - **M4**: Source $\rightarrow$ `Vdd`, Bulk $\rightarrow$ `Vdd`, Gate $\rightarrow$ `Vbias3`, Drain $\rightarrow$ `N2`.
+   - **M3**: Source $\rightarrow$ `N2`, Bulk $\rightarrow$ `N2` (bulk tied to source), Gate $\rightarrow$ `Vbias2`, Drain $\rightarrow$ `Vout`.
+
+---
+
+### Task 2
+
+```python
+from PySpice.Spice.Netlist import Circuit
+from PySpice.Unit import *
+from model import nmos_params, pmos_params
+
+# Create the circuit container
+circuit = Circuit('High-Gain Telescopic Cascode Single-Stage Amplifier')
+
+# 1. Define MOSFET Models
+circuit.model('nmos_model', 'nmos', **nmos_params)
+circuit.model('pmos_model', 'pmos', **pmos_params)
+
+# 2. Define DC Voltage Supplies & Biasing
+# Vdd = 1.2V supply
+circuit.V('dd', 'Vdd', circuit.gnd, 1.2)
+
+# Vin = Vth + Vov = 0.22V + 0.2V = 0.42V
+circuit.V('in', 'Vin', circuit.gnd, 0.42)
+
+# Vbias1 for NMOS Cascode (M2): V_N1 + Vth + Vov = 0.25V + 0.22V + 0.2V = 0.67V
+circuit.V('bias1', 'Vbias1', circuit.gnd, 0.67)
+
+# Vbias2 for PMOS Cascode (M3): Vdd - V_N2_drop - |Vth| - Vov = 1.2V - 0.25V - 0.22V - 0.2V = 0.53V
+circuit.V('bias2', 'Vbias2', circuit.gnd, 0.53)
+
+# Vbias3 for PMOS Load (M4): Vdd - |Vth| - Vov = 1.2V - 0.22V - 0.2V = 0.78V
+circuit.V('bias3', 'Vbias3', circuit.gnd, 0.78)
+
+# 3. Transistor Connections (Format: Name, Drain, Gate, Source, Bulk, Model, W, L)
+
+# M1: NMOS Input Driver Stage (Bulk tied to Source: gnd)
+circuit.MOSFET('1', 'N1', 'Vin', circuit.gnd, circuit.gnd, model='nmos_model', w=5e-6, l=0.045e-6)
+
+# M2: NMOS Cascode Stage (Bulk tied to Source: N1)
+circuit.MOSFET('2', 'Vout', 'Vbias1', 'N1', 'N1', model='nmos_model', w=5e-6, l=0.045e-6)
+
+# M3: PMOS Cascode Active Load (Bulk tied to Source: N2)
+circuit.MOSFET('3', 'Vout', 'Vbias2', 'N2', 'N2', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# M4: PMOS Current Source Load (Bulk tied to Source: Vdd)
+circuit.MOSFET('4', 'N2', 'Vbias3', 'Vdd', 'Vdd', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# Analysis Setup
+simulator = circuit.simulator()
+```
+----------
+### Task 1
+
+#### Structural Analysis and Corrections
+To achieve the maximum voltage gain in a single-stage amplifier topology without positive feedback, a **Telescopic Cascode Amplifier** with an active cascode load is used. 
+
+In the previous iteration, several bias voltage mismatches prevented proper DC convergence and degraded performance:
+1. **M2 (NMOS Cascode) Bias Voltage (`Vbias1`) Correction**:
+   - The intermediate node `N1` sits at $V_{DS1} \approx 0.20\text{V}$ to keep M1 in saturation.
+   - For M2 to operate with $V_{ov2} = 0.20\text{V}$, its gate bias must be $V_{bias1} = V_{N1} + V_{th} + V_{ov2} = 0.20\text{V} + 0.22\text{V} + 0.20\text{V} = 0.62\text{V}$ (corrected from 0.67V).
+2. **M3 (PMOS Cascode) Bias Voltage (`Vbias2`) Correction**:
+   - The intermediate node `N2` sits at $V_{dd} - V_{SD4} \approx 1.20\text{V} - 0.20\text{V} = 1.00\text{V}$.
+   - For M3 to operate with $|V_{ov3}| = 0.20\text{V}$, its gate bias must be $V_{bias2} = V_{N2} - (|V_{th}| + |V_{ov3}|) = 1.00\text{V} - 0.42\text{V} = 0.58\text{V}$ (corrected from 0.53V).
+3. **DC Convergence Stabilization**:
+   - High-gain output nodes connected purely to MOSFET drains can float in SPICE DC analysis (`.op`). A high-impedance load resistor $R_L = 1\text{ M}\Omega$ is attached to `Vout` to guarantee DC operating point stability without loading the amplifier.
+4. **Bulk Connections**:
+   - Bulk terminals are connected directly to their respective source nodes for all MOSFETs as required.
+
+#### Component and Node Summary
+- **M1 (NMOS Driver)**: Gate $\rightarrow$ `Vin`, Source $\rightarrow$ `gnd`, Bulk $\rightarrow$ `gnd`, Drain $\rightarrow$ `N1`.
+- **M2 (NMOS Cascode)**: Gate $\rightarrow$ `Vbias1`, Source $\rightarrow$ `N1`, Bulk $\rightarrow$ `N1`, Drain $\rightarrow$ `Vout`.
+- **M3 (PMOS Cascode Load)**: Gate $\rightarrow$ `Vbias2`, Source $\rightarrow$ `N2`, Bulk $\rightarrow$ `N2`, Drain $\rightarrow$ `Vout`.
+- **M4 (PMOS Main Load)**: Gate $\rightarrow$ `Vbias3`, Source $\rightarrow$ `Vdd`, Bulk $\rightarrow$ `Vdd`, Drain $\rightarrow$ `N2`.
+- **RL (Load Resistor)**: Connects `Vout` to `gnd` ($1\text{ M}\Omega$).
+
+---
+
+### Task 2
+
+```python
+from PySpice.Spice.Netlist import Circuit
+from PySpice.Unit import *
+from model import nmos_params, pmos_params  # Import MOSFET parameters from model module
+
+circuit = Circuit('High-Gain Telescopic Cascode Single-Stage Amplifier')
+
+# Define MOSFET models
+circuit.model('nmos_model', 'nmos', **nmos_params)
+circuit.model('pmos_model', 'pmos', **pmos_params)
+
+# Power Supplies & DC Biasing (Vth = 0.22V, Vdd = 1.2V)
+circuit.V('dd', 'Vdd', circuit.gnd, 1.2)
+
+# Input Bias: Vin = Vth + Vov = 0.22V + 0.20V = 0.42V
+circuit.V('in', 'Vin', circuit.gnd, 0.42)
+
+# NMOS Cascode Gate Bias: Vbias1 = V_N1 + Vth + Vov = 0.20V + 0.22V + 0.20V = 0.62V
+circuit.V('bias1', 'Vbias1', circuit.gnd, 0.62)
+
+# PMOS Cascode Gate Bias: Vbias2 = V_N2 - |Vth| - Vov = 1.00V - 0.22V - 0.20V = 0.58V
+circuit.V('bias2', 'Vbias2', circuit.gnd, 0.58)
+
+# PMOS Main Load Gate Bias: Vbias3 = Vdd - |Vth| - Vov = 1.20V - 0.22V - 0.20V = 0.78V
+circuit.V('bias3', 'Vbias3', circuit.gnd, 0.78)
+
+# NMOS Transistors (Driver M1 & Cascode M2)
+# MOSFET parameters: name, drain, gate, source, bulk, model, w, l
+circuit.MOSFET('1', 'N1', 'Vin', circuit.gnd, circuit.gnd, model='nmos_model', w=5e-6, l=0.045e-6)
+circuit.MOSFET('2', 'Vout', 'Vbias1', 'N1', 'N1', model='nmos_model', w=5e-6, l=0.045e-6)
+
+# PMOS Transistors (Cascode Load M3 & Current Source Load M4)
+circuit.MOSFET('3', 'Vout', 'Vbias2', 'N2', 'N2', model='pmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('4', 'N2', 'Vbias3', 'Vdd', 'Vdd', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# High-impedance output stabilization load resistor for SPICE DC convergence
+circuit.R('L', 'Vout', circuit.gnd, 1@u_MΩ)
+
+# Analysis Part
+simulator = circuit.simulator()
+```

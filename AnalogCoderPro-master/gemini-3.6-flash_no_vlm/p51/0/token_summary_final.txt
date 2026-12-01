@@ -1,0 +1,8 @@
+Task ID: 51
+Iteration: 0
+Total retries: 3
+==================================================
+Total tokens used: 24244
+Total prompt tokens: 8287
+Total completion tokens: 3979
+==================================================
