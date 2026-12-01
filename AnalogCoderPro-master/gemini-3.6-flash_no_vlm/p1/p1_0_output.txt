@@ -1,0 +1,45 @@
+### Task 1
+
+#### Components Needed
+- **NMOS Transistors**: M1 (amplifying transistor)
+- **Resistors**: R1 (load resistor)
+- **Power Supply**: Vdd (5.0V DC supply)
+- **Input Signal Source**: Vin for DC biasing and input signal
+
+#### Single-Stage Common-Source Amplifier with Resistor Load
+1. **Transistor Setup**:
+   - **M1** (NMOS) serves as the main driver transistor.
+   - Gate of **M1** is connected to the input node **Vin**.
+   - Source of **M1** is connected to ground (`circuit.gnd`).
+   - Bulk of **M1** is connected to its source (`circuit.gnd`).
+   - Drain of **M1** is connected to the output node **Vout**.
+
+2. **Load Resistor and Power Supply**:
+   - **R1** is connected between the output node **Vout** and the supply rail **Vdd**.
+   - **Vdd** is set to 5.0V.
+   - **Vin** provides the DC bias voltage ($V_{bias} = V_{th} + 0.5\text{V} = 1.0\text{V}$) to keep **M1** operating in saturation.
+
+
+### Task 2
+
+```python
+from PySpice.Spice.Netlist import Circuit
+from PySpice.Unit import *
+
+circuit = Circuit('Single-Stage Common-Source Amplifier')
+
+# Define the NMOS transistor model
+circuit.model('nmos_model', 'nmos', level=1, kp=100e-6, vto=0.5)
+
+# Power Supplies and Input Signal Source
+circuit.V('dd', 'Vdd', circuit.gnd, 5.0) # 5V power supply
+circuit.V('in', 'Vin', circuit.gnd, 1.0) # 1V input for bias voltage (= V_th + 0.5 = 0.5 + 0.5 = 1.0)
+
+# Common-Source Amplifier
+# Parameters: name, drain, gate, source, bulk, model, w, l
+circuit.MOSFET('1', 'Vout', 'Vin', circuit.gnd, circuit.gnd, model='nmos_model', w=50e-6, l=1e-6)
+circuit.R('1', 'Vout', 'Vdd', 1@u_kOhm)
+
+# Analysis Part
+simulator = circuit.simulator()
+```

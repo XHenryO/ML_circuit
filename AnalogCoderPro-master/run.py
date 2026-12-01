@@ -64,7 +64,8 @@ complex_task_type = ['Oscillator', 'Integrator', 'Differentiator', 'OscillatorFF
 bias_usage = "Please increase the gain as much as possible to maintain oscillation."
 
 
-dc_sweep_template = open("dc_sweep_template.py", "r").read()
+# dc_sweep_template = open("dc_sweep_template.py", "r").read()
+dc_sweep_template = open("dc_sweep_template.py", "r", encoding="utf-8").read()
 
 pyspice_template = """
 try:
