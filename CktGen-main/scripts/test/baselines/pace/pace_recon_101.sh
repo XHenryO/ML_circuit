@@ -1,0 +1,12 @@
+#!/bin/bash
+# Change to project root (cktgen/)
+cd ../../../..
+
+python -m test.test_rand_gen \
+--modelname vae_pace_recon_kl \
+--data_name ckt_bench_101 \
+--data_fold_name CktBench101 \
+--infer_batch_size 128 \
+--out_dir ./output/baselines/pace \
+--exp_name pace_recon_101 \
+--resume_pth ./checkpoints/baselines/pace/pace_recon_101.pth \
