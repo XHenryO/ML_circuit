@@ -12,18 +12,29 @@ import shutil
 
 import base64
 
+# 它允许你在运行 run.py 时，通过命令行指定模型、任务编号、生成次数等参数，而不需要每次都修改 Python 源代码。
 parser = argparse.ArgumentParser()
+
 parser.add_argument('--model', type=str, default="gpt-5-mini")
 parser.add_argument('--temperature', type=float, default=0.5)
-parser.add_argument('--num_per_task', type=int, default=30)
+parser.add_argument('--num_per_task', type=int, default=30)                  # 每个任务进行多少次独立测试
 parser.add_argument('--num_of_retry', type=int, default=3)
-parser.add_argument("--num_of_done", type=int, default=0)
+parser.add_argument("--num_of_done", type=int, default=0)                    # 从第几个任务开始
 parser.add_argument("--task_id", type=int, default=1)
+
+# 消融实验
+# 1) having the LLM directly generate SPICE netlists instead of Python code;
+# 2) removing in-context learning from the design prompts;
+# 3) removing chain-of thought guidance from the design prompts;
+# 4) excluding the feedback-enhanced workflow; and
+# 5) omitting the circuit tool library
 parser.add_argument("--ngspice", action="store_true", default=False)
 parser.add_argument("--no_prompt", action="store_true", default=False)
 parser.add_argument("--no_tool", action="store_true", default=False)
 parser.add_argument("--no_context", action="store_true", default=False)
 parser.add_argument("--no_chain", action="store_true", default=False)
+
+
 parser.add_argument("--retrieval", action="store_true", default=False)
 parser.add_argument("--port", type=int, default=5000)
 parser.add_argument("--no_vlm", action="store_true")
@@ -33,12 +44,15 @@ parser.add_argument("--sizing-trials", type=int, default=1000)
 parser.add_argument("--sizing-jobs", type=int, default=16)
 parser.add_argument("--sizing-runs", type=int, default=1)
 
+# 读取命令行传入的参数，并将它们保存到 args 对象中，供后续程序使用
 args = parser.parse_args()
 if min(args.sizing_trials, args.sizing_jobs, args.sizing_runs) < 1:
     parser.error("sizing trials, jobs, and runs must be positive")
 args.api_key = args.api_key or os.environ.get("OPENAI_API_KEY", "")
 args.base_url = args.base_url or os.environ.get("OPENAI_BASE_URL")
 
+# 适当提高 Temperature，有助于让 LLM 尝试不同的电路结构，而不是每次都生成非常相似的设计
+# 另外，根据后面的设定，貌似id>50,意味着要做optimiazation
 if args.task_id > 50:
     args.temperature += 0.3
 
@@ -834,7 +848,8 @@ def optimize_code(code_path, task_id, task_type, task):
     ], check=True)
 
     
-
+# task type 目标器件类型
+# normal_vout=row['Normal']
 def work(task, input, output, task_id, it, background, task_type, flog = None, 
             money_quota = 100, subcircuits = None, normal_vout = None, testbench = None,
             optimize = False):
@@ -845,15 +860,23 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
     total_prompt_tokens = 0
     total_completion_tokens = 0
 
+    # complex_task_type = ['Oscillator', 'Integrator', 'Differentiator', 'OscillatorFFT',
+    #                      'Adder', 'Subtractor', 'Schmitt', 'VCO', 'PLL', 'Comparator',
+    #                      'Mixer',
+    #                      'BandPass', 'BandStop', 'LowPass', 'HighPass'
+    #                      ]
+
     if task_type in complex_task_type:
         bias_voltage = 2.5
 
     if task_type not in complex_task_type or args.no_tool:
+        # 消融实验
         if args.ngspice:
             fopen = open('prompt_template_ngspice.md','r')
         else:
+            # 一般情况
             fopen = open('prompt_template.md','r')
-        
+
         if args.no_prompt:
             fopen = open('prompt_template_wo_prompt.md', 'r')
         elif args.no_context:
@@ -916,6 +939,7 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
             {"role": "user", "content": prompt}
             ]
     if "o1" in args.model:
+        # pop删除第一个元素
         messages.pop(0)
     elif "deepseek" in args.model:
         messages.pop(0)
@@ -931,6 +955,8 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
                 messages=messages,
                 **sampling_options(args.model, args.temperature)
             )
+
+            # 成功则跳出
             if completion is None or type(completion) == str or completion.choices[0].message.content is None:
                 time.sleep(30)
             else:
@@ -944,7 +970,8 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
         answer = completion.choices[0].message.content
     else:
         answer = completion['message']['content']
-    
+
+    # 算token
     if hasattr(completion, 'usage'):
         total_tokens += completion.usage.total_tokens
         total_prompt_tokens += completion.usage.prompt_tokens
@@ -993,6 +1020,8 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
         except:
             pass
 
+    # empty_code_error表示成功从 LLM 的回答中提取出代码
+    # raw_code代表提取出来的代码串（只提取task2的代码）
     empty_code_error, raw_code = extract_code(answer)
     operating_point_path = "{}/p{}/{}/p{}_{}_{}_op.txt".format(model_dir, task_id, it, task_id, it, 0)
     if not args.ngspice and "simulator = circuit.simulator()" not in raw_code:
@@ -1009,13 +1038,18 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
     else:
         code = raw_code
 
+    # 就是把之前的prompt answer保存到两个txt
+    # open()：打开文件
+    # 'w'：写入模式。如果文件不存在，就创建；如果已经存在，就覆盖原有内容。
     fwrite_input = open('{}/p{}/p{}_{}_input.txt'.format(model_dir, task_id, task_id, it), 'w')
     fwrite_input.write(prompt)
+    # 刷新缓冲区： 将 Python 文件缓冲区里尚未写出的内容推送给操作系统
     fwrite_input.flush()
     fwrite_output = open('{}/p{}/p{}_{}_output.txt'.format(model_dir, task_id, task_id, it), 'w')
     fwrite_output.write(answer)
     fwrite_output.flush()
-    
+
+    # 这两段代码都是在清理之前运行留下的文件，防止旧的电路文件或仿真结果影响本次实验
     existing_code_files = os.listdir("{}/p{}".format(model_dir, task_id))
     for existing_code_file in existing_code_files:
         if existing_code_file.endswith(".sp"):
@@ -1032,12 +1066,17 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
                 except:
                     pass
 
+
+
+
     while code_id < args.num_of_retry:
         messages.append({"role": "assistant", "content": answer})
 
         if not os.path.exists("{}/p{}/{}".format(model_dir, task_id, it)):
             os.mkdir("{}/p{}/{}".format(model_dir, task_id, it))
 
+
+        # 找到对应的code path
         code_path = '{}/p{}/{}/p{}_{}_{}.py'.format(model_dir, task_id, it, task_id, it, code_id)
         if args.ngspice:
             code_path = code_path.replace(".py", ".sp")
@@ -1059,7 +1098,14 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
         
         if task_type in complex_task_type and not args.no_tool:
             shutil.copy("opamp.py", "/".join(code_path.split("/")[:-1]))
-        
+
+
+
+        # 运行code：执行一次 SPICE 直流工作点仿真
+        # execution_error	Python 执行是否出错
+        # simulation_error	是否出现仿真相关错误
+        # execution_error_info	错误信息
+        # floating_node	浮空节点相关信息：浮空节点通常指缺少确定直流电位约束的节点，告诉是哪个节点可能出了问题
         execution_error, simulation_error, execution_error_info, floating_node = run_code(code_path)
 
         dc_sweep_error = 0
@@ -1068,13 +1114,16 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
         if execution_error == 0 and simulation_error == 0:
             if task_type not in complex_task_type:
                 # basic task
+
+                # 将之前的代码多加了一段output_netlist_template， 然后放进p1_0_0_netlist_gen.py 一个新的py文件而已
                 _, code_netlist = None, answer_code
                 code_netlist += output_netlist_template
                 code_netlist_path = "{}/p{}/{}/p{}_{}_{}_netlist_gen.py".format(model_dir, task_id, it, task_id, it, code_id)
                 fwrite_code_netlist = open(code_netlist_path, 'w')
                 fwrite_code_netlist.write(code_netlist)
                 fwrite_code_netlist.close()
-                
+
+                # 生成网表文本，并放到这个sp文件
                 netlist_path = "{}/p{}/{}/p{}_{}_{}_netlist.sp".format(model_dir, task_id, it, task_id, it, code_id)
                 result = subprocess.run([sys.executable, "-u", code_netlist_path], check=True, text=True,
                     stdout=subprocess.PIPE, stderr=subprocess.PIPE, env=os.environ.copy())
@@ -1084,7 +1133,7 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
                 fwrite_netlist.close()
 
                 ## special for Opamp: dc sweep
-                
+                # 最重要的就是寻找输入偏置
                 if "Opamp" in task_type or "Amplifier" in task_type:
                     vinn_name = "in"
                     vinp_name = "inp"
@@ -1140,8 +1189,14 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
                         if os.path.exists(code_path + ".bak"):
                             shutil.copy(code_path + ".bak", code_path)
 
+
+                # check_netlist() 主要检查：
+                # - 输入、输出节点是否存在。
+                # - MOSFET 的工作点是否符合基本要求。
+                # - 是否存在其他电路连接或偏置方面的问题。
                 warning, warning_message = check_netlist(netlist_path, operating_point_path, input, output, task_id, task_type, optimize)
                 if warning == 0:
+                    # 	电路是否实现规定的功能
                     func_error, func_error_message = check_function(task_id, code_path, task_type)
                     func_error_message = func_error_message.replace("Unsupported Ngspice version 38", "")
                     func_error_message = func_error_message.replace("Unsupported Ngspice version 36", "")
@@ -1154,7 +1209,9 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
                             ftmp_write.write(f"Total prompt tokens: {total_prompt_tokens}\n")
                             ftmp_write.write(f"Total completion tokens: {total_completion_tokens}\n")
                             ftmp_write.write(f"Status: Success\n")
-                        
+
+
+                        # 如果是 Task 51–66，就继续参数优化
                         optimize_code_path = code_path.rsplit(".", 1)[0] + "_success.py"
                         if optimize:
                             optimize_code(optimize_code_path, task_id, task_type, task)
@@ -1193,6 +1250,15 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
         execution_error_info = execution_error_info.replace("Unsupported Ngspice version 38", "")
         execution_error_info = execution_error_info.replace("Unsupported Ngspice version 36", "")
 
+
+        # 错误反馈模块（Error Feedback）： 按照错误类型构造 new_prompt
+
+        # DC Sweep 失败	dc_sweep_error == 1	改变输入电压无法有效改变输出，要求检查电路
+        # 代码提取失败	empty_code_error == 1	没有生成完整代码，要求重新生成
+        # 仿真错误	simulation_error == 1	告诉 LLM 有问题的节点
+        # 执行错误	execution_error == 1	提供 Python/SPICE 错误信息，必要时附加波形分析
+        # Netlist 检查失败	warning == 1	提供节点连接、MOSFET 工作点等问题
+        # 功能检查失败	func_error == 1	告诉 LLM 电路没有通过功能测试
         if dc_sweep_error == 1:
             new_prompt = "According to dc sweep analysis, changing the input voltage does not change the output voltage. Please check the netlist and rewrite the complete code.\n"
             new_prompt += "Reference operating point:\n"
@@ -1282,6 +1348,7 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
             else:
                 assert False
 
+
         token_info_path = f'{model_dir}/p{task_id}/{it}/token_info_retry{code_id}.txt'
         with open(token_info_path, 'w') as ftmp_write:
             ftmp_write.write(f"Retry: {code_id}\n")
@@ -1295,6 +1362,8 @@ def work(task, input, output, task_id, it, background, task_type, flog = None,
             break
         messages.append({"role": "user", "content": new_prompt})
 
+
+        # 在末尾生成下一次要处理的answer
         retry = True
         while retry:
             try:
@@ -1413,12 +1482,19 @@ def main():
         circuit_id = row['Id']
         if circuit_id != args.task_id:
             continue
+
         for it in range(args.num_of_done, args.num_per_task):
             subcircuits = None
+            # 一般情况下这个 it 有点相当于 每个独立实验的编号
+
+            # Testbench：规定如何测试电路，包括施加什么输入信号、设置什么负载、运行什么仿真等。
+            # Testbench 更接近于实验条件与测试方法
             work(row['Circuit'], row['Input'].strip(), row['Output'].strip(), circuit_id, it,
                  None, row['Type'], None, money_quota=remaining_money,
                  subcircuits=subcircuits, normal_vout=row['Normal'], testbench=row['Testbench'],
                  optimize=circuit_id > 50)
+            # normal_vout=row['Normal']
+            # 该电路在正常工作时，输出信号应该表现出什么特征
 
 
 if __name__ == "__main__":
