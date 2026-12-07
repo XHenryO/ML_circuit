@@ -4,7 +4,7 @@ procedure(ctleMatch(names alternatives)
 )
 
 procedure(ctleNumber(port label value)
-  when(numberp(value) fprintf(port "%s\t%.17g\n" label value))
+  when(numberp(value) fprintf(port "%s\t%.17g\n" label float(value)))
 )
 
 procedure(ctleDC(port resultName)
@@ -24,25 +24,64 @@ procedure(ctleDC(port resultName)
   )
 )
 
-procedure(ctleOP(port resultName)
-  let((names matches value path)
+procedure(ctleOP(port logPort resultName)
+  let((names matches value path prefix)
     selectResult(resultName)
     names=outputs()
     foreach(pair ctleDevices
       matches=nil
-      foreach(item names
-        when(member(car(parseString(item "./")) list(cadr(pair)))
-          value=errset(pv(item "gm") nil)
-          when(value && numberp(car(value)) matches=cons(item matches))
+      path=nil
+      ; The mapped RF device itself is present in dcOpInfo. Do not probe its
+      ; parasitic resistor/capacitor/diode outputs for MOS-only properties.
+      if(member(cadr(pair) names) then
+        path=cadr(pair)
+      else
+        prefix=strcat("^" cadr(pair) "[./][mM]")
+        foreach(item names
+          when(rexMatchp(prefix item)
+            matches=cons(item matches)
+          )
         )
+        when(length(matches)==1 path=car(matches))
       )
-      when(length(matches)==1
-        path=car(matches)
+      if(path then
         fprintf(port "%s.path\t%s\n" car(pair) path)
-        foreach(field '("region" "vgs" "vds" "vbs" "vgd" "vgb" "vbd"
+        foreach(field '("region" "vgs" "vds" "vbs" "vgd" "vgb"
                         "vth" "vdsat" "id" "gm" "gds" "gmbs" "cgs" "cgd" "cdb")
+          ; vbd is not listed in this PSF model's OP metadata; Python derives
+          ; it from vbs and vds of this same primitive.
           value=errset(pv(path field) nil)
-          when(value ctleNumber(port strcat(car(pair) "." field) car(value)))
+          if(value then
+            if(numberp(car(value)) then
+              ctleNumber(port strcat(car(pair) "." field) car(value))
+            else
+              fprintf(logPort "OP_NONNUMERIC\t%s\t%s\n" path field)
+            )
+          else
+            fprintf(logPort "OP_READ_ERROR\t%s\t%s\n" path field)
+          )
+        )
+      else
+        fprintf(logPort "OP_PATH_MISSING\t%s\t%L\n" cadr(pair) matches)
+      )
+    )
+    foreach(pair ctleSources
+      ; The bias sources are in dcOpInfo, while only the supply source was
+      ; saved in dcOp. The PSF isource metadata names its current field i.
+      unless(equal(car(pair) "i_vdd_a")
+        if(member(cadr(pair) names) then
+          value=errset(pv(cadr(pair) "i") nil)
+          if(value then
+            if(numberp(car(value)) then
+              ctleNumber(port car(pair) car(value))
+            else
+              fprintf(logPort "BIAS_NONNUMERIC\t%s\ti\n" cadr(pair))
+            )
+          else
+            fprintf(logPort "BIAS_READ_ERROR\t%s\ti\n" cadr(pair))
+          )
+        else
+          fprintf(logPort "BIAS_SOURCE_MISSING\t%s\n" cadr(pair))
         )
       )
     )
@@ -78,33 +117,51 @@ procedure(ctleAC(directory resultName)
 )
 
 procedure(ctleExtract(directory)
-  let((labels dc op ac port)
-    unless(openResults(strcat(directory "/psf"))
+  let((labels dc op ac port logPort result)
+    logPort=outfile(strcat(directory "/extraction.log"))
+    result=errset(openResults(strcat(directory "/psf")) t)
+    unless(result && car(result)
+      fprintf(logPort "PSF_OPEN_ERROR\t%s\n" directory)
+      close(logPort)
       error("Cannot open Spectre PSF in %s\n" directory))
-    labels=append(results() results(?noAlias t))
+    result=errset(append(results() results(?noAlias t)) t)
+    unless(result
+      fprintf(logPort "RESULT_ENUM_ERROR\n")
+      close(logPort)
+      error("Cannot enumerate Spectre results in %s\n" directory))
+    labels=car(result)
     dc=ctleMatch(labels list('dcOp "dcOp-dc"))
     op=ctleMatch(labels list('dcOpInfo "dcOpInfo-info"))
     ac=ctleMatch(labels list('ac "acResp-ac"))
     printf("%s results %L\n" directory labels)
-    foreach(label remove(nil list(dc op ac))
-      selectResult(label)
-      printf("%L outputs %L\n" label outputs())
-    )
     port=outfile(strcat(directory "/dc.tsv"))
+    unless(dc fprintf(logPort "DC_RESULT_MISSING\n"))
+    unless(op fprintf(logPort "OP_RESULT_MISSING\n"))
+    unless(ac fprintf(logPort "AC_RESULT_MISSING\n"))
     when(dc
       fprintf(port "dc_analysis\t1\n")
-      errset(ctleDC(port dc) t)
+      result=errset(ctleDC(port dc) t)
+      unless(result fprintf(logPort "DC_EXTRACT_ERROR\n"))
     )
-    when(op errset(ctleOP(port op) t))
+    when(op
+      result=errset(ctleOP(port logPort op) t)
+      unless(result fprintf(logPort "OP_EXTRACT_ERROR\n"))
+    )
     when(ac fprintf(port "ac_analysis\t1\n"))
     close(port)
-    when(ac ctleAC(directory ac))
+    when(ac
+      result=errset(ctleAC(directory ac) t)
+      unless(result fprintf(logPort "AC_EXTRACT_ERROR\n"))
+    )
+    close(logPort)
   )
 )
 
 procedure(ctleFive()
   let((batch job reply directory)
     batch=getShellEnvVar("CTLE_BATCH")
+    setShellEnvVar("CTLE_HELPER"
+      simplifyFilename(strcat(getWorkingDir() "/script/sd_ctle_five.py")))
     unless(getShellEnvVar("CTLE_PYTHON")
       setShellEnvVar("CTLE_PYTHON" "python3"))
     when(getShellEnvVar("LD_LIBRARY_PATH")
@@ -112,8 +169,6 @@ procedure(ctleFive()
     when(getShellEnvVar("LD_PRELOAD")
       setShellEnvVar("CTLE_CADENCE_LD_PRELOAD" getShellEnvVar("LD_PRELOAD")))
     unless(batch
-      setShellEnvVar("CTLE_HELPER"
-        simplifyFilename(strcat(getWorkingDir() "/script/sd_ctle_five.py")))
       job=ipcBeginProcess("env -u LD_LIBRARY_PATH -u LD_PRELOAD python3 script/sd_ctle_five.py prepare")
       ipcWait(job)
       reply=ipcReadProcess(job)
@@ -126,9 +181,10 @@ procedure(ctleFive()
     for(index 1 5
       directory=sprintf(nil "%s/CTLE_Work/01_SD_CTLE/SD_%06d" batch index)
       printf("SD-CTLE %d/5 -> %s\n" index directory)
-      when(system(sprintf(nil
-        "env -u LD_LIBRARY_PATH -u LD_PRELOAD \"$CTLE_PYTHON\" \"$CTLE_HELPER\" simulate %d"
-        index))==0
+      when(equal(getShellEnvVar("CTLE_REEXTRACT") "1") ||
+           system(sprintf(nil
+             "env -u LD_LIBRARY_PATH -u LD_PRELOAD \"$CTLE_PYTHON\" \"$CTLE_HELPER\" simulate %d"
+             index))==0
         errset(ctleExtract(directory) t)
       )
     )

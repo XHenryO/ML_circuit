@@ -434,6 +434,7 @@ def collect(directory, topology):
             ("p_vdd_w", "vdd_v", "i_vdd_a", lambda x, y: x * y)):
         circuit[result] = derived(function, circuit[a], circuit[b])
     mos_rows = []
+    region_map = topology.get("region_mapping")
     for ordinal, device in enumerate(topology["devices"], 1):
         prefix = device["name"] + "."
         side = "p" if ordinal == 1 else "n"
@@ -450,6 +451,12 @@ def collect(directory, topology):
             "gds_s": "gds", "gmb_s": "gmbs", "cgs_f": "cgs",
             "cgd_f": "cgd", "cdb_f": "cdb"}
         row.update({key: raw.get(prefix + value) for key, value in source_fields.items()})
+        region = row["region_raw"]
+        region_key = (str(int(region)) if region is not None and region.is_integer()
+                      else str(region))
+        row["region_label"] = (region_map.get(region_key)
+                               if isinstance(region_map, dict) and region is not None
+                               else None)
         for a, b in (("g", "s"), ("d", "s"), ("g", "d"), ("g", "b"),
                      ("b", "s"), ("b", "d")):
             row["v%s%s_ext_v" % (a, b)] = derived(
@@ -473,6 +480,26 @@ def collect(directory, topology):
     log_file = directory / "spectre.log"
     log = log_file.read_text(errors="replace") if log_file.exists() else ""
     console = (directory / "console.log").read_text(errors="replace")
+    extraction_file = directory / "extraction.log"
+    extraction_events = (extraction_file.read_text(encoding="utf-8").splitlines()
+                         if extraction_file.exists() else [])
+    required_op_fields = {"region", "vth", "vdsat", "vds", "id", "gm", "gds"}
+    def extraction_failed(line):
+        parts = line.split("\t")
+        return (parts[0] in ("PSF_OPEN_ERROR", "RESULT_ENUM_ERROR",
+                             "DC_RESULT_MISSING",
+                             "OP_RESULT_MISSING", "AC_RESULT_MISSING",
+                             "DC_EXTRACT_ERROR", "OP_EXTRACT_ERROR",
+                             "AC_EXTRACT_ERROR", "OP_PATH_MISSING",
+                             "BIAS_SOURCE_MISSING", "BIAS_READ_ERROR",
+                             "BIAS_NONNUMERIC")
+                or (parts[0] in ("OP_READ_ERROR", "OP_NONNUMERIC")
+                    and len(parts) > 2 and parts[2] in required_op_fields))
+    extraction_errors = [line for line in extraction_events if extraction_failed(line)]
+    op_extraction_errors = [line for line in extraction_errors
+                            if not line.startswith(("AC_RESULT_MISSING",
+                                                    "AC_EXTRACT_ERROR"))]
+    spectre_warnings = len(re.findall(r"^\s*WARNING\b", log, re.M))
     status = execution["status"]
     if status == "sim_error" and re.search(
             r"license.*(?:fail|denied|unavailable)|cannot check out", log + console, re.I):
@@ -480,6 +507,8 @@ def collect(directory, topology):
     dc = "pass" if raw.get("dc_analysis") else "unknown"
     ac = "pass" if raw.get("ac_analysis") else "unknown"
     if status == "completed" and (dc != "pass" or response is None):
+        status = "partial"
+    if status == "completed" and extraction_errors:
         status = "partial"
     validation = {
         "sample_id": point["sample_id"], "parameter_valid": "pass",
@@ -490,7 +519,7 @@ def collect(directory, topology):
         "body_layout_status": "unverified", "reliability_verified": "false",
         "final_valid": "false", "release_verified": "false",
         "simulation_time_s": execution["seconds"],
-        "warning_count": len(re.findall(r"^\s*WARNING\b", log, re.M)) if log else None}
+        "warning_count": spectre_warnings + len(extraction_events)}
     reasons = []
 
     def note(code, scope, measured=None, limit=None, message=None, severity="review"):
@@ -520,9 +549,23 @@ def collect(directory, topology):
     check("op_data_pass", "OP_MISSING",
           core + node_values + bias_values + [("i_vdd_a", circuit["i_vdd_a"])],
           lambda _: True, "finite")
-    # Region-code mapping requires a local ADE comparison.
-    validation["op_data_pass"] = "unknown" if validation["op_data_pass"] == "pass" else validation["op_data_pass"]
-    note("REGION_UNKNOWN", "devices", message="Region code awaits ADE calibration")
+    if op_extraction_errors:
+        validation["op_data_pass"] = "fail"
+    region_states = []
+    for row, device in zip(mos_rows, topology["devices"]):
+        label = row["region_label"]
+        if label is None:
+            region_states.append("unknown")
+            note("REGION_UNKNOWN", row["device_name"], row["region_raw"],
+                 message="Region code requires verified ADE mapping")
+        elif label == device["expected_region"]:
+            region_states.append("pass")
+        else:
+            region_states.append("fail")
+            note("REGION_FAIL", row["device_name"], label,
+                 device["expected_region"])
+    validation["region_pass"] = ("fail" if "fail" in region_states else
+                                 "unknown" if "unknown" in region_states else "pass")
     check("saturation_pass", "SAT_MARGIN",
           device_values("saturation_margin_v"), lambda value: value > 0, 0)
     check("voltage_pass", "VOLTAGE_PROVISIONAL",
@@ -573,14 +616,26 @@ def collect(directory, topology):
         note(code, "spectre", execution["returncode"], 0, severity="error")
     if "CMI-2440" in log:
         note("MODEL_RANGE", "spectre", severity="error")
-    if validation["warning_count"]:
-        note("LOG_REVIEW", "spectre", validation["warning_count"], 0)
+    if spectre_warnings:
+        note("LOG_REVIEW", "spectre", spectre_warnings, 0)
+    for event in extraction_events:
+        parts = event.split("\t")
+        note(parts[0], ".".join(parts[1:]) or "OCEAN",
+             message=event, severity="error" if event in extraction_errors else "review")
     if dc != "pass":
         note("DC_MISSING", "dcOp")
     required = ("dc_success", "op_data_pass", "region_pass", "saturation_pass",
-                "bias_pass", "node_pass", "symmetry_pass", "power_pass")
+                "bias_pass", "node_pass", "symmetry_pass", "power_pass",
+                "voltage_pass", "body_junction_pass")
     validation["dc_operating_valid"] = (
-        "fail" if any(validation[key] == "fail" for key in required) else "unknown")
+        "fail" if any(validation[key] == "fail" for key in required) else
+        "pass" if all(validation[key] == "pass" for key in required) else "unknown")
+    validation["final_valid"] = ("true" if
+        validation["parameter_valid"] == "pass" and
+        validation["dc_operating_valid"] == "pass" and
+        validation["frequency_grid_pass"] == "pass" and
+        validation["ac_data_pass"] == "pass" and
+        validation["run_status"] == "completed" else "false")
     note("SOA_UNVERIFIED", "devices")
     note("BODY_LAYOUT_UNVERIFIED", "devices")
     validation["failure_reason"] = ";".join(dict.fromkeys(x["code"] for x in reasons))
@@ -647,7 +702,18 @@ def finish(batch):
         if archive["sample_ids"].tolist() != expected_ids or not np.array_equal(
                 archive["H_real"] + 1j * archive["H_imag"], array):
             raise ValueError("AC membership or values mismatch")
-    staging.rename(batch / "CTLE_Dataset")
+    published = batch / "CTLE_Dataset"
+    if published.exists():
+        backup = Path(tempfile.mkdtemp(prefix="CTLE_Dataset_previous_", dir=str(batch)))
+        backup.rmdir()
+        published.rename(backup)
+        try:
+            staging.rename(published)
+        except OSError:
+            backup.rename(published)
+            raise
+    else:
+        staging.rename(published)
     print("Valid AC: %d/5. Output: %s" % (len(ac_ids), batch), flush=True)
     return 0 if len(ac_ids) == 5 and all(
         row["run_status"] == "completed" for row in tables["validation"]) else 1
