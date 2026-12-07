@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "w_finger_m": 1.61e-06,
+    "l_m": 3e-08,
+    "rl_ohm": 336.4102564,
+    "rs_ohm": 298.1012658,
+    "cs_f": 7.430379747e-14,
+    "ibias_a": 0.001,
+    "ind_h": 1.8e-09
+  },
+  "inductance_exploratory_range_h": [
+    5e-10,
+    3.6e-09
+  ],
+  "inductance_range_note": "Retain Stage 2 exploratory range; not PDK-qualified.",
+  "sample_count": 500,
+  "seed": 42,
+  "mapping": {
+    "w_finger_m": "linear",
+    "l_m": "linear",
+    "rl_ohm": "log",
+    "rs_ohm": "log",
+    "cs_f": "log",
+    "ibias_a": "log",
+    "ind_h": "log"
+  },
+  "max_refill_rounds": 100
+}

@@ -1,0 +1,174 @@
+{
+  "config": {
+    "schema_version": "0.3",
+    "dataset_version": "1.0",
+    "pdk_library": "tsmcN28",
+    "mos_cell": "nmos_rf_ulvt_nw",
+    "model_include": "/home/minlei/iPDK/iPDK_CRN28HPC/models/spectre/toplevel.scs",
+    "model_section": "top_tt",
+    "corner": "TT",
+    "temperature_c": 27,
+    "tnom_c": 27,
+    "vdd_v": 0.9,
+    "vin_cm_v": 0.5,
+    "vac_per_side_v": 0.5,
+    "phase_plus_deg": 0,
+    "phase_minus_deg": 180,
+    "source_resistance_per_side_ohm": 0,
+    "cl_per_output_f": 4e-14,
+    "output_external_resistance_ohm": null,
+    "number_of_fingers": 8,
+    "multiplicity": 1,
+    "f_start_hz": 100000.0,
+    "f_stop_hz": 100000000000.0,
+    "ac_sweep": "log",
+    "points_per_decade": 200,
+    "expected_points": 1201,
+    "reltol": 0.001,
+    "vabstol_v": 1e-06,
+    "iabstol_a": 1e-12,
+    "seed": 42,
+    "timeout_s": 120,
+    "validation_rules": {
+      "node_tolerance_v": 0.001,
+      "symmetry_tolerance_v": 0.001,
+      "bias_abs_tolerance_a": 1e-06,
+      "bias_rel_tolerance": 0.01,
+      "provisional_terminal_limit_v": 0.9,
+      "body_forward_review_v": 0.01,
+      "sat_margin_min_v_exclusive": 0,
+      "sat_margin_diagnostic_v": 0.05,
+      "sink_headroom_diagnostic_v": 0.05,
+      "frequency_rtol": 1e-08,
+      "frequency_atol_hz": 0,
+      "input_min_abs_v_exclusive": 1e-12,
+      "input_rtol": 1e-06,
+      "input_atol_v": 1e-09,
+      "optional_vout_cm_guard_enabled": false,
+      "optional_vout_cm_guard_v": 0.35
+    },
+    "provenance": {
+      "spectre_version": null,
+      "extraction_backend": null,
+      "resolved_model_files": [],
+      "effective_options": null
+    },
+    "exported_n": 4,
+    "sampling_mode": "lhs_joint",
+    "additional_rc_bounds_status": "provisional around exported 500 ohm / 40 fF",
+    "exported_n_policy": "4 only if separately referenced; actual nr=8, multi=1 required",
+    "baseline": {
+      "w_finger_m": 1.61e-06,
+      "l_m": 3e-08,
+      "rl_ohm": 336.4102564,
+      "rs_ohm": 298.1012658,
+      "cs_f": 7.430379747e-14,
+      "ibias_a": 0.001,
+      "rlf_ohm": 500.0,
+      "clf_f": 4e-14
+    },
+    "lhs_samples": 500
+  },
+  "topology": {
+    "schema_version": "0.3",
+    "topology_id": "ctle_add_rc_01",
+    "sample_prefix": "ARC",
+    "variant_id": "ctle_add_rc_01_nf8_m1",
+    "config_sha256": "<actual SHA-256>",
+    "template_sha256": "<actual SHA-256>",
+    "template_file": "template.scs",
+    "ports": {
+      "in_p": "inp",
+      "in_n": "inn",
+      "out_p": "outp",
+      "out_n": "outn"
+    },
+    "port_aliases": {},
+    "response_definition": "(out_p-out_n)/(in_p-in_n)",
+    "nodes": {},
+    "sources": {},
+    "devices": [],
+    "parameters": [
+      {
+        "field": "w_finger_m",
+        "netlist": "W",
+        "min": 3e-07,
+        "max": 2.7e-06,
+        "distribution": "uniform_grid",
+        "step": 1e-08,
+        "sampling_scale": "linear"
+      },
+      {
+        "field": "l_m",
+        "netlist": "L",
+        "min": 3e-08,
+        "max": 2.16e-07,
+        "distribution": "uniform_grid",
+        "step": 1e-09,
+        "sampling_scale": "linear"
+      },
+      {
+        "field": "rl_ohm",
+        "netlist": "RL",
+        "min": 100,
+        "max": 600,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "rs_ohm",
+        "netlist": "Rs",
+        "min": 50,
+        "max": 1000,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "cs_f",
+        "netlist": "CS",
+        "min": 1e-14,
+        "max": 3e-13,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "ibias_a",
+        "netlist": "ibias",
+        "min": 0.0001,
+        "max": 0.0015,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "rlf_ohm",
+        "netlist": "RLF",
+        "min": 250,
+        "max": 1000,
+        "distribution": "log_uniform",
+        "bounds_status": "provisional_pilot",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "clf_f",
+        "netlist": "CLF",
+        "min": 2e-14,
+        "max": 8e-14,
+        "distribution": "log_uniform",
+        "bounds_status": "provisional_pilot",
+        "sampling_scale": "log"
+      }
+    ],
+    "body_layout_status": "unverified",
+    "region_mapping": null,
+    "current_sign_conventions": null,
+    "capacitance_definitions": null,
+    "native_voltage_sources": null,
+    "geometry_status": "unverified"
+  },
+  "headers": {
+    "parameters": "sample_id,w_finger_m,l_m,rl_ohm,rs_ohm,cs_f,ibias_a,rlf_ohm,clf_f",
+    "mos_op": "sample_id,device_name,mos_type,role,op_path,region_raw,region_label,vg_v,vd_v,vs_v,vb_v,vgs_ext_v,vds_ext_v,vgd_ext_v,vgb_ext_v,vbs_ext_v,vbd_ext_v,vgs_v,vds_v,vgd_v,vgb_v,vbs_v,vbd_v,vth_v,vdsat_v,saturation_margin_v,id_a,gm_s,gds_s,gmb_s,cgs_f,cgd_f,cdb_f,gm_over_id_per_v,gm_over_gds",
+    "circuit_op": "sample_id,vdd_v,vin_p_v,vin_n_v,vout_p_v,vout_n_v,vsource1_v,vsource2_v,vin_cm_v,vout_cm_v,vout_diff_dc_v,i_vdd_a,i_bias1_a,i_bias2_a,p_vdd_w",
+    "validation": "sample_id,parameter_valid,run_status,dc_success,ac_success,op_data_pass,region_pass,saturation_pass,voltage_pass,bias_pass,node_pass,symmetry_pass,power_pass,body_junction_pass,frequency_grid_pass,ac_data_pass,dc_operating_valid,reliability_status,body_layout_status,reliability_verified,final_valid,release_verified,failure_reason,reasons_json,simulation_time_s,warning_count"
+  }
+}
