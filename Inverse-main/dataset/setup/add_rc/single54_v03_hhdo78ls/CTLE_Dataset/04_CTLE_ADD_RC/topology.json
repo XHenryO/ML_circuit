@@ -1,0 +1,1133 @@
+{
+  "schema_version": "0.3",
+  "topology_id": "ctle_add_rc_01",
+  "sample_prefix": "ARC",
+  "variant_id": "ctle_add_rc_01_nf8_m1",
+  "config_sha256": "62cdc33dda1114d00b0fd9587eae7f53e0207a6e54af0465d127445de0dc748c",
+  "template_sha256": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+  "template_file": "template.scs",
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "port_aliases": {
+    "in_p": [
+      "net3"
+    ],
+    "in_n": [
+      "net4"
+    ],
+    "out_p": [
+      "Vout+"
+    ],
+    "out_n": [
+      "Vout-"
+    ]
+  },
+  "response_definition": "(out_p-out_n)/(in_p-in_n)",
+  "nodes": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-",
+    "vdd": "vdd!",
+    "ground": "0",
+    "source1": "net1",
+    "source2": "net2"
+  },
+  "sources": {
+    "supply": "V0",
+    "bias1": "I8",
+    "bias2": "I9"
+  },
+  "devices": [
+    {
+      "name": "M2",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout+",
+      "g": "net3",
+      "s": "net1",
+      "b": "net1",
+      "op_path": "M2",
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    },
+    {
+      "name": "M3",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout-",
+      "g": "net4",
+      "s": "net2",
+      "b": "net2",
+      "op_path": "M3",
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    }
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "uniform_grid",
+      "step": 1e-08
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "uniform_grid",
+      "step": 1e-09
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 100,
+      "max": 600,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 1000,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 3e-13,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "rlf_ohm",
+      "netlist": "RLF",
+      "min": 250,
+      "max": 1000,
+      "distribution": "log_uniform",
+      "bounds_status": "provisional_pilot"
+    },
+    {
+      "field": "clf_f",
+      "netlist": "CLF",
+      "min": 2e-14,
+      "max": 8e-14,
+      "distribution": "log_uniform",
+      "bounds_status": "provisional_pilot"
+    }
+  ],
+  "body_layout_status": "unverified",
+  "region_mapping": null,
+  "current_sign_conventions": "Supply current negates mapped source positive-terminal current; bias sinks use their positive-terminal currents. Verify against ADE.",
+  "capacitance_definitions": null,
+  "native_voltage_sources": "Primitive OP; unavailable vgd/vgb/vbd derived from same primitive vgs/vds/vbs.",
+  "geometry_status": "unverified",
+  "dc_all_nodes": [
+    "Vout+",
+    "Vout-",
+    "net1",
+    "net2",
+    "net3",
+    "net4",
+    "net5",
+    "vdd!"
+  ],
+  "additional_rc_elements": [
+    {
+      "name": "RLF",
+      "pins": [
+        "net1",
+        "net5"
+      ],
+      "kind": "resistor",
+      "properties": "r=RLF"
+    },
+    {
+      "name": "CLF",
+      "pins": [
+        "net5",
+        "net2"
+      ],
+      "kind": "capacitor",
+      "properties": "c=CLF"
+    }
+  ],
+  "circuit_op_extra_fields": [
+    "node.Vout+",
+    "node.Vout-",
+    "node.net1",
+    "node.net2",
+    "node.net3",
+    "node.net4",
+    "node.net5",
+    "node.vdd!"
+  ],
+  "parameter_declaration_policy": {
+    "existing": [],
+    "injected_in_generated_deck": [
+      "CL",
+      "CLF",
+      "CS",
+      "L",
+      "RL",
+      "RLF",
+      "Rs",
+      "Vdc",
+      "Vdd",
+      "Vin",
+      "W",
+      "ibias"
+    ],
+    "source": "Verified circuit bindings and v0.3 configuration / sample parameters"
+  },
+  "fixed_design_variables": {},
+  "inductive_elements": [],
+  "source_netlist": "/home/minlei/simulation/4-ctle-add-RC/spectre/schematic/netlist/netlist",
+  "region_policy": "Raw region only; saturation margin diagnostic; subthreshold accepted for pilot; AC independent.",
+  "sweep": {
+    "mode": "single_parameter",
+    "points_per_parameter": 7,
+    "count": 54,
+    "baseline": {
+      "w_finger_m": 1.61e-06,
+      "l_m": 3e-08,
+      "rl_ohm": 336.4102564,
+      "rs_ohm": 298.1012658,
+      "cs_f": 7.430379747e-14,
+      "ibias_a": 0.001,
+      "rlf_ohm": 500.0,
+      "clf_f": 4e-14
+    },
+    "baseline_id": "ARC_000001",
+    "levels": {
+      "w_finger_m": [
+        3e-07,
+        7e-07,
+        1.1e-06,
+        1.5e-06,
+        1.9e-06,
+        2.3e-06,
+        2.7e-06
+      ],
+      "l_m": [
+        3e-08,
+        6.1e-08,
+        9.2e-08,
+        1.23e-07,
+        1.54e-07,
+        1.85e-07,
+        2.16e-07
+      ],
+      "rl_ohm": [
+        100.0,
+        134.80061545972777,
+        181.712059283214,
+        244.94897427831788,
+        330.19272488946245,
+        445.1018253542411,
+        600.0
+      ],
+      "rs_ohm": [
+        50.0,
+        82.37744862210327,
+        135.7208808297453,
+        223.60679774997897,
+        368.40314986403865,
+        606.9622310029172,
+        1000.0
+      ],
+      "cs_f": [
+        1e-14,
+        1.7627343832676176e-14,
+        3.107232505953855e-14,
+        5.4772255750516624e-14,
+        9.654893846056313e-14,
+        1.701901334924232e-13,
+        3e-13
+      ],
+      "ibias_a": [
+        0.0001,
+        0.000157041780247502,
+        0.000246621207433047,
+        0.0003872983346207417,
+        0.0006082201995573401,
+        0.0009551598292097561,
+        0.0015
+      ],
+      "rlf_ohm": [
+        250.0,
+        314.9802624737181,
+        396.8502629920499,
+        500.0,
+        629.9605249474363,
+        793.7005259841,
+        1000.0
+      ],
+      "clf_f": [
+        2e-14,
+        2.5198420997897433e-14,
+        3.174802103936404e-14,
+        4e-14,
+        5.039684199579487e-14,
+        6.349604207872809e-14,
+        8e-14
+      ]
+    },
+    "samples": [
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000001"
+      },
+      {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000002"
+      },
+      {
+        "w_finger_m": 7e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000003"
+      },
+      {
+        "w_finger_m": 1.1e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000004"
+      },
+      {
+        "w_finger_m": 1.5e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000005"
+      },
+      {
+        "w_finger_m": 1.9e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000006"
+      },
+      {
+        "w_finger_m": 2.3e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000007"
+      },
+      {
+        "w_finger_m": 2.7e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000008"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 6.1e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000009"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 9.2e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000010"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 1.23e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000011"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 1.54e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000012"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 1.85e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000013"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000014"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000015"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 134.80061545972777,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000016"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 181.712059283214,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000017"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 244.94897427831788,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000018"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 330.19272488946245,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000019"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 445.1018253542411,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000020"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000021"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 50.0,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000022"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 82.37744862210327,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000023"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 135.7208808297453,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000024"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 223.60679774997897,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000025"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 368.40314986403865,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000026"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 606.9622310029172,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000027"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 1000.0,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000028"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 1e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000029"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 1.7627343832676176e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000030"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 3.107232505953855e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000031"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 5.4772255750516624e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000032"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 9.654893846056313e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000033"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 1.701901334924232e-13,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000034"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 3e-13,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000035"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0001,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000036"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.000157041780247502,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000037"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.000246621207433047,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000038"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0003872983346207417,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000039"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0006082201995573401,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000040"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0009551598292097561,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000041"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0015,
+        "rlf_ohm": 500.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000042"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 250.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000043"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 314.9802624737181,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000044"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 396.8502629920499,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000045"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 629.9605249474363,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000046"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 793.7005259841,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000047"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 1000.0,
+        "clf_f": 4e-14,
+        "sample_id": "ARC_000048"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 2e-14,
+        "sample_id": "ARC_000049"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 2.5198420997897433e-14,
+        "sample_id": "ARC_000050"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 3.174802103936404e-14,
+        "sample_id": "ARC_000051"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 5.039684199579487e-14,
+        "sample_id": "ARC_000052"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 6.349604207872809e-14,
+        "sample_id": "ARC_000053"
+      },
+      {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "rlf_ohm": 500.0,
+        "clf_f": 8e-14,
+        "sample_id": "ARC_000054"
+      }
+    ],
+    "sample_groups": {
+      "ARC_000001": [
+        "baseline",
+        "l_m",
+        "rlf_ohm",
+        "clf_f"
+      ],
+      "ARC_000002": [
+        "w_finger_m"
+      ],
+      "ARC_000003": [
+        "w_finger_m"
+      ],
+      "ARC_000004": [
+        "w_finger_m"
+      ],
+      "ARC_000005": [
+        "w_finger_m"
+      ],
+      "ARC_000006": [
+        "w_finger_m"
+      ],
+      "ARC_000007": [
+        "w_finger_m"
+      ],
+      "ARC_000008": [
+        "w_finger_m"
+      ],
+      "ARC_000009": [
+        "l_m"
+      ],
+      "ARC_000010": [
+        "l_m"
+      ],
+      "ARC_000011": [
+        "l_m"
+      ],
+      "ARC_000012": [
+        "l_m"
+      ],
+      "ARC_000013": [
+        "l_m"
+      ],
+      "ARC_000014": [
+        "l_m"
+      ],
+      "ARC_000015": [
+        "rl_ohm"
+      ],
+      "ARC_000016": [
+        "rl_ohm"
+      ],
+      "ARC_000017": [
+        "rl_ohm"
+      ],
+      "ARC_000018": [
+        "rl_ohm"
+      ],
+      "ARC_000019": [
+        "rl_ohm"
+      ],
+      "ARC_000020": [
+        "rl_ohm"
+      ],
+      "ARC_000021": [
+        "rl_ohm"
+      ],
+      "ARC_000022": [
+        "rs_ohm"
+      ],
+      "ARC_000023": [
+        "rs_ohm"
+      ],
+      "ARC_000024": [
+        "rs_ohm"
+      ],
+      "ARC_000025": [
+        "rs_ohm"
+      ],
+      "ARC_000026": [
+        "rs_ohm"
+      ],
+      "ARC_000027": [
+        "rs_ohm"
+      ],
+      "ARC_000028": [
+        "rs_ohm"
+      ],
+      "ARC_000029": [
+        "cs_f"
+      ],
+      "ARC_000030": [
+        "cs_f"
+      ],
+      "ARC_000031": [
+        "cs_f"
+      ],
+      "ARC_000032": [
+        "cs_f"
+      ],
+      "ARC_000033": [
+        "cs_f"
+      ],
+      "ARC_000034": [
+        "cs_f"
+      ],
+      "ARC_000035": [
+        "cs_f"
+      ],
+      "ARC_000036": [
+        "ibias_a"
+      ],
+      "ARC_000037": [
+        "ibias_a"
+      ],
+      "ARC_000038": [
+        "ibias_a"
+      ],
+      "ARC_000039": [
+        "ibias_a"
+      ],
+      "ARC_000040": [
+        "ibias_a"
+      ],
+      "ARC_000041": [
+        "ibias_a"
+      ],
+      "ARC_000042": [
+        "ibias_a"
+      ],
+      "ARC_000043": [
+        "rlf_ohm"
+      ],
+      "ARC_000044": [
+        "rlf_ohm"
+      ],
+      "ARC_000045": [
+        "rlf_ohm"
+      ],
+      "ARC_000046": [
+        "rlf_ohm"
+      ],
+      "ARC_000047": [
+        "rlf_ohm"
+      ],
+      "ARC_000048": [
+        "rlf_ohm"
+      ],
+      "ARC_000049": [
+        "clf_f"
+      ],
+      "ARC_000050": [
+        "clf_f"
+      ],
+      "ARC_000051": [
+        "clf_f"
+      ],
+      "ARC_000052": [
+        "clf_f"
+      ],
+      "ARC_000053": [
+        "clf_f"
+      ],
+      "ARC_000054": [
+        "clf_f"
+      ]
+    },
+    "group_sample_ids": {
+      "w_finger_m": [
+        "ARC_000002",
+        "ARC_000003",
+        "ARC_000004",
+        "ARC_000005",
+        "ARC_000006",
+        "ARC_000007",
+        "ARC_000008"
+      ],
+      "l_m": [
+        "ARC_000001",
+        "ARC_000009",
+        "ARC_000010",
+        "ARC_000011",
+        "ARC_000012",
+        "ARC_000013",
+        "ARC_000014"
+      ],
+      "rl_ohm": [
+        "ARC_000015",
+        "ARC_000016",
+        "ARC_000017",
+        "ARC_000018",
+        "ARC_000019",
+        "ARC_000020",
+        "ARC_000021"
+      ],
+      "rs_ohm": [
+        "ARC_000022",
+        "ARC_000023",
+        "ARC_000024",
+        "ARC_000025",
+        "ARC_000026",
+        "ARC_000027",
+        "ARC_000028"
+      ],
+      "cs_f": [
+        "ARC_000029",
+        "ARC_000030",
+        "ARC_000031",
+        "ARC_000032",
+        "ARC_000033",
+        "ARC_000034",
+        "ARC_000035"
+      ],
+      "ibias_a": [
+        "ARC_000036",
+        "ARC_000037",
+        "ARC_000038",
+        "ARC_000039",
+        "ARC_000040",
+        "ARC_000041",
+        "ARC_000042"
+      ],
+      "rlf_ohm": [
+        "ARC_000043",
+        "ARC_000044",
+        "ARC_000045",
+        "ARC_000001",
+        "ARC_000046",
+        "ARC_000047",
+        "ARC_000048"
+      ],
+      "clf_f": [
+        "ARC_000049",
+        "ARC_000050",
+        "ARC_000051",
+        "ARC_000001",
+        "ARC_000052",
+        "ARC_000053",
+        "ARC_000054"
+      ]
+    },
+    "additional_rc_bounds_status": "provisional"
+  }
+}
