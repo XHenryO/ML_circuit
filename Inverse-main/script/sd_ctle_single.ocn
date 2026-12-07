@@ -178,9 +178,10 @@ procedure(ctleSingle()
       setShellEnvVar("CTLE_BATCH" batch)
     )
     ctleSweepCount=nil
+    ctleSweepMode=nil
     load(strcat(batch "/CTLE_Work/mapping.il"))
-    unless(numberp(ctleSweepCount) && ctleSweepCount==41
-      error("Not a valid single41 batch; unset CTLE_BATCH to create a new batch.\n"))
+    unless(equal(ctleSweepMode "single_parameter_v2") && integerp(ctleSweepCount) && ctleSweepCount>0
+      error("Not a valid v2 single-parameter batch; unset CTLE_BATCH to create a new batch.\n"))
     for(index 1 ctleSweepCount
       directory=sprintf(nil "%s/CTLE_Work/01_SD_CTLE/SD_%06d" batch index)
       printf("SD-CTLE %d/%d -> %s\n" index ctleSweepCount directory)
