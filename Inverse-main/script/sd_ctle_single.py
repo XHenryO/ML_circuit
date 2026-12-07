@@ -22,60 +22,104 @@ SECTION = core.SECTION
 FIELDS = ('w_finger_m', 'l_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a')
 BASE = dict(zip(FIELDS, (1.61e-6, 30e-9, 336.4102564, 298.1012658,
                          74.30379747e-15, 1e-3)))
-LEVELS = {
-    'w_finger_m': tuple(x * 1e-6 for x in (0.3, 0.6, 1.0, 1.61, 2.0, 2.4, 2.7)),
-    'l_m': tuple(x * 1e-9 for x in (30, 45, 60, 90, 123, 180, 216)),
-    'rl_ohm': (100., 150., 220., BASE['rl_ohm'], 400., 500., 600.),
-    'rs_ohm': (50., 100., 200., BASE['rs_ohm'], 500., 800., 1000.),
-    'cs_f': tuple(x * 1e-15 for x in (10, 20, 40, 74.30379747, 120, 200, 300)),
-    'ibias_a': tuple(x * 1e-3 for x in (0.1, 0.2, 0.4, 0.7, 1., 1.25, 1.5)),
-}
+# Sweep configuration: change this integer to change the number of points
+# per variable. Baseline is additional only when not already on the grid.
+POINTS_PER_PARAMETER = 7
+MODE = 'single_parameter_v2'
 
 
 def same(a, b):
     return math.isclose(a, b, rel_tol=1e-12, abs_tol=0.)
 
 
-def build_plan():
+def parameter_specs(topology):
+    specs = {s['field']: s for s in topology['parameters']}
+    if set(specs) != set(FIELDS) or len(topology['parameters']) != len(FIELDS):
+        raise ValueError('Expected the six established SD-CTLE design variables')
+    return specs
+
+
+def sweep_levels(spec, count):
+    """Use existing bounds, distribution and geometry grid; never shrink them."""
+    lo, hi = float(spec['min']), float(spec['max'])
+    mode = spec['distribution']
+    if not (math.isfinite(lo) and math.isfinite(hi) and lo < hi):
+        raise ValueError('Invalid configured bounds: ' + spec['field'])
+    if mode == 'uniform_grid':
+        step = float(spec['step'])
+        if not math.isfinite(step) or step <= 0:
+            raise ValueError('Invalid geometry step: ' + spec['field'])
+        ticks = (hi - lo) / step
+        last = int(round(ticks))
+        if not math.isclose(ticks, last, rel_tol=0., abs_tol=1e-7):
+            raise ValueError('Bounds not on the configured grid: ' + spec['field'])
+        if count > last + 1:
+            raise ValueError('Too many distinct points for the geometry grid: ' + spec['field'])
+        # Uniformly spaced integer grid indices, rounded to the nearest tick.
+        indices = [int(round(i * last / (count - 1))) for i in range(count)]
+        values = [lo + k * step for k in indices]
+    elif mode == 'log_uniform':
+        if lo <= 0:
+            raise ValueError('Logarithmic sweep needs positive bounds: ' + spec['field'])
+        values = np.geomspace(lo, hi, count).tolist()
+    elif mode == 'uniform':
+        values = np.linspace(lo, hi, count).tolist()
+    else:
+        raise ValueError('Unsupported sampling mode: ' + str(mode))
+    values[0], values[-1] = lo, hi  # exact configured endpoints
+    if any(a >= b or same(a, b) for a, b in zip(values, values[1:])):
+        raise ValueError('Sweep has indistinguishable points: ' + spec['field'])
+    return values
+
+
+def build_plan(topology=None, points_per_parameter=None):
+    topology = core.SPEC['topology'] if topology is None else topology
+    count = POINTS_PER_PARAMETER if points_per_parameter is None else points_per_parameter
+    if type(count) is not int or not 2 <= count <= 166666:
+        raise ValueError('POINTS_PER_PARAMETER must be an integer >= 2, within the sample ID limit')
+    specs = parameter_specs(topology)
+    levels = {k: sweep_levels(specs[k], count) for k in FIELDS}
     rows = []
+
     def add(values, group):
         for row in rows:
             if all(same(row['parameters'][k], values[k]) for k in FIELDS):
                 if group not in row['groups']:
                     row['groups'].append(group)
-                return
+                return row['parameters']['sample_id']
         point = dict(values, sample_id='SD_%06d' % (len(rows) + 1))
         rows.append({'parameters': point, 'groups': [group]})
-    add(BASE, 'baseline')
+        return point['sample_id']
+
+    # Keep exactly one baseline for all six independent sweeps.
+    baseline_id = add(BASE, 'baseline')
+    sweep_ids = {}
     for field in FIELDS:
-        for value in LEVELS[field]:
+        sweep_ids[field] = []
+        for value in levels[field]:
             point = dict(BASE)
             point[field] = BASE[field] if same(value, BASE[field]) else value
-            add(point, field)
-    # Reuse baseline and already existing single-parameter points.
-    for w in (LEVELS['w_finger_m'][0], BASE['w_finger_m'], LEVELS['w_finger_m'][-1]):
-        for l in (BASE['l_m'], LEVELS['l_m'][4], LEVELS['l_m'][-1]):
-            point = dict(BASE, w_finger_m=w, l_m=l)
-            add(point, 'wl_boundary')
-    return {'mode': 'single_parameter_v1', 'count': len(rows),
-            'baseline': BASE, 'levels': LEVELS, 'samples': rows,
+            sweep_ids[field].append(add(point, field))
+    return {'mode': MODE, 'points_per_parameter': count, 'count': len(rows),
+            'baseline': dict(BASE), 'baseline_sample_id': baseline_id,
+            'levels': levels, 'sweep_sample_ids': sweep_ids,
+            'sampling_modes': {k: specs[k]['distribution'] for k in FIELDS},
+            'samples': rows,
             'region_policy': 'Record raw region; no region-based simulation or AC retention gate. '
                              'Unverified region mapping remains unknown in validation.'}
 
 
 def validate_plan(plan, topology):
-    if plan['count'] != 41 or len(plan['samples']) != 41:
-        raise ValueError('Expected exactly 41 unique samples')
-    specs = {s['field']: s for s in topology['parameters']}
-    seen = set()
-    for index, row in enumerate(plan['samples'], 1):
+    if plan.get('mode') != MODE:
+        raise ValueError('Not a v2 single-parameter sweep batch')
+    # Reconstruct from the saved point count and existing topology bounds,
+    # not the current POINTS_PER_PARAMETER setting (which may have changed).
+    expected = build_plan(topology, plan['points_per_parameter'])
+    if plan != expected:
+        raise ValueError('Saved sweep plan does not match its declared baseline, bounds and sampling rule')
+    specs = parameter_specs(topology)
+    for row in plan['samples']:
         p = row['parameters']
-        if p['sample_id'] != 'SD_%06d' % index or set(p) != set(FIELDS) | {'sample_id'}:
-            raise ValueError('Invalid sample identity or fields')
-        key = tuple(p[k] for k in FIELDS)
-        if key in seen:
-            raise ValueError('Duplicate parameter vector')
-        seen.add(key)
         for k in FIELDS:
             s, x = specs[k], p[k]
             if not math.isfinite(x) or (x < s['min'] and not same(x, s['min'])) or (x > s['max'] and not same(x, s['max'])):
@@ -84,13 +128,6 @@ def validate_plan(plan, topology):
                 grid = (x - s['min']) / s['step']
                 if abs(grid - round(grid)) > 1e-7:
                     raise ValueError('Parameter outside configured grid: ' + k)
-    for k in FIELDS:
-        group = [r for r in plan['samples'] if k in r['groups']]
-        if len(group) != 7 or any(not same(r['parameters'][j], BASE[j]) for r in group for j in FIELDS if j != k):
-            raise ValueError('Invalid single-parameter sweep: ' + k)
-    group = [r for r in plan['samples'] if 'wl_boundary' in r['groups']]
-    if len(group) != 9 or any(not same(r['parameters'][j], BASE[j]) for r in group for j in FIELDS[2:]):
-        raise ValueError('Invalid W/L boundary sweep')
 
 
 def prepare():
@@ -103,13 +140,13 @@ def prepare():
         raise ValueError('ADE netlist missing: ' + str(source))
     spec = core.load_json(ROOT / 'sd_ctle_v03.json')
     topology, config = spec['topology'], spec['config']
-    plan = build_plan()
+    plan = build_plan(topology)
     validate_plan(plan, topology)
     lines, parameter_names, includes = core.prepare_netlist(source, topology)
     rendered = [core.render(lines, parameter_names, r['parameters'], topology) for r in plan['samples']]
     output = ROOT.parent / 'dataset' / 'setup' / 'SD-CTLE'
     output.mkdir(parents=True, exist_ok=True)
-    batch = Path(tempfile.mkdtemp(prefix='single41_v03_', dir=str(output)))
+    batch = Path(tempfile.mkdtemp(prefix='single%d_v03_' % plan['count'], dir=str(output)))
     work = batch / 'CTLE_Work'
     work.mkdir()
     shutil.copyfile(str(source), str(work / 'template.scs'))
@@ -127,7 +164,7 @@ def prepare():
     core.save_json(work / 'topology.json', topology)
     core.save_json(work / 'sweep_plan.json', plan)
     (work / 'mapping.il').write_text(core.ocean_mapping_text(topology) +
-                                    'ctleSweepCount=%d\n' % plan['count'], encoding='utf-8')
+                                    'ctleSweepMode="%s"\nctleSweepCount=%d\n' % (MODE, plan['count']), encoding='utf-8')
     for row, netlist in zip(plan['samples'], rendered):
         point = row['parameters']
         directory = work / SECTION / point['sample_id']
@@ -140,8 +177,6 @@ def prepare():
 def get_plan(batch):
     work = batch / 'CTLE_Work'
     plan = core.load_json(work / 'sweep_plan.json')
-    if plan.get('mode') != 'single_parameter_v1':
-        raise ValueError('Not a single-parameter sweep batch')
     validate_plan(plan, core.load_json(work / 'topology.json'))
     return plan
 

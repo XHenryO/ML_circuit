@@ -1,0 +1,868 @@
+{
+  "mode": "single_parameter_v1",
+  "points_per_parameter": 7,
+  "count": 49,
+  "baseline": {
+    "w_finger_m": 1.61e-06,
+    "l_m": 3e-08,
+    "rl_ohm": 336.4102564,
+    "rs_ohm": 298.1012658,
+    "cs_f": 7.430379747e-14,
+    "ibias_a": 0.001,
+    "ind_h": 1.8e-09
+  },
+  "levels": {
+    "w_finger_m": [
+      3e-07,
+      7e-07,
+      1.1e-06,
+      1.5e-06,
+      1.9e-06,
+      2.3e-06,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      6.1e-08,
+      9.2e-08,
+      1.23e-07,
+      1.54e-07,
+      1.85e-07,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100,
+      134.80061545972777,
+      181.712059283214,
+      244.94897427831788,
+      330.19272488946245,
+      445.1018253542411,
+      600
+    ],
+    "rs_ohm": [
+      50,
+      82.37744862210327,
+      135.7208808297453,
+      223.60679774997897,
+      368.40314986403865,
+      606.9622310029172,
+      1000
+    ],
+    "cs_f": [
+      1e-14,
+      1.7627343832676176e-14,
+      3.107232505953855e-14,
+      5.4772255750516624e-14,
+      9.654893846056313e-14,
+      1.701901334924232e-13,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.000157041780247502,
+      0.000246621207433047,
+      0.0003872983346207417,
+      0.0006082201995573401,
+      0.0009551598292097561,
+      0.0015
+    ],
+    "ind_h": [
+      5e-10,
+      6.947983105209839e-10,
+      9.654893846056313e-10,
+      1.3416407864998745e-09,
+      1.864339503572314e-09,
+      2.590679874639158e-09,
+      3.6e-09
+    ]
+  },
+  "policies": {
+    "w_finger_m": {
+      "mode": "linear_grid",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "baseline_in_levels": false,
+      "range_status": "existing_v03"
+    },
+    "l_m": {
+      "mode": "linear_grid",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "baseline_in_levels": true,
+      "range_status": "existing_v03"
+    },
+    "rl_ohm": {
+      "mode": "log",
+      "min": 100,
+      "max": 600,
+      "baseline_in_levels": false,
+      "range_status": "existing_v03"
+    },
+    "rs_ohm": {
+      "mode": "log",
+      "min": 50,
+      "max": 1000,
+      "baseline_in_levels": false,
+      "range_status": "existing_v03"
+    },
+    "cs_f": {
+      "mode": "log",
+      "min": 1e-14,
+      "max": 3e-13,
+      "baseline_in_levels": false,
+      "range_status": "existing_v03"
+    },
+    "ibias_a": {
+      "mode": "log",
+      "min": 0.0001,
+      "max": 0.0015,
+      "baseline_in_levels": false,
+      "range_status": "existing_v03"
+    },
+    "ind_h": {
+      "mode": "log",
+      "min": 5e-10,
+      "max": 3.6e-09,
+      "baseline_in_levels": false,
+      "range_status": "exploratory_unconfirmed"
+    }
+  },
+  "samples": [
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000001"
+      },
+      "groups": [
+        "baseline",
+        "l_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000002"
+      },
+      "groups": [
+        "w_finger_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000003"
+      },
+      "groups": [
+        "w_finger_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.1e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000004"
+      },
+      "groups": [
+        "w_finger_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.5e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000005"
+      },
+      "groups": [
+        "w_finger_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.9e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000006"
+      },
+      "groups": [
+        "w_finger_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.3e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000007"
+      },
+      "groups": [
+        "w_finger_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000008"
+      },
+      "groups": [
+        "w_finger_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 6.1e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000009"
+      },
+      "groups": [
+        "l_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 9.2e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000010"
+      },
+      "groups": [
+        "l_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 1.23e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000011"
+      },
+      "groups": [
+        "l_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 1.54e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000012"
+      },
+      "groups": [
+        "l_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 1.85e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000013"
+      },
+      "groups": [
+        "l_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000014"
+      },
+      "groups": [
+        "l_m"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 100,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000015"
+      },
+      "groups": [
+        "rl_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 134.80061545972777,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000016"
+      },
+      "groups": [
+        "rl_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 181.712059283214,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000017"
+      },
+      "groups": [
+        "rl_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 244.94897427831788,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000018"
+      },
+      "groups": [
+        "rl_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 330.19272488946245,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000019"
+      },
+      "groups": [
+        "rl_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 445.1018253542411,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000020"
+      },
+      "groups": [
+        "rl_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 600,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000021"
+      },
+      "groups": [
+        "rl_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 50,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000022"
+      },
+      "groups": [
+        "rs_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 82.37744862210327,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000023"
+      },
+      "groups": [
+        "rs_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 135.7208808297453,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000024"
+      },
+      "groups": [
+        "rs_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 223.60679774997897,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000025"
+      },
+      "groups": [
+        "rs_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 368.40314986403865,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000026"
+      },
+      "groups": [
+        "rs_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 606.9622310029172,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000027"
+      },
+      "groups": [
+        "rs_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 1000,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000028"
+      },
+      "groups": [
+        "rs_ohm"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 1e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000029"
+      },
+      "groups": [
+        "cs_f"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 1.7627343832676176e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000030"
+      },
+      "groups": [
+        "cs_f"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 3.107232505953855e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000031"
+      },
+      "groups": [
+        "cs_f"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 5.4772255750516624e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000032"
+      },
+      "groups": [
+        "cs_f"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 9.654893846056313e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000033"
+      },
+      "groups": [
+        "cs_f"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 1.701901334924232e-13,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000034"
+      },
+      "groups": [
+        "cs_f"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 3e-13,
+        "ibias_a": 0.001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000035"
+      },
+      "groups": [
+        "cs_f"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000036"
+      },
+      "groups": [
+        "ibias_a"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.000157041780247502,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000037"
+      },
+      "groups": [
+        "ibias_a"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.000246621207433047,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000038"
+      },
+      "groups": [
+        "ibias_a"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0003872983346207417,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000039"
+      },
+      "groups": [
+        "ibias_a"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0006082201995573401,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000040"
+      },
+      "groups": [
+        "ibias_a"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0009551598292097561,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000041"
+      },
+      "groups": [
+        "ibias_a"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.0015,
+        "ind_h": 1.8e-09,
+        "sample_id": "IND_000042"
+      },
+      "groups": [
+        "ibias_a"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000043"
+      },
+      "groups": [
+        "ind_h"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 6.947983105209839e-10,
+        "sample_id": "IND_000044"
+      },
+      "groups": [
+        "ind_h"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 9.654893846056313e-10,
+        "sample_id": "IND_000045"
+      },
+      "groups": [
+        "ind_h"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.3416407864998745e-09,
+        "sample_id": "IND_000046"
+      },
+      "groups": [
+        "ind_h"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 1.864339503572314e-09,
+        "sample_id": "IND_000047"
+      },
+      "groups": [
+        "ind_h"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 2.590679874639158e-09,
+        "sample_id": "IND_000048"
+      },
+      "groups": [
+        "ind_h"
+      ]
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.61e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 336.4102564,
+        "rs_ohm": 298.1012658,
+        "cs_f": 7.430379747e-14,
+        "ibias_a": 0.001,
+        "ind_h": 3.6e-09,
+        "sample_id": "IND_000049"
+      },
+      "groups": [
+        "ind_h"
+      ]
+    }
+  ]
+}
