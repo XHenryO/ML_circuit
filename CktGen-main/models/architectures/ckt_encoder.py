@@ -137,7 +137,7 @@ class Ckt_TransEncoder(nn.Module):
         self.posi_embed = PositionEmbedding(max_n + self.token_num, 
                                             hidden_dim, 
                                             dropout['pos'], 
-                                            pos_grad, 
+                                            pos_grad,                   # 不参与梯度更新
                                             False)
 
         self.graph_mlp = nn.Linear(emb_dim * 3, hidden_dim)
@@ -174,6 +174,13 @@ class Ckt_TransEncoder(nn.Module):
                 - If VAE mode: Tuple of (mu, logvar) for latent distribution.
                 - Otherwise: Latent representation tensor.
         """
+
+        # batch['v_types'].shape  # (32, 8)
+        # batch['v_paths'].shape  # (32, 8)
+        # batch['v_topos_1hot'].shape  # (32, 8, 8)
+        # batch['v_sizes'].shape  # (32, 24)
+        # batch['adj'].shape  # (32, 8, 8)
+
         v_types, v_paths, v_topos_1hot, v_sizes, adj = (batch['v_types'], 
                                                         batch['v_paths'], 
                                                         batch['v_topos_1hot'], 
@@ -183,35 +190,53 @@ class Ckt_TransEncoder(nn.Module):
 
         v_type_embs = self.type_embed(v_types)  # (bs, max_n, emb_dim)
         v_path_embs = self.path_embed(v_paths)  # (bs, max_n, emb_dim)
+
+        # v_topo_embs.shape  # (32, 8, 128)
+        # 32 个电路，每个电路最多 8 个节点，每个节点得到一个 128 维的拓扑特征向量。
+        # 是对每个节点的拓扑顺序和局部连接关系进行编码后的特征
         v_topo_embs = self.topo_embed(v_topos_1hot, adj) # (bsz, max_n, max_n) -> (bsz, max_n, node_emb_dim)
-        
+
+        # 从(32,8,128)-》(8,32,128)
+        # 沿最后一维拼接  （8，32，384）
         g_cat = torch.cat((v_type_embs.transpose(0, 1),
                            v_path_embs.transpose(0, 1),
                            v_topo_embs.transpose(0, 1),), dim=-1)
-                           
+
+        # mlp 384-》512
+        # x: (8,32,512)
         x = self.graph_mlp(g_cat)
 
-        # add specification
+        # add specification 暂时不管，不是我们这个模型
         if 'spec_embs' in batch:
             x = x + batch['spec_embs']
 
 
+        # self.mu_token   = nn.Parameter(torch.randn(1, 1, hidden_dim))相当于随机初始化
+        # self.std_token  = nn.Parameter(torch.randn(1, 1, hidden_dim))
         if self.vae:
-            mu_token = self.mu_token.repeat(1, bs, 1)  # (1, bs, latent_dim)
+            mu_token = self.mu_token.repeat(1, bs, 1)  # (1, bs, latent_dim？ 应该是hidden)  （1，32，512）
             std_token = self.std_token.repeat(1, bs, 1)  # (1, bs, latent_dim)
+
+            # 拼接 -》（10，32，512）
             xseq = torch.cat((mu_token, std_token, x), dim=0)
         else:
             latent_token = self.latent_token.repeat(1, bs, 1)
             xseq = torch.cat((latent_token, x), dim=0)
 
+        # 为序列添加位置编码，让 Transformer 区分不同 token特征向量 所处的位置
         xseq = self.posi_embed(xseq)
+        # 进入 Transformer Encoder， 让电路中不同节点的 Token 进行信息交互，并使两个特殊 Token 学到整个电路的综合表示
         xseq = self.seqTransEncoder(xseq)
-        size_embs = self.size_embed(v_sizes)
+        size_embs = self.size_embed(v_sizes)    #  (32,8)
 
 
         if self.vae:
-            mu, logvar = xseq[0], xseq[1]
+            mu, logvar = xseq[0], xseq[1]     # (32, 512)
+            # 再拼接一下变成 (32, 520)
             mu, logvar = torch.cat([mu, size_embs], dim=-1), torch.cat([logvar, size_embs], dim=-1)
+            # 映射成潜在空间的分布参数   从520映射到64维  nn.linear
+            # 每个电路得到一个 64 维均值向量。
+            # 每个电路得到一个 64 维对数方差向量
             mu, logvar = self.fc_mu(mu).unsqueeze(0), self.fc_logvar(logvar).unsqueeze(0)
             return {'ckt_dists': (mu, logvar)}
         else:

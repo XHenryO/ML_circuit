@@ -764,6 +764,15 @@ def transforms(args, batch_graphs, mode='train'):
         - Moves all tensor values to GPU/device
     """
     transform = getattr(utils_data, f"transform_{args['archiname']}")
+    # 输出字段	来源	用途
+    # v_types	节点的 type	Circuit Encoder 输入
+    # v_paths	节点的 path	Circuit Encoder 输入
+    # v_topos_1hot	节点的 topo	Circuit Encoder 输入
+    # v_sizes	节点的 r/c/gm	Circuit Encoder 输入
+    # adj	电路图的连接关系	Circuit Encoder 输入
+    # gnd_types、gnd_paths、gnd_edges	原始电路图	训练 Decoder 时计算重构损失
+    # num_nodes	每个图的实际节点数量	记录节点数量
+    # G	传入的电路图列表	保留图对象
     batch = transform(args, batch_graphs)
 
     # if args['conditioned'] and mode != 'generate':

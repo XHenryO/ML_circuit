@@ -76,6 +76,7 @@ def get_model(args):
         Model = model_module.__getattribute__(f"{modeltype.upper()}")
 
 
+    # archi 就对应 CktGen 论文中的 Circuit Encoder 和 Circuit Decoder 部分
     if archiname == 'cktarchi':
         encoder_module = importlib.import_module(f".architectures.ckt_encoder", package='models')
         Encoder = encoder_module.__getattribute__(f"Ckt_TransEncoder")
@@ -87,9 +88,14 @@ def get_model(args):
         archi = Archi(**args)
 
     if modeltype=='cktgen':  # and args['conditioned']
+        # 加载spec_encoder.py这个文件
         spec_encoder_module = importlib.import_module(f".architectures.spec_encoder", package='models')
+        # 此时 spec_encoder_module 是一个模块对象（module），不是神经网络实例。
+        # 从模块中获取类
         Spec_Encoder = spec_encoder_module.__getattribute__(f"Spec_Encoder")
+        # 创建实例
         spec_encoder = Spec_Encoder(**args)
+        # 创建完整的 CktGen 模型并返回
         return Model(archi=archi, spec_encoder=spec_encoder, **args).to(args['device'])
     elif modeltype=='ldt':
         denoiser_module = importlib.import_module(f".modeltype.ldt_module.denoiser", package='models')

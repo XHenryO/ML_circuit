@@ -35,6 +35,7 @@ class Spec_Encoder(nn.Module):
 
 
         ##### ---- condition embedding ---- #####
+        # 离散化的三个指标通过embedding映射
         self.gain_embed = nn.Embedding(num_gain_type, emb_dim)
         self.pm_embed   = nn.Embedding(num_pm_type, emb_dim)
         self.bw_embed   = nn.Embedding(num_bw_type, emb_dim)

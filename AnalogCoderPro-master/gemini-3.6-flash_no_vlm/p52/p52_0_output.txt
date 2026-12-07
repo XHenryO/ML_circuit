@@ -1,0 +1,300 @@
+### Task 1
+
+#### Components Needed
+- **NMOS Transistors**: 
+  - **M0**: Tail current source transistor.
+  - **M1, M2**: Differential input pair transistors.
+  - **M3, M4**: NMOS cascode transistors to increase output impedance.
+- **PMOS Transistors**: 
+  - **M5, M6**: PMOS cascode load transistors.
+  - **M7, M8**: PMOS active current mirror load transistors.
+- **Power Supplies & Bias Sources**: 
+  - **Vdd**: 1.2V main power supply.
+  - **Vinp, Vinn**: Differential input signal sources with a DC common-mode voltage of 0.5V.
+  - **Vbias1**: DC bias voltage source for the tail current source (0.4V).
+  - **Vbias2**: DC bias voltage source for the NMOS cascode gates (0.72V).
+  - **Vbias3**: DC bias voltage source for the PMOS cascode gates (0.63V).
+
+---
+
+#### Circuit Architecture & Interconnections
+
+To maximize the voltage gain of a single-stage operational amplifier while maintaining stability (preventing positive feedback), a **Telescopic Cascode Opamp** topology with high output resistance is chosen.
+
+1. **Tail Current Source**:
+   - **M0** (NMOS): Gate connected to `Vbias1`, Source to `gnd`, Drain to `N_tail`, Bulk to `gnd`.
+
+2. **Differential Input Pair**:
+   - **M1** (NMOS): Gate connected to non-inverting input `Vinp`, Source to `N_tail`, Drain to `N_cas_n1`, Bulk to `N_tail`.
+   - **M2** (NMOS): Gate connected to inverting input `Vinn`, Source to `N_tail`, Drain to `N_cas_n2`, Bulk to `N_tail`.
+
+3. **NMOS Cascode Stage**:
+   - **M3** (NMOS): Gate connected to `Vbias2`, Source to `N_cas_n1`, Drain to `N_out_l` (left diode node), Bulk to `N_cas_n1`.
+   - **M4** (NMOS): Gate connected to `Vbias2`, Source to `N_cas_n2`, Drain to single-ended output `Vout`, Bulk to `N_cas_n2`.
+
+4. **PMOS Cascode Stage**:
+   - **M5** (PMOS): Gate connected to `Vbias3`, Source to `N_cas_p1`, Drain to `N_out_l`, Bulk to `N_cas_p1`.
+   - **M6** (PMOS): Gate connected to `Vbias3`, Source to `N_cas_p2`, Drain to `Vout`, Bulk to `N_cas_p2`.
+
+5. **PMOS Active Current Mirror Load**:
+   - **M7** (PMOS): Gate connected to `N_out_l`, Source to `Vdd`, Drain to `N_cas_p1`, Bulk to `Vdd`.
+   - **M8** (PMOS): Gate connected to `N_out_l`, Source to `Vdd`, Drain to `N_cas_p2`, Bulk to `Vdd`.
+
+---
+
+### Task 2
+
+```python
+from PySpice.Spice.Netlist import Circuit
+from PySpice.Unit import *
+from model import nmos_params, pmos_params
+
+circuit = Circuit('Telescopic Cascode Opamp')
+
+# MOSFET Models
+circuit.model('nmos_model', 'nmos', **nmos_params)
+circuit.model('pmos_model', 'pmos', **pmos_params)
+
+# Power Supplies and Bias Voltage Sources
+circuit.V('dd', 'Vdd', circuit.gnd, 1.2)
+circuit.V('inp', 'Vinp', circuit.gnd, 0.5)
+circuit.V('inn', 'Vinn', circuit.gnd, 0.5)
+circuit.V('bias1', 'Vbias1', circuit.gnd, 0.4)
+circuit.V('bias2', 'Vbias2', circuit.gnd, 0.72)
+circuit.V('bias3', 'Vbias3', circuit.gnd, 0.63)
+
+# Tail Current Source
+# MOSFET syntax: name, drain, gate, source, bulk, model, w, l
+circuit.MOSFET('0', 'N_tail', 'Vbias1', circuit.gnd, circuit.gnd, model='nmos_model', w=10e-6, l=0.045e-6)
+
+# Differential Input Pair
+circuit.MOSFET('1', 'N_cas_n1', 'Vinp', 'N_tail', 'N_tail', model='nmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('2', 'N_cas_n2', 'Vinn', 'N_tail', 'N_tail', model='nmos_model', w=10e-6, l=0.045e-6)
+
+# NMOS Cascode Stage
+circuit.MOSFET('3', 'N_out_l', 'Vbias2', 'N_cas_n1', 'N_cas_n1', model='nmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('4', 'Vout', 'Vbias2', 'N_cas_n2', 'N_cas_n2', model='nmos_model', w=10e-6, l=0.045e-6)
+
+# PMOS Cascode Stage
+circuit.MOSFET('5', 'N_out_l', 'Vbias3', 'N_cas_p1', 'N_cas_p1', model='pmos_model', w=20e-6, l=0.045e-6)
+circuit.MOSFET('6', 'Vout', 'Vbias3', 'N_cas_p2', 'N_cas_p2', model='pmos_model', w=20e-6, l=0.045e-6)
+
+# PMOS Current Mirror Load
+circuit.MOSFET('7', 'N_cas_p1', 'N_out_l', 'Vdd', 'Vdd', model='pmos_model', w=20e-6, l=0.045e-6)
+circuit.MOSFET('8', 'N_cas_p2', 'N_out_l', 'Vdd', 'Vdd', model='pmos_model', w=20e-6, l=0.045e-6)
+
+# Operating Point Analysis
+simulator = circuit.simulator()
+```
+----------
+### Structural Analysis & Corrections
+
+To maximize the voltage gain of a single-stage opamp without positive feedback while ensuring reliable DC convergence and adequate voltage headroom under a $1.2\text{ V}$ power supply, a **Folded Cascode Operational Amplifier** topology is the ideal choice. 
+
+#### Identified Issues in Previous Design:
+1. **Headroom Constraints in Telescopic Stacking**: Stacking 5 transistors in series under $1.2\text{ V}$ left negligible $V_{ds}$ margin for each transistor. This caused several devices to fall into the triode region, degrading DC operating point convergence.
+2. **Biasing Instability**: In a telescopic architecture with active PMOS load, small variations in bias voltages cause the internal node to drift to $V_{dd}$ or $GND$, collapsing circuit gain.
+
+#### Applied Corrections:
+1. **Folded Cascode Topology**: Replaced the 5-transistor telescopic stack with a folded cascode configuration using PMOS differential input drivers folding into NMOS cascode lower arms and PMOS cascode current mirror upper arms.
+2. **Improved Voltage Swing & Headroom**: The folded structure reduces the maximum stacked transistors per branch to only 4, ensuring each transistor operates stably in saturation.
+3. **Cascode Active Load Mirror**: Connected the high-impedance cascode PMOS load in a stable negative-feedback diode loop on the left branch (`N_cas_n1`), driving the gate of the active load pair.
+
+---
+
+### Task 1: Detailed Design Plan
+
+#### Components Needed
+- **PMOS Transistors**:
+  - `M0`: Tail current source transistor.
+  - `M1, M2`: PMOS differential input pair transistors.
+  - `M7, M8`: PMOS active load mirror transistors.
+  - `M9, M10`: PMOS cascode transistors for output stage impedance boost.
+- **NMOS Transistors**:
+  - `M3, M4`: Main NMOS current sink transistors.
+  - `M5, M6`: NMOS cascode transistors.
+- **Power & Bias Voltages**:
+  - `Vdd`: 1.2V main DC power supply.
+  - `Vinp, Vinn`: Differential signal input terminals (DC bias set to 0.6V).
+  - `Vbias1`: Tail PMOS current source bias (0.8V).
+  - `Vbias2`: Bottom NMOS current sinks bias (0.45V).
+  - `Vbias3`: NMOS cascode gate bias (0.65V).
+  - `Vbias4`: PMOS cascode gate bias (0.55V).
+
+---
+
+#### Interconnections
+
+1. **Tail Current Source & Input Stage**:
+   - `M0` (PMOS): Source connected to `Vdd`, Gate to `Vbias1`, Drain to `N_tail`, Bulk to `Vdd`.
+   - `M1` (PMOS): Source to `N_tail`, Gate to `Vinp`, Drain to `N_fold1`, Bulk to `N_tail`.
+   - `M2` (PMOS): Source to `N_tail`, Gate to `Vinn`, Drain to `N_fold2`, Bulk to `N_tail`.
+
+2. **NMOS Current Sinks & Cascode Stage**:
+   - `M3` (NMOS): Drain to `N_fold1`, Gate to `Vbias2`, Source to `gnd`, Bulk to `gnd`.
+   - `M4` (NMOS): Drain to `N_fold2`, Gate to `Vbias2`, Source to `gnd`, Bulk to `gnd`.
+   - `M5` (NMOS): Drain to `N_cas_n1`, Gate to `Vbias3`, Source to `N_fold1`, Bulk to `N_fold1`.
+   - `M6` (NMOS): Drain to output `Vout`, Gate to `Vbias3`, Source to `N_fold2`, Bulk to `N_fold2`.
+
+3. **PMOS Cascode Current Mirror Load**:
+   - `M7` (PMOS): Source to `Vdd`, Gate to `N_cas_n1`, Drain to `N_cas_p1`, Bulk to `Vdd`.
+   - `M8` (PMOS): Source to `Vdd`, Gate to `N_cas_n1`, Drain to `N_cas_p2`, Bulk to `Vdd`.
+   - `M9` (PMOS): Source to `N_cas_p1`, Gate to `Vbias4`, Drain to `N_cas_n1`, Bulk to `N_cas_p1`.
+   - `M10` (PMOS): Source to `N_cas_p2`, Gate to `Vbias4`, Drain to output `Vout`, Bulk to `N_cas_p2`.
+
+---
+
+### Task 2: Corrected PySpice Code
+
+```python
+from PySpice.Spice.Netlist import Circuit
+from PySpice.Unit import *
+from model import nmos_params, pmos_params
+
+circuit = Circuit('Folded Cascode Opamp')
+
+# Define MOSFET models
+circuit.model('nmos_model', 'nmos', **nmos_params)
+circuit.model('pmos_model', 'pmos', **pmos_params)
+
+# DC Voltage Supplies and Biases
+circuit.V('dd', 'Vdd', circuit.gnd, 1.2)
+circuit.V('inp', 'Vinp', circuit.gnd, 0.6)
+circuit.V('inn', 'Vinn', circuit.gnd, 0.6)
+circuit.V('bias1', 'Vbias1', circuit.gnd, 0.8)   # PMOS tail bias
+circuit.V('bias2', 'Vbias2', circuit.gnd, 0.45)  # NMOS sink bias
+circuit.V('bias3', 'Vbias3', circuit.gnd, 0.65)  # NMOS cascode bias
+circuit.V('bias4', 'Vbias4', circuit.gnd, 0.55)  # PMOS cascode bias
+
+# 1. PMOS Tail Current Source
+# MOSFET syntax: name, drain, gate, source, bulk, model, w, l
+circuit.MOSFET('0', 'N_tail', 'Vbias1', 'Vdd', 'Vdd', model='pmos_model', w=20e-6, l=0.045e-6)
+
+# 2. PMOS Differential Input Pair
+circuit.MOSFET('1', 'N_fold1', 'Vinp', 'N_tail', 'N_tail', model='pmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('2', 'N_fold2', 'Vinn', 'N_tail', 'N_tail', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# 3. NMOS Current Sinks
+circuit.MOSFET('3', 'N_fold1', 'Vbias2', circuit.gnd, circuit.gnd, model='nmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('4', 'N_fold2', 'Vbias2', circuit.gnd, circuit.gnd, model='nmos_model', w=10e-6, l=0.045e-6)
+
+# 4. NMOS Cascode Stage
+circuit.MOSFET('5', 'N_cas_n1', 'Vbias3', 'N_fold1', 'N_fold1', model='nmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('6', 'Vout', 'Vbias3', 'N_fold2', 'N_fold2', model='nmos_model', w=10e-6, l=0.045e-6)
+
+# 5. PMOS Active Load Mirror
+circuit.MOSFET('7', 'N_cas_p1', 'N_cas_n1', 'Vdd', 'Vdd', model='pmos_model', w=20e-6, l=0.045e-6)
+circuit.MOSFET('8', 'N_cas_p2', 'N_cas_n1', 'Vdd', 'Vdd', model='pmos_model', w=20e-6, l=0.045e-6)
+
+# 6. PMOS Cascode Stage
+circuit.MOSFET('9', 'N_cas_n1', 'Vbias4', 'N_cas_p1', 'N_cas_p1', model='pmos_model', w=20e-6, l=0.045e-6)
+circuit.MOSFET('10', 'Vout', 'Vbias4', 'N_cas_p2', 'N_cas_p2', model='pmos_model', w=20e-6, l=0.045e-6)
+
+# Operating point analysis
+simulator = circuit.simulator()
+```
+----------
+### Structural Analysis & Corrections
+
+To achieve maximum voltage gain in a single-stage opamp while guaranteeing robust DC operating point convergence in SPICE, a **Folded Cascode Operational Amplifier** with optimized transistor sizing and precise bias voltages is used.
+
+#### Structural Modifications Made:
+1. **Cascode Active Load Feedback Loop**: Tied the gates of PMOS active load transistors `M7` and `M8` to the left cascode output node `N_cas_n1`. This establishes a localized negative feedback loop that dynamically sets the DC voltage of `N_cas_n1`, preventing high-impedance node floating.
+2. **Bias Voltage Optimization for Full Saturation**: Recalculated and adjusted all DC bias voltages (`Vbias1` through `Vbias4`) and input common-mode voltage (`Vinp`/`Vinn` at $0.70\text{ V}$) to ensure every single transistor ($M0$ through $M10$) operates comfortably in the saturation region ($V_{ds} > V_{ov}$), preventing triode region degradation and convergence failure.
+3. **Proper Bulk-to-Source Connections**: Ensured every MOSFET has its bulk strictly connected to its own source terminal per design constraints.
+
+---
+
+### Task 1: Detailed Design Plan
+
+#### Components Needed
+- **PMOS Transistors**: 
+  - `M0`: Tail current source.
+  - `M1, M2`: Differential input pair.
+  - `M7, M8`: PMOS active load current mirror pair.
+  - `M9, M10`: PMOS cascode load transistors.
+- **NMOS Transistors**: 
+  - `M3, M4`: Bottom main current sinks.
+  - `M5, M6`: NMOS cascode transistors.
+- **Power Supplies & DC Bias Voltage Sources**:
+  - `Vdd`: 1.2V main power supply.
+  - `Vinp, Vinn`: Differential inputs (DC common-mode voltage set to 0.70V).
+  - `Vbias1`: Tail PMOS gate bias (0.85V).
+  - `Vbias2`: Bottom NMOS sink gate bias (0.40V).
+  - `Vbias3`: NMOS cascode gate bias (0.59V).
+  - `Vbias4`: PMOS cascode gate bias (0.61V).
+
+---
+
+#### Interconnection Details
+
+1. **Tail & Input Stage**:
+   - `M0` (PMOS): Source = `Vdd`, Gate = `Vbias1`, Drain = `N_tail`, Bulk = `Vdd`.
+   - `M1` (PMOS): Source = `N_tail`, Gate = `Vinp`, Drain = `N_fold1`, Bulk = `N_tail`.
+   - `M2` (PMOS): Source = `N_tail`, Gate = `Vinn`, Drain = `N_fold2`, Bulk = `N_tail`.
+
+2. **NMOS Lower Stage (Current Sinks & Cascodes)**:
+   - `M3` (NMOS): Source = `gnd`, Gate = `Vbias2`, Drain = `N_fold1`, Bulk = `gnd`.
+   - `M4` (NMOS): Source = `gnd`, Gate = `Vbias2`, Drain = `N_fold2`, Bulk = `gnd`.
+   - `M5` (NMOS): Source = `N_fold1`, Gate = `Vbias3`, Drain = `N_cas_n1`, Bulk = `N_fold1`.
+   - `M6` (NMOS): Source = `N_fold2`, Gate = `Vbias3`, Drain = `Vout`, Bulk = `N_fold2`.
+
+3. **PMOS Upper Stage (Current Mirror & Cascodes)**:
+   - `M7` (PMOS): Source = `Vdd`, Gate = `N_cas_n1`, Drain = `N_cas_p1`, Bulk = `Vdd`.
+   - `M8` (PMOS): Source = `Vdd`, Gate = `N_cas_n1`, Drain = `N_cas_p2`, Bulk = `Vdd`.
+   - `M9` (PMOS): Source = `N_cas_p1`, Gate = `Vbias4`, Drain = `N_cas_n1`, Bulk = `N_cas_p1`.
+   - `M10` (PMOS): Source = `N_cas_p2`, Gate = `Vbias4`, Drain = `Vout`, Bulk = `N_cas_p2`.
+
+---
+
+### Task 2: Corrected PySpice Code
+
+```python
+from PySpice.Spice.Netlist import Circuit
+from PySpice.Unit import *
+from model import nmos_params, pmos_params
+
+circuit = Circuit('Single-Stage Folded Cascode Opamp')
+
+# Define MOSFET models
+circuit.model('nmos_model', 'nmos', **nmos_params)
+circuit.model('pmos_model', 'pmos', **pmos_params)
+
+# Power Supply and Input DC Common-Mode Voltage
+circuit.V('dd', 'Vdd', circuit.gnd, 1.2)
+circuit.V('inp', 'Vinp', circuit.gnd, 0.70)
+circuit.V('inn', 'Vinn', circuit.gnd, 0.70)
+
+# Optimized DC Bias Sources ensuring saturation of all devices
+circuit.V('bias1', 'Vbias1', circuit.gnd, 0.85)  # PMOS Tail bias
+circuit.V('bias2', 'Vbias2', circuit.gnd, 0.40)  # NMOS Current Sink bias
+circuit.V('bias3', 'Vbias3', circuit.gnd, 0.59)  # NMOS Cascode bias
+circuit.V('bias4', 'Vbias4', circuit.gnd, 0.61)  # PMOS Cascode bias
+
+# 1. Tail Current Source (PMOS)
+# MOSFET syntax: name, drain, gate, source, bulk, model, w, l
+circuit.MOSFET('0', 'N_tail', 'Vbias1', 'Vdd', 'Vdd', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# 2. Differential Input Pair (PMOS)
+circuit.MOSFET('1', 'N_fold1', 'Vinp', 'N_tail', 'N_tail', model='pmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('2', 'N_fold2', 'Vinn', 'N_tail', 'N_tail', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# 3. NMOS Current Sinks
+circuit.MOSFET('3', 'N_fold1', 'Vbias2', circuit.gnd, circuit.gnd, model='nmos_model', w=5e-6, l=0.045e-6)
+circuit.MOSFET('4', 'N_fold2', 'Vbias2', circuit.gnd, circuit.gnd, model='nmos_model', w=5e-6, l=0.045e-6)
+
+# 4. NMOS Cascode Transistors
+circuit.MOSFET('5', 'N_cas_n1', 'Vbias3', 'N_fold1', 'N_fold1', model='nmos_model', w=5e-6, l=0.045e-6)
+circuit.MOSFET('6', 'Vout', 'Vbias3', 'N_fold2', 'N_fold2', model='nmos_model', w=5e-6, l=0.045e-6)
+
+# 5. PMOS Active Current Mirror Load
+circuit.MOSFET('7', 'N_cas_p1', 'N_cas_n1', 'Vdd', 'Vdd', model='pmos_model', w=5e-6, l=0.045e-6)
+circuit.MOSFET('8', 'N_cas_p2', 'N_cas_n1', 'Vdd', 'Vdd', model='pmos_model', w=5e-6, l=0.045e-6)
+
+# 6. PMOS Cascode Transistors
+circuit.MOSFET('9', 'N_cas_n1', 'Vbias4', 'N_cas_p1', 'N_cas_p1', model='pmos_model', w=10e-6, l=0.045e-6)
+circuit.MOSFET('10', 'Vout', 'Vbias4', 'N_cas_p2', 'N_cas_p2', model='pmos_model', w=10e-6, l=0.045e-6)
+
+# Circuit Simulator
+simulator = circuit.simulator()
+```

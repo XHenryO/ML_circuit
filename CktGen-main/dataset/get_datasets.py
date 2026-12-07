@@ -50,6 +50,15 @@ def get_datasets(args):
     
     ##### ---- read from path ---- #####
     # Use centralized path management for reliable path resolution
+
+    # g = all_datasets[0][0][0]  # CktBench101
+    #
+    # print(type(g))
+    # print(g.vcount())             # 节点数量
+    # print(g.ecount())             # 边数量
+    # print(g.vs.attributes())      # 节点具有哪些属性
+    # print(g.vs[0].attributes())   # 第一个节点的属性和值
+    # print(g.get_edgelist())       # 所有边的连接关系
     args['data_type'] = 'igraph'
     
     pkl_name = os.path.join(args['data_dir'], args['data_name'] + '_' + args['data_type'] + '.pkl')
@@ -63,6 +72,7 @@ def get_datasets(args):
     args['START_TYPE'] = 0
     args['END_TYPE'] = 1
 
+    # 101和301的结构不同
     if args['data_name'] == 'ckt_bench_301':
         train_start = 0
         test_start = 40000
@@ -83,6 +93,7 @@ def get_datasets(args):
     if args['data_name'] == 'ckt_bench_301':
         performance_name = str(utils_paths.get_performance_file(args['data_fold_name'], '301'))
         ##### ---- keep single data ---- #####
+        # 各个performance有一个离散类别
         args['num_gain_type'] = 4
         args['num_bw_type'] = 19
         args['num_pm_type'] = 5
@@ -95,6 +106,15 @@ def get_datasets(args):
     else:
         performance_name = str(utils_paths.get_performance_file(args['data_fold_name'], '101'))
         ##### ---- keep single data point ---- #####
+        # 各个performance有一个离散类别
+        # 例如：
+        # CSV 原始 Gain	输入模型的类别
+        # 0.82	0
+        # 1.56	1
+        # 2.84	2
+        # 3.21	3
+        # 它这里其实就是做向下取整， 然后这里的数字代表了最大值
+
         args['num_gain_type'] = 4
         args['num_bw_type'] = 32
         args['num_pm_type'] = 6
@@ -104,7 +124,8 @@ def get_datasets(args):
         # args['num_gain_type'] = 4
         # args['num_pm_type'] = 5 
         # args['num_bw_type'] = 32
-        
+
+    # 将perf附到对应的对象上
     performance_dataframe = pd.read_csv(performance_name)
     utils_data.add_conditions(train_datasets, 
                               performance_dataframe, 
@@ -115,6 +136,7 @@ def get_datasets(args):
                               start_idx=test_start)
     
     ##### ---- no start symbol ---- #####
+    # 设置电路图的最大节点数
     if args['archiname'] == 'pace':
         args['max_n'] = 9
         args['START_SYMBOL'] = 2

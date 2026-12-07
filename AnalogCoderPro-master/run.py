@@ -570,6 +570,15 @@ def connect_vinn_vinp(dc_sweep_code, vinn_name, vinp_name):
             new_code += line + "\n"
     return new_code
 
+# columns = [
+#     "Id",
+#     "Circuit Type",
+#     "Gain/Differential-mode gain (dB)",
+#     "Common-mode gain (dB)",
+#     "Input",
+#     "Output"
+# ]
+
 def get_subcircuits_info(subcircuits, 
                     lib_data_path = "lib_info.tsv", task_data_path = "problem_set.tsv"):
     lib_df = pd.read_csv(lib_data_path, delimiter='\t')

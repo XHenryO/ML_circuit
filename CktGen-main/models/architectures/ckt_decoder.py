@@ -86,31 +86,54 @@ class Ckt_TransDecoder(nn.Module):
         Returns:
             List of generated circuit graphs (igraph objects).
         """
+
+        # mu, logvar
+        # 经过重采样，得到一个新的表示整个电路的潜在特征向量
+        # 采样的目的是让同一个电路或同一组目标性能能够对应多个不同的潜在向量，从而使模型有机会生成不同的电路设计
+        # epsilon 提供随机性
+        # z = mu + epsilon * exp(0.5*logvar)
+
+        # 所以还是(32,64)
+
         ckt_latents = batch['ckt_latents']
         if len(ckt_latents.shape) == 2:
+            # unsqueeze(0) 的作用就是：在 Tensor 的第 0 个位置增加一个维度，数据本身不变
+            # ckt_latents.shape  # (1, 32, 64)
             ckt_latents = ckt_latents.unsqueeze(0)
 
         _, bsz, _ = ckt_latents.size()
+
+        # decode 出了size （32，3*8）
         rec_sizes = self.size_decoder(ckt_latents)
         if len(rec_sizes.shape) > 2:
+            # 把多的一维去掉
             rec_sizes = rec_sizes.squeeze(0)
-        
+
+        # 为 Batch 中的每个电路创建一个初始的空白电路图，准备后面逐个添加节点和连接关系。
+        # 创建了32张电路图， 但是只有start节点
         rec_graphs = utils_eval_reconstruct.init_recon_graph(args, bsz)
+        # 记录 Batch 中每个电路是否已经生成完毕
         finished = [False] * bsz
         
         for v in range(2, self.max_n + 1):
+            # 复制当前电路图
             _rec_graphs = utils_data.collate_fn(rec_graphs)
+            # 转换数据， 也就是预处理
             batch = utils_data.transforms(args, _rec_graphs, mode='generate')
             batch['ckt_latents'] = ckt_latents
             
             outputs = self.trans_cross(batch)
             # print(outputs.shape)
-            
+
+
+            # 分别提取完后 各个变成 (32,9,26/8/128)
+            # 因为我们每轮只预测一个节点， 所以只取出对应的那一个
             logits_type = outputs['logits_type'][:, v-1, :]
             logits_path = outputs['logits_path'][:, v-1, :]
             logits_topo = outputs['logits_topo'][:, v-1, :]
 
             #### --- use the max prob one --- ####
+            # 将特征向量转化成概率，然后选最大的
             probs_type = torch.softmax(logits_type, dim=-1)
             probs_path = torch.softmax(logits_path, dim=-1)
             _, new_types = torch.max(probs_type, dim=-1) # (bsz, 1)
@@ -118,6 +141,10 @@ class Ckt_TransDecoder(nn.Module):
 
             logits_edge = torch.cat([torch.stack([logits_topo]*(v-1), 1), 
                                      outputs['logits_topo'][:, :v-1, :]], -1)  # just from the center node to the target node
+            # edge fc
+            # nn.Sequential(nn.Linear(emb_dim*2, emb_dim),
+            #                                      nn.ReLU(),
+            #                                      nn.Linear(emb_dim, 1))
             probs_edge = torch.sigmoid(self.edge_fc(logits_edge))
 
             # reconstruct edges
@@ -300,22 +327,34 @@ class CausalSelfAttention(nn.Module):
         B, T, C = x.size() 
         t = T // 3
 
+
         # calculate query, key, values for all heads in batch and move head forward to be the batch dim
+        # Q	Query	当前 Token 想获取什么信息
+        # K	Key	    每个 Token 具有什么样的匹配特征
+        # V	Value	每个 Token 实际提供的信息
         k = self.key(x).view(B, T, self.num_heads, C // self.num_heads).transpose(1, 2)     # (B, nh, T, hs)
         q = self.query(x).view(B, T, self.num_heads, C // self.num_heads).transpose(1, 2)   # (B, nh, T, hs)
         v = self.value(x).view(B, T, self.num_heads, C // self.num_heads).transpose(1, 2)   # (B, nh, T, hs)
 
         # causal self-attention; Self-attend: (B, nh, T, hs) x (B, nh, hs, T) -> (B, nh, T, T)
+        # 27*27 计算 Q 和 K 的匹配程度， 再进行缩放
         attn = (q @ k.transpose(-2, -1)) * (1.0 / math.sqrt(k.size(-1)))
 
+        # 禁止某些 Token 之间进行信息交互，避免模型提前获取未来节点的信息。
         attn = attn.masked_fill(self.mask[:, :, :t,:t].repeat(1, 1, 3, 3) == 0, float('-inf'))
+        # 所以经过 Softmax 之后，刚才被 Mask 的位置，其注意力权重就会变成 0
         attn = F.softmax(attn, dim=-1)
+        # dropout一下
         attn = self.attn_drop(attn)
 
+
+        # 根据 Attention 权重，对不同 Token 的 Value 进行加权求和。
+        # 将 8 个 Attention Head 的结果重新拼接成512维特征向量。
         y = attn @ v # (B, nh, T, T) x (B, nh, T, hs) -> (B, nh, T, hs)
         y = y.transpose(1, 2).contiguous().view(B, T, C) # re-assemble all head outputs side by side
 
         # output projection
+        # 最后再dropout一下
         y = self.resid_drop(self.proj(y))
         return y
 
@@ -353,6 +392,8 @@ class Block(nn.Module):
         Returns:
             Output tensor of shape (batch, seq_len, emb_dim).
         """
+        # ln_self(x) 对特征向量归一化
+        # self_attn
         x = x + self.self_attn(self.ln_self(x))
         x = x + self.mlp(self.ln_ff(x))
         return x
@@ -456,25 +497,46 @@ class TransGPT_Cross(nn.Module):
 
         _, t = v_paths.shape
         t = t + 1
+        # 为什么要加 1？
+        # 因为后面作者会把整个电路的潜在向量作为一个额外的 Token，放在节点序列最前面
         assert t <= self.block_size, 'Cannot forward, model block size is exhausted.'
         
         # forward the Trans model
-        v_type_embs = self.type_embed(v_types)              # (bs, max_n, emb_dim)
+        v_type_embs = self.type_embed(v_types)              # (bs, max_n, emb_dim)  512
         v_path_embs = self.path_embed(v_paths)              # (bs, max_n, emb_dim)
         v_topo_embs = self.topo_embed(v_topos_1hot, adj)    # (bsz, max_n, max_n) -> (bsz, max_n, node_emb_dim)
-        
+
+        # (1, 32, 64) -》 (32, 1, 64)
         ckt_latents = ckt_latents.permute(1, 0, 2) 
-        ckt_latents = self.latent_proj(ckt_latents)
-        
+        ckt_latents = self.latent_proj(ckt_latents)    # nn.linear to 512
+
+
+        # 分别与三种特征向量拼接， 再一起拼接        （32，27，512）
         g_cat = torch.cat((torch.cat((ckt_latents, v_type_embs), dim=1),
                            torch.cat((ckt_latents, v_path_embs), dim=1),
                            torch.cat((ckt_latents, v_topo_embs), dim=1),), dim=1)
 
+
+        # posi_embs = torch.cat([
+        #     self.pos_emb[:, 0:9, :],
+        #     self.pos_emb[:, 9:18, :],
+        #     self.pos_emb[:, 18:27, :]
+        # ], dim=1)
+        # 取得不同特征向量的位置编码
+        # nn.Parameter是初始化为 0 的可训练位置编码，会在反向传播过程中更新
+        # posi_embs.shape  # (1, 27, 512)
         posi_embs = torch.cat([self.pos_emb[:, :t, :], # cross attn
                                self.pos_emb[:, self.block_size: self.block_size + t, :],
                                self.pos_emb[:, self.block_size + t: self.block_size + 2 * t, :]], dim=1) # self attn
-        
+
+
+        # dropout会在训练过程中随机将输入 Tensor 中的一部分元素设置为 0，同时对剩余元素进行缩放
         x = self.drop(g_cat + posi_embs)    # (bs, max_n * 2, input_dim)
+        # x = self.blocks[0](x)
+        # x = self.blocks[1](x)
+        # x = self.blocks[2](x)
+        # x = self.blocks[3](x)
+        # 相当于做了4次block，这 4 层网络结构相同，但拥有各自独立的可训练参数
         x = self.blocks(x)
         logits_type = self.type_head(x[:, :t, :])
         logits_path = self.path_head(x[:, t:t*2, :])

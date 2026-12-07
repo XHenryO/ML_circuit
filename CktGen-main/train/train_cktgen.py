@@ -77,7 +77,10 @@ def train(args, model, datasets, logger, optimizer, scheduler):
             batch_graphs.append(g)
             if len(batch_graphs) == args['batch_size'] or i == len(datasets['train']) - 1:
                 optimizer.zero_grad()
+                # 复制当前 Batch 中的电路图
+                # 就是复制了数据对象
                 _batch_graphs = utils_data.collate_fn(batch_graphs)
+                # 将电路图转换成神经网络需要的 Tensor，并整理为一个字典。
                 batch = utils_data.transforms(args, _batch_graphs)
                 
                 if args['vae']:
@@ -169,6 +172,41 @@ def main():
     Training can be started fresh or resumed from a checkpoint if 'resume_pth' 
     is provided in args.
     """
+
+    # args = parser()：读取配置参数
+    # 1. 训练相关参数
+    # 参数    当前值    含义
+    # args['epochs']    600    总共训练 600 个 Epoch
+    # args['batch_size']    32    每次使用 32 个电路样本训练
+    # args['lr']    0.0001    学习率
+    # args['seed']    1    随机种子
+    # args['save_interval']    100    每 100 个 Epoch 保存一次模型
+    # args['eval_interval']    600    每 600 个 Epoch 进行一次评估
+    #
+    # 2. 模型相关参数
+    # 参数    当前值    含义
+    # args['modeltype']    'cktgen'    使用 CktGen 模型
+    # args['archiname']    'cktarchi'    使用 Transformer 编码器/解码器架构
+    # args['latent_dim']    64    潜在空间维度
+    # args['hidden_dim']    512    Transformer 隐藏层维度
+    # args['num_layers']    4    Transformer 层数
+    # args['num_heads']    8    注意力头数
+    # args['max_n']    8    电路图最大节点数配置
+    #
+    # 这里的 latent_dim=64 比较重要，因为两个 Encoder 都需要将输入映射到同一个 64 维潜在空间。
+    # 3. 训练方式相关参数
+    # 参数    当前值    含义
+    # args['vae']    True    开启 VAE 概率编码
+    # args['conditioned']    True    开启基于 Perf 的条件生成训练
+    # args['contrastive']    True    开启对比学习
+    # args['guided']    True    开启辅助性能分类损失
+    # args['filter']    True    过滤对比学习中的假负样本
+    #
+    # 这些布尔参数决定了训练时启用哪些机制。
+    # 4. 数据集相关参数
+    # 参数    当前值    含义
+    # args['data_name']    'ckt_bench_101'    数据文件的基本名称
+    # args['data_fold_name']    'CktBench101'    使用 CktBench101 数据集
     args = parser()
 
     ####--- Random seed ---####
@@ -183,7 +221,7 @@ def main():
     utils_paths.setup_paths(args)
     os.makedirs(args['out_dir'], exist_ok=True)
 
-    ####--- Logger ---####
+    ####--- Logger ---#### 记录训练日志
     logger = utils_logger.get_logger(args['out_dir'], args.get('exp_name'))
     logger.info(json.dumps(args, indent=4, sort_keys=True, default=utils_logger.serialize))
     
