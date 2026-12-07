@@ -1,0 +1,267 @@
+{
+  "schema_version": "0.3",
+  "topology_id": "ctle_add_rc_01",
+  "sample_prefix": "ARC",
+  "variant_id": "ctle_add_rc_01_nf8_m1",
+  "config_sha256": "3565124c62ea4dc206dd341559a801775b8238d548494003ea2b12bd53bdd44f",
+  "template_sha256": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+  "template_file": "template.scs",
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "port_aliases": {
+    "in_p": [
+      "net3"
+    ],
+    "in_n": [
+      "net4"
+    ],
+    "out_p": [
+      "Vout+"
+    ],
+    "out_n": [
+      "Vout-"
+    ]
+  },
+  "response_definition": "(out_p-out_n)/(in_p-in_n)",
+  "nodes": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-",
+    "vdd": "vdd!",
+    "ground": "0",
+    "source1": "net1",
+    "source2": "net2"
+  },
+  "sources": {
+    "supply": "V0",
+    "bias1": "I8",
+    "bias2": "I9"
+  },
+  "devices": [
+    {
+      "name": "M2",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout+",
+      "g": "net3",
+      "s": "net1",
+      "b": "net1",
+      "op_path": null,
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    },
+    {
+      "name": "M3",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout-",
+      "g": "net4",
+      "s": "net2",
+      "b": "net2",
+      "op_path": null,
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    }
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "uniform_grid",
+      "step": 1e-08
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "uniform_grid",
+      "step": 1e-09
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 100,
+      "max": 600,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 1000,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 3e-13,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "rlf_ohm",
+      "netlist": "RLF",
+      "min": 250,
+      "max": 1000,
+      "distribution": "log_uniform",
+      "bounds_status": "provisional_pilot"
+    },
+    {
+      "field": "clf_f",
+      "netlist": "CLF",
+      "min": 2e-14,
+      "max": 8e-14,
+      "distribution": "log_uniform",
+      "bounds_status": "provisional_pilot"
+    }
+  ],
+  "body_layout_status": "unverified",
+  "region_mapping": null,
+  "current_sign_conventions": "Supply current negates mapped source positive-terminal current; bias sinks use their positive-terminal currents. Verify against ADE.",
+  "capacitance_definitions": null,
+  "native_voltage_sources": "Primitive OP; unavailable vgd/vgb/vbd derived from same primitive vgs/vds/vbs.",
+  "geometry_status": "unverified",
+  "dc_all_nodes": [
+    "Vout+",
+    "Vout-",
+    "net1",
+    "net2",
+    "net3",
+    "net4",
+    "net5",
+    "vdd!"
+  ],
+  "additional_rc_elements": [
+    {
+      "name": "RLF",
+      "pins": [
+        "net1",
+        "net5"
+      ],
+      "kind": "resistor",
+      "properties": "r=RLF"
+    },
+    {
+      "name": "CLF",
+      "pins": [
+        "net5",
+        "net2"
+      ],
+      "kind": "capacitor",
+      "properties": "c=CLF"
+    }
+  ],
+  "circuit_op_extra_fields": [
+    "node.Vout+",
+    "node.Vout-",
+    "node.net1",
+    "node.net2",
+    "node.net3",
+    "node.net4",
+    "node.net5",
+    "node.vdd!"
+  ],
+  "parameter_declaration_policy": {
+    "existing": [],
+    "injected_in_generated_deck": [
+      "CL",
+      "CLF",
+      "CS",
+      "L",
+      "RL",
+      "RLF",
+      "Rs",
+      "Vdc",
+      "Vdd",
+      "Vin",
+      "W",
+      "ibias"
+    ],
+    "source": "Verified circuit bindings and v0.3 configuration / sample parameters"
+  },
+  "fixed_design_variables": {},
+  "inductive_elements": [],
+  "source_netlist": "/home/minlei/simulation/4-ctle-add-RC/spectre/schematic/netlist/netlist",
+  "region_policy": "Raw region only; saturation margin diagnostic; subthreshold accepted for pilot; AC independent.",
+  "sweep": {
+    "mode": "five_random_smoke",
+    "seed": 42,
+    "samples": [
+      {
+        "sample_id": "ARC_000001",
+        "w_finger_m": 1.32e-06,
+        "l_m": 2.09e-07,
+        "rl_ohm": 549.287260057102,
+        "rs_ohm": 448.03926826840603,
+        "cs_f": 7.66110070777135e-14,
+        "ibias_a": 0.00015257808482051178,
+        "rlf_ohm": 310.35451528714657,
+        "clf_f": 2.1677031799390144e-14
+      },
+      {
+        "sample_id": "ARC_000002",
+        "w_finger_m": 1.17e-06,
+        "l_m": 1.46e-07,
+        "rl_ohm": 293.601586511158,
+        "rs_ohm": 417.05532161810413,
+        "cs_f": 1.0725209743171959e-14,
+        "ibias_a": 0.0013826189316223857,
+        "rlf_ohm": 792.721099510519,
+        "clf_f": 2.6845461777110712e-14
+      },
+      {
+        "sample_id": "ARC_000003",
+        "w_finger_m": 2.21e-06,
+        "l_m": 5e-08,
+        "rl_ohm": 302.33888618639725,
+        "rs_ohm": 312.42739885595444,
+        "cs_f": 1.0243250407033762e-14,
+        "ibias_a": 0.00010644457112668884,
+        "rlf_ohm": 517.4707854126345,
+        "clf_f": 3.481531178644131e-14
+      },
+      {
+        "sample_id": "ARC_000004",
+        "w_finger_m": 2.4900000000000003e-06,
+        "l_m": 4.4e-08,
+        "rl_ohm": 226.40782282355448,
+        "rs_ohm": 525.4210669345881,
+        "cs_f": 1.9721610970573984e-14,
+        "ibias_a": 0.0004025192252635068,
+        "rlf_ohm": 568.3411724496752,
+        "clf_f": 2.1330249270153575e-14
+      },
+      {
+        "sample_id": "ARC_000005",
+        "w_finger_m": 8e-07,
+        "l_m": 1.64e-07,
+        "rl_ohm": 135.73553532162651,
+        "rs_ohm": 60.75808513336688,
+        "cs_f": 2.5212679047779277e-13,
+        "ibias_a": 0.0013666943328202277,
+        "rlf_ohm": 766.7322116876264,
+        "clf_f": 3.0508844466309345e-14
+      }
+    ],
+    "additional_rc_bounds_status": "provisional"
+  }
+}

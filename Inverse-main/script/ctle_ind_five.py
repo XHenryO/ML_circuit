@@ -54,6 +54,7 @@ def candidate(index):
         "w_finger_m": 1.61e-6, "l_m": 30e-9,
         "rl_ohm": 336.4102564, "rs_ohm": RS_VALUES[index - 1],
         "cs_f": 74.30379747e-15, "ibias_a": 1e-3,
+        "ind_h": 1.8e-9,  # per-side ideal inductor, fixed in all five samples
     }
 
 
@@ -257,6 +258,13 @@ def prepare_netlist(source, topology):
         e = choose([e for e in elements if e["kind"]==kind and sorted(e["pins"])==pair and attribute(e["properties"],key) in possible], field)
         bind(e,key,possible,field)
     parameters["ibias"] = "ibias_a"
+    # CTLE-Ind-specific binding: the actual ADE netlist uses l=IND on
+    # both load inductors. Keep the chosen inductance fixed for this Rs sweep.
+    inductors = [e for e in elements if e["kind"] == "inductor"]
+    if len(inductors) != 2:
+        raise ValueError("CTLE-Ind expects two load inductors; found %d" % len(inductors))
+    for e in inductors:
+        bind(e, "l", ("IND",), "ind_h")
     # Do not assign a role to a parameter based on its name. Unscanned
     # declarations are preserved verbatim in the original netlist; in particular,
     # an unused n=4 has no effect on MOS nr=8 or on the five-point sweep.

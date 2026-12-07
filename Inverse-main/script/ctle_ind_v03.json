@@ -125,6 +125,13 @@
         "min": 0.0001,
         "max": 0.0015,
         "distribution": "log_uniform"
+      },
+      {
+        "field": "ind_h",
+        "netlist": "IND",
+        "distribution": "fixed",
+        "value": 1.8e-09,
+        "description": "Per-side ideal load inductance; exploratory baseline, not optimized."
       }
     ],
     "body_layout_status": "unverified",
@@ -135,7 +142,7 @@
     "geometry_status": "unverified"
   },
   "headers": {
-    "parameters": "sample_id,w_finger_m,l_m,rl_ohm,rs_ohm,cs_f,ibias_a",
+    "parameters": "sample_id,w_finger_m,l_m,rl_ohm,rs_ohm,cs_f,ibias_a,ind_h",
     "mos_op": "sample_id,device_name,mos_type,role,op_path,region_raw,region_label,vg_v,vd_v,vs_v,vb_v,vgs_ext_v,vds_ext_v,vgd_ext_v,vgb_ext_v,vbs_ext_v,vbd_ext_v,vgs_v,vds_v,vgd_v,vgb_v,vbs_v,vbd_v,vth_v,vdsat_v,saturation_margin_v,id_a,gm_s,gds_s,gmb_s,cgs_f,cgd_f,cdb_f,gm_over_id_per_v,gm_over_gds",
     "circuit_op": "sample_id,vdd_v,vin_p_v,vin_n_v,vout_p_v,vout_n_v,vsource1_v,vsource2_v,vin_cm_v,vout_cm_v,vout_diff_dc_v,i_vdd_a,i_bias1_a,i_bias2_a,p_vdd_w",
     "validation": "sample_id,parameter_valid,run_status,dc_success,ac_success,op_data_pass,region_pass,saturation_pass,voltage_pass,bias_pass,node_pass,symmetry_pass,power_pass,body_junction_pass,frequency_grid_pass,ac_data_pass,dc_operating_valid,reliability_status,body_layout_status,reliability_verified,final_valid,release_verified,failure_reason,reasons_json,simulation_time_s,warning_count"
