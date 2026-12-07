@@ -1,0 +1,6 @@
+sample_id,vdd_v,vin_p_v,vin_n_v,vout_p_v,vout_n_v,vsource1_v,vsource2_v,vin_cm_v,vout_cm_v,vout_diff_dc_v,i_vdd_a,i_bias1_a,i_bias2_a,p_vdd_w
+IND_000001,,,,,,,,,,,,,,
+IND_000002,,,,,,,,,,,,,,
+IND_000003,,,,,,,,,,,,,,
+IND_000004,,,,,,,,,,,,,,
+IND_000005,,,,,,,,,,,,,,

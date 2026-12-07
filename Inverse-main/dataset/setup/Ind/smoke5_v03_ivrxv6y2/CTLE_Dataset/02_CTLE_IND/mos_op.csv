@@ -1,0 +1,11 @@
+sample_id,device_name,mos_type,role,op_path,region_raw,region_label,vg_v,vd_v,vs_v,vb_v,vgs_ext_v,vds_ext_v,vgd_ext_v,vgb_ext_v,vbs_ext_v,vbd_ext_v,vgs_v,vds_v,vgd_v,vgb_v,vbs_v,vbd_v,vth_v,vdsat_v,saturation_margin_v,id_a,gm_s,gds_s,gmb_s,cgs_f,cgd_f,cdb_f,gm_over_id_per_v,gm_over_gds
+IND_000001,M2,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000001,M3,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000002,M2,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000002,M3,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000003,M2,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000003,M3,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000004,M2,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000004,M3,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000005,M2,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+IND_000005,M3,nmos,amplifier,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -211,7 +211,7 @@ def prepare_netlist(source, topology):
         code = line.split("//", 1)[0].strip()
         if re.match(r"subckt\b", code):
             depth += 1
-        if depth == 0 and code.startswith("parameters "):
+        if depth == 0 and re.match(r"parameters\s+", code):
             for key, val in re.findall(r'(?<!\S)([A-Za-z_][\w]*)\s*=\s*("[^"]*"|\S+)', code):
                 declarations[key] = val.strip('"')
         if re.match(r"ends\b", code):
@@ -260,6 +260,11 @@ def prepare_netlist(source, topology):
     # Do not assign a role to a parameter based on its name. Unscanned
     # declarations are preserved verbatim in the original netlist; in particular,
     # an unused n=4 has no effect on MOS nr=8 or on the five-point sweep.
+    topology["parameter_declaration_policy"] = {
+        "existing": sorted(set(parameters) & set(declarations)),
+        "injected_in_generated_deck": sorted(set(parameters) - set(declarations)),
+        "source": "Verified circuit bindings and v0.3 configuration / sample parameters",
+    }
     topology["fixed_design_variables"] = {
         key: {"netlist_value": value} for key, value in declarations.items()
         if key not in parameters}
@@ -286,26 +291,36 @@ def render(lines, parameter_names, point, topology):
     values = {name: format({**CFG, **point}[field], ".17g")
               for name, field in parameter_names.items()}
     result, depth = ["simulator lang=spectre"], 0
+    seen = set()
     for original in lines:
-        code = original.strip()
-        if code.startswith("simulator lang="):
+        # Match only the executable part, not parameter names in comments.
+        body, marker, comment = original.partition("//")
+        code = body.strip()
+        if re.match(r"simulator\s+lang\s*=", code):
             continue
         if re.match(r"subckt\b", code):
             depth += 1
-        if depth == 0 and code.startswith("parameters "):
-            for name in tuple(values):
+        if depth == 0 and re.match(r"parameters\s+", code):
+            for name in parameter_names:
                 if attribute(code, name) is not None:
-                    original = set_attribute(original, name, values.pop(name))
-                    code = original
+                    if name in seen:
+                        raise ValueError("Duplicate top-level declaration: " + name)
+                    seen.add(name)
+                    body = set_attribute(body, name, values.pop(name))
+            original = body + marker + comment
         if depth == 0 and re.match(r"\S+\s+options\b", code):
             original = re.sub(r"\s+(?:temp|tnom|reltol|vabstol|iabstol)\s*=\s*\S+",
                               "", original)
         result.append(original)
         if re.match(r"ends\b", code):
             depth -= 1
+    # ADE design() often points to the circuit fragment, with parameters
+    # supplied separately by desVar(). Materialize only bound design variables
+    # using the canonical sample and configuration. Never edit the source file.
     if values:
-        raise ValueError("Top-level parameters missing from ADE export: "
-                         + ", ".join(values))
+        result[1:1] = ["// CTLE: declarations supplied by dataset configuration",
+                       "parameters " + " ".join(name + "=" + val
+                                                for name, val in values.items())]
     mapped_nodes = sorted(set(topology["nodes"].values()) | set(topology["dc_all_nodes"]))
     mapped_sources = list(dict.fromkeys(topology["sources"].values()))
     def escaped(name):
