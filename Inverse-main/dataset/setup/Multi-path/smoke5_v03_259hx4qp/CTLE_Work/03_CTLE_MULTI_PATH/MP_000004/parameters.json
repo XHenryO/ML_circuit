@@ -1,0 +1,14 @@
+{
+  "w_finger_m": 2e-06,
+  "l_m": 6e-08,
+  "ws_finger_m": 1.4e-06,
+  "ls_m": 6e-08,
+  "rl_ohm": 500.0,
+  "rs_ohm": 800.0,
+  "cs_f": 2.6e-13,
+  "ibias_a": 0.00065,
+  "rmul_ohm": 3900.0,
+  "cmul_f": 5e-13,
+  "ibiass_a": 8e-05,
+  "sample_id": "MP_000004"
+}

@@ -1,0 +1,388 @@
+{
+  "schema_version": "0.3",
+  "topology_id": "ctle_multi_path_01",
+  "sample_prefix": "MP",
+  "variant_id": "ctle_multi_path_01_nf8_m1",
+  "config_sha256": "589bb13fab7fa9feb0881e757704f0b899968048b08763e56e9b5372f648fab3",
+  "template_sha256": "c8b547bc8e199d7f3a86eaebb8b3054ec0b0928aa616bedfeb5fbbec6b2047ab",
+  "template_file": "template.scs",
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "port_aliases": {
+    "in_p": [
+      "net3"
+    ],
+    "in_n": [
+      "net4"
+    ],
+    "out_p": [
+      "Vout+"
+    ],
+    "out_n": [
+      "Vout-"
+    ]
+  },
+  "response_definition": "(out_p-out_n)/(in_p-in_n)",
+  "nodes": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-",
+    "vdd": "vdd!",
+    "ground": "0",
+    "source1": "net1",
+    "source2": "net2",
+    "source3": "net5",
+    "source4": "net5"
+  },
+  "sources": {
+    "supply": "V0",
+    "ibias1": "I8",
+    "ibias2": "I9",
+    "ibiass1": "I14"
+  },
+  "devices": [
+    {
+      "name": "M2",
+      "role": "mirror_group_1",
+      "expected_region": null,
+      "d": "Vout-",
+      "g": "net3",
+      "s": "net1",
+      "b": "net1",
+      "op_path": "M2"
+    },
+    {
+      "name": "M3",
+      "role": "mirror_group_1",
+      "expected_region": null,
+      "d": "Vout+",
+      "g": "net4",
+      "s": "net2",
+      "b": "net2",
+      "op_path": "M3"
+    },
+    {
+      "name": "M6",
+      "role": "mirror_group_2",
+      "expected_region": null,
+      "d": "Vout-",
+      "g": "net7",
+      "s": "net5",
+      "b": "net5",
+      "op_path": "M6"
+    },
+    {
+      "name": "M7",
+      "role": "mirror_group_2",
+      "expected_region": null,
+      "d": "Vout+",
+      "g": "net6",
+      "s": "net5",
+      "b": "net5",
+      "op_path": "M7"
+    }
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "uniform_grid",
+      "step": 1e-08
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "uniform_grid",
+      "step": 1e-09
+    },
+    {
+      "field": "ws_finger_m",
+      "netlist": "Ws",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "uniform_grid",
+      "step": 1e-08
+    },
+    {
+      "field": "ls_m",
+      "netlist": "Ls",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "uniform_grid",
+      "step": 1e-09
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 100,
+      "max": 600,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 1000,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 3e-13,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "rmul_ohm",
+      "netlist": "Rmul",
+      "min": 3000,
+      "max": 7000,
+      "distribution": "pilot_only",
+      "range_status": "provisional_from_original_ADE_values_not_PDK_limit"
+    },
+    {
+      "field": "cmul_f",
+      "netlist": "Cmul",
+      "min": 3e-13,
+      "max": 9e-13,
+      "distribution": "pilot_only",
+      "range_status": "provisional_from_original_ADE_values_not_PDK_limit"
+    },
+    {
+      "field": "ibiass_a",
+      "netlist": "ibiass",
+      "min": 3e-05,
+      "max": 0.0001,
+      "distribution": "pilot_only",
+      "range_status": "provisional_from_original_ADE_values_not_PDK_limit"
+    }
+  ],
+  "body_layout_status": "unverified",
+  "region_mapping": null,
+  "current_sign_conventions": "Supply current negates mapped source positive-terminal current; bias sinks use their positive-terminal currents. Verify against ADE.",
+  "capacitance_definitions": null,
+  "native_voltage_sources": "Primitive OP; unavailable vgd/vgb/vbd derived from same primitive vgs/vds/vbs.",
+  "geometry_status": "unverified",
+  "pairing_status": "Geometry variable groups verified at preflight; electrical mirror connectivity requires original schematic confirmation.",
+  "dc_all_nodes": [
+    "Vout+",
+    "Vout-",
+    "net1",
+    "net2",
+    "net3",
+    "net4",
+    "net5",
+    "net6",
+    "net7",
+    "vdd!"
+  ],
+  "mirror_pairs": [
+    {
+      "group": 1,
+      "devices": [
+        "M2",
+        "M3"
+      ],
+      "width": "W",
+      "length": "L"
+    },
+    {
+      "group": 2,
+      "devices": [
+        "M6",
+        "M7"
+      ],
+      "width": "Ws",
+      "length": "Ls"
+    }
+  ],
+  "passive_elements": [
+    {
+      "name": "RL2",
+      "pins": [
+        "vdd!",
+        "Vout+"
+      ],
+      "field": "rl_ohm"
+    },
+    {
+      "name": "RL1",
+      "pins": [
+        "vdd!",
+        "Vout-"
+      ],
+      "field": "rl_ohm"
+    },
+    {
+      "name": "RS",
+      "pins": [
+        "net1",
+        "net2"
+      ],
+      "field": "rs_ohm"
+    },
+    {
+      "name": "CS",
+      "pins": [
+        "net1",
+        "net2"
+      ],
+      "field": "cs_f"
+    },
+    {
+      "name": "Rmul2",
+      "pins": [
+        "net4",
+        "net7"
+      ],
+      "field": "rmul_ohm"
+    },
+    {
+      "name": "Rmul1",
+      "pins": [
+        "net3",
+        "net6"
+      ],
+      "field": "rmul_ohm"
+    },
+    {
+      "name": "Cmul",
+      "pins": [
+        "net6",
+        "net7"
+      ],
+      "field": "cmul_f"
+    }
+  ],
+  "bias_sources": [
+    {
+      "key": "ibias1",
+      "csv_field": "i_ibias1_a",
+      "parameter": "ibias_a",
+      "name": "I8",
+      "pins": [
+        "net1",
+        "0"
+      ]
+    },
+    {
+      "key": "ibias2",
+      "csv_field": "i_ibias2_a",
+      "parameter": "ibias_a",
+      "name": "I9",
+      "pins": [
+        "net2",
+        "0"
+      ]
+    },
+    {
+      "key": "ibiass1",
+      "csv_field": "i_ibiass1_a",
+      "parameter": "ibiass_a",
+      "name": "I14",
+      "pins": [
+        "net5",
+        "0"
+      ]
+    }
+  ],
+  "fixed_design_variables": {
+    "n": {
+      "netlist_value": null,
+      "uses": [],
+      "role": "preserved; must resolve to 8 if used as nr"
+    }
+  },
+  "region_policy": "Raw region only; saturation margin diagnostic; subthreshold accepted for pilot; AC independent.",
+  "sweep": {
+    "mode": "five_point_joint_smoke",
+    "samples": [
+      {
+        "w_finger_m": 1.2e-06,
+        "l_m": 3e-08,
+        "ws_finger_m": 1e-06,
+        "ls_m": 3e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 300.0,
+        "cs_f": 1.4e-13,
+        "ibias_a": 0.00057,
+        "rmul_ohm": 4600.0,
+        "cmul_f": 6e-13,
+        "ibiass_a": 4.8e-05,
+        "sample_id": "MP_000001"
+      },
+      {
+        "w_finger_m": 9e-07,
+        "l_m": 4e-08,
+        "ws_finger_m": 7e-07,
+        "ls_m": 4e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 120.0,
+        "cs_f": 8e-14,
+        "ibias_a": 0.00035,
+        "rmul_ohm": 3300.0,
+        "cmul_f": 4e-13,
+        "ibiass_a": 3.5e-05,
+        "sample_id": "MP_000002"
+      },
+      {
+        "w_finger_m": 1.6e-06,
+        "l_m": 3.5e-08,
+        "ws_finger_m": 1.2e-06,
+        "ls_m": 4.5e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 500.0,
+        "cs_f": 2e-13,
+        "ibias_a": 0.0005,
+        "rmul_ohm": 5600.0,
+        "cmul_f": 7.5e-13,
+        "ibiass_a": 6.5e-05,
+        "sample_id": "MP_000003"
+      },
+      {
+        "w_finger_m": 2e-06,
+        "l_m": 6e-08,
+        "ws_finger_m": 1.4e-06,
+        "ls_m": 6e-08,
+        "rl_ohm": 500.0,
+        "rs_ohm": 800.0,
+        "cs_f": 2.6e-13,
+        "ibias_a": 0.00065,
+        "rmul_ohm": 3900.0,
+        "cmul_f": 5e-13,
+        "ibiass_a": 8e-05,
+        "sample_id": "MP_000004"
+      },
+      {
+        "w_finger_m": 1.3e-06,
+        "l_m": 9e-08,
+        "ws_finger_m": 8e-07,
+        "ls_m": 7.5e-08,
+        "rl_ohm": 180.0,
+        "rs_ohm": 200.0,
+        "cs_f": 4e-14,
+        "ibias_a": 0.00028,
+        "rmul_ohm": 6200.0,
+        "cmul_f": 8.5e-13,
+        "ibiass_a": 5.5e-05,
+        "sample_id": "MP_000005"
+      }
+    ]
+  }
+}
