@@ -1,0 +1,11 @@
+﻿stage,topology,batch,total,valid_ac,invalid_ac
+3A,SD-CTLE,SD-CTLE/joint500_v03_g6th_4zh,500,500,0
+3A,Inductive,Ind/stage3_lhs_v03_isyirp2s,500,500,0
+3A,Add-RC,add_rc/lhs500_v03_urc2h5t2,500,500,0
+3A,Multi-path,Multi-path/lhs_v03_o2rdd1xd,500,500,0
+3B,SD-CTLE,SD-CTLE/stage3b_both_v03_tohupl03,445,445,0
+3B,Inductive,Ind/stage3b_step1_v03_900xbd0z,200,200,0
+3B,Inductive,Ind/stage3b_step2_v03_d458xwdq,245,245,0
+3B,Inductive,Ind/stage3b_step3_v03_1b6gh469,147,147,0
+3B,Add-RC,add_rc/stage3b592_v03_3bb9c0ku,592,592,0
+3B,Multi-path,Multi-path/followup/lhs_v03_04pspk_w,788,788,0
