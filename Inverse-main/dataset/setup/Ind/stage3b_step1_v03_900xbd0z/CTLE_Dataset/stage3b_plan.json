@@ -1,0 +1,4191 @@
+{
+  "mode": "ind_stage3b_v1",
+  "step": 1,
+  "seed": 43,
+  "count": 200,
+  "fields": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "parameter_header": [
+    "sample_id",
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "ind_field": "ind_h",
+  "original_dataset": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset",
+  "original_template_sha256": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f",
+  "original_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100.0,
+      600.0
+    ],
+    "rs_ohm": [
+      50.0,
+      1000.0
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ],
+    "ind_h": [
+      5e-10,
+      3.6e-09
+    ]
+  },
+  "target_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100.0,
+      160.0
+    ],
+    "rs_ohm": [
+      50.0,
+      1000.0
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ],
+    "ind_h": [
+      2.2e-09,
+      3.6e-09
+    ]
+  },
+  "experimental_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100.0,
+      600.0
+    ],
+    "rs_ohm": [
+      50.0,
+      1000.0
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ],
+    "ind_h": [
+      5e-10,
+      3.6e-09
+    ]
+  },
+  "sampling_scales": {
+    "w_finger_m": "linear_grid",
+    "l_m": "linear_grid",
+    "rl_ohm": "log",
+    "rs_ohm": "log",
+    "cs_f": "log",
+    "ibias_a": "log",
+    "ind_h": "log"
+  },
+  "rl_grid_ohm": [
+    75.0,
+    100.0,
+    125.0,
+    160.0,
+    250.0,
+    400.0,
+    600.0
+  ],
+  "ind_grid_h": [
+    5e-10,
+    1e-09,
+    1.8000000000000002e-09,
+    2.2000000000000003e-09,
+    3.0000000000000004e-09,
+    3.6000000000000004e-09,
+    5e-09
+  ],
+  "rs_grid_ohm": [
+    50.0,
+    100.0,
+    200.0,
+    300.0,
+    500.0,
+    750.0,
+    1000.0
+  ],
+  "cs_grid_f": [
+    1.0000000000000002e-14,
+    2.0000000000000003e-14,
+    4.0000000000000006e-14,
+    7.500000000000001e-14,
+    1e-13,
+    2e-13,
+    3.0000000000000003e-13
+  ],
+  "references": [],
+  "reference_op_checks": [
+    "parameter_valid",
+    "dc_success",
+    "op_data_pass",
+    "saturation_pass",
+    "voltage_pass",
+    "bias_pass",
+    "node_pass",
+    "symmetry_pass",
+    "power_pass",
+    "body_junction_pass"
+  ],
+  "step1_dataset": null,
+  "step2_dataset": null,
+  "op_policy": "Numerical OP checks, unknown region allowed provisionally. No AC or OP rejection of attempted points. 40 exploratory and 160 guided LHS; guidance uses historical 15-NN OP score, 24 candidate LHS designs and 500 marginal-preserving swap trials only.",
+  "original_summary": {
+    "attempted": 500,
+    "ac_valid": 500,
+    "numeric_op_pass": 336,
+    "peaking_ge_3db": 249,
+    "peaking_ge_3db_and_numeric_op_pass": 164,
+    "high_peak_fraction_of_attempts": 0.498,
+    "high_peak_op_fraction_of_attempts": 0.328,
+    "median_peaking_db": 2.967655543584943
+  },
+  "samples": [
+    {
+      "parameters": {
+        "w_finger_m": 1.4799999999999998e-06,
+        "l_m": 2.1600000000000003e-07,
+        "rl_ohm": 150.86153546065168,
+        "rs_ohm": 65.94151744836668,
+        "cs_f": 3.9928085445726705e-14,
+        "ibias_a": 0.0001834700730347574,
+        "ind_h": 2.9434706857790242e-09,
+        "sample_id": "IND_000001"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9035237208299594,
+      "ideal_vout_cm_v": 0.8723214230708987
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.08e-06,
+        "l_m": 3.4e-08,
+        "rl_ohm": 104.17317782652408,
+        "rs_ohm": 190.6718713858903,
+        "cs_f": 5.685303988674893e-14,
+        "ibias_a": 0.0005499800629419981,
+        "ind_h": 3.1799255566318552e-09,
+        "sample_id": "IND_000002"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7480965229372163,
+      "ideal_vout_cm_v": 0.8427068291021004
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.8000000000000001e-06,
+        "l_m": 1.6900000000000002e-07,
+        "rl_ohm": 116.7215572071175,
+        "rs_ohm": 280.4704081932693,
+        "cs_f": 1.0763418819179277e-13,
+        "ibias_a": 0.001011150584603987,
+        "ind_h": 3.5057408554596003e-09,
+        "sample_id": "IND_000003"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.2892420627997634,
+      "ideal_vout_cm_v": 0.7819769291941354
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.18e-06,
+        "l_m": 8.199999999999999e-08,
+        "rl_ohm": 137.25794383166755,
+        "rs_ohm": 123.50091128817616,
+        "cs_f": 1.9789204937251202e-13,
+        "ibias_a": 0.00014760243993878832,
+        "ind_h": 3.2572302774150444e-09,
+        "sample_id": "IND_000004"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8797403925894647
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.3e-07,
+        "l_m": 1.2000000000000002e-07,
+        "rl_ohm": 128.2361429383451,
+        "rs_ohm": 210.4454714862348,
+        "cs_f": 2.61854170151825e-13,
+        "ibias_a": 0.0005856782078782652,
+        "ind_h": 3.3794984342509957e-09,
+        "sample_id": "IND_000005"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.46845517810459314,
+      "ideal_vout_cm_v": 0.824894885618649
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.6e-07,
+        "l_m": 6.600000000000001e-08,
+        "rl_ohm": 122.64093571211208,
+        "rs_ohm": 55.37966779797966,
+        "cs_f": 2.968163401643341e-14,
+        "ibias_a": 0.0011526133031968314,
+        "ind_h": 3.3989015665561606e-09,
+        "sample_id": "IND_000006"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.45522722673473115,
+      "ideal_vout_cm_v": 0.7586424259817123
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.44e-06,
+        "l_m": 1.9400000000000002e-07,
+        "rl_ohm": 143.83316802163475,
+        "rs_ohm": 364.49211424940904,
+        "cs_f": 1.829331557545533e-14,
+        "ibias_a": 0.0001988879708083322,
+        "ind_h": 2.662231677255738e-09,
+        "sample_id": "IND_000007"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8774020449318773,
+      "ideal_vout_cm_v": 0.8713933130772432
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.7e-07,
+        "l_m": 1.72e-07,
+        "rl_ohm": 109.96148879131225,
+        "rs_ohm": 60.50322721076046,
+        "cs_f": 3.446953372032954e-14,
+        "ibias_a": 0.0007055662212310174,
+        "ind_h": 2.7873336206395948e-09,
+        "sample_id": "IND_000008"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.4019244022915152,
+      "ideal_vout_cm_v": 0.822414887872577
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.54e-06,
+        "l_m": 9.8e-08,
+        "rl_ohm": 141.35252016389444,
+        "rs_ohm": 156.5949806630365,
+        "cs_f": 1.121724112332202e-14,
+        "ibias_a": 0.00037483243093431006,
+        "ind_h": 2.8240015792025385e-09,
+        "sample_id": "IND_000009"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.813382864590257,
+      "ideal_vout_cm_v": 0.8470164912482764
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.5800000000000003e-06,
+        "l_m": 1.05e-07,
+        "rl_ohm": 138.77423175894157,
+        "rs_ohm": 177.19359864573158,
+        "cs_f": 8.764318217692595e-14,
+        "ibias_a": 0.0013504276460608328,
+        "ind_h": 2.970501520749032e-09,
+        "sample_id": "IND_000010"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6520149202960105,
+      "ideal_vout_cm_v": 0.7125954408718721
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 158.72557424975804,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.43339229896539e-09,
+        "sample_id": "IND_000011"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7161711593094596,
+      "ideal_vout_cm_v": 0.8794830084848667
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.28e-06,
+        "l_m": 4.4e-08,
+        "rl_ohm": 149.04294683813168,
+        "rs_ohm": 73.88508168478572,
+        "cs_f": 6.002299741005712e-14,
+        "ibias_a": 0.0003521510696032298,
+        "ind_h": 2.268241449911229e-09,
+        "sample_id": "IND_000012"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8475143668541346
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.17e-06,
+        "l_m": 9.2e-08,
+        "rl_ohm": 158.1261057461546,
+        "rs_ohm": 548.0149364041412,
+        "cs_f": 1.505945902859961e-13,
+        "ibias_a": 0.0006485033470639117,
+        "ind_h": 3.039998428213492e-09,
+        "sample_id": "IND_000013"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.48144136959472816,
+      "ideal_vout_cm_v": 0.7974546911654368
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.8e-07,
+        "l_m": 2.01e-07,
+        "rl_ohm": 113.1123779660121,
+        "rs_ohm": 232.6359907911944,
+        "cs_f": 2.7703193537863614e-14,
+        "ibias_a": 0.0007349082377082457,
+        "ind_h": 2.3738110509805325e-09,
+        "sample_id": "IND_000014"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.1690356192141089,
+      "ideal_vout_cm_v": 0.8168727816460091
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.0299999999999999e-06,
+        "l_m": 4.2e-08,
+        "rl_ohm": 144.48825210973496,
+        "rs_ohm": 52.76503210982387,
+        "cs_f": 1.1212850409847659e-13,
+        "ibias_a": 0.0008510867109944384,
+        "ind_h": 2.426291751381923e-09,
+        "sample_id": "IND_000015"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6381874974964525,
+      "ideal_vout_cm_v": 0.7770279687345905
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.499999999999999e-07,
+        "l_m": 1.1299999999999999e-07,
+        "rl_ohm": 116.46715143439685,
+        "rs_ohm": 121.1528967568082,
+        "cs_f": 1.6243610087085163e-14,
+        "ibias_a": 0.00028773115221957934,
+        "ind_h": 2.717345233531347e-09,
+        "sample_id": "IND_000016"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.775650836895246,
+      "ideal_vout_cm_v": 0.8664887723220488
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.4900000000000003e-06,
+        "l_m": 1.78e-07,
+        "rl_ohm": 120.68170957475029,
+        "rs_ohm": 433.88564093071193,
+        "cs_f": 9.455636588734064e-14,
+        "ibias_a": 0.0008883523904074928,
+        "ind_h": 2.36181636458598e-09,
+        "sample_id": "IND_000017"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.36237892074977235,
+      "ideal_vout_cm_v": 0.7927921148208078
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.03e-06,
+        "l_m": 7.7e-08,
+        "rl_ohm": 109.14225416474099,
+        "rs_ohm": 271.7669294048126,
+        "cs_f": 3.820389240246245e-14,
+        "ibias_a": 0.0004436068559379874,
+        "ind_h": 3.098701971988447e-09,
+        "sample_id": "IND_000018"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9304122869487742,
+      "ideal_vout_cm_v": 0.8515837477799946
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.69e-06,
+        "l_m": 5.6999999999999994e-08,
+        "rl_ohm": 102.43168959506453,
+        "rs_ohm": 248.12760088585893,
+        "cs_f": 2.948801083806845e-13,
+        "ibias_a": 0.00018469640813190613,
+        "ind_h": 2.609278095441544e-09,
+        "sample_id": "IND_000019"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8810812348529092
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.08e-06,
+        "l_m": 1.0200000000000001e-07,
+        "rl_ohm": 124.20393203710493,
+        "rs_ohm": 149.8098752107607,
+        "cs_f": 3.100540961995831e-14,
+        "ibias_a": 0.0005280862159931822,
+        "ind_h": 3.282959445475977e-09,
+        "sample_id": "IND_000020"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.774011922222631,
+      "ideal_vout_cm_v": 0.8344096155190509
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.64e-06,
+        "l_m": 9.000000000000001e-08,
+        "rl_ohm": 100.8379531705501,
+        "rs_ohm": 401.6613994906654,
+        "cs_f": 7.724605391633962e-14,
+        "ibias_a": 0.0003177424737804355,
+        "ind_h": 2.644797481106895e-09,
+        "sample_id": "IND_000021"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.894608744987716,
+      "ideal_vout_cm_v": 0.8679594993086337
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.92e-06,
+        "l_m": 7.599999999999999e-08,
+        "rl_ohm": 135.13561762227803,
+        "rs_ohm": 481.34083522791934,
+        "cs_f": 2.1487248157928412e-14,
+        "ibias_a": 0.0007792933997183555,
+        "ind_h": 3.215103694547283e-09,
+        "sample_id": "IND_000022"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6649468825972136,
+      "ideal_vout_cm_v": 0.7946897051200953
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.3e-06,
+        "l_m": 1.8800000000000002e-07,
+        "rl_ohm": 106.89006060736939,
+        "rs_ohm": 326.6201412486159,
+        "cs_f": 1.4917684739205312e-14,
+        "ibias_a": 0.0004925032907828324,
+        "ind_h": 2.86580846759257e-09,
+        "sample_id": "IND_000023"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5398976550053474,
+      "ideal_vout_cm_v": 0.8473562933988942
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.22e-06,
+        "l_m": 3.6e-08,
+        "rl_ohm": 106.01606971420313,
+        "rs_ohm": 194.90295839840684,
+        "cs_f": 2.488608573207141e-14,
+        "ibias_a": 0.0014960834493379707,
+        "ind_h": 3.598869324183814e-09,
+        "sample_id": "IND_000024"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5655370097240382,
+      "ideal_vout_cm_v": 0.7413911127367202
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.2e-07,
+        "l_m": 1.91e-07,
+        "rl_ohm": 118.80098265082357,
+        "rs_ohm": 139.36215669568412,
+        "cs_f": 2.2719644029426624e-14,
+        "ibias_a": 0.0004129221806718138,
+        "ind_h": 2.7059863773389154e-09,
+        "sample_id": "IND_000025"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.2032221931358,
+      "ideal_vout_cm_v": 0.8509444391778677
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.85e-06,
+        "l_m": 6.9e-08,
+        "rl_ohm": 101.29072272654203,
+        "rs_ohm": 580.7997824753528,
+        "cs_f": 6.528827144565196e-14,
+        "ibias_a": 0.0004266318160386765,
+        "ind_h": 3.4514217096201066e-09,
+        "sample_id": "IND_000026"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8922985266086406,
+      "ideal_vout_cm_v": 0.8567861550153053
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.8e-07,
+        "l_m": 1.8200000000000002e-07,
+        "rl_ohm": 133.50003718938862,
+        "rs_ohm": 454.9367056794183,
+        "cs_f": 1.6729748036989056e-14,
+        "ibias_a": 0.00015817539593197528,
+        "ind_h": 2.776207641938886e-09,
+        "sample_id": "IND_000027"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6498710957734729,
+      "ideal_vout_cm_v": 0.878883578760635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.38e-06,
+        "l_m": 1.35e-07,
+        "rl_ohm": 131.35562882210573,
+        "rs_ohm": 88.9174525959882,
+        "cs_f": 4.817195652700253e-14,
+        "ibias_a": 0.0010972364687668094,
+        "ind_h": 3.3216540730714376e-09,
+        "sample_id": "IND_000028"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5322221843313178,
+      "ideal_vout_cm_v": 0.755871813678589
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.4000000000000001e-06,
+        "l_m": 2.03e-07,
+        "rl_ohm": 155.90794764565356,
+        "rs_ohm": 839.9149131727095,
+        "cs_f": 7.570187089955012e-14,
+        "ibias_a": 0.0009390140693534987,
+        "ind_h": 2.5387912316336263e-09,
+        "sample_id": "IND_000029"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.048431037687970746,
+      "ideal_vout_cm_v": 0.7536002436367026
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.2e-07,
+        "l_m": 1.17e-07,
+        "rl_ohm": 114.26694239817856,
+        "rs_ohm": 70.97433522046678,
+        "cs_f": 2.526353116995161e-13,
+        "ibias_a": 0.00025256303032689277,
+        "ind_h": 3.121342538414029e-09,
+        "sample_id": "IND_000030"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7508298941967234,
+      "ideal_vout_cm_v": 0.8711403947617276
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.61e-06,
+        "l_m": 1.5700000000000002e-07,
+        "rl_ohm": 125.75374427443077,
+        "rs_ohm": 631.5761725076595,
+        "cs_f": 1.3560578631042586e-14,
+        "ibias_a": 0.0002744152372703197,
+        "ind_h": 2.500419311135546e-09,
+        "sample_id": "IND_000031"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8134433797647955,
+      "ideal_vout_cm_v": 0.865491256427301
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.72e-06,
+        "l_m": 5.2e-08,
+        "rl_ohm": 152.12309222304364,
+        "rs_ohm": 304.43695746446855,
+        "cs_f": 5.070856115915868e-14,
+        "ibias_a": 0.00017083214030549226,
+        "ind_h": 2.3350265390191212e-09,
+        "sample_id": "IND_000032"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8740124865656477
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.14e-06,
+        "l_m": 2.08e-07,
+        "rl_ohm": 139.23864997461436,
+        "rs_ohm": 650.8195089581869,
+        "cs_f": 2.1995365085383639e-13,
+        "ibias_a": 0.00024092667064304357,
+        "ind_h": 2.893052718806789e-09,
+        "sample_id": "IND_000033"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7727070377919876,
+      "ideal_vout_cm_v": 0.8664536956367841
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.5e-07,
+        "l_m": 1.6e-07,
+        "rl_ohm": 127.3876122824825,
+        "rs_ohm": 784.0546274271876,
+        "cs_f": 1.7924409724356717e-13,
+        "ibias_a": 0.00010343191730398634,
+        "ind_h": 2.303897562166773e-09,
+        "sample_id": "IND_000034"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9508621797720469,
+      "ideal_vout_cm_v": 0.886824055020846
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.95e-06,
+        "l_m": 1.43e-07,
+        "rl_ohm": 145.9192681043201,
+        "rs_ohm": 872.0374345272525,
+        "cs_f": 4.4873774171030785e-14,
+        "ibias_a": 0.00013796931732396045,
+        "ind_h": 3.0190912683303862e-09,
+        "sample_id": "IND_000035"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8798676181952351
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.33e-06,
+        "l_m": 1.32e-07,
+        "rl_ohm": 130.76274225286932,
+        "rs_ohm": 102.98535211909861,
+        "cs_f": 1.0375435757725415e-14,
+        "ibias_a": 0.00011326035625522555,
+        "ind_h": 3.5401114218402384e-09,
+        "sample_id": "IND_000036"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9536763390367127,
+      "ideal_vout_cm_v": 0.8851897652275298
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.2700000000000001e-06,
+        "l_m": 1.2600000000000002e-07,
+        "rl_ohm": 121.15623511430415,
+        "rs_ohm": 92.7085128654678,
+        "cs_f": 1.9545942252181854e-13,
+        "ibias_a": 0.00012207871861692212,
+        "ind_h": 2.568898313976284e-09,
+        "sample_id": "IND_000037"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.947077743537393,
+      "ideal_vout_cm_v": 0.8852094020647953
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.6099999999999998e-06,
+        "l_m": 1.48e-07,
+        "rl_ohm": 107.99603051091142,
+        "rs_ohm": 716.026597088278,
+        "cs_f": 1.366832028483612e-13,
+        "ibias_a": 0.00021335463717383907,
+        "ind_h": 2.4831132041322274e-09,
+        "sample_id": "IND_000038"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9376363654101655,
+      "ideal_vout_cm_v": 0.8769585460941297
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3.1e-07,
+        "l_m": 1.38e-07,
+        "rl_ohm": 154.15126757341108,
+        "rs_ohm": 109.81077808657996,
+        "cs_f": 1.540842565409853e-13,
+        "ibias_a": 0.0003074864313787318,
+        "ind_h": 2.222397216602401e-09,
+        "sample_id": "IND_000039"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5151486364720927,
+      "ideal_vout_cm_v": 0.8526005768413438
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.8e-07,
+        "l_m": 5.8e-08,
+        "rl_ohm": 112.4273942076425,
+        "rs_ohm": 81.38739955633878,
+        "cs_f": 1.1918318855878533e-13,
+        "ibias_a": 0.0012611899655480846,
+        "ind_h": 2.2470238061540405e-09,
+        "sample_id": "IND_000040"
+      },
+      "group": "targeted_exploration",
+      "reference_id": null,
+      "origin": "lhs",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.35904382181714667,
+      "ideal_vout_cm_v": 0.7582076985726025
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.2200000000000003e-06,
+        "l_m": 3.9e-08,
+        "rl_ohm": 109.0775459452777,
+        "rs_ohm": 115.61919649825745,
+        "cs_f": 7.319222520546237e-14,
+        "ibias_a": 0.0011707862657860356,
+        "ind_h": 3.4599535443727715e-09,
+        "sample_id": "IND_000041"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8770635653871108,
+      "ideal_vout_cm_v": 0.7722935073016236
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.3600000000000003e-06,
+        "l_m": 1.9200000000000003e-07,
+        "rl_ohm": 129.98995247665746,
+        "rs_ohm": 100.78200222642629,
+        "cs_f": 3.8127002523709906e-14,
+        "ibias_a": 0.0005946723243250608,
+        "ind_h": 2.9389770017687892e-09,
+        "sample_id": "IND_000042"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6768021569477327,
+      "ideal_vout_cm_v": 0.8226985728218019
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.51e-06,
+        "l_m": 1.9400000000000002e-07,
+        "rl_ohm": 140.96775650818594,
+        "rs_ohm": 122.85966143783804,
+        "cs_f": 1.5474713316603802e-14,
+        "ibias_a": 0.00035505877066514086,
+        "ind_h": 3.4467327784293645e-09,
+        "sample_id": "IND_000043"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7959209541407742,
+      "ideal_vout_cm_v": 0.8499481616707806
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.4e-07,
+        "l_m": 1.9200000000000003e-07,
+        "rl_ohm": 144.28312421103104,
+        "rs_ohm": 245.27827983024272,
+        "cs_f": 1.556884929807749e-13,
+        "ibias_a": 0.000141692910261421,
+        "ind_h": 2.4446893367291063e-09,
+        "sample_id": "IND_000044"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7580074263565948,
+      "ideal_vout_cm_v": 0.8795561042289289
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.5300000000000003e-06,
+        "l_m": 9.8e-08,
+        "rl_ohm": 133.43525348625943,
+        "rs_ohm": 319.5511237680155,
+        "cs_f": 1.2017089446032175e-13,
+        "ibias_a": 0.0007408649089344655,
+        "ind_h": 2.521408409804506e-09,
+        "sample_id": "IND_000045"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.887131548333158,
+      "ideal_vout_cm_v": 0.8011425030772551
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.28e-06,
+        "l_m": 2.1100000000000002e-07,
+        "rl_ohm": 110.51049225249052,
+        "rs_ohm": 106.02819885860187,
+        "cs_f": 1.7573771901516554e-14,
+        "ibias_a": 0.00045363735332359126,
+        "ind_h": 2.268383132223968e-09,
+        "sample_id": "IND_000046"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8633970239313927,
+      "ideal_vout_cm_v": 0.849868312780093
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.599999999999999e-07,
+        "l_m": 1.29e-07,
+        "rl_ohm": 147.22417460437939,
+        "rs_ohm": 568.7602379605416,
+        "cs_f": 4.704894856201876e-14,
+        "ibias_a": 0.00019312723692253394,
+        "ind_h": 3.50752397329266e-09,
+        "sample_id": "IND_000047"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9385513727928869,
+      "ideal_vout_cm_v": 0.8715670019504556
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.07e-06,
+        "l_m": 2.1200000000000002e-07,
+        "rl_ohm": 122.02762464731292,
+        "rs_ohm": 59.52567863436749,
+        "cs_f": 9.254532016679147e-14,
+        "ibias_a": 0.00022569534124553155,
+        "ind_h": 2.8542132229131838e-09,
+        "sample_id": "IND_000048"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8666963008142169,
+      "ideal_vout_cm_v": 0.8724589336138431
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.8900000000000001e-06,
+        "l_m": 4.4e-08,
+        "rl_ohm": 156.9172832210226,
+        "rs_ohm": 304.9196280037824,
+        "cs_f": 1.0056381492516525e-14,
+        "ibias_a": 0.001089181044179795,
+        "ind_h": 2.9622511194007074e-09,
+        "sample_id": "IND_000049"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7495428766213666,
+      "ideal_vout_cm_v": 0.72908866961147
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.1e-07,
+        "l_m": 1.49e-07,
+        "rl_ohm": 116.37010546826552,
+        "rs_ohm": 82.3000614039521,
+        "cs_f": 1.4836332475966353e-13,
+        "ibias_a": 0.00029488360747676796,
+        "ind_h": 3.1309502424388805e-09,
+        "sample_id": "IND_000050"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7156271312411828,
+      "ideal_vout_cm_v": 0.8656843634970659
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.3e-07,
+        "l_m": 6.999999999999999e-08,
+        "rl_ohm": 104.60343490547461,
+        "rs_ohm": 433.41131721571395,
+        "cs_f": 3.381588891833539e-14,
+        "ibias_a": 0.00018855893235142138,
+        "ind_h": 2.659841494949879e-09,
+        "sample_id": "IND_000051"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8802760879939323
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.96e-06,
+        "l_m": 5.6999999999999994e-08,
+        "rl_ohm": 131.74551939513245,
+        "rs_ohm": 364.4932691963795,
+        "cs_f": 1.7086483395452475e-13,
+        "ibias_a": 0.0005653228038668045,
+        "ind_h": 3.005009032390095e-09,
+        "sample_id": "IND_000052"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9560389671544203,
+      "ideal_vout_cm_v": 0.8255212535786552
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.5800000000000001e-06,
+        "l_m": 8.8e-08,
+        "rl_ohm": 111.3833957745578,
+        "rs_ohm": 223.8939188263817,
+        "cs_f": 1.5106487981111498e-14,
+        "ibias_a": 0.00011859251151085386,
+        "ind_h": 2.8726778900410877e-09,
+        "sample_id": "IND_000053"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8867907633544878
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.95e-06,
+        "l_m": 1.0699999999999999e-07,
+        "rl_ohm": 124.42672466442536,
+        "rs_ohm": 94.22034455226282,
+        "cs_f": 9.734464100902121e-14,
+        "ibias_a": 0.0005776569427619966,
+        "ind_h": 2.797673399883464e-09,
+        "sample_id": "IND_000054"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8159932933434118,
+      "ideal_vout_cm_v": 0.8281240386324593
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.99e-06,
+        "l_m": 1.22e-07,
+        "rl_ohm": 111.92345961166995,
+        "rs_ohm": 164.28539380748532,
+        "cs_f": 1.1229616909346583e-14,
+        "ibias_a": 0.00022278642356514817,
+        "ind_h": 2.6501863409083433e-09,
+        "sample_id": "IND_000055"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8750649727200778
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3.4e-07,
+        "l_m": 1.95e-07,
+        "rl_ohm": 105.39353138531567,
+        "rs_ohm": 235.99012432018603,
+        "cs_f": 1.7947309800991317e-13,
+        "ibias_a": 0.00010257750682719194,
+        "ind_h": 3.1562345344923373e-09,
+        "sample_id": "IND_000056"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7544052957780784,
+      "ideal_vout_cm_v": 0.8891889943147809
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.08e-06,
+        "l_m": 1.89e-07,
+        "rl_ohm": 108.29222534282259,
+        "rs_ohm": 75.5828454398792,
+        "cs_f": 1.041845991268123e-14,
+        "ibias_a": 0.0005289431526160761,
+        "ind_h": 3.1156078498440213e-09,
+        "sample_id": "IND_000057"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5061359705080447,
+      "ideal_vout_cm_v": 0.8427195689233569
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.4900000000000003e-06,
+        "l_m": 7.200000000000001e-08,
+        "rl_ohm": 141.21495759196864,
+        "rs_ohm": 844.7932359159981,
+        "cs_f": 1.6864967166261603e-13,
+        "ibias_a": 0.0005056153041481442,
+        "ind_h": 2.5770782284271576e-09,
+        "sample_id": "IND_000058"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8285995562668695
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.2e-06,
+        "l_m": 1.7000000000000001e-07,
+        "rl_ohm": 131.3668317731082,
+        "rs_ohm": 68.69071548297427,
+        "cs_f": 2.586867714678791e-14,
+        "ibias_a": 0.0002514145305196161,
+        "ind_h": 2.3008196526403285e-09,
+        "sample_id": "IND_000059"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8669724696639146
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.55e-06,
+        "l_m": 7.800000000000001e-08,
+        "rl_ohm": 138.9490274081054,
+        "rs_ohm": 482.2142521864321,
+        "cs_f": 7.972921783451155e-14,
+        "ibias_a": 0.000980295664467761,
+        "ind_h": 2.229324899749608e-09,
+        "sample_id": "IND_000060"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9547006418484584,
+      "ideal_vout_cm_v": 0.7637888708498222
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.05e-06,
+        "l_m": 8.9e-08,
+        "rl_ohm": 101.95959624084882,
+        "rs_ohm": 399.65860666091464,
+        "cs_f": 1.4545145013177908e-13,
+        "ibias_a": 0.0009570070967582763,
+        "ind_h": 2.823725560781722e-09,
+        "sample_id": "IND_000061"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7811787158645062,
+      "ideal_vout_cm_v": 0.8024239428148993
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4e-07,
+        "l_m": 8.199999999999999e-08,
+        "rl_ohm": 127.57346604808212,
+        "rs_ohm": 495.778428675924,
+        "cs_f": 8.043159921302737e-14,
+        "ibias_a": 0.00012495286630183968,
+        "ind_h": 3.487389495397955e-09,
+        "sample_id": "IND_000062"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9567851114052988,
+      "ideal_vout_cm_v": 0.8840593297532318
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.15e-06,
+        "l_m": 2.03e-07,
+        "rl_ohm": 157.61922061626183,
+        "rs_ohm": 653.2125285012205,
+        "cs_f": 1.9949223774655182e-13,
+        "ibias_a": 0.0008781998831013298,
+        "ind_h": 2.6068481589168877e-09,
+        "sample_id": "IND_000063"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.2455804126815606,
+      "ideal_vout_cm_v": 0.7615788188802761
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.6e-06,
+        "l_m": 8.9e-08,
+        "rl_ohm": 115.3851000483733,
+        "rs_ohm": 69.70587557011771,
+        "cs_f": 5.5240035517616005e-14,
+        "ibias_a": 0.0009320659513827072,
+        "ind_h": 3.390696261027034e-09,
+        "sample_id": "IND_000064"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8143684746542817,
+      "ideal_vout_cm_v": 0.792453476948024
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.78e-06,
+        "l_m": 9.499999999999999e-08,
+        "rl_ohm": 116.74404019263618,
+        "rs_ohm": 415.323571657177,
+        "cs_f": 1.4947091218684647e-13,
+        "ibias_a": 0.0003483773286905049,
+        "ind_h": 3.361783083719601e-09,
+        "sample_id": "IND_000065"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8771951936862757,
+      "ideal_vout_cm_v": 0.8593290231371525
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.42e-06,
+        "l_m": 7.599999999999999e-08,
+        "rl_ohm": 159.9011866599536,
+        "rs_ohm": 480.09067642059335,
+        "cs_f": 9.50192870588822e-14,
+        "ibias_a": 0.0011922572861602881,
+        "ind_h": 2.7138711679057175e-09,
+        "sample_id": "IND_000066"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7973258503253023,
+      "ideal_vout_cm_v": 0.7093566451389941
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.46e-06,
+        "l_m": 1.96e-07,
+        "rl_ohm": 117.7549218798072,
+        "rs_ohm": 240.32756730427946,
+        "cs_f": 3.5697796469891916e-14,
+        "ibias_a": 0.000332665106830269,
+        "ind_h": 2.5042527749038477e-09,
+        "sample_id": "IND_000067"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7709060798825028,
+      "ideal_vout_cm_v": 0.860827046333064
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.6499999999999999e-06,
+        "l_m": 1.85e-07,
+        "rl_ohm": 147.47198811472663,
+        "rs_ohm": 290.76719875410527,
+        "cs_f": 1.0026838837523325e-13,
+        "ibias_a": 0.00021837867079031072,
+        "ind_h": 3.0677425960613688e-09,
+        "sample_id": "IND_000068"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7728074920961697,
+      "ideal_vout_cm_v": 0.8677952632567015
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3.7999999999999996e-07,
+        "l_m": 1.24e-07,
+        "rl_ohm": 139.23358779244032,
+        "rs_ohm": 128.35528865211387,
+        "cs_f": 2.2932897993987946e-13,
+        "ibias_a": 0.0001656140634382238,
+        "ind_h": 3.41962265119516e-09,
+        "sample_id": "IND_000069"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7897586817221679,
+      "ideal_vout_cm_v": 0.8769409597586113
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.7399999999999999e-06,
+        "l_m": 1.9900000000000002e-07,
+        "rl_ohm": 154.83299999061296,
+        "rs_ohm": 332.76112442595905,
+        "cs_f": 2.4784295113472664e-14,
+        "ibias_a": 0.0006690874830323244,
+        "ind_h": 3.4754722941206923e-09,
+        "sample_id": "IND_000070"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.3247443307492862,
+      "ideal_vout_cm_v": 0.7964031777459368
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8e-07,
+        "l_m": 1.8600000000000002e-07,
+        "rl_ohm": 121.53011424335529,
+        "rs_ohm": 862.6635784510571,
+        "cs_f": 5.877496980038107e-14,
+        "ibias_a": 0.0003729857822219059,
+        "ind_h": 2.9790825877474658e-09,
+        "sample_id": "IND_000071"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.4449220411776293,
+      "ideal_vout_cm_v": 0.8546709952754246
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.5300000000000002e-06,
+        "l_m": 1.54e-07,
+        "rl_ohm": 122.18605670110459,
+        "rs_ohm": 57.91845774175949,
+        "cs_f": 4.35174639203415e-14,
+        "ibias_a": 0.0002866637987811069,
+        "ind_h": 2.5520162386908624e-09,
+        "sample_id": "IND_000072"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9562458552993398,
+      "ideal_vout_cm_v": 0.8649736808279777
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.1e-07,
+        "l_m": 7.9e-08,
+        "rl_ohm": 107.18547570330603,
+        "rs_ohm": 121.08662481112704,
+        "cs_f": 1.4554924237181282e-14,
+        "ibias_a": 0.00036544385497711685,
+        "ind_h": 2.5483626051029612e-09,
+        "sample_id": "IND_000073"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8646646256216236,
+      "ideal_vout_cm_v": 0.8608297265614278
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.6200000000000002e-06,
+        "l_m": 2.1300000000000001e-07,
+        "rl_ohm": 134.65771725634553,
+        "rs_ohm": 66.64751771583074,
+        "cs_f": 6.359955905292055e-14,
+        "ibias_a": 0.0012960311162031367,
+        "ind_h": 2.6461341196765174e-09,
+        "sample_id": "IND_000074"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.16837634322412628,
+      "ideal_vout_cm_v": 0.7254794083988921
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.4e-07,
+        "l_m": 1.22e-07,
+        "rl_ohm": 139.51027268076527,
+        "rs_ohm": 741.6706633105799,
+        "cs_f": 6.760921514144171e-14,
+        "ibias_a": 0.00011717972316735437,
+        "ind_h": 2.4790670734841312e-09,
+        "sample_id": "IND_000075"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8836522248682658
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.6700000000000003e-06,
+        "l_m": 1.65e-07,
+        "rl_ohm": 126.12157168347198,
+        "rs_ohm": 112.65480328536988,
+        "cs_f": 1.38495012223142e-13,
+        "ibias_a": 0.00031573579323733485,
+        "ind_h": 2.327867830686426e-09,
+        "sample_id": "IND_000076"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7919136269041606,
+      "ideal_vout_cm_v": 0.8601789055201796
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.47e-06,
+        "l_m": 1.05e-07,
+        "rl_ohm": 120.67704073427726,
+        "rs_ohm": 221.84325553975484,
+        "cs_f": 1.0352821400057143e-13,
+        "ibias_a": 0.001261296768386848,
+        "ind_h": 3.262019991893923e-09,
+        "sample_id": "IND_000077"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6701636329620312,
+      "ideal_vout_cm_v": 0.7477904385033681
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.7100000000000001e-06,
+        "l_m": 2.15e-07,
+        "rl_ohm": 105.53174981649289,
+        "rs_ohm": 982.9070040787972,
+        "cs_f": 2.4043616148124714e-13,
+        "ibias_a": 0.0008665756206017668,
+        "ind_h": 2.270950309914759e-09,
+        "sample_id": "IND_000078"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.18323774426929298,
+      "ideal_vout_cm_v": 0.8085487584095823
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.33e-06,
+        "l_m": 1.0900000000000001e-07,
+        "rl_ohm": 106.44084586877463,
+        "rs_ohm": 383.36976746815503,
+        "cs_f": 1.537118630750797e-13,
+        "ibias_a": 0.0010085324091110666,
+        "ind_h": 2.616899464621326e-09,
+        "sample_id": "IND_000079"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7241625695396928,
+      "ideal_vout_cm_v": 0.792650957288145
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.46e-06,
+        "l_m": 6.000000000000001e-08,
+        "rl_ohm": 142.00693675865605,
+        "rs_ohm": 466.04370051922217,
+        "cs_f": 2.9717842988068106e-13,
+        "ibias_a": 0.00039422962799983314,
+        "ind_h": 2.2073939883820438e-09,
+        "sample_id": "IND_000080"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.939156633864041,
+      "ideal_vout_cm_v": 0.8440166581482392
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.4e-07,
+        "l_m": 9.2e-08,
+        "rl_ohm": 133.25850330653765,
+        "rs_ohm": 318.4913799707264,
+        "cs_f": 1.7405073371442607e-13,
+        "ibias_a": 0.0004955403069890888,
+        "ind_h": 2.3416374657311122e-09,
+        "sample_id": "IND_000081"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6791649812032031,
+      "ideal_vout_cm_v": 0.8339650403625718
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.01e-06,
+        "l_m": 1.48e-07,
+        "rl_ohm": 107.9070517516961,
+        "rs_ohm": 422.94521408568306,
+        "cs_f": 1.0944411605568127e-14,
+        "ibias_a": 0.00016769116977981228,
+        "ind_h": 2.220499768940039e-09,
+        "sample_id": "IND_000082"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8819049402642674
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.2e-06,
+        "l_m": 1.47e-07,
+        "rl_ohm": 149.9183988941079,
+        "rs_ohm": 64.04417538778601,
+        "cs_f": 6.044668026275687e-14,
+        "ibias_a": 0.00012960682100603965,
+        "ind_h": 2.748487578818864e-09,
+        "sample_id": "IND_000083"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9224044343347622,
+      "ideal_vout_cm_v": 0.8805695529090193
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.5e-07,
+        "l_m": 1.11e-07,
+        "rl_ohm": 147.97572704181368,
+        "rs_ohm": 951.8178533360754,
+        "cs_f": 3.240741964868757e-14,
+        "ibias_a": 0.00014615819077953114,
+        "ind_h": 3.4958187944998144e-09,
+        "sample_id": "IND_000084"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9420328839653312,
+      "ideal_vout_cm_v": 0.8783721354562828
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.6200000000000002e-06,
+        "l_m": 6.9e-08,
+        "rl_ohm": 102.31101639150238,
+        "rs_ohm": 125.48542008118633,
+        "cs_f": 1.5939500365538703e-13,
+        "ibias_a": 0.0013581601158813915,
+        "ind_h": 3.10425551598697e-09,
+        "sample_id": "IND_000085"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6436973419128867,
+      "ideal_vout_cm_v": 0.7610452581217741
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.6700000000000003e-06,
+        "l_m": 1.8000000000000002e-07,
+        "rl_ohm": 112.21702244923732,
+        "rs_ohm": 131.17264867849465,
+        "cs_f": 1.164294251508638e-13,
+        "ibias_a": 0.000282053549323263,
+        "ind_h": 3.4047843661807406e-09,
+        "sample_id": "IND_000086"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7956795425339506,
+      "ideal_vout_cm_v": 0.8683487905237044
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.33e-06,
+        "l_m": 2.01e-07,
+        "rl_ohm": 105.86448677184077,
+        "rs_ohm": 117.6959119589785,
+        "cs_f": 1.3976397022965446e-14,
+        "ibias_a": 0.0002998210702983946,
+        "ind_h": 2.899000161469475e-09,
+        "sample_id": "IND_000087"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.749123806880269,
+      "ideal_vout_cm_v": 0.8682595962694765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.09e-06,
+        "l_m": 4.7e-08,
+        "rl_ohm": 141.80266625880788,
+        "rs_ohm": 969.0389542552788,
+        "cs_f": 1.3556253182602612e-14,
+        "ibias_a": 0.00038275795949327623,
+        "ind_h": 2.7014317483196326e-09,
+        "sample_id": "IND_000088"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9317677570901537,
+      "ideal_vout_cm_v": 0.8457239008120727
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.3600000000000001e-06,
+        "l_m": 7.3e-08,
+        "rl_ohm": 138.20950569091906,
+        "rs_ohm": 529.1883417210854,
+        "cs_f": 2.176969272169763e-14,
+        "ibias_a": 0.001403241068681535,
+        "ind_h": 3.551811803251866e-09,
+        "sample_id": "IND_000089"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.363692529120383,
+      "ideal_vout_cm_v": 0.7060587455323281
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.25e-06,
+        "l_m": 1.97e-07,
+        "rl_ohm": 119.39978892871268,
+        "rs_ohm": 155.57423488187706,
+        "cs_f": 5.649074152936726e-14,
+        "ibias_a": 0.0007049169413891338,
+        "ind_h": 3.4334979388106773e-09,
+        "sample_id": "IND_000090"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.4088281502732827,
+      "ideal_vout_cm_v": 0.8158330659858637
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.3399999999999999e-06,
+        "l_m": 1.8200000000000002e-07,
+        "rl_ohm": 101.6621766682564,
+        "rs_ohm": 328.66224111434906,
+        "cs_f": 1.3027241221725252e-13,
+        "ibias_a": 0.00013854243308287378,
+        "ind_h": 3.1453818242655793e-09,
+        "sample_id": "IND_000091"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9466752005175015,
+      "ideal_vout_cm_v": 0.8859154746918788
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.1199999999999999e-06,
+        "l_m": 1.0699999999999999e-07,
+        "rl_ohm": 102.94397618342288,
+        "rs_ohm": 194.5422866093506,
+        "cs_f": 2.727141393880532e-14,
+        "ibias_a": 0.000723388211942004,
+        "ind_h": 2.3842111352819964e-09,
+        "sample_id": "IND_000092"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.33432693516454304,
+      "ideal_vout_cm_v": 0.8255315411384735
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.3100000000000002e-06,
+        "l_m": 2.01e-07,
+        "rl_ohm": 103.55709027359912,
+        "rs_ohm": 61.938616931517146,
+        "cs_f": 7.711375419596154e-14,
+        "ibias_a": 0.00030730501376856914,
+        "ind_h": 2.7044186048681784e-09,
+        "sample_id": "IND_000093"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8334680353942592,
+      "ideal_vout_cm_v": 0.8681763869476387
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.91e-06,
+        "l_m": 1.7600000000000001e-07,
+        "rl_ohm": 125.90404067918286,
+        "rs_ohm": 91.81899954759955,
+        "cs_f": 2.2293248614562556e-14,
+        "ibias_a": 0.0007248843092891708,
+        "ind_h": 3.5647197752512665e-09,
+        "sample_id": "IND_000094"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6263609050719605,
+      "ideal_vout_cm_v": 0.8087341364355549
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.4400000000000002e-06,
+        "l_m": 1.3900000000000001e-07,
+        "rl_ohm": 107.95451970371805,
+        "rs_ohm": 409.7012546043686,
+        "cs_f": 6.14484597068766e-14,
+        "ibias_a": 0.00011133623989396127,
+        "ind_h": 2.909572723619097e-09,
+        "sample_id": "IND_000095"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8879807496966295
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.6600000000000002e-06,
+        "l_m": 4e-08,
+        "rl_ohm": 100.38953471113625,
+        "rs_ohm": 917.8118454458954,
+        "cs_f": 1.9423552325798473e-14,
+        "ibias_a": 0.0003561850521679866,
+        "ind_h": 3.4125430426639064e-09,
+        "sample_id": "IND_000096"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8741668478989809,
+      "ideal_vout_cm_v": 0.864242748341794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.93e-06,
+        "l_m": 1.32e-07,
+        "rl_ohm": 151.0211017836444,
+        "rs_ohm": 387.5395281877199,
+        "cs_f": 2.878059078076071e-14,
+        "ibias_a": 0.0006804601423360468,
+        "ind_h": 3.066318012682593e-09,
+        "sample_id": "IND_000097"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.47847124439935856,
+      "ideal_vout_cm_v": 0.7972361595845547
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.68e-06,
+        "l_m": 9.499999999999999e-08,
+        "rl_ohm": 110.3751075709117,
+        "rs_ohm": 185.94273855524852,
+        "cs_f": 3.352467439970962e-14,
+        "ibias_a": 0.00017775019129732473,
+        "ind_h": 2.203976771007844e-09,
+        "sample_id": "IND_000098"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8803808035148076
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.13e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 135.47748004959186,
+        "rs_ohm": 804.1564071971742,
+        "cs_f": 3.4966916537494917e-14,
+        "ibias_a": 0.0002355829865943,
+        "ind_h": 3.26584946899978e-09,
+        "sample_id": "IND_000099"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9028703497296654,
+      "ideal_vout_cm_v": 0.8680838106336475
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.29e-06,
+        "l_m": 1.59e-07,
+        "rl_ohm": 124.19313819480828,
+        "rs_ohm": 501.8175015518262,
+        "cs_f": 2.3295539837395406e-14,
+        "ibias_a": 0.00018436084074766268,
+        "ind_h": 2.489651978392593e-09,
+        "sample_id": "IND_000100"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8771036486273145
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.07e-06,
+        "l_m": 1.72e-07,
+        "rl_ohm": 146.11272027656636,
+        "rs_ohm": 110.06177413069929,
+        "cs_f": 2.5157930846077457e-14,
+        "ibias_a": 0.0007601099406662957,
+        "ind_h": 3.3203843393912906e-09,
+        "sample_id": "IND_000101"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5420025051137434,
+      "ideal_vout_cm_v": 0.7889382688599881
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.600000000000001e-07,
+        "l_m": 1.46e-07,
+        "rl_ohm": 122.78232066550447,
+        "rs_ohm": 549.1148670854237,
+        "cs_f": 7.219118990198804e-14,
+        "ibias_a": 0.0001224066534383419,
+        "ind_h": 2.5900327142358843e-09,
+        "sample_id": "IND_000102"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8849706270259422
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.73e-06,
+        "l_m": 1.5700000000000002e-07,
+        "rl_ohm": 145.8578487579206,
+        "rs_ohm": 54.61374345784237,
+        "cs_f": 1.6367789555446907e-14,
+        "ibias_a": 0.00027229295590717876,
+        "ind_h": 3.3444204933080452e-09,
+        "sample_id": "IND_000103"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9617125044277199,
+      "ideal_vout_cm_v": 0.8602839352194436
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.19e-06,
+        "l_m": 6.600000000000001e-08,
+        "rl_ohm": 126.99425703112163,
+        "rs_ohm": 370.74635051312026,
+        "cs_f": 3.8813574965247996e-14,
+        "ibias_a": 0.0009925088383352914,
+        "ind_h": 2.7442647858799505e-09,
+        "sample_id": "IND_000104"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.781107639331363,
+      "ideal_vout_cm_v": 0.7739570774787881
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.7e-07,
+        "l_m": 7.7e-08,
+        "rl_ohm": 158.65743861281268,
+        "rs_ohm": 51.635933582479645,
+        "cs_f": 1.352579479949851e-13,
+        "ibias_a": 0.0005512574059157409,
+        "ind_h": 2.6901348410784877e-09,
+        "sample_id": "IND_000105"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5264797957537869,
+      "ideal_vout_cm_v": 0.812538911961065
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.9e-07,
+        "l_m": 5.5e-08,
+        "rl_ohm": 155.6819999259285,
+        "rs_ohm": 153.2517223081353,
+        "cs_f": 5.2971305017093107e-14,
+        "ibias_a": 0.0008314527611850761,
+        "ind_h": 2.35126112514717e-09,
+        "sample_id": "IND_000106"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.634246050538839,
+      "ideal_vout_cm_v": 0.770557771294772
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.82e-06,
+        "l_m": 6.2e-08,
+        "rl_ohm": 106.17493605791061,
+        "rs_ohm": 298.01784337839365,
+        "cs_f": 3.702554782518876e-14,
+        "ibias_a": 0.00024153740422615868,
+        "ind_h": 3.2992450577544744e-09,
+        "sample_id": "IND_000107"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9515604533210064,
+      "ideal_vout_cm_v": 0.8743547815506939
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.5e-06,
+        "l_m": 1.34e-07,
+        "rl_ohm": 101.04256723325835,
+        "rs_ohm": 616.1828462771138,
+        "cs_f": 1.913524171474115e-13,
+        "ibias_a": 0.0006920282777218135,
+        "ind_h": 2.7885171699259258e-09,
+        "sample_id": "IND_000108"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7057700639936805,
+      "ideal_vout_cm_v": 0.8300756862209777
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.3e-07,
+        "l_m": 7.4e-08,
+        "rl_ohm": 100.85035738012975,
+        "rs_ohm": 99.12116313940862,
+        "cs_f": 1.79510686944059e-14,
+        "ibias_a": 0.0003026039971857347,
+        "ind_h": 2.5279008129795124e-09,
+        "sample_id": "IND_000109"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9347856168760578,
+      "ideal_vout_cm_v": 0.869482278739163
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.1e-07,
+        "l_m": 1.0800000000000001e-07,
+        "rl_ohm": 103.13493509131905,
+        "rs_ohm": 230.90980833876617,
+        "cs_f": 1.9382686796541374e-13,
+        "ibias_a": 0.0011407754456676182,
+        "ind_h": 2.4265599766506293e-09,
+        "sample_id": "IND_000110"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.2769697197599556,
+      "ideal_vout_cm_v": 0.7823461984572997
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.76e-06,
+        "l_m": 5.2e-08,
+        "rl_ohm": 124.9483302099161,
+        "rs_ohm": 94.82529118522902,
+        "cs_f": 3.083922608543535e-14,
+        "ibias_a": 0.0014329095399214604,
+        "ind_h": 3.2806994513284627e-09,
+        "sample_id": "IND_000111"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7021022035639335,
+      "ideal_vout_cm_v": 0.7209603456449545
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.4000000000000003e-06,
+        "l_m": 1.16e-07,
+        "rl_ohm": 103.89268721095368,
+        "rs_ohm": 607.9755647023511,
+        "cs_f": 2.6798362684719857e-13,
+        "ibias_a": 0.0005238745358200125,
+        "ind_h": 2.7849202827157563e-09,
+        "sample_id": "IND_000112"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8901653804463359,
+      "ideal_vout_cm_v": 0.845573266712268
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.07e-06,
+        "l_m": 4.9e-08,
+        "rl_ohm": 128.7940310651435,
+        "rs_ohm": 441.89862093523453,
+        "cs_f": 1.822305192537823e-13,
+        "ibias_a": 0.0005619640073145815,
+        "ind_h": 3.0013112405906785e-09,
+        "sample_id": "IND_000113"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7513958649470855,
+      "ideal_vout_cm_v": 0.8276223901844333
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.3e-07,
+        "l_m": 1.24e-07,
+        "rl_ohm": 121.13939187353455,
+        "rs_ohm": 204.11834252609128,
+        "cs_f": 2.0654837456829763e-13,
+        "ibias_a": 0.0003776543645971107,
+        "ind_h": 3.2211282508773626e-09,
+        "sample_id": "IND_000114"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6348563018695453,
+      "ideal_vout_cm_v": 0.85425117993432
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.1e-07,
+        "l_m": 1.44e-07,
+        "rl_ohm": 128.39616451914995,
+        "rs_ohm": 349.95079244231425,
+        "cs_f": 2.0507880824827787e-14,
+        "ibias_a": 0.00026107483825716136,
+        "ind_h": 2.2783486527801657e-09,
+        "sample_id": "IND_000115"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7072056561081334,
+      "ideal_vout_cm_v": 0.8664789921153231
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.4900000000000001e-06,
+        "l_m": 1.8800000000000002e-07,
+        "rl_ohm": 153.24639202331235,
+        "rs_ohm": 139.33357898719015,
+        "cs_f": 1.2588604571318846e-14,
+        "ibias_a": 0.00033989117437681793,
+        "ind_h": 3.2473580924363e-09,
+        "sample_id": "IND_000116"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7644622467003769,
+      "ideal_vout_cm_v": 0.8479129038461861
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.01e-06,
+        "l_m": 8e-08,
+        "rl_ohm": 125.43909397321278,
+        "rs_ohm": 451.8934335610889,
+        "cs_f": 2.1080556547127997e-13,
+        "ibias_a": 0.0006537442614749744,
+        "ind_h": 2.7641332518180295e-09,
+        "sample_id": "IND_000117"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6709947368091519,
+      "ideal_vout_cm_v": 0.8179949121503921
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.3899999999999998e-06,
+        "l_m": 3.9e-08,
+        "rl_ohm": 114.4248123049308,
+        "rs_ohm": 185.1039392321352,
+        "cs_f": 4.196394309658366e-14,
+        "ibias_a": 0.00024603190523799764,
+        "ind_h": 3.239172338420663e-09,
+        "sample_id": "IND_000118"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8718478454221176
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.02e-06,
+        "l_m": 1.8100000000000002e-07,
+        "rl_ohm": 117.98665855385468,
+        "rs_ohm": 766.0995110993609,
+        "cs_f": 9.550527056213703e-14,
+        "ibias_a": 0.00039280997606740424,
+        "ind_h": 3.033669920974284e-09,
+        "sample_id": "IND_000119"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5036589957179192,
+      "ideal_vout_cm_v": 0.8536536634771874
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.59e-06,
+        "l_m": 1.64e-07,
+        "rl_ohm": 153.5703959488634,
+        "rs_ohm": 269.8994456654227,
+        "cs_f": 1.8827532748060145e-14,
+        "ibias_a": 0.00013389205496938198,
+        "ind_h": 2.674290682479213e-09,
+        "sample_id": "IND_000120"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.879438144103945
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 130.9153587690024,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.5724549851644848e-09,
+        "sample_id": "IND_000121"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.892056737731518,
+      "ideal_vout_cm_v": 0.8800881189555544
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.8e-07,
+        "l_m": 1.42e-07,
+        "rl_ohm": 145.38421636994696,
+        "rs_ohm": 463.61894686156717,
+        "cs_f": 2.462597401158832e-13,
+        "ibias_a": 0.00015977325664700556,
+        "ind_h": 2.4409182760347183e-09,
+        "sample_id": "IND_000122"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8864212639393022,
+      "ideal_vout_cm_v": 0.8767714902855007
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.39e-06,
+        "l_m": 1.59e-07,
+        "rl_ohm": 119.69477723741349,
+        "rs_ohm": 256.7790551795353,
+        "cs_f": 2.143723848067247e-13,
+        "ibias_a": 0.0006429129480802784,
+        "ind_h": 3.029537269393743e-09,
+        "sample_id": "IND_000123"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5784416283387479,
+      "ideal_vout_cm_v": 0.8230466778964823
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.5800000000000003e-06,
+        "l_m": 1.16e-07,
+        "rl_ohm": 106.79941276498735,
+        "rs_ohm": 362.05168444524685,
+        "cs_f": 4.1426705057213115e-14,
+        "ibias_a": 0.0008281759789488002,
+        "ind_h": 2.4852306680197817e-09,
+        "sample_id": "IND_000124"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7699756059090282,
+      "ideal_vout_cm_v": 0.8115512917821996
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.2e-07,
+        "l_m": 1.4e-07,
+        "rl_ohm": 111.7048089114507,
+        "rs_ohm": 72.63575441002031,
+        "cs_f": 3.169048798781627e-14,
+        "ibias_a": 0.00011276114962695885,
+        "ind_h": 3.567920744044602e-09,
+        "sample_id": "IND_000125"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8832120705616023,
+      "ideal_vout_cm_v": 0.8874040373282851
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.2999999999999998e-06,
+        "l_m": 1.0300000000000001e-07,
+        "rl_ohm": 137.21842782054833,
+        "rs_ohm": 79.96256421769785,
+        "cs_f": 8.910221837091046e-14,
+        "ibias_a": 0.00013661366203288712,
+        "ind_h": 2.259680890415713e-09,
+        "sample_id": "IND_000126"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8812540880770395
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.69e-06,
+        "l_m": 1.38e-07,
+        "rl_ohm": 149.2575883467797,
+        "rs_ohm": 250.18110746686045,
+        "cs_f": 1.264120357104775e-13,
+        "ibias_a": 0.00010011497576061079,
+        "ind_h": 3.16704448573181e-09,
+        "sample_id": "IND_000127"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8850570801605749
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.38e-06,
+        "l_m": 1.78e-07,
+        "rl_ohm": 143.56746584600248,
+        "rs_ohm": 60.62518526275227,
+        "cs_f": 1.2736603667941309e-14,
+        "ibias_a": 0.0006090198060301974,
+        "ind_h": 3.520312179516567e-09,
+        "sample_id": "IND_000128"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.578528610332202,
+      "ideal_vout_cm_v": 0.8125645697982206
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.8e-07,
+        "l_m": 1.17e-07,
+        "rl_ohm": 156.37711153219925,
+        "rs_ohm": 679.3485175474418,
+        "cs_f": 2.2279848023434186e-13,
+        "ibias_a": 0.0002572433104947111,
+        "ind_h": 2.864247783837775e-09,
+        "sample_id": "IND_000129"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8788857137743894,
+      "ideal_vout_cm_v": 0.8597730341438564
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.02e-06,
+        "l_m": 5e-08,
+        "rl_ohm": 151.7820859328389,
+        "rs_ohm": 635.6680525955177,
+        "cs_f": 1.413602485955145e-13,
+        "ibias_a": 0.0009408209539155351,
+        "ind_h": 2.2498010221495862e-09,
+        "sample_id": "IND_000130"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7889455155929119,
+      "ideal_vout_cm_v": 0.7572002331253769
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 5.1e-08,
+        "rl_ohm": 107.41950780067633,
+        "rs_ohm": 696.0263132150669,
+        "cs_f": 2.204351612148645e-13,
+        "ibias_a": 0.0010714692515865732,
+        "ind_h": 2.76099398618739e-09,
+        "sample_id": "IND_000131"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.4180380301938137,
+      "ideal_vout_cm_v": 0.7849033003710113
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.17e-06,
+        "l_m": 1.6800000000000002e-07,
+        "rl_ohm": 139.7863632763759,
+        "rs_ohm": 549.9017270646602,
+        "cs_f": 4.6192776542672035e-14,
+        "ibias_a": 0.00020657152724963256,
+        "ind_h": 2.4004639878563862e-09,
+        "sample_id": "IND_000132"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9431094504414299,
+      "ideal_vout_cm_v": 0.871124117449327
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.5300000000000002e-06,
+        "l_m": 1.1400000000000001e-07,
+        "rl_ohm": 110.83614349095984,
+        "rs_ohm": 777.9000140706457,
+        "cs_f": 1.681263381062579e-14,
+        "ibias_a": 0.00011483591578949459,
+        "ind_h": 2.9852436067283246e-09,
+        "sample_id": "IND_000133"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8872720299596398
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.45e-06,
+        "l_m": 1.91e-07,
+        "rl_ohm": 132.3740424320612,
+        "rs_ohm": 104.47993967448083,
+        "cs_f": 1.9982920559960858e-14,
+        "ibias_a": 0.0010554246374336444,
+        "ind_h": 3.5304614085884408e-09,
+        "sample_id": "IND_000134"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.30314326652671497,
+      "ideal_vout_cm_v": 0.760289174260516
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.3e-07,
+        "l_m": 1.0200000000000001e-07,
+        "rl_ohm": 115.13268831082932,
+        "rs_ohm": 267.5938052595705,
+        "cs_f": 2.88728277823552e-13,
+        "ibias_a": 0.00032054521334699365,
+        "ind_h": 2.9179159578624296e-09,
+        "sample_id": "IND_000135"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7527241732776787,
+      "ideal_vout_cm_v": 0.8630947678621923
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.699999999999999e-07,
+        "l_m": 3.1999999999999995e-08,
+        "rl_ohm": 158.48100059682906,
+        "rs_ohm": 168.0690443897949,
+        "cs_f": 1.0512297557556034e-14,
+        "ibias_a": 0.00044569261161872434,
+        "ind_h": 2.5655649131987105e-09,
+        "sample_id": "IND_000136"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.813458230406346,
+      "ideal_vout_cm_v": 0.8293661889520507
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.81e-06,
+        "l_m": 1.6200000000000002e-07,
+        "rl_ohm": 128.12507005669633,
+        "rs_ohm": 592.2784522022582,
+        "cs_f": 6.298636904649811e-14,
+        "ibias_a": 0.000436000823873948,
+        "ind_h": 3.229385136037929e-09,
+        "sample_id": "IND_000137"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5450253572486422,
+      "ideal_vout_cm_v": 0.8441373638963732
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.86e-06,
+        "l_m": 1.3e-07,
+        "rl_ohm": 152.7654278385468,
+        "rs_ohm": 904.9761609353004,
+        "cs_f": 1.3279459084825307e-14,
+        "ibias_a": 0.0003233160960708746,
+        "ind_h": 2.369272420637727e-09,
+        "sample_id": "IND_000138"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6370643255937903,
+      "ideal_vout_cm_v": 0.8506084782566442
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3e-07,
+        "l_m": 1.31e-07,
+        "rl_ohm": 123.36802873077795,
+        "rs_ohm": 308.18803730622335,
+        "cs_f": 2.5789087321463407e-13,
+        "ibias_a": 0.00042693828270116757,
+        "ind_h": 2.6358356300713642e-09,
+        "sample_id": "IND_000139"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.602851620158781,
+      "ideal_vout_cm_v": 0.8473294656734534
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.2700000000000001e-06,
+        "l_m": 1.61e-07,
+        "rl_ohm": 122.91196276693519,
+        "rs_ohm": 75.08995218176536,
+        "cs_f": 4.498728283674834e-14,
+        "ibias_a": 0.0004693804933883611,
+        "ind_h": 2.835651918693512e-09,
+        "sample_id": "IND_000140"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7899052573162001,
+      "ideal_vout_cm_v": 0.8423075222731241
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.64e-06,
+        "l_m": 1.84e-07,
+        "rl_ohm": 112.58292013401913,
+        "rs_ohm": 63.63177977082854,
+        "cs_f": 1.3154258540734773e-14,
+        "ibias_a": 0.0006559101646342342,
+        "ind_h": 2.663515184275735e-09,
+        "sample_id": "IND_000141"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8012897379197171,
+      "ideal_vout_cm_v": 0.8261557183198927
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.7e-07,
+        "l_m": 5.3e-08,
+        "rl_ohm": 133.82610578375386,
+        "rs_ohm": 276.18709900143017,
+        "cs_f": 7.421461984579694e-14,
+        "ibias_a": 0.00019691543817364196,
+        "ind_h": 3.085728676315478e-09,
+        "sample_id": "IND_000142"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8736475737405199
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.33e-06,
+        "l_m": 3.6e-08,
+        "rl_ohm": 127.81978038679736,
+        "rs_ohm": 141.81495682254229,
+        "cs_f": 2.6243312874317173e-14,
+        "ibias_a": 0.0007702054409184733,
+        "ind_h": 3.367357213800553e-09,
+        "sample_id": "IND_000143"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8970571183720893,
+      "ideal_vout_cm_v": 0.8015525096890843
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 1.2000000000000002e-07,
+        "rl_ohm": 159.3617723197365,
+        "rs_ohm": 70.19347344119944,
+        "cs_f": 1.0745295646908066e-14,
+        "ibias_a": 0.00026650701337349364,
+        "ind_h": 2.6854768162430975e-09,
+        "sample_id": "IND_000144"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7551242384427341,
+      "ideal_vout_cm_v": 0.8575289700131603
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.22e-06,
+        "l_m": 4.6e-08,
+        "rl_ohm": 131.88342195948948,
+        "rs_ohm": 133.70220619517156,
+        "cs_f": 2.7806787547106616e-13,
+        "ibias_a": 0.00040924396376983846,
+        "ind_h": 2.723975805903532e-09,
+        "sample_id": "IND_000145"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9416308085740626,
+      "ideal_vout_cm_v": 0.8460275056417684
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.8400000000000002e-06,
+        "l_m": 1.35e-07,
+        "rl_ohm": 102.62035926038138,
+        "rs_ohm": 84.27765013327739,
+        "cs_f": 2.120525121987015e-14,
+        "ibias_a": 0.0010248535663506743,
+        "ind_h": 2.3961483105231127e-09,
+        "sample_id": "IND_000146"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5898548347694977,
+      "ideal_vout_cm_v": 0.7948291588318107
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.51e-06,
+        "l_m": 2.1600000000000003e-07,
+        "rl_ohm": 104.319089698431,
+        "rs_ohm": 719.2788842214316,
+        "cs_f": 2.6731527863557415e-14,
+        "ibias_a": 0.00010618733766287987,
+        "ind_h": 3.0160966370207976e-09,
+        "sample_id": "IND_000147"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8889226335975084
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.0500000000000001e-06,
+        "l_m": 8.4e-08,
+        "rl_ohm": 132.6569479097961,
+        "rs_ohm": 354.35985670721567,
+        "cs_f": 2.5133826864577214e-13,
+        "ibias_a": 0.00019569249424022445,
+        "ind_h": 2.294993984355101e-09,
+        "sample_id": "IND_000148"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8740400309852365
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.2499999999999999e-06,
+        "l_m": 1.9900000000000002e-07,
+        "rl_ohm": 115.72127563572585,
+        "rs_ohm": 213.24052172685418,
+        "cs_f": 8.249205116792039e-14,
+        "ibias_a": 0.0002690475146775037,
+        "ind_h": 2.3102364111804e-09,
+        "sample_id": "IND_000149"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.740128896305632,
+      "ideal_vout_cm_v": 0.8688654783948976
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.15e-06,
+        "l_m": 1.41e-07,
+        "rl_ohm": 109.47089745332738,
+        "rs_ohm": 338.05283252996463,
+        "cs_f": 2.0294489177664798e-13,
+        "ibias_a": 0.00010796448305319693,
+        "ind_h": 2.4571709802874944e-09,
+        "sample_id": "IND_000150"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9575730946605712,
+      "ideal_vout_cm_v": 0.888181031147082
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.41e-06,
+        "l_m": 6.7e-08,
+        "rl_ohm": 100.15560030683717,
+        "rs_ohm": 171.5264811042609,
+        "cs_f": 7.65955346525598e-14,
+        "ibias_a": 0.0005157387856946609,
+        "ind_h": 2.2161938226801455e-09,
+        "sample_id": "IND_000151"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7792078762638205,
+      "ideal_vout_cm_v": 0.848345872317232
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.98e-06,
+        "l_m": 6.1e-08,
+        "rl_ohm": 150.1350176207933,
+        "rs_ohm": 290.22892736450495,
+        "cs_f": 1.143644858103428e-13,
+        "ibias_a": 0.00040418331458224444,
+        "ind_h": 2.77625707996161e-09,
+        "sample_id": "IND_000152"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8393179309431641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.56e-06,
+        "l_m": 1.5500000000000002e-07,
+        "rl_ohm": 149.03645683469074,
+        "rs_ohm": 217.4326447407521,
+        "cs_f": 1.728111269568614e-14,
+        "ibias_a": 0.00011008727930018872,
+        "ind_h": 3.3428605726880334e-09,
+        "sample_id": "IND_000153"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8835929819505289
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.47e-06,
+        "l_m": 1.19e-07,
+        "rl_ohm": 129.14771632234107,
+        "rs_ohm": 56.97655552227643,
+        "cs_f": 4.940948196404424e-14,
+        "ibias_a": 0.00041564356729747705,
+        "ind_h": 2.6233338427860105e-09,
+        "sample_id": "IND_000154"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.843953280819724,
+      "ideal_vout_cm_v": 0.8463205824794596
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.2e-07,
+        "l_m": 1.67e-07,
+        "rl_ohm": 109.56167287533425,
+        "rs_ohm": 191.30190995526397,
+        "cs_f": 3.096497660484705e-14,
+        "ibias_a": 0.0011231685032269633,
+        "ind_h": 2.335049381604237e-09,
+        "sample_id": "IND_000155"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.06587139406401875,
+      "ideal_vout_cm_v": 0.7769437798655687
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.900000000000001e-07,
+        "l_m": 1.7400000000000002e-07,
+        "rl_ohm": 101.38256143891078,
+        "rs_ohm": 102.0465223302583,
+        "cs_f": 1.0386256064149151e-13,
+        "ibias_a": 0.00014817537463052534,
+        "ind_h": 2.2894247343685885e-09,
+        "sample_id": "IND_000156"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8534125717633683,
+      "ideal_vout_cm_v": 0.8849776009777872
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.7e-07,
+        "l_m": 2.0600000000000002e-07,
+        "rl_ohm": 120.74903001277744,
+        "rs_ohm": 648.9644126311002,
+        "cs_f": 2.7991633153667998e-14,
+        "ibias_a": 0.00020882683778871978,
+        "ind_h": 2.432479477391489e-09,
+        "sample_id": "IND_000157"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5680897654032203,
+      "ideal_vout_cm_v": 0.8747843618963765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.2e-07,
+        "l_m": 1.36e-07,
+        "rl_ohm": 151.37452834120398,
+        "rs_ohm": 85.87437470306098,
+        "cs_f": 1.0624105463732148e-13,
+        "ibias_a": 0.0002122534902996663,
+        "ind_h": 3.286765702516211e-09,
+        "sample_id": "IND_000158"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8363798834770978,
+      "ideal_vout_cm_v": 0.8678702280171138
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.9e-07,
+        "l_m": 1.5100000000000002e-07,
+        "rl_ohm": 143.04484068521458,
+        "rs_ohm": 59.131957806649446,
+        "cs_f": 5.0709617786135225e-14,
+        "ibias_a": 0.00017880959941338372,
+        "ind_h": 3.1990464163336102e-09,
+        "sample_id": "IND_000159"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8410765475313186,
+      "ideal_vout_cm_v": 0.8744222093389256
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.28e-06,
+        "l_m": 1.12e-07,
+        "rl_ohm": 110.04161661866034,
+        "rs_ohm": 855.7884419729014,
+        "cs_f": 2.33977066783346e-13,
+        "ibias_a": 0.00013220698987267688,
+        "ind_h": 2.949673454904883e-09,
+        "sample_id": "IND_000160"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8854517291061238
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.6e-07,
+        "l_m": 3.3e-08,
+        "rl_ohm": 144.46888313833165,
+        "rs_ohm": 149.84386424056783,
+        "cs_f": 1.2268783273349244e-14,
+        "ibias_a": 0.0003320814554347653,
+        "ind_h": 3.0446648749442853e-09,
+        "sample_id": "IND_000161"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8825023172772503,
+      "ideal_vout_cm_v": 0.8520245630223878
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.7e-07,
+        "l_m": 1.1299999999999999e-07,
+        "rl_ohm": 114.68158599998632,
+        "rs_ohm": 785.3832468060616,
+        "cs_f": 1.1163448411565626e-13,
+        "ibias_a": 0.0001551407280371157,
+        "ind_h": 2.929784059664036e-09,
+        "sample_id": "IND_000162"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8822082152555111
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.16e-06,
+        "l_m": 1.33e-07,
+        "rl_ohm": 113.00156479271332,
+        "rs_ohm": 173.17175305051376,
+        "cs_f": 3.943596257612366e-14,
+        "ibias_a": 0.0007772127274009331,
+        "ind_h": 2.3165076871709527e-09,
+        "sample_id": "IND_000163"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.3378246628393677,
+      "ideal_vout_cm_v": 0.812173745626882
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.69e-06,
+        "l_m": 9.100000000000001e-08,
+        "rl_ohm": 143.27279454754392,
+        "rs_ohm": 704.1242605033575,
+        "cs_f": 5.1833667290260645e-14,
+        "ibias_a": 0.0014775657688793778,
+        "ind_h": 2.8919668988935886e-09,
+        "sample_id": "IND_000164"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8371671991528784,
+      "ideal_vout_cm_v": 0.6883050231648611
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.1800000000000001e-06,
+        "l_m": 1.0300000000000001e-07,
+        "rl_ohm": 104.85589591321951,
+        "rs_ohm": 201.5279549828555,
+        "cs_f": 1.581069147985966e-14,
+        "ibias_a": 0.0002167884126367874,
+        "ind_h": 3.458723915854286e-09,
+        "sample_id": "IND_000165"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9489882705720342,
+      "ideal_vout_cm_v": 0.8772684567693649
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3.5e-07,
+        "l_m": 9.9e-08,
+        "rl_ohm": 137.3654517852405,
+        "rs_ohm": 72.86621522850604,
+        "cs_f": 1.6034858377363344e-14,
+        "ibias_a": 0.0004369046828982954,
+        "ind_h": 2.3679134610730233e-09,
+        "sample_id": "IND_000166"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6302509146589522,
+      "ideal_vout_cm_v": 0.8399843908465884
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 4.4e-08,
+        "rl_ohm": 117.17453891643525,
+        "rs_ohm": 157.93376988598695,
+        "cs_f": 2.6352548673759556e-13,
+        "ibias_a": 0.0014634197162822966,
+        "ind_h": 3.1097903544851987e-09,
+        "sample_id": "IND_000167"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8858041448918792,
+      "ideal_vout_cm_v": 0.7285244695034014
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 2.0600000000000002e-07,
+        "rl_ohm": 134.49720711431493,
+        "rs_ohm": 50.66070699644721,
+        "cs_f": 1.4701537010859488e-14,
+        "ibias_a": 0.0012153966418663301,
+        "ind_h": 3.5435835385100615e-09,
+        "sample_id": "IND_000168"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.2840840783897794,
+      "ideal_vout_cm_v": 0.7365325461328613
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.5e-07,
+        "l_m": 2.1100000000000002e-07,
+        "rl_ohm": 156.26620108643732,
+        "rs_ohm": 52.81861964511474,
+        "cs_f": 1.413086670932573e-14,
+        "ibias_a": 0.00016180928528052773,
+        "ind_h": 2.4586482780606115e-09,
+        "sample_id": "IND_000169"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5250632212652623,
+      "ideal_vout_cm_v": 0.8747146776887004
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.1e-07,
+        "l_m": 8.6e-08,
+        "rl_ohm": 118.84144037407826,
+        "rs_ohm": 727.7805603494764,
+        "cs_f": 1.334004123338834e-13,
+        "ibias_a": 0.001150761381548504,
+        "ind_h": 3.5863182788133133e-09,
+        "sample_id": "IND_000170"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.180818261093114,
+      "ideal_vout_cm_v": 0.7632418598899116
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.26e-06,
+        "l_m": 8.3e-08,
+        "rl_ohm": 137.84818291011922,
+        "rs_ohm": 147.73622988294807,
+        "cs_f": 5.417191001072801e-14,
+        "ibias_a": 0.001236630962584802,
+        "ind_h": 3.1925706787286846e-09,
+        "sample_id": "IND_000171"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7591591618153579,
+      "ideal_vout_cm_v": 0.7295326688772934
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.5599999999999999e-06,
+        "l_m": 1.2600000000000002e-07,
+        "rl_ohm": 125.2265382404481,
+        "rs_ohm": 261.70518331796814,
+        "cs_f": 1.8372884929035117e-14,
+        "ibias_a": 0.0001730216842724954,
+        "ind_h": 2.5379097832908287e-09,
+        "sample_id": "IND_000172"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8783330934380237
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.4000000000000001e-06,
+        "l_m": 5.6e-08,
+        "rl_ohm": 145.12441921800817,
+        "rs_ohm": 663.0125633447999,
+        "cs_f": 1.082005089406862e-13,
+        "ibias_a": 0.0006294413672830987,
+        "ind_h": 2.2393342778359115e-09,
+        "sample_id": "IND_000173"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6786667045588798,
+      "ideal_vout_cm_v": 0.8086526871412514
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.6200000000000003e-06,
+        "l_m": 3.7e-08,
+        "rl_ohm": 155.0843803433149,
+        "rs_ohm": 254.497398725213,
+        "cs_f": 6.57312766444215e-14,
+        "ibias_a": 0.0001571069062939679,
+        "ind_h": 3.310376421065392e-09,
+        "sample_id": "IND_000174"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8756351727897448
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.24e-06,
+        "l_m": 1.27e-07,
+        "rl_ohm": 135.20840533995585,
+        "rs_ohm": 197.9973108806793,
+        "cs_f": 4.7255685213061984e-14,
+        "ibias_a": 0.0008480798350700346,
+        "ind_h": 2.809147905479603e-09,
+        "sample_id": "IND_000175"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6515623914986112,
+      "ideal_vout_cm_v": 0.7853324778992079
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.59e-06,
+        "l_m": 9.3e-08,
+        "rl_ohm": 150.8186834068432,
+        "rs_ohm": 180.89325907564856,
+        "cs_f": 4.035118498728896e-14,
+        "ibias_a": 0.00020292992861831345,
+        "ind_h": 2.8212713579011197e-09,
+        "sample_id": "IND_000176"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8693943753419413
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.04e-06,
+        "l_m": 6.3e-08,
+        "rl_ohm": 126.71259557879478,
+        "rs_ohm": 518.6863291324673,
+        "cs_f": 1.2485951410487784e-13,
+        "ibias_a": 0.0013972124539475004,
+        "ind_h": 2.600567937796977e-09,
+        "sample_id": "IND_000177"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.431151802372698,
+      "ideal_vout_cm_v": 0.722955583385295
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.65e-06,
+        "l_m": 1.77e-07,
+        "rl_ohm": 136.71168745311584,
+        "rs_ohm": 931.6373365638118,
+        "cs_f": 1.6416093240128838e-13,
+        "ibias_a": 0.0009023032566047457,
+        "ind_h": 2.5128195013498254e-09,
+        "sample_id": "IND_000178"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.4962326919990837,
+      "ideal_vout_cm_v": 0.7766445991951234
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.8000000000000001e-06,
+        "l_m": 2.09e-07,
+        "rl_ohm": 120.18257531290944,
+        "rs_ohm": 55.762933992046,
+        "cs_f": 1.1912978301908972e-14,
+        "ibias_a": 0.0007972677512918968,
+        "ind_h": 2.8420846244332212e-09,
+        "sample_id": "IND_000179"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.5931230473152097,
+      "ideal_vout_cm_v": 0.8041823084358077
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.19e-06,
+        "l_m": 1.44e-07,
+        "rl_ohm": 136.00029392176677,
+        "rs_ohm": 89.6202393048005,
+        "cs_f": 1.1593234192948296e-14,
+        "ibias_a": 0.0002381213805639204,
+        "ind_h": 2.380190353780466e-09,
+        "sample_id": "IND_000180"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8285703530269902,
+      "ideal_vout_cm_v": 0.8676154222542499
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.800000000000001e-07,
+        "l_m": 9.700000000000001e-08,
+        "rl_ohm": 152.49184594673847,
+        "rs_ohm": 77.90699526139547,
+        "cs_f": 5.773513524455458e-14,
+        "ibias_a": 0.0001047587464246502,
+        "ind_h": 2.4686110839299414e-09,
+        "sample_id": "IND_000181"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9459583440697692,
+      "ideal_vout_cm_v": 0.8840251453786389
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.3100000000000003e-06,
+        "l_m": 4.6e-08,
+        "rl_ohm": 142.42622519698585,
+        "rs_ohm": 890.1251576060919,
+        "cs_f": 2.277591697567029e-14,
+        "ibias_a": 0.000482311193972926,
+        "ind_h": 2.7357426477877347e-09,
+        "sample_id": "IND_000182"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 1.0,
+      "ideal_vout_cm_v": 0.8313062372721849
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.37e-06,
+        "l_m": 1.53e-07,
+        "rl_ohm": 113.39047228011596,
+        "rs_ohm": 120.06555448739933,
+        "cs_f": 6.952991169726869e-14,
+        "ibias_a": 0.001274300092380341,
+        "ind_h": 2.4067308773230386e-09,
+        "sample_id": "IND_000183"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.38716290369073786,
+      "ideal_vout_cm_v": 0.7555065106983978
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.3e-07,
+        "l_m": 1.0099999999999999e-07,
+        "rl_ohm": 113.78826309610173,
+        "rs_ohm": 97.0213176061549,
+        "cs_f": 1.921721032305544e-14,
+        "ibias_a": 0.0001446625981632808,
+        "ind_h": 3.2103966851035643e-09,
+        "sample_id": "IND_000184"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.951188910787167,
+      "ideal_vout_cm_v": 0.883539094220031
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.8699999999999999e-06,
+        "l_m": 1.8600000000000002e-07,
+        "rl_ohm": 103.80294464206597,
+        "rs_ohm": 86.4393687744108,
+        "cs_f": 2.4170200974009997e-14,
+        "ibias_a": 0.0013199410149428473,
+        "ind_h": 3.3756280320751765e-09,
+        "sample_id": "IND_000185"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.41605141508241256,
+      "ideal_vout_cm_v": 0.7629862358950953
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.9e-07,
+        "l_m": 4.2e-08,
+        "rl_ohm": 129.81389717351544,
+        "rs_ohm": 109.16790230731925,
+        "cs_f": 6.790183847227944e-14,
+        "ibias_a": 0.0004894946040122684,
+        "ind_h": 2.2475579475988537e-09,
+        "sample_id": "IND_000186"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7681591035324322,
+      "ideal_vout_cm_v": 0.8364567978077607
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3.6e-07,
+        "l_m": 2.0500000000000002e-07,
+        "rl_ohm": 157.8917136782043,
+        "rs_ohm": 575.1711806909325,
+        "cs_f": 1.2059132883367995e-13,
+        "ibias_a": 0.00012818888370062488,
+        "ind_h": 2.877809894564942e-09,
+        "sample_id": "IND_000187"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.6986605571831671,
+      "ideal_vout_cm_v": 0.8797600374780123
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.7100000000000001e-06,
+        "l_m": 3.1e-08,
+        "rl_ohm": 136.40826444309423,
+        "rs_ohm": 162.51769463793056,
+        "cs_f": 2.3524914350886576e-14,
+        "ibias_a": 0.0005855883472346146,
+        "ind_h": 3.175313183403056e-09,
+        "sample_id": "IND_000188"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.82518425829937,
+      "ideal_vout_cm_v": 0.8201209098756262
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.9e-07,
+        "l_m": 1.5000000000000002e-07,
+        "rl_ohm": 130.59958620510724,
+        "rs_ohm": 88.88319854432547,
+        "cs_f": 4.913257131183423e-14,
+        "ibias_a": 0.00023281381446750712,
+        "ind_h": 3.1385229373341767e-09,
+        "sample_id": "IND_000189"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.820435312163321,
+      "ideal_vout_cm_v": 0.869594612167711
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.55e-06,
+        "l_m": 1.6300000000000002e-07,
+        "rl_ohm": 148.63555713400197,
+        "rs_ohm": 79.49277700548649,
+        "cs_f": 3.608211605473897e-14,
+        "ibias_a": 0.00018170324864044175,
+        "ind_h": 3.3313979749367865e-09,
+        "sample_id": "IND_000190"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9614188820985643,
+      "ideal_vout_cm_v": 0.8729924364052699
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.91e-06,
+        "l_m": 6.600000000000001e-08,
+        "rl_ohm": 140.47451845585118,
+        "rs_ohm": 175.62355779494754,
+        "cs_f": 1.8416755010778108e-13,
+        "ibias_a": 0.0005402645276203291,
+        "ind_h": 2.4169131881134393e-09,
+        "sample_id": "IND_000191"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9560512288736273,
+      "ideal_vout_cm_v": 0.8241066006437564
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.44e-06,
+        "l_m": 5.8e-08,
+        "rl_ohm": 154.44876190652107,
+        "rs_ohm": 285.1610360080949,
+        "cs_f": 8.441893849502258e-14,
+        "ibias_a": 0.0009157944349471093,
+        "ind_h": 3.597844227470309e-09,
+        "sample_id": "IND_000192"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.8964388817488607,
+      "ideal_vout_cm_v": 0.7585566833615369
+    },
+    {
+      "parameters": {
+        "w_finger_m": 6.4e-07,
+        "l_m": 1.72e-07,
+        "rl_ohm": 113.9839522476504,
+        "rs_ohm": 392.67486970895146,
+        "cs_f": 2.101086123972386e-14,
+        "ibias_a": 0.0008097164033793586,
+        "ind_h": 2.4999188063879943e-09,
+        "sample_id": "IND_000193"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.07336911769540858,
+      "ideal_vout_cm_v": 0.807705324143068
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.38e-06,
+        "l_m": 3e-08,
+        "rl_ohm": 118.50502307932413,
+        "rs_ohm": 817.6443706201121,
+        "cs_f": 2.933646618862717e-14,
+        "ibias_a": 0.0010359043613983074,
+        "ind_h": 2.5869740879671813e-09,
+        "sample_id": "IND_000194"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9576660852326494,
+      "ideal_vout_cm_v": 0.7772401297445211
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.13e-06,
+        "l_m": 1.5600000000000002e-07,
+        "rl_ohm": 116.09239203723449,
+        "rs_ohm": 65.3015138186122,
+        "cs_f": 8.736035401033006e-14,
+        "ibias_a": 0.0006209350581287486,
+        "ind_h": 2.9265720766820147e-09,
+        "sample_id": "IND_000195"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.540773487268747,
+      "ideal_vout_cm_v": 0.8279141638020544
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.15e-06,
+        "l_m": 7.1e-08,
+        "rl_ohm": 117.49108033109508,
+        "rs_ohm": 210.13906076338426,
+        "cs_f": 4.327168257466319e-14,
+        "ibias_a": 0.00046215328363557274,
+        "ind_h": 3.0939387653125063e-09,
+        "sample_id": "IND_000196"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9428920877125002,
+      "ideal_vout_cm_v": 0.8457011114270936
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.11e-06,
+        "l_m": 1.7000000000000001e-07,
+        "rl_ohm": 119.26202565311227,
+        "rs_ohm": 582.8159900855516,
+        "cs_f": 1.1613966424081694e-14,
+        "ibias_a": 0.0013416248530221833,
+        "ind_h": 2.9723835787829434e-09,
+        "sample_id": "IND_000197"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.1049242920781759,
+      "ideal_vout_cm_v": 0.7399951023620154
+    },
+    {
+      "parameters": {
+        "w_finger_m": 3.2e-07,
+        "l_m": 6.399999999999999e-08,
+        "rl_ohm": 108.78288684387965,
+        "rs_ohm": 144.81564135174887,
+        "cs_f": 2.727530038450292e-13,
+        "ibias_a": 0.00017153621070158207,
+        "ind_h": 2.3217763616594816e-09,
+        "sample_id": "IND_000198"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.9404133947302928,
+      "ideal_vout_cm_v": 0.8813397958016219
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.11e-06,
+        "l_m": 1.7500000000000002e-07,
+        "rl_ohm": 123.83204481931864,
+        "rs_ohm": 520.400555517651,
+        "cs_f": 2.816667358061318e-13,
+        "ibias_a": 0.00012258029111025223,
+        "ind_h": 2.360298748004243e-09,
+        "sample_id": "IND_000199"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.948106795176454,
+      "ideal_vout_cm_v": 0.8848206318972701
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.23e-06,
+        "l_m": 2.08e-07,
+        "rl_ohm": 146.93228543513874,
+        "rs_ohm": 135.6115650545944,
+        "cs_f": 2.962593719448696e-14,
+        "ibias_a": 0.00027791813714606045,
+        "ind_h": 3.0513782874510408e-09,
+        "sample_id": "IND_000200"
+      },
+      "group": "targeted_op_guided",
+      "reference_id": null,
+      "origin": "lhs_op_pair_swaps",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": 0.7861766579205789,
+      "ideal_vout_cm_v": 0.859164852945253
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "original_stage3": {
+    "attempted": 500,
+    "ac_valid": 500,
+    "numeric_op_pass": 336,
+    "peaking_ge_3db": 249,
+    "peaking_ge_3db_and_numeric_op_pass": 164,
+    "high_peak_fraction_of_attempts": 0.498,
+    "high_peak_op_fraction_of_attempts": 0.328,
+    "median_peaking_db": 2.967655543584943
+  },
+  "new_all": {
+    "attempted": 200,
+    "ac_valid": 200,
+    "numeric_op_pass": 144,
+    "peaking_ge_3db": 200,
+    "peaking_ge_3db_and_numeric_op_pass": 144,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 0.72,
+    "median_peaking_db": 14.162018030041857
+  },
+  "group:targeted_exploration": {
+    "attempted": 40,
+    "ac_valid": 40,
+    "numeric_op_pass": 29,
+    "peaking_ge_3db": 40,
+    "peaking_ge_3db_and_numeric_op_pass": 29,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 0.725,
+    "median_peaking_db": 14.02486055466483
+  },
+  "group:targeted_op_guided": {
+    "attempted": 160,
+    "ac_valid": 160,
+    "numeric_op_pass": 115,
+    "peaking_ge_3db": 160,
+    "peaking_ge_3db_and_numeric_op_pass": 115,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 0.71875,
+    "median_peaking_db": 14.325819539090475
+  },
+  "boundary_class:original_range_control": {
+    "attempted": 200,
+    "ac_valid": 200,
+    "numeric_op_pass": 144,
+    "peaking_ge_3db": 200,
+    "peaking_ge_3db_and_numeric_op_pass": 144,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 0.72,
+    "median_peaking_db": 14.162018030041857
+  }
+}
