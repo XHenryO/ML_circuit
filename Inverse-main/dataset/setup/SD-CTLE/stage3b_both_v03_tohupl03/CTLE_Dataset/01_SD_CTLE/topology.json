@@ -1,0 +1,127 @@
+{
+  "schema_version": "0.3",
+  "topology_id": "sd_ctle_01",
+  "sample_prefix": "SD",
+  "variant_id": "sd_ctle_01_nf8_m1",
+  "config_sha256": "1336b329192867bf27e90d5b86a7b973cdf26508a29f9a96f5fb9b14106a71ab",
+  "template_sha256": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+  "template_file": "template.scs",
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "port_aliases": {
+    "vdd": [
+      "vdd",
+      "vdd!"
+    ],
+    "in_p": [
+      "inp",
+      "net3"
+    ],
+    "in_n": [
+      "inn",
+      "net4"
+    ],
+    "out_p": [
+      "outp",
+      "Vout+"
+    ],
+    "out_n": [
+      "outn",
+      "Vout-"
+    ]
+  },
+  "response_definition": "(out_p-out_n)/(in_p-in_n)",
+  "nodes": {
+    "vdd": "vdd!",
+    "ground": "0",
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-",
+    "source1": "net1",
+    "source2": "net2"
+  },
+  "sources": {
+    "supply": "V0",
+    "bias1": "I8",
+    "bias2": "I9"
+  },
+  "devices": [
+    {
+      "name": "M2",
+      "role": "amplifier",
+      "expected_region": "saturation",
+      "d": "Vout+",
+      "g": "net3",
+      "s": "net1",
+      "b": "net1",
+      "op_path": "M2"
+    },
+    {
+      "name": "M3",
+      "role": "amplifier",
+      "expected_region": "saturation",
+      "d": "Vout-",
+      "g": "net4",
+      "s": "net2",
+      "b": "net2",
+      "op_path": "M3"
+    }
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "uniform_grid",
+      "step": 1e-08
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "uniform_grid",
+      "step": 1e-09
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 100.0,
+      "max": 600.0,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50.0,
+      "max": 2000.0,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 6.000000000000001e-13,
+      "distribution": "log_uniform"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "log_uniform"
+    }
+  ],
+  "body_layout_status": "unverified",
+  "region_mapping": null,
+  "current_sign_conventions": "Supply current negates mapped source positive-terminal current; bias sinks use their positive-terminal currents. Verify against ADE.",
+  "capacitance_definitions": null,
+  "native_voltage_sources": "Primitive OP; unavailable vgd/vgb/vbd derived from same primitive vgs/vds/vbs.",
+  "geometry_status": "unverified"
+}

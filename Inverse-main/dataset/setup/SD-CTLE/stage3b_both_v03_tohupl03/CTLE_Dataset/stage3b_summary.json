@@ -1,0 +1,132 @@
+{
+  "original_stage3": {
+    "attempted": 500,
+    "ac_valid": 500,
+    "numeric_op_pass": 336,
+    "peaking_ge_3db": 77,
+    "peaking_ge_3db_and_numeric_op_pass": 46,
+    "high_peak_fraction_of_attempts": 0.154,
+    "high_peak_numeric_op_fraction_of_attempts": 0.092,
+    "median_peaking_db": 0.0
+  },
+  "targeted": {
+    "attempted": 200,
+    "ac_valid": 200,
+    "numeric_op_pass": 193,
+    "peaking_ge_3db": 187,
+    "peaking_ge_3db_and_numeric_op_pass": 180,
+    "high_peak_fraction_of_attempts": 0.935,
+    "high_peak_numeric_op_fraction_of_attempts": 0.9,
+    "median_peaking_db": 6.7870669202192655
+  },
+  "boundary_grid_all": {
+    "attempted": 245,
+    "ac_valid": 245,
+    "numeric_op_pass": 245,
+    "peaking_ge_3db": 226,
+    "peaking_ge_3db_and_numeric_op_pass": 226,
+    "high_peak_fraction_of_attempts": 0.9224489795918367,
+    "high_peak_numeric_op_fraction_of_attempts": 0.9224489795918367,
+    "median_peaking_db": 8.666006345859127
+  },
+  "boundary_grid_control": {
+    "attempted": 60,
+    "ac_valid": 60,
+    "numeric_op_pass": 60,
+    "peaking_ge_3db": 47,
+    "peaking_ge_3db_and_numeric_op_pass": 47,
+    "high_peak_fraction_of_attempts": 0.7833333333333333,
+    "high_peak_numeric_op_fraction_of_attempts": 0.7833333333333333,
+    "median_peaking_db": 5.195451931671807
+  },
+  "boundary_grid_extended": {
+    "attempted": 185,
+    "ac_valid": 185,
+    "numeric_op_pass": 185,
+    "peaking_ge_3db": 179,
+    "peaking_ge_3db_and_numeric_op_pass": 179,
+    "high_peak_fraction_of_attempts": 0.9675675675675676,
+    "high_peak_numeric_op_fraction_of_attempts": 0.9675675675675676,
+    "median_peaking_db": 10.021592865603274
+  },
+  "extended_rs_ohm": {
+    "attempted": 80,
+    "ac_valid": 80,
+    "numeric_op_pass": 80,
+    "peaking_ge_3db": 80,
+    "peaking_ge_3db_and_numeric_op_pass": 80,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_numeric_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 10.261825522626811
+  },
+  "extended_cs_f": {
+    "attempted": 45,
+    "ac_valid": 45,
+    "numeric_op_pass": 45,
+    "peaking_ge_3db": 39,
+    "peaking_ge_3db_and_numeric_op_pass": 39,
+    "high_peak_fraction_of_attempts": 0.8666666666666667,
+    "high_peak_numeric_op_fraction_of_attempts": 0.8666666666666667,
+    "median_peaking_db": 7.203292945780631
+  },
+  "extended_rs_ohm+cs_f": {
+    "attempted": 60,
+    "ac_valid": 60,
+    "numeric_op_pass": 60,
+    "peaking_ge_3db": 60,
+    "peaking_ge_3db_and_numeric_op_pass": 60,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_numeric_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 11.965182076442957
+  },
+  "reference_SD_000416": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 48,
+    "peaking_ge_3db_and_numeric_op_pass": 48,
+    "high_peak_fraction_of_attempts": 0.9795918367346939,
+    "high_peak_numeric_op_fraction_of_attempts": 0.9795918367346939,
+    "median_peaking_db": 9.17665826947798
+  },
+  "reference_SD_000405": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 49,
+    "peaking_ge_3db_and_numeric_op_pass": 49,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_numeric_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 12.766016475185918
+  },
+  "reference_SD_000175": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 47,
+    "peaking_ge_3db_and_numeric_op_pass": 47,
+    "high_peak_fraction_of_attempts": 0.9591836734693877,
+    "high_peak_numeric_op_fraction_of_attempts": 0.9591836734693877,
+    "median_peaking_db": 9.12433194969543
+  },
+  "reference_SD_000131": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 35,
+    "peaking_ge_3db_and_numeric_op_pass": 35,
+    "high_peak_fraction_of_attempts": 0.7142857142857143,
+    "high_peak_numeric_op_fraction_of_attempts": 0.7142857142857143,
+    "median_peaking_db": 4.285286718806798
+  },
+  "reference_SD_000455": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 47,
+    "peaking_ge_3db_and_numeric_op_pass": 47,
+    "high_peak_fraction_of_attempts": 0.9591836734693877,
+    "high_peak_numeric_op_fraction_of_attempts": 0.9591836734693877,
+    "median_peaking_db": 8.964416019296937
+  }
+}
