@@ -1,0 +1,62 @@
+[
+  {
+    "source_sample_id": "ARC_000347",
+    "source_peaking_db": 9.027776247495387,
+    "source_dc_operating_valid": "pass",
+    "parameters": {
+      "w_finger_m": 2.69e-06,
+      "l_m": 9.100000000000001e-08,
+      "rl_ohm": 291.8290706982685,
+      "rs_ohm": 859.3848859241485,
+      "cs_f": 1.0675547928791201e-13,
+      "ibias_a": 0.0009454282331396092,
+      "rlf_ohm": 653.9407487642795,
+      "clf_f": 4.962513608381947e-14
+    }
+  },
+  {
+    "source_sample_id": "ARC_000004",
+    "source_peaking_db": 0.0,
+    "source_dc_operating_valid": "pass",
+    "parameters": {
+      "w_finger_m": 1.0500000000000001e-06,
+      "l_m": 1.0200000000000001e-07,
+      "rl_ohm": 452.87927164618173,
+      "rs_ohm": 82.05543204438408,
+      "cs_f": 1.8835180328967122e-14,
+      "ibias_a": 0.00021493338999358763,
+      "rlf_ohm": 972.1345166075481,
+      "clf_f": 5.888248912926536e-14
+    }
+  },
+  {
+    "source_sample_id": "ARC_000466",
+    "source_peaking_db": 3.0095213993030723,
+    "source_dc_operating_valid": "pass",
+    "parameters": {
+      "w_finger_m": 1.51e-06,
+      "l_m": 4.6e-08,
+      "rl_ohm": 315.7037108514662,
+      "rs_ohm": 965.0097241040809,
+      "cs_f": 1.5406607481239628e-14,
+      "ibias_a": 0.00015852635013429228,
+      "rlf_ohm": 541.7638860787571,
+      "clf_f": 5.377983784001253e-14
+    }
+  },
+  {
+    "source_sample_id": "ARC_000003",
+    "source_peaking_db": 5.779564934345563,
+    "source_dc_operating_valid": "pass",
+    "parameters": {
+      "w_finger_m": 2.1000000000000002e-06,
+      "l_m": 7.599999999999999e-08,
+      "rl_ohm": 110.21721060078369,
+      "rs_ohm": 298.12904303076704,
+      "cs_f": 1.313915889034673e-13,
+      "ibias_a": 0.0011407302549174838,
+      "rlf_ohm": 258.5539229117434,
+      "clf_f": 4.055364908764739e-14
+    }
+  }
+]
