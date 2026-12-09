@@ -1,0 +1,82 @@
+{
+  "original_stage3": {
+    "attempted": 500,
+    "ac_valid": 500,
+    "numeric_op_pass": 336,
+    "peaking_ge_3db": 249,
+    "peaking_ge_3db_and_numeric_op_pass": 164,
+    "high_peak_fraction_of_attempts": 0.498,
+    "high_peak_op_fraction_of_attempts": 0.328,
+    "median_peaking_db": 2.967655543584943
+  },
+  "new_all": {
+    "attempted": 147,
+    "ac_valid": 147,
+    "numeric_op_pass": 147,
+    "peaking_ge_3db": 108,
+    "peaking_ge_3db_and_numeric_op_pass": 108,
+    "high_peak_fraction_of_attempts": 0.7346938775510204,
+    "high_peak_op_fraction_of_attempts": 0.7346938775510204,
+    "median_peaking_db": 11.936402766032746
+  },
+  "group:rs_cs_grid": {
+    "attempted": 147,
+    "ac_valid": 147,
+    "numeric_op_pass": 147,
+    "peaking_ge_3db": 108,
+    "peaking_ge_3db_and_numeric_op_pass": 108,
+    "high_peak_fraction_of_attempts": 0.7346938775510204,
+    "high_peak_op_fraction_of_attempts": 0.7346938775510204,
+    "median_peaking_db": 11.936402766032746
+  },
+  "boundary_class:original_range_control": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 10,
+    "peaking_ge_3db_and_numeric_op_pass": 10,
+    "high_peak_fraction_of_attempts": 0.20408163265306123,
+    "high_peak_op_fraction_of_attempts": 0.20408163265306123,
+    "median_peaking_db": 0.0
+  },
+  "boundary_class:rl_ohm": {
+    "attempted": 98,
+    "ac_valid": 98,
+    "numeric_op_pass": 98,
+    "peaking_ge_3db": 98,
+    "peaking_ge_3db_and_numeric_op_pass": 98,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 18.01154364973076
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step2_v03_d458xwdq/CTLE_Dataset::IND_000050": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 49,
+    "peaking_ge_3db_and_numeric_op_pass": 49,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 11.936402766032746
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step2_v03_d458xwdq/CTLE_Dataset::IND_000103": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 49,
+    "peaking_ge_3db_and_numeric_op_pass": 49,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 22.051468450355166
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step2_v03_d458xwdq/CTLE_Dataset::IND_000145": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 10,
+    "peaking_ge_3db_and_numeric_op_pass": 10,
+    "high_peak_fraction_of_attempts": 0.20408163265306123,
+    "high_peak_op_fraction_of_attempts": 0.20408163265306123,
+    "median_peaking_db": 0.0
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": "0.3",
+  "topology_id": "ctle_ind_01",
+  "sample_prefix": "IND",
+  "variant_id": "ctle_ind_01_nf8_m1",
+  "config_sha256": "72c5c29dd1997de2d65790433e9e648a41f21dbb992e4b9a3dc2088e438431b8",
+  "template_sha256": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f",
+  "template_file": "template.scs",
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "port_aliases": {
+    "in_p": [
+      "net3"
+    ],
+    "in_n": [
+      "net4"
+    ],
+    "out_p": [
+      "Vout+"
+    ],
+    "out_n": [
+      "Vout-"
+    ]
+  },
+  "response_definition": "(out_p-out_n)/(in_p-in_n)",
+  "nodes": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-",
+    "vdd": "vdd!",
+    "ground": "0",
+    "source1": "net1",
+    "source2": "net2"
+  },
+  "sources": {
+    "supply": "V0",
+    "bias1": "I8",
+    "bias2": "I9"
+  },
+  "devices": [
+    {
+      "name": "M2",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout+",
+      "g": "net3",
+      "s": "net1",
+      "b": "net1",
+      "op_path": null,
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    },
+    {
+      "name": "M3",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout-",
+      "g": "net4",
+      "s": "net2",
+      "b": "net2",
+      "op_path": null,
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    }
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "lhs_linear",
+      "step": 1e-08
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "lhs_linear",
+      "step": 1e-09
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 75.0,
+      "max": 600.0,
+      "distribution": "lhs_log"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50.0,
+      "max": 1000.0,
+      "distribution": "lhs_log"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 3e-13,
+      "distribution": "lhs_log"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "lhs_log"
+    },
+    {
+      "field": "ind_h",
+      "netlist": "IND",
+      "distribution": "lhs_log",
+      "description": "Per-side ideal load inductance; retain Stage 2 exploratory range, not PDK-qualified.",
+      "min": 5e-10,
+      "max": 5e-09
+    }
+  ],
+  "body_layout_status": "unverified",
+  "region_mapping": null,
+  "current_sign_conventions": "Supply current negates mapped source positive-terminal current; bias sinks use their positive-terminal currents. Verify against ADE.",
+  "capacitance_definitions": null,
+  "native_voltage_sources": "Primitive OP; unavailable vgd/vgb/vbd derived from same primitive vgs/vds/vbs.",
+  "geometry_status": "unverified",
+  "dc_all_nodes": [
+    "Vout+",
+    "Vout-",
+    "net1",
+    "net2",
+    "net3",
+    "net4",
+    "net5",
+    "net6",
+    "vdd!"
+  ],
+  "parameter_declaration_policy": {
+    "existing": [],
+    "injected_in_generated_deck": [
+      "CL",
+      "CS",
+      "IND",
+      "L",
+      "RL",
+      "Rs",
+      "Vdc",
+      "Vdd",
+      "Vin",
+      "W",
+      "ibias"
+    ],
+    "source": "Verified circuit bindings and v0.3 configuration / sample parameters"
+  },
+  "fixed_design_variables": {},
+  "inductive_elements": [
+    {
+      "name": "L1",
+      "pins": [
+        "net5",
+        "vdd!"
+      ],
+      "kind": "inductor",
+      "properties": "l=IND"
+    },
+    {
+      "name": "L0",
+      "pins": [
+        "vdd!",
+        "net6"
+      ],
+      "kind": "inductor",
+      "properties": "l=IND"
+    }
+  ],
+  "source_netlist": "/home/minlei/simulation/3-ctle-ind/spectre/schematic/netlist/netlist",
+  "region_policy": "Raw region only; saturation margin diagnostic; subthreshold accepted for pilot; AC independent.",
+  "sweep": {
+    "mode": "ind_stage3b_v1",
+    "step": 2,
+    "count": 245
+  }
+}
