@@ -1,0 +1,122 @@
+{
+  "original_stage3": {
+    "attempted": 500,
+    "ac_valid": 500,
+    "numeric_op_pass": 336,
+    "peaking_ge_3db": 249,
+    "peaking_ge_3db_and_numeric_op_pass": 164,
+    "high_peak_fraction_of_attempts": 0.498,
+    "high_peak_op_fraction_of_attempts": 0.328,
+    "median_peaking_db": 2.967655543584943
+  },
+  "new_all": {
+    "attempted": 245,
+    "ac_valid": 245,
+    "numeric_op_pass": 245,
+    "peaking_ge_3db": 171,
+    "peaking_ge_3db_and_numeric_op_pass": 171,
+    "high_peak_fraction_of_attempts": 0.6979591836734694,
+    "high_peak_op_fraction_of_attempts": 0.6979591836734694,
+    "median_peaking_db": 8.759059748916167
+  },
+  "group:rl_ind_grid": {
+    "attempted": 245,
+    "ac_valid": 245,
+    "numeric_op_pass": 245,
+    "peaking_ge_3db": 171,
+    "peaking_ge_3db_and_numeric_op_pass": 171,
+    "high_peak_fraction_of_attempts": 0.6979591836734694,
+    "high_peak_op_fraction_of_attempts": 0.6979591836734694,
+    "median_peaking_db": 8.759059748916167
+  },
+  "boundary_class:ind_h": {
+    "attempted": 30,
+    "ac_valid": 30,
+    "numeric_op_pass": 30,
+    "peaking_ge_3db": 22,
+    "peaking_ge_3db_and_numeric_op_pass": 22,
+    "high_peak_fraction_of_attempts": 0.7333333333333333,
+    "high_peak_op_fraction_of_attempts": 0.7333333333333333,
+    "median_peaking_db": 13.754852395435076
+  },
+  "boundary_class:original_range_control": {
+    "attempted": 180,
+    "ac_valid": 180,
+    "numeric_op_pass": 180,
+    "peaking_ge_3db": 114,
+    "peaking_ge_3db_and_numeric_op_pass": 114,
+    "high_peak_fraction_of_attempts": 0.6333333333333333,
+    "high_peak_op_fraction_of_attempts": 0.6333333333333333,
+    "median_peaking_db": 6.062880967896506
+  },
+  "boundary_class:rl_ohm": {
+    "attempted": 30,
+    "ac_valid": 30,
+    "numeric_op_pass": 30,
+    "peaking_ge_3db": 30,
+    "peaking_ge_3db_and_numeric_op_pass": 30,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 20.80566645670389
+  },
+  "boundary_class:rl_ohm+ind_h": {
+    "attempted": 5,
+    "ac_valid": 5,
+    "numeric_op_pass": 5,
+    "peaking_ge_3db": 5,
+    "peaking_ge_3db_and_numeric_op_pass": 5,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 26.955679110601793
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 31,
+    "peaking_ge_3db_and_numeric_op_pass": 31,
+    "high_peak_fraction_of_attempts": 0.6326530612244898,
+    "high_peak_op_fraction_of_attempts": 0.6326530612244898,
+    "median_peaking_db": 8.006915886912946
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 49,
+    "peaking_ge_3db_and_numeric_op_pass": 49,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 14.910828720237824
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 30,
+    "peaking_ge_3db_and_numeric_op_pass": 30,
+    "high_peak_fraction_of_attempts": 0.6122448979591837,
+    "high_peak_op_fraction_of_attempts": 0.6122448979591837,
+    "median_peaking_db": 7.0794982951452585
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 33,
+    "peaking_ge_3db_and_numeric_op_pass": 33,
+    "high_peak_fraction_of_attempts": 0.673469387755102,
+    "high_peak_op_fraction_of_attempts": 0.673469387755102,
+    "median_peaking_db": 8.702190615377155
+  },
+  "reference_id:/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121": {
+    "attempted": 49,
+    "ac_valid": 49,
+    "numeric_op_pass": 49,
+    "peaking_ge_3db": 28,
+    "peaking_ge_3db_and_numeric_op_pass": 28,
+    "high_peak_fraction_of_attempts": 0.5714285714285714,
+    "high_peak_op_fraction_of_attempts": 0.5714285714285714,
+    "median_peaking_db": 5.968668302892333
+  }
+}

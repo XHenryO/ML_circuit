@@ -1,0 +1,5227 @@
+{
+  "mode": "ind_stage3b_v1",
+  "step": 2,
+  "seed": 43,
+  "count": 245,
+  "fields": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "parameter_header": [
+    "sample_id",
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "ind_field": "ind_h",
+  "original_dataset": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset",
+  "original_template_sha256": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f",
+  "original_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100.0,
+      600.0
+    ],
+    "rs_ohm": [
+      50.0,
+      1000.0
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ],
+    "ind_h": [
+      5e-10,
+      3.6e-09
+    ]
+  },
+  "target_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100.0,
+      160.0
+    ],
+    "rs_ohm": [
+      50.0,
+      1000.0
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ],
+    "ind_h": [
+      2.2e-09,
+      3.6e-09
+    ]
+  },
+  "experimental_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      75.0,
+      600.0
+    ],
+    "rs_ohm": [
+      50.0,
+      1000.0
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ],
+    "ind_h": [
+      5e-10,
+      5e-09
+    ]
+  },
+  "sampling_scales": {
+    "w_finger_m": "linear_grid",
+    "l_m": "linear_grid",
+    "rl_ohm": "log",
+    "rs_ohm": "log",
+    "cs_f": "log",
+    "ibias_a": "log",
+    "ind_h": "log"
+  },
+  "rl_grid_ohm": [
+    75.0,
+    100.0,
+    125.0,
+    160.0,
+    250.0,
+    400.0,
+    600.0
+  ],
+  "ind_grid_h": [
+    5e-10,
+    1e-09,
+    1.8000000000000002e-09,
+    2.2000000000000003e-09,
+    3.0000000000000004e-09,
+    3.6000000000000004e-09,
+    5e-09
+  ],
+  "rs_grid_ohm": [
+    50.0,
+    100.0,
+    200.0,
+    300.0,
+    500.0,
+    750.0,
+    1000.0
+  ],
+  "cs_grid_f": [
+    1.0000000000000002e-14,
+    2.0000000000000003e-14,
+    4.0000000000000006e-14,
+    7.500000000000001e-14,
+    1e-13,
+    2e-13,
+    3.0000000000000003e-13
+  ],
+  "references": [
+    {
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "sample_id": "IND_000001",
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 528.9908697112766,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.979258632820784e-09
+      },
+      "metrics": {
+        "lf_gain_db": -1.59003527845716,
+        "peak_gain_db": -1.59003527845716,
+        "peaking_db": 0.0,
+        "peak_frequency_hz": 100000.0,
+        "peak_minus_3db_lower_hz": null,
+        "peak_minus_3db_upper_hz": 10559830002.404388,
+        "peak_minus_3db_width_hz": null,
+        "peak_minus_3db_width_decades": null,
+        "lower_crossing_censored": true,
+        "upper_crossing_censored": false,
+        "peak_at_upper_edge": false,
+        "peak_at_lower_edge": true
+      }
+    },
+    {
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "sample_id": "IND_000434",
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 144.49962778562613,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 6.885707770239212e-10
+      },
+      "metrics": {
+        "lf_gain_db": -5.002024390241631,
+        "peak_gain_db": -1.3703911135183697,
+        "peaking_db": 3.631633276723261,
+        "peak_frequency_hz": 23173946499.684795,
+        "peak_minus_3db_lower_hz": 4670793163.341705,
+        "peak_minus_3db_upper_hz": 50732422094.29437,
+        "peak_minus_3db_width_hz": 46061628930.95267,
+        "peak_minus_3db_width_decades": 1.0358949612725952,
+        "lower_crossing_censored": false,
+        "upper_crossing_censored": false,
+        "peak_at_upper_edge": false,
+        "peak_at_lower_edge": false
+      }
+    },
+    {
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "sample_id": "IND_000175",
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 576.2441642915891,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 7.199323924868087e-10
+      },
+      "metrics": {
+        "lf_gain_db": -1.3245956516262134,
+        "peak_gain_db": 4.01866352239222,
+        "peaking_db": 5.343259174018433,
+        "peak_frequency_hz": 4897788193.684477,
+        "peak_minus_3db_lower_hz": 1064861260.4570224,
+        "peak_minus_3db_upper_hz": 17339966436.011135,
+        "peak_minus_3db_width_hz": 16275105175.554113,
+        "peak_minus_3db_width_decades": 1.2117552247674135,
+        "lower_crossing_censored": false,
+        "upper_crossing_censored": false,
+        "peak_at_upper_edge": false,
+        "peak_at_lower_edge": false
+      }
+    },
+    {
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "sample_id": "IND_000011",
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 158.72557424975804,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.43339229896539e-09
+      },
+      "metrics": {
+        "lf_gain_db": -16.168403104979774,
+        "peak_gain_db": -5.5889387584703,
+        "peaking_db": 10.579464346509475,
+        "peak_frequency_hz": 15135612484.362072,
+        "peak_minus_3db_lower_hz": 10653461717.981451,
+        "peak_minus_3db_upper_hz": 21603300806.719093,
+        "peak_minus_3db_width_hz": 10949839088.737642,
+        "peak_minus_3db_width_decades": 0.30702936321874835,
+        "lower_crossing_censored": false,
+        "upper_crossing_censored": false,
+        "peak_at_upper_edge": false,
+        "peak_at_lower_edge": false
+      }
+    },
+    {
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "sample_id": "IND_000121",
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 130.9153587690024,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.5724549851644848e-09
+      },
+      "metrics": {
+        "lf_gain_db": -12.60009779814557,
+        "peak_gain_db": -0.6984319513764992,
+        "peaking_db": 11.901665846769072,
+        "peak_frequency_hz": 14962356560.944359,
+        "peak_minus_3db_lower_hz": 11110971663.396717,
+        "peak_minus_3db_upper_hz": 19463932708.144863,
+        "peak_minus_3db_width_hz": 8352961044.748146,
+        "peak_minus_3db_width_decades": 0.24347855445396915,
+        "lower_crossing_censored": false,
+        "upper_crossing_censored": false,
+        "peak_at_upper_edge": false,
+        "peak_at_lower_edge": false
+      }
+    }
+  ],
+  "reference_op_checks": [
+    "parameter_valid",
+    "dc_success",
+    "op_data_pass",
+    "saturation_pass",
+    "voltage_pass",
+    "bias_pass",
+    "node_pass",
+    "symmetry_pass",
+    "power_pass",
+    "body_junction_pass"
+  ],
+  "step1_dataset": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset",
+  "step2_dataset": null,
+  "op_policy": "Numerical OP checks, unknown region allowed provisionally. No AC or OP rejection of attempted points. 40 exploratory and 160 guided LHS; guidance uses historical 15-NN OP score, 24 candidate LHS designs and 500 marginal-preserving swap trials only.",
+  "original_summary": {
+    "attempted": 500,
+    "ac_valid": 500,
+    "numeric_op_pass": 336,
+    "peaking_ge_3db": 249,
+    "peaking_ge_3db_and_numeric_op_pass": 164,
+    "high_peak_fraction_of_attempts": 0.498,
+    "high_peak_op_fraction_of_attempts": 0.328,
+    "median_peaking_db": 2.967655543584943
+  },
+  "samples": [
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000001"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8849821471890378
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000002"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8849821471890378
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000003"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8849821471890378
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000004"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8849821471890378
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000005"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8849821471890378
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000006"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8849821471890378
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000007"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm+ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8849821471890378
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000008"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8799761962520503
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000009"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8799761962520503
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000010"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8799761962520503
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000011"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8799761962520503
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000012"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8799761962520503
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000013"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8799761962520503
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000014"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8799761962520503
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000015"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8749702453150628
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000016"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8749702453150628
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000017"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8749702453150628
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000018"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8749702453150628
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000019"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8749702453150628
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000020"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8749702453150628
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000021"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8749702453150628
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000022"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8679619140032805
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000023"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8679619140032805
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000024"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8679619140032805
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000025"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8679619140032805
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000026"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8679619140032805
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000027"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8679619140032805
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000028"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8679619140032805
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000029"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8499404906301258
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000030"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8499404906301258
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000031"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8499404906301258
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000032"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8499404906301258
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000033"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8499404906301258
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000034"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8499404906301258
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000035"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8499404906301258
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000036"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8199047850082012
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000037"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8199047850082012
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000038"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8199047850082012
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000039"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8199047850082012
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000040"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8199047850082012
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000041"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8199047850082012
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000042"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8199047850082012
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000043"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7798571775123018
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000044"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7798571775123018
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000045"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7798571775123018
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000046"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7798571775123018
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000047"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7798571775123018
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000048"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7798571775123018
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.04e-06,
+        "l_m": 6.300000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 694.150918133625,
+        "cs_f": 1.9995570643178802e-14,
+        "ibias_a": 0.00020023803747949712,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000049"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000001",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7798571775123018
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000050"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8694022693755656
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000051"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8694022693755656
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000052"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8694022693755656
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000053"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8694022693755656
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000054"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8694022693755656
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000055"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8694022693755656
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000056"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm+ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8694022693755656
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000057"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8592030258340875
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000058"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8592030258340875
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000059"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8592030258340875
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000060"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8592030258340875
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000061"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8592030258340875
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000062"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8592030258340875
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000063"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8592030258340875
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000064"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8490037822926094
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000065"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8490037822926094
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000066"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8490037822926094
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000067"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8490037822926094
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000068"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8490037822926094
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000069"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8490037822926094
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000070"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8490037822926094
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000071"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8347248413345401
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000072"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8347248413345401
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000073"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8347248413345401
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000074"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8347248413345401
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000075"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8347248413345401
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000076"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8347248413345401
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000077"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8347248413345401
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000078"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7980075645852188
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000079"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7980075645852188
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000080"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7980075645852188
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000081"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7980075645852188
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000082"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7980075645852188
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000083"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7980075645852188
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000084"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7980075645852188
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000085"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.73681210333635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000086"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.73681210333635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000087"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.73681210333635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000088"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.73681210333635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000089"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.73681210333635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000090"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.73681210333635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000091"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.73681210333635
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000092"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.6552181550045251
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000093"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.6552181550045251
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000094"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.6552181550045251
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000095"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.6552181550045251
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000096"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.6552181550045251
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000097"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.6552181550045251
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.57e-06,
+        "l_m": 2.04e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 128.08764739028797,
+        "cs_f": 1.688177950351871e-13,
+        "ibias_a": 0.0004079697416591249,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000098"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000434",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.6552181550045251
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000099"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.814496345512059
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000100"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.814496345512059
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000101"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.814496345512059
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000102"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.814496345512059
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000103"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.814496345512059
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000104"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.814496345512059
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000105"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm+ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.814496345512059
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000106"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.785995127349412
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000107"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.785995127349412
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000108"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.785995127349412
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000109"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.785995127349412
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000110"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.785995127349412
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000111"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.785995127349412
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000112"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.785995127349412
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000113"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.757493909186765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000114"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.757493909186765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000115"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.757493909186765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000116"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.757493909186765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000117"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.757493909186765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000118"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.757493909186765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000119"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.757493909186765
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000120"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7175922037590592
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000121"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7175922037590592
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000122"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7175922037590592
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000123"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7175922037590592
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000124"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7175922037590592
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000125"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7175922037590592
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000126"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.7175922037590592
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000127"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.61498781837353
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000128"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.61498781837353
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000129"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.61498781837353
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000130"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.61498781837353
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000131"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.61498781837353
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000132"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.61498781837353
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000133"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.61498781837353
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000134"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.44398050939764794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000135"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.44398050939764794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000136"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.44398050939764794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000137"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.44398050939764794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000138"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.44398050939764794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000139"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.44398050939764794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000140"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.44398050939764794
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000141"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.21597076409647187
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000142"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.21597076409647187
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000143"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.21597076409647187
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000144"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.21597076409647187
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000145"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.21597076409647187
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000146"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.21597076409647187
+    },
+    {
+      "parameters": {
+        "w_finger_m": 8.5e-07,
+        "l_m": 3.1e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 604.8165044324584,
+        "cs_f": 2.7356681906028017e-13,
+        "ibias_a": 0.0011400487265058803,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000147"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset::IND_000175",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.21597076409647187
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000148"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8903054415086651
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000149"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8903054415086651
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000150"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8903054415086651
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000151"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8903054415086651
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000152"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8903054415086651
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000153"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8903054415086651
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 75.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000154"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm+ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8903054415086651
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000155"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8870739220115536
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000156"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8870739220115536
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000157"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8870739220115536
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000158"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8870739220115536
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000159"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8870739220115536
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000160"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8870739220115536
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 100.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000161"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8870739220115536
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000162"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8838424025144419
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000163"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8838424025144419
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000164"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8838424025144419
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000165"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8838424025144419
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000166"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8838424025144419
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000167"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8838424025144419
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 125.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000168"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8838424025144419
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000169"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8793182752184856
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000170"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8793182752184856
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000171"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8793182752184856
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000172"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8793182752184856
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000173"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8793182752184856
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000174"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8793182752184856
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 160.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000175"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8793182752184856
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000176"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8676848050288837
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000177"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8676848050288837
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000178"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8676848050288837
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000179"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8676848050288837
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000180"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8676848050288837
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000181"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8676848050288837
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 250.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000182"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8676848050288837
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000183"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8482956880462139
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000184"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8482956880462139
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000185"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8482956880462139
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000186"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8482956880462139
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000187"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8482956880462139
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000188"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8482956880462139
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 400.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000189"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8482956880462139
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000190"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8224435320693209
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000191"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8224435320693209
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000192"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8224435320693209
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000193"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8224435320693209
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000194"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8224435320693209
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000195"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8224435320693209
+    },
+    {
+      "parameters": {
+        "w_finger_m": 9.5e-07,
+        "l_m": 1.53e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 992.7396921682783,
+        "cs_f": 1.2189425962120282e-14,
+        "ibias_a": 0.0001292607798844652,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000196"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000011",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8224435320693209
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000197"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8885926976607192
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000198"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8885926976607192
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000199"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8885926976607192
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000200"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8885926976607192
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000201"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8885926976607192
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000202"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8885926976607192
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000203"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "rl_ohm+ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8885926976607192
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000204"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8847902635476257
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000205"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8847902635476257
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000206"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8847902635476257
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000207"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8847902635476257
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000208"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8847902635476257
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000209"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8847902635476257
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000210"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8847902635476257
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000211"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8809878294345321
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000212"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8809878294345321
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000213"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8809878294345321
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000214"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8809878294345321
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000215"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8809878294345321
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000216"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8809878294345321
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000217"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8809878294345321
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000218"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8756644216762011
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000219"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8756644216762011
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000220"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8756644216762011
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000221"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8756644216762011
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000222"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8756644216762011
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000223"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8756644216762011
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000224"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8756644216762011
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000225"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8619756588690641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000226"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8619756588690641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000227"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8619756588690641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000228"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8619756588690641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000229"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8619756588690641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000230"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8619756588690641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 250.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000231"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8619756588690641
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000232"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8391610541905027
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000233"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8391610541905027
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000234"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8391610541905027
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000235"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8391610541905027
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000236"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8391610541905027
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000237"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8391610541905027
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 400.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000238"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.8391610541905027
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-10,
+        "sample_id": "IND_000239"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.808741581285754
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1e-09,
+        "sample_id": "IND_000240"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.808741581285754
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 1.8000000000000002e-09,
+        "sample_id": "IND_000241"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.808741581285754
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 2.2000000000000003e-09,
+        "sample_id": "IND_000242"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.808741581285754
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.0000000000000004e-09,
+        "sample_id": "IND_000243"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.808741581285754
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 3.6000000000000004e-09,
+        "sample_id": "IND_000244"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "original_range_control",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.808741581285754
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.7e-07,
+        "l_m": 8.500000000000001e-08,
+        "rl_ohm": 600.0,
+        "rs_ohm": 53.31597634348279,
+        "cs_f": 9.067295934669996e-14,
+        "ibias_a": 0.0001520973645237434,
+        "ind_h": 5e-09,
+        "sample_id": "IND_000245"
+      },
+      "group": "rl_ind_grid",
+      "reference_id": "/mnt/hgfs/Inverse-main/dataset/setup/Ind/stage3b_step1_v03_900xbd0z/CTLE_Dataset::IND_000121",
+      "origin": "full_factorial",
+      "boundary_class": "ind_h",
+      "overlaps_original_stage3": false,
+      "overlaps_prior_dataset": false,
+      "estimated_op_score": null,
+      "ideal_vout_cm_v": 0.808741581285754
+    }
+  ]
+}
