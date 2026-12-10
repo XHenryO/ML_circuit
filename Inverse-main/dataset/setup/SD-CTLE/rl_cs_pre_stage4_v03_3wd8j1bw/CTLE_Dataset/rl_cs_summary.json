@@ -1,0 +1,14 @@
+{
+  "A": {
+    "attempted": 30,
+    "ac_valid": 30,
+    "numeric_op_pass": 30,
+    "target_region_and_numeric_op_pass": 17
+  },
+  "B": {
+    "attempted": 30,
+    "ac_valid": 30,
+    "numeric_op_pass": 30,
+    "target_region_and_numeric_op_pass": 21
+  }
+}

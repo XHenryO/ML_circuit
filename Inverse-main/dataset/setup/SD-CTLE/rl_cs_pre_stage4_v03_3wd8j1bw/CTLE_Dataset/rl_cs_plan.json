@@ -1,0 +1,1411 @@
+{
+  "mode": "sd_rl_cs_pre_stage4_v1",
+  "count": 62,
+  "reference_count": 2,
+  "references": [
+    {
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_dataset": "/mnt/hgfs/Inverse-main/dataset/setup/SD-CTLE/joint500_v03_g6th_4zh/CTLE_Dataset",
+      "source_sample_id": "SD_000450",
+      "source_parameter_strings": {
+        "w_finger_m": "1.8299999999999998e-06",
+        "l_m": "3.3e-08",
+        "rl_ohm": "121.94970790259369",
+        "rs_ohm": "846.544236780563",
+        "cs_f": "6.223609418351029e-14",
+        "ibias_a": "0.0008290346839268302"
+      },
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 121.94970790259369,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 6.223609418351029e-14,
+        "ibias_a": 0.0008290346839268302
+      },
+      "source_validation": {
+        "sample_id": "SD_000450",
+        "parameter_valid": "pass",
+        "run_status": "completed",
+        "dc_success": "pass",
+        "ac_success": "pass",
+        "op_data_pass": "pass",
+        "region_pass": "unknown",
+        "saturation_pass": "pass",
+        "voltage_pass": "pass",
+        "bias_pass": "pass",
+        "node_pass": "pass",
+        "symmetry_pass": "pass",
+        "power_pass": "pass",
+        "body_junction_pass": "pass",
+        "frequency_grid_pass": "pass",
+        "ac_data_pass": "pass",
+        "dc_operating_valid": "unknown",
+        "reliability_status": "unknown",
+        "body_layout_status": "unverified",
+        "reliability_verified": "false",
+        "final_valid": "false",
+        "release_verified": "false",
+        "failure_reason": "REGION_UNKNOWN;LOG_REVIEW;SOA_UNVERIFIED;BODY_LAYOUT_UNVERIFIED",
+        "reasons_json": "[{\"code\":\"REGION_UNKNOWN\",\"severity\":\"review\",\"scope\":\"M2\",\"measured\":3.0,\"limit\":null,\"message\":\"Region code requires verified ADE mapping\"},{\"code\":\"REGION_UNKNOWN\",\"severity\":\"review\",\"scope\":\"M3\",\"measured\":3.0,\"limit\":null,\"message\":\"Region code requires verified ADE mapping\"},{\"code\":\"LOG_REVIEW\",\"severity\":\"review\",\"scope\":\"spectre\",\"measured\":8,\"limit\":0,\"message\":\"LOG_REVIEW\"},{\"code\":\"SOA_UNVERIFIED\",\"severity\":\"review\",\"scope\":\"devices\",\"measured\":null,\"limit\":null,\"message\":\"SOA_UNVERIFIED\"},{\"code\":\"BODY_LAYOUT_UNVERIFIED\",\"severity\":\"review\",\"scope\":\"devices\",\"measured\":null,\"limit\":null,\"message\":\"BODY_LAYOUT_UNVERIFIED\"}]",
+        "simulation_time_s": "2.391181801998755",
+        "warning_count": "8"
+      },
+      "source_ac_pass": true,
+      "source_numeric_op_pass": true,
+      "source_metrics": {
+        "lf_gain_db": -13.512152714412988,
+        "peak_gain_db": -3.7423750325041882,
+        "peaking_db": 9.7697776819088,
+        "peak_frequency_hz": 19275249131.909367,
+        "peak_relative_3db_upper_hz": 50602156933.92361,
+        "upper_bw_censored": false,
+        "peak_at_upper_edge": false
+      },
+      "source_report_delta": {
+        "peak_frequency_ghz": 0.0002491319093671507,
+        "peaking_db": -0.00022231809120043522,
+        "peak_gain_db": -0.0003750325041882441
+      },
+      "source_report_matches_rounded": true,
+      "source_parameters_sha256": "247fdad8871acfa39ce4fbcb6b18b83d2b293cdb2808323dc26920cb736ae4fd",
+      "source_validation_sha256": "468bc8f790313a6debc9904f97ee4cd6ffde6525f1f308b3164862ae95d111b4",
+      "source_ac_sha256": "6c9fddf6e0def73949c5a3e8170432ae0cadd860bc833cf002df37fbf9c90db1"
+    },
+    {
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_dataset": "/mnt/hgfs/Inverse-main/dataset/setup/SD-CTLE/stage3b_both_v03_tohupl03/CTLE_Dataset",
+      "source_sample_id": "SD_000114",
+      "source_parameter_strings": {
+        "w_finger_m": "1.24e-06",
+        "l_m": "3.4999999999999996e-08",
+        "rl_ohm": "220.79343059739173",
+        "rs_ohm": "597.8188539330943",
+        "cs_f": "1.0373197958525287e-13",
+        "ibias_a": "0.0013547517081387078"
+      },
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.79343059739173,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1.0373197958525287e-13,
+        "ibias_a": 0.0013547517081387078
+      },
+      "source_validation": {
+        "sample_id": "SD_000114",
+        "parameter_valid": "pass",
+        "run_status": "completed",
+        "dc_success": "pass",
+        "ac_success": "pass",
+        "op_data_pass": "pass",
+        "region_pass": "unknown",
+        "saturation_pass": "pass",
+        "voltage_pass": "pass",
+        "bias_pass": "pass",
+        "node_pass": "pass",
+        "symmetry_pass": "pass",
+        "power_pass": "pass",
+        "body_junction_pass": "pass",
+        "frequency_grid_pass": "pass",
+        "ac_data_pass": "pass",
+        "dc_operating_valid": "unknown",
+        "reliability_status": "unknown",
+        "body_layout_status": "unverified",
+        "reliability_verified": "false",
+        "final_valid": "false",
+        "release_verified": "false",
+        "failure_reason": "REGION_UNKNOWN;LOG_REVIEW;SOA_UNVERIFIED;BODY_LAYOUT_UNVERIFIED",
+        "reasons_json": "[{\"code\":\"REGION_UNKNOWN\",\"severity\":\"review\",\"scope\":\"M2\",\"measured\":2.0,\"limit\":null,\"message\":\"Region code requires verified ADE mapping\"},{\"code\":\"REGION_UNKNOWN\",\"severity\":\"review\",\"scope\":\"M3\",\"measured\":2.0,\"limit\":null,\"message\":\"Region code requires verified ADE mapping\"},{\"code\":\"LOG_REVIEW\",\"severity\":\"review\",\"scope\":\"spectre\",\"measured\":8,\"limit\":0,\"message\":\"LOG_REVIEW\"},{\"code\":\"SOA_UNVERIFIED\",\"severity\":\"review\",\"scope\":\"devices\",\"measured\":null,\"limit\":null,\"message\":\"SOA_UNVERIFIED\"},{\"code\":\"BODY_LAYOUT_UNVERIFIED\",\"severity\":\"review\",\"scope\":\"devices\",\"measured\":null,\"limit\":null,\"message\":\"BODY_LAYOUT_UNVERIFIED\"}]",
+        "simulation_time_s": "2.709938076994149",
+        "warning_count": "8"
+      },
+      "source_ac_pass": true,
+      "source_numeric_op_pass": true,
+      "source_metrics": {
+        "lf_gain_db": -6.175452134981841,
+        "peak_gain_db": 1.30836218961454,
+        "peaking_db": 7.483814324596381,
+        "peak_frequency_hz": 12302687708.123812,
+        "peak_relative_3db_upper_hz": 32835894030.996307,
+        "upper_bw_censored": false,
+        "peak_at_upper_edge": false
+      },
+      "source_report_delta": {
+        "peak_frequency_ghz": -0.000312291876189974,
+        "peaking_db": -0.00018567540361935642,
+        "peak_gain_db": 0.0003621896145400427
+      },
+      "source_report_matches_rounded": true,
+      "source_parameters_sha256": "b8bb8a133308f69566141ec1036962a6aab160c027c847f0af48d3098d5f16c9",
+      "source_validation_sha256": "3893bd162f4c7f2582989c2ac52faa0a9107135498179ad0b29e70fc6b7e7871",
+      "source_ac_sha256": "64aec24d2e8844309c908650eea13443a3d7338b85cb55d21acc9b09d163c1f0"
+    }
+  ],
+  "original_template_sha256": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+  "original_dataset": "/mnt/hgfs/Inverse-main/dataset/setup/SD-CTLE/joint500_v03_g6th_4zh/CTLE_Dataset",
+  "experimental_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100.0,
+      600.0
+    ],
+    "rs_ohm": [
+      50.0,
+      2000.0
+    ],
+    "cs_f": [
+      1e-14,
+      6.000000000000001e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ]
+  },
+  "original_ranges": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100.0,
+      600.0
+    ],
+    "rs_ohm": [
+      50.0,
+      1000.0
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ]
+  },
+  "rl_grid_ohm": [
+    100.0,
+    125.0,
+    160.0,
+    220.0,
+    300.0
+  ],
+  "cs_grid_f": [
+    2.0000000000000003e-14,
+    3.5e-14,
+    5e-14,
+    7.500000000000001e-14,
+    1e-13,
+    1.5000000000000002e-13
+  ],
+  "reference_op_checks": [
+    "parameter_valid",
+    "dc_success",
+    "op_data_pass",
+    "saturation_pass",
+    "voltage_pass",
+    "bias_pass",
+    "node_pass",
+    "symmetry_pass",
+    "power_pass",
+    "body_junction_pass"
+  ],
+  "reference_gate_policy": "Both historical and reproduced AC and provisional numeric OP must pass. Region unknown allowed but not certified. Metric deltas diagnostic only.",
+  "samples": [
+    {
+      "groups": [
+        "reference_reproduction"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 121.94970790259369,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 6.223609418351029e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000001"
+      },
+      "ideal_vout_cm_v": 0.798899462454004
+    },
+    {
+      "groups": [
+        "reference_reproduction"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.79343059739173,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1.0373197958525287e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000002"
+      },
+      "ideal_vout_cm_v": 0.6008797227523783
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000003"
+      },
+      "ideal_vout_cm_v": 0.817096531607317
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000004"
+      },
+      "ideal_vout_cm_v": 0.817096531607317
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000005"
+      },
+      "ideal_vout_cm_v": 0.817096531607317
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000006"
+      },
+      "ideal_vout_cm_v": 0.817096531607317
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000007"
+      },
+      "ideal_vout_cm_v": 0.817096531607317
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000008"
+      },
+      "ideal_vout_cm_v": 0.817096531607317
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000009"
+      },
+      "ideal_vout_cm_v": 0.7963706645091463
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000010"
+      },
+      "ideal_vout_cm_v": 0.7963706645091463
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000011"
+      },
+      "ideal_vout_cm_v": 0.7963706645091463
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000012"
+      },
+      "ideal_vout_cm_v": 0.7963706645091463
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000013"
+      },
+      "ideal_vout_cm_v": 0.7963706645091463
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000014"
+      },
+      "ideal_vout_cm_v": 0.7963706645091463
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000015"
+      },
+      "ideal_vout_cm_v": 0.7673544505717071
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000016"
+      },
+      "ideal_vout_cm_v": 0.7673544505717071
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000017"
+      },
+      "ideal_vout_cm_v": 0.7673544505717071
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000018"
+      },
+      "ideal_vout_cm_v": 0.7673544505717071
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000019"
+      },
+      "ideal_vout_cm_v": 0.7673544505717071
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000020"
+      },
+      "ideal_vout_cm_v": 0.7673544505717071
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000021"
+      },
+      "ideal_vout_cm_v": 0.7176123695360974
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000022"
+      },
+      "ideal_vout_cm_v": 0.7176123695360974
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000023"
+      },
+      "ideal_vout_cm_v": 0.7176123695360974
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000024"
+      },
+      "ideal_vout_cm_v": 0.7176123695360974
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000025"
+      },
+      "ideal_vout_cm_v": 0.7176123695360974
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000026"
+      },
+      "ideal_vout_cm_v": 0.7176123695360974
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000027"
+      },
+      "ideal_vout_cm_v": 0.651289594821951
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000028"
+      },
+      "ideal_vout_cm_v": 0.651289594821951
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000029"
+      },
+      "ideal_vout_cm_v": 0.651289594821951
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000030"
+      },
+      "ideal_vout_cm_v": 0.651289594821951
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000031"
+      },
+      "ideal_vout_cm_v": 0.651289594821951
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "A",
+      "source_stage": "Stage3A",
+      "source_batch": "joint500_v03_g6th_4zh",
+      "source_sample_id": "SD_000450",
+      "parameters": {
+        "w_finger_m": 1.8299999999999998e-06,
+        "l_m": 3.3e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 846.544236780563,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0008290346839268302,
+        "sample_id": "SD_000032"
+      },
+      "ideal_vout_cm_v": 0.651289594821951
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000033"
+      },
+      "ideal_vout_cm_v": 0.7645248291861293
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000034"
+      },
+      "ideal_vout_cm_v": 0.7645248291861293
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000035"
+      },
+      "ideal_vout_cm_v": 0.7645248291861293
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000036"
+      },
+      "ideal_vout_cm_v": 0.7645248291861293
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000037"
+      },
+      "ideal_vout_cm_v": 0.7645248291861293
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 100.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000038"
+      },
+      "ideal_vout_cm_v": 0.7645248291861293
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000039"
+      },
+      "ideal_vout_cm_v": 0.7306560364826615
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000040"
+      },
+      "ideal_vout_cm_v": 0.7306560364826615
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000041"
+      },
+      "ideal_vout_cm_v": 0.7306560364826615
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000042"
+      },
+      "ideal_vout_cm_v": 0.7306560364826615
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000043"
+      },
+      "ideal_vout_cm_v": 0.7306560364826615
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 125.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000044"
+      },
+      "ideal_vout_cm_v": 0.7306560364826615
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000045"
+      },
+      "ideal_vout_cm_v": 0.6832397266978067
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000046"
+      },
+      "ideal_vout_cm_v": 0.6832397266978067
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000047"
+      },
+      "ideal_vout_cm_v": 0.6832397266978067
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000048"
+      },
+      "ideal_vout_cm_v": 0.6832397266978067
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000049"
+      },
+      "ideal_vout_cm_v": 0.6832397266978067
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 160.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000050"
+      },
+      "ideal_vout_cm_v": 0.6832397266978067
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000051"
+      },
+      "ideal_vout_cm_v": 0.6019546242094843
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000052"
+      },
+      "ideal_vout_cm_v": 0.6019546242094843
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000053"
+      },
+      "ideal_vout_cm_v": 0.6019546242094843
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000054"
+      },
+      "ideal_vout_cm_v": 0.6019546242094843
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000055"
+      },
+      "ideal_vout_cm_v": 0.6019546242094843
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 220.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000056"
+      },
+      "ideal_vout_cm_v": 0.6019546242094843
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 2.0000000000000003e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000057"
+      },
+      "ideal_vout_cm_v": 0.4935744875583877
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 3.5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000058"
+      },
+      "ideal_vout_cm_v": 0.4935744875583877
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 5e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000059"
+      },
+      "ideal_vout_cm_v": 0.4935744875583877
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 7.500000000000001e-14,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000060"
+      },
+      "ideal_vout_cm_v": 0.4935744875583877
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000061"
+      },
+      "ideal_vout_cm_v": 0.4935744875583877
+    },
+    {
+      "groups": [
+        "rl_cs_grid"
+      ],
+      "reference_label": "B",
+      "source_stage": "Stage3B",
+      "source_batch": "stage3b_both_v03_tohupl03",
+      "source_sample_id": "SD_000114",
+      "parameters": {
+        "w_finger_m": 1.24e-06,
+        "l_m": 3.4999999999999996e-08,
+        "rl_ohm": 300.0,
+        "rs_ohm": 597.8188539330943,
+        "cs_f": 1.5000000000000002e-13,
+        "ibias_a": 0.0013547517081387078,
+        "sample_id": "SD_000062"
+      },
+      "ideal_vout_cm_v": 0.4935744875583877
+    }
+  ]
+}
