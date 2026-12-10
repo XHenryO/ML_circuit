@@ -1,0 +1,84 @@
+[
+  {
+    "reference_label": "A",
+    "source_batch": "lhs500_v03_urc2h5t2",
+    "source_sample_id": "ARC_000476",
+    "source_directory": "/mnt/hgfs/Inverse-main/dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC",
+    "source_config_checked": true,
+    "source_peaking_db": 5.455521547058206,
+    "source_peak_frequency_ghz": 34.27677865464505,
+    "source_peak_gain_db": -9.070867415048493,
+    "source_dc_operating_valid": "pass",
+    "source_ac_data_pass": "pass",
+    "source_reliability_status": "unknown",
+    "source_final_valid": "false",
+    "parameters": {
+      "w_finger_m": 2.29e-06,
+      "l_m": 1.95e-07,
+      "rl_ohm": 103.46103564264175,
+      "rs_ohm": 594.0799017261102,
+      "cs_f": 1.0781581274439338e-13,
+      "ibias_a": 0.0002806062350967267,
+      "rlf_ohm": 504.3781717881724,
+      "clf_f": 2.82405515405963e-14
+    },
+    "parameters_csv_raw": {
+      "w_finger_m": "2.29e-06",
+      "l_m": "1.95e-07",
+      "rl_ohm": "103.46103564264175",
+      "rs_ohm": "594.0799017261102",
+      "cs_f": "1.0781581274439338e-13",
+      "ibias_a": "0.0002806062350967267",
+      "rlf_ohm": "504.3781717881724",
+      "clf_f": "2.82405515405963e-14"
+    },
+    "source_sha256": {
+      "parameters.csv": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0",
+      "validation.csv": "f7a496ca99c13f7c28ee7068b9c2e026b1f1f5b7961ecdab9b4c76957e5ebfd2",
+      "ac_response.npz": "fdfe6ba71ff74ece4c166ee2878fde11ae8beecf9e2e80bfc0b1fe5ace7b89af"
+    },
+    "source_frequency_sha256": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "source_config_sha256": "cc6f256beb0c0157a43b38de5267c589e23187f076b4cec54346ff834f864417"
+  },
+  {
+    "reference_label": "B",
+    "source_batch": "stage3b592_v03_3bb9c0ku",
+    "source_sample_id": "ARC_000198",
+    "source_directory": "/mnt/hgfs/Inverse-main/dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC",
+    "source_config_checked": true,
+    "source_peaking_db": 9.394198490258386,
+    "source_peak_frequency_ghz": 12.445146117713817,
+    "source_peak_gain_db": 1.1842026397775687,
+    "source_dc_operating_valid": "pass",
+    "source_ac_data_pass": "pass",
+    "source_reliability_status": "unknown",
+    "source_final_valid": "false",
+    "parameters": {
+      "w_finger_m": 2.61e-06,
+      "l_m": 7.599999999999999e-08,
+      "rl_ohm": 176.10256522499364,
+      "rs_ohm": 712.995616098618,
+      "cs_f": 9.284415208696825e-14,
+      "ibias_a": 0.001190379254725571,
+      "rlf_ohm": 683.3489030192909,
+      "clf_f": 4.2278423623995594e-14
+    },
+    "parameters_csv_raw": {
+      "w_finger_m": "2.61e-06",
+      "l_m": "7.599999999999999e-08",
+      "rl_ohm": "176.10256522499364",
+      "rs_ohm": "712.995616098618",
+      "cs_f": "9.284415208696825e-14",
+      "ibias_a": "0.001190379254725571",
+      "rlf_ohm": "683.3489030192909",
+      "clf_f": "4.2278423623995594e-14"
+    },
+    "source_sha256": {
+      "parameters.csv": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f",
+      "validation.csv": "cdccc3386608b076b7b99496f1337714eb8b5a841ad7c2eaa9d70278c0faeb9c",
+      "ac_response.npz": "a3f07b64dd2374189efd0a7cc088c673cd4e30fe77bf80aa6353a5077431fb1b"
+    },
+    "source_frequency_sha256": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "source_config_sha256": "e90a6dc9823daf1977e0cd74a05523b951f72d9a8adf46f175baf61c5fdeb756"
+  }
+]

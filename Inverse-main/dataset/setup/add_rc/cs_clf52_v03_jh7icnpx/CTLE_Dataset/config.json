@@ -1,0 +1,135 @@
+{
+  "schema_version": "0.3",
+  "dataset_version": "1.0",
+  "pdk_library": "tsmcN28",
+  "mos_cell": "nmos_rf_ulvt_nw",
+  "model_include": "/home/minlei/iPDK/iPDK_CRN28HPC/models/spectre/toplevel.scs",
+  "model_section": "top_tt",
+  "corner": "TT",
+  "temperature_c": 27,
+  "tnom_c": 27,
+  "vdd_v": 0.9,
+  "vin_cm_v": 0.5,
+  "vac_per_side_v": 0.5,
+  "phase_plus_deg": 0,
+  "phase_minus_deg": 180,
+  "source_resistance_per_side_ohm": 0,
+  "cl_per_output_f": 4e-14,
+  "output_external_resistance_ohm": null,
+  "number_of_fingers": 8,
+  "multiplicity": 1,
+  "f_start_hz": 100000.0,
+  "f_stop_hz": 100000000000.0,
+  "ac_sweep": "log",
+  "points_per_decade": 200,
+  "expected_points": 1201,
+  "reltol": 0.001,
+  "vabstol_v": 1e-06,
+  "iabstol_a": 1e-12,
+  "seed": 42,
+  "timeout_s": 120,
+  "validation_rules": {
+    "node_tolerance_v": 0.001,
+    "symmetry_tolerance_v": 0.001,
+    "bias_abs_tolerance_a": 1e-06,
+    "bias_rel_tolerance": 0.01,
+    "provisional_terminal_limit_v": 0.9,
+    "body_forward_review_v": 0.01,
+    "sat_margin_min_v_exclusive": 0,
+    "sat_margin_diagnostic_v": 0.05,
+    "sink_headroom_diagnostic_v": 0.05,
+    "frequency_rtol": 1e-08,
+    "frequency_atol_hz": 0,
+    "input_min_abs_v_exclusive": 1e-12,
+    "input_rtol": 1e-06,
+    "input_atol_v": 1e-09,
+    "optional_vout_cm_guard_enabled": false,
+    "optional_vout_cm_guard_v": 0.35
+  },
+  "provenance": {
+    "spectre_version": "sub-version  23.1.0.242.isr1",
+    "extraction_backend": "OCEAN",
+    "resolved_model_files": [
+      {
+        "path": "/home/minlei/iPDK/iPDK_CRN28HPC/models/spectre/toplevel.scs",
+        "section": "top_tt",
+        "sha256": "2817091841b9798b9bedc65ed560dc38f493ae8f89070684f4811036e992015d"
+      }
+    ],
+    "effective_options": null
+  },
+  "exported_n": 4,
+  "sampling_mode": "cs_clf_pre_stage4_v1",
+  "additional_rc_bounds_status": "Original Stage 3 bounds retained; only CLF=10 fF and 120 fF are designated previously explored extensions.",
+  "exported_n_policy": "4 only if separately referenced; actual nr=8, multi=1 required",
+  "baseline": {
+    "w_finger_m": 1.61e-06,
+    "l_m": 3e-08,
+    "rl_ohm": 336.4102564,
+    "rs_ohm": 298.1012658,
+    "cs_f": 7.430379747e-14,
+    "ibias_a": 0.001,
+    "rlf_ohm": 500.0,
+    "clf_f": 4e-14
+  },
+  "references": [
+    {
+      "label": "A",
+      "batch": "lhs500_v03_urc2h5t2",
+      "batch_count": 500,
+      "sample_id": "ARC_000476",
+      "env": "CTLE_ADD_RC_STAGE3_DIR",
+      "peak_frequency_ghz": 34.277,
+      "peaking_db": 5.456,
+      "peak_gain_db": -9.071,
+      "verified_parameters": {
+        "w_finger_m": "2.29e-06",
+        "l_m": "1.95e-07",
+        "rl_ohm": "103.46103564264175",
+        "rs_ohm": "594.0799017261102",
+        "cs_f": "1.0781581274439338e-13",
+        "ibias_a": "0.0002806062350967267",
+        "rlf_ohm": "504.3781717881724",
+        "clf_f": "2.82405515405963e-14"
+      }
+    },
+    {
+      "label": "B",
+      "batch": "stage3b592_v03_3bb9c0ku",
+      "batch_count": 592,
+      "sample_id": "ARC_000198",
+      "env": "CTLE_ADD_RC_STAGE3B_DIR",
+      "peak_frequency_ghz": 12.445,
+      "peaking_db": 9.394,
+      "peak_gain_db": 1.184,
+      "verified_parameters": {
+        "w_finger_m": "2.61e-06",
+        "l_m": "7.599999999999999e-08",
+        "rl_ohm": "176.10256522499364",
+        "rs_ohm": "712.995616098618",
+        "cs_f": "9.284415208696825e-14",
+        "ibias_a": "0.001190379254725571",
+        "rlf_ohm": "683.3489030192909",
+        "clf_f": "4.2278423623995594e-14"
+      }
+    }
+  ],
+  "grids": {
+    "cs_clf_grid": {
+      "cs_f": [
+        2e-14,
+        4e-14,
+        7.5e-14,
+        1.1e-13,
+        1.5e-13
+      ],
+      "clf_f": [
+        1e-14,
+        2e-14,
+        4e-14,
+        8e-14,
+        1.2e-13
+      ]
+    }
+  }
+}
