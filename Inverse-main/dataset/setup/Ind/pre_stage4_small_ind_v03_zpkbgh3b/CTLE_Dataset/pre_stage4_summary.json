@@ -1,0 +1,142 @@
+{
+  "original_stage3": {
+    "attempted": 500,
+    "ac_valid": 500,
+    "numeric_op_pass": 336,
+    "peaking_ge_3db": 249,
+    "peaking_ge_3db_and_numeric_op_pass": 164,
+    "high_peak_fraction_of_attempts": 0.498,
+    "high_peak_op_fraction_of_attempts": 0.328,
+    "median_peaking_db": 2.967655543584943
+  },
+  "historical_all": {
+    "attempted": 1092,
+    "ac_valid": 1092,
+    "numeric_op_pass": 872,
+    "peaking_ge_3db": 728,
+    "peaking_ge_3db_and_numeric_op_pass": 587,
+    "high_peak_fraction_of_attempts": 0.6666666666666666,
+    "high_peak_op_fraction_of_attempts": 0.5375457875457875,
+    "median_peaking_db": 7.997343713159706
+  },
+  "new_all": {
+    "attempted": 73,
+    "ac_valid": 73,
+    "numeric_op_pass": 73,
+    "peaking_ge_3db": 55,
+    "peaking_ge_3db_and_numeric_op_pass": 55,
+    "high_peak_fraction_of_attempts": 0.7534246575342466,
+    "high_peak_op_fraction_of_attempts": 0.7534246575342466,
+    "median_peaking_db": 7.380808912017337
+  },
+  "controls": {
+    "attempted": 37,
+    "ac_valid": 37,
+    "numeric_op_pass": 37,
+    "peaking_ge_3db": 32,
+    "peaking_ge_3db_and_numeric_op_pass": 32,
+    "high_peak_fraction_of_attempts": 0.8648648648648649,
+    "high_peak_op_fraction_of_attempts": 0.8648648648648649,
+    "median_peaking_db": 9.093062347297959
+  },
+  "historical_duplicates": {
+    "attempted": 17,
+    "ac_valid": 17,
+    "numeric_op_pass": 17,
+    "peaking_ge_3db": 16,
+    "peaking_ge_3db_and_numeric_op_pass": 16,
+    "high_peak_fraction_of_attempts": 0.9411764705882353,
+    "high_peak_op_fraction_of_attempts": 0.9411764705882353,
+    "median_peaking_db": 10.487083228284812
+  },
+  "new_training_candidates": {
+    "attempted": 36,
+    "ac_valid": 36,
+    "numeric_op_pass": 36,
+    "peaking_ge_3db": 23,
+    "peaking_ge_3db_and_numeric_op_pass": 23,
+    "high_peak_fraction_of_attempts": 0.6388888888888888,
+    "high_peak_op_fraction_of_attempts": 0.6388888888888888,
+    "median_peaking_db": 5.163001695488574
+  },
+  "group:reference_A": {
+    "attempted": 25,
+    "ac_valid": 25,
+    "numeric_op_pass": 25,
+    "peaking_ge_3db": 14,
+    "peaking_ge_3db_and_numeric_op_pass": 14,
+    "high_peak_fraction_of_attempts": 0.56,
+    "high_peak_op_fraction_of_attempts": 0.56,
+    "median_peaking_db": 3.5319364827513144
+  },
+  "group:reference_B": {
+    "attempted": 24,
+    "ac_valid": 24,
+    "numeric_op_pass": 24,
+    "peaking_ge_3db": 17,
+    "peaking_ge_3db_and_numeric_op_pass": 17,
+    "high_peak_fraction_of_attempts": 0.7083333333333334,
+    "high_peak_op_fraction_of_attempts": 0.7083333333333334,
+    "median_peaking_db": 5.190144414750268
+  },
+  "group:reference_C": {
+    "attempted": 24,
+    "ac_valid": 24,
+    "numeric_op_pass": 24,
+    "peaking_ge_3db": 24,
+    "peaking_ge_3db_and_numeric_op_pass": 24,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 12.56422275387359
+  },
+  "boundary_class:historical_range_control": {
+    "attempted": 37,
+    "ac_valid": 37,
+    "numeric_op_pass": 37,
+    "peaking_ge_3db": 32,
+    "peaking_ge_3db_and_numeric_op_pass": 32,
+    "high_peak_fraction_of_attempts": 0.8648648648648649,
+    "high_peak_op_fraction_of_attempts": 0.8648648648648649,
+    "median_peaking_db": 9.093062347297959
+  },
+  "boundary_class:small_ind_exploration": {
+    "attempted": 36,
+    "ac_valid": 36,
+    "numeric_op_pass": 36,
+    "peaking_ge_3db": 23,
+    "peaking_ge_3db_and_numeric_op_pass": 23,
+    "high_peak_fraction_of_attempts": 0.6388888888888888,
+    "high_peak_op_fraction_of_attempts": 0.6388888888888888,
+    "median_peaking_db": 5.163001695488574
+  },
+  "reference_id:stage3_lhs_v03_isyirp2s::IND_000481": {
+    "attempted": 25,
+    "ac_valid": 25,
+    "numeric_op_pass": 25,
+    "peaking_ge_3db": 14,
+    "peaking_ge_3db_and_numeric_op_pass": 14,
+    "high_peak_fraction_of_attempts": 0.56,
+    "high_peak_op_fraction_of_attempts": 0.56,
+    "median_peaking_db": 3.5319364827513144
+  },
+  "reference_id:stage3b_step2_v03_d458xwdq::IND_000050": {
+    "attempted": 24,
+    "ac_valid": 24,
+    "numeric_op_pass": 24,
+    "peaking_ge_3db": 17,
+    "peaking_ge_3db_and_numeric_op_pass": 17,
+    "high_peak_fraction_of_attempts": 0.7083333333333334,
+    "high_peak_op_fraction_of_attempts": 0.7083333333333334,
+    "median_peaking_db": 5.190144414750268
+  },
+  "reference_id:stage3b_step2_v03_d458xwdq::IND_000099": {
+    "attempted": 24,
+    "ac_valid": 24,
+    "numeric_op_pass": 24,
+    "peaking_ge_3db": 24,
+    "peaking_ge_3db_and_numeric_op_pass": 24,
+    "high_peak_fraction_of_attempts": 1.0,
+    "high_peak_op_fraction_of_attempts": 1.0,
+    "median_peaking_db": 12.56422275387359
+  }
+}
