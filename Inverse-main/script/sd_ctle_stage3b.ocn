@@ -1,0 +1,202 @@
+; Run from Inverse-main: ocean -nograph -restore script/sd_ctle_stage3b.ocn
+; Extraction procedures retained from the working sd_ctle_joint.ocn.
+procedure(ctleMatch(names alternatives)
+  car(exists(item alternatives member(item names)))
+)
+
+procedure(ctleNumber(port label value)
+  when(numberp(value) fprintf(port "%s\t%.17g\n" label float(value)))
+)
+
+procedure(ctleDC(port resultName)
+  let((names signal)
+    selectResult(resultName)
+    names=outputs()
+    foreach(pair ctleNodes
+      signal=ctleMatch(names list(cadr(pair) strcat("/" cadr(pair))))
+      when(signal ctleNumber(port car(pair) getData(signal)))
+    )
+    foreach(pair ctleSources
+      signal=ctleMatch(names list(strcat(cadr(pair) ":p")
+                                  strcat(cadr(pair) ":1")
+                                  strcat("/" cadr(pair) "/PLUS")))
+      when(signal ctleNumber(port car(pair) getData(signal)))
+    )
+  )
+)
+
+procedure(ctleOP(port logPort resultName)
+  let((names matches value path prefix)
+    selectResult(resultName)
+    names=outputs()
+    foreach(pair ctleDevices
+      matches=nil
+      path=nil
+      ; The mapped RF device itself is present in dcOpInfo. Do not probe its
+      ; parasitic resistor/capacitor/diode outputs for MOS-only properties.
+      if(member(cadr(pair) names) then
+        path=cadr(pair)
+      else
+        prefix=strcat("^" cadr(pair) "[./][mM]")
+        foreach(item names
+          when(rexMatchp(prefix item)
+            matches=cons(item matches)
+          )
+        )
+        when(length(matches)==1 path=car(matches))
+      )
+      if(path then
+        fprintf(port "%s.path\t%s\n" car(pair) path)
+        foreach(field '("region" "vgs" "vds" "vbs" "vgd" "vgb"
+                        "vth" "vdsat" "id" "gm" "gds" "gmbs" "cgs" "cgd" "cdb")
+          ; vbd is not listed in this PSF model's OP metadata; Python derives
+          ; it from vbs and vds of this same primitive.
+          value=errset(pv(path field) nil)
+          if(value then
+            if(numberp(car(value)) then
+              ctleNumber(port strcat(car(pair) "." field) car(value))
+            else
+              fprintf(logPort "OP_NONNUMERIC\t%s\t%s\n" path field)
+            )
+          else
+            fprintf(logPort "OP_READ_ERROR\t%s\t%s\n" path field)
+          )
+        )
+      else
+        fprintf(logPort "OP_PATH_MISSING\t%s\t%L\n" cadr(pair) matches)
+      )
+    )
+    foreach(pair ctleSources
+      ; Bias source current comes from dcOpInfo, not the preset Ibias.
+      unless(equal(car(pair) "i_vdd_a")
+        if(member(cadr(pair) names) then
+          value=errset(pv(cadr(pair) "i") nil)
+          if(value then
+            if(numberp(car(value)) then
+              ctleNumber(port car(pair) car(value))
+            else
+              fprintf(logPort "BIAS_NONNUMERIC\t%s\ti\n" cadr(pair))
+            )
+          else
+            fprintf(logPort "BIAS_READ_ERROR\t%s\ti\n" cadr(pair))
+          )
+        else
+          fprintf(logPort "BIAS_SOURCE_MISSING\t%s\n" cadr(pair))
+        )
+      )
+    )
+  )
+)
+
+procedure(ctleAC(directory resultName)
+  let((names waves signal port count x y)
+    selectResult(resultName)
+    names=outputs()
+    waves=foreach(mapcar node ctlePorts
+      signal=ctleMatch(names list(node strcat("/" node)))
+      unless(signal error("AC_MISSING external port %s in %L\n" node names))
+      getData(signal)
+    )
+    count=drVectorLength(drGetWaveformXVec(car(waves)))
+    foreach(wave waves
+      unless(drVectorLength(drGetWaveformXVec(wave))==count &&
+             drVectorLength(drGetWaveformYVec(wave))==count
+        error("AC_GRID waveform lengths disagree\n"))
+    )
+    port=outfile(strcat(directory "/ac.tsv"))
+    for(index 0 count - 1
+      foreach(wave waves
+        x=drGetElem(drGetWaveformXVec(wave) index)
+        y=drGetElem(drGetWaveformYVec(wave) index)
+        fprintf(port "%.17g\t%.17g\t%.17g\t" x real(y) imag(y))
+      )
+      fprintf(port "\n")
+    )
+    close(port)
+  )
+)
+
+procedure(ctleExtract(directory)
+  let((labels dc op ac port logPort result)
+    logPort=outfile(strcat(directory "/extraction.log"))
+    result=errset(openResults(strcat(directory "/psf")) t)
+    unless(result && car(result)
+      fprintf(logPort "PSF_OPEN_ERROR\t%s\n" directory)
+      close(logPort)
+      error("Cannot open Spectre PSF in %s\n" directory))
+    result=errset(append(results() results(?noAlias t)) t)
+    unless(result
+      fprintf(logPort "RESULT_ENUM_ERROR\n")
+      close(logPort)
+      error("Cannot enumerate Spectre results in %s\n" directory))
+    labels=car(result)
+    dc=ctleMatch(labels list('dcOp "dcOp-dc"))
+    op=ctleMatch(labels list('dcOpInfo "dcOpInfo-info"))
+    ac=ctleMatch(labels list('ac "acResp-ac"))
+    printf("%s results %L\n" directory labels)
+    port=outfile(strcat(directory "/dc.tsv"))
+    unless(dc fprintf(logPort "DC_RESULT_MISSING\n"))
+    unless(op fprintf(logPort "OP_RESULT_MISSING\n"))
+    unless(ac fprintf(logPort "AC_RESULT_MISSING\n"))
+    when(dc
+      fprintf(port "dc_analysis\t1\n")
+      result=errset(ctleDC(port dc) t)
+      unless(result fprintf(logPort "DC_EXTRACT_ERROR\n"))
+    )
+    when(op
+      result=errset(ctleOP(port logPort op) t)
+      unless(result fprintf(logPort "OP_EXTRACT_ERROR\n"))
+    )
+    when(ac fprintf(port "ac_analysis\t1\n"))
+    close(port)
+    when(ac
+      result=errset(ctleAC(directory ac) t)
+      unless(result fprintf(logPort "AC_EXTRACT_ERROR\n"))
+    )
+    close(logPort)
+  )
+)
+
+procedure(ctleStage3B()
+  let((batch job reply directory)
+    batch=getShellEnvVar("CTLE_BATCH")
+    setShellEnvVar("CTLE_HELPER"
+      simplifyFilename(strcat(getWorkingDir() "/script/sd_ctle_stage3b.py")))
+    unless(getShellEnvVar("CTLE_PYTHON")
+      setShellEnvVar("CTLE_PYTHON" "python3"))
+    when(getShellEnvVar("LD_LIBRARY_PATH")
+      setShellEnvVar("CTLE_CADENCE_LD_LIBRARY_PATH" getShellEnvVar("LD_LIBRARY_PATH")))
+    when(getShellEnvVar("LD_PRELOAD")
+      setShellEnvVar("CTLE_CADENCE_LD_PRELOAD" getShellEnvVar("LD_PRELOAD")))
+    unless(batch
+      job=ipcBeginProcess("env -u LD_LIBRARY_PATH -u LD_PRELOAD python3 script/sd_ctle_stage3b.py prepare")
+      ipcWait(job)
+      reply=ipcReadProcess(job)
+      unless(ipcGetExitStatus(job)==0 && stringp(reply)
+        error("SD-CTLE Stage 3B preflight failed: %L %L\n" reply ipcReadProcess(job)))
+      batch=car(parseString(reply "\r\n"))
+      setShellEnvVar("CTLE_BATCH" batch)
+    )
+    ctleSweepCount=nil
+    ctleSweepMode=nil
+    load(strcat(batch "/CTLE_Work/mapping.il"))
+    unless(equal(ctleSweepMode "sd_stage3b_v1") && integerp(ctleSweepCount) && ctleSweepCount>0
+      error("Not a valid SD-CTLE Stage 3B batch; unset CTLE_BATCH to create a new batch.\n"))
+    for(index 1 ctleSweepCount
+      directory=sprintf(nil "%s/CTLE_Work/01_SD_CTLE/SD_%06d" batch index)
+      printf("SD-CTLE Stage 3B %d/%d -> %s\n" index ctleSweepCount directory)
+      when(equal(getShellEnvVar("CTLE_REEXTRACT") "1") ||
+           system(sprintf(nil
+             "env -u LD_LIBRARY_PATH -u LD_PRELOAD \"$CTLE_PYTHON\" \"$CTLE_HELPER\" simulate %d"
+             index))==0
+        errset(ctleExtract(directory) t)
+      )
+    )
+    if(system(
+      "env -u LD_LIBRARY_PATH -u LD_PRELOAD \"$CTLE_PYTHON\" \"$CTLE_HELPER\" finish"
+    )==0 then 0 else 1)
+  )
+)
+
+ctleResult=errset(ctleStage3B() t)
+exit(if(ctleResult then car(ctleResult) else 1))

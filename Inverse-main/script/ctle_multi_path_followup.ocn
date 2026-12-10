@@ -1,0 +1,287 @@
+; CTLE Multi-path follow-up: Step 1--4, single new OCEAN entry file.
+; Install in Inverse-main/script/ alongside the original v0.3 files.
+; Run: cd /mnt/hgfs/Inverse-main
+;      ocean -nograph -restore script/ctle_multi_path_followup.ocn
+; Dependencies (unchanged): ctle_multi_path_lhs.py, ctle_multi_path_lhs.ocn,
+;                            ctle_multi_path_v03.json, NumPy, Spectre, OCEAN.
+; Reference data: existing Stage 3 batch with 500 attempts and AC/OP files.
+; Optional env: CTLE_MULTI_PATH_REFERENCE_BATCH=/absolute/path/to/old/batch
+;               CTLE_FOLLOWUP_NREF=3|4|5 (default 4)
+;               CTLE_FOLLOWUP_SEED=42
+;               CTLE_NETLIST (original ADE input.scs override)
+; Default new output: dataset/setup/Multi-path/followup/lhs_v03_<unique>/
+; Same original Python simulation, AC extraction, OP checks and publishing.
+; The embedded Python modifies the plan only, then prepares the original batch.
+; All references and experiment labels are in topology.json -> sweep.
+; No external scripts are generated; no existing files are overwritten.
+; Step 1: 200; each of steps 2,3,4: 49*NREF; default total: 788.
+; No actual Spectre/OCEAN execution was performed when authoring this entry.
+
+procedure(ctleMultiPathFollowupPrepare()
+  let((job reply batch command)
+    when(getShellEnvVar("CTLE_MULTI_PATH_LHS_BATCH")
+      error("Unset CTLE_MULTI_PATH_LHS_BATCH before starting a new follow-up batch.\n"))
+    when(equal(getShellEnvVar("CTLE_REEXTRACT") "1")
+      error("Unset CTLE_REEXTRACT before starting a new follow-up batch.\n"))
+    unless(isFile("script/ctle_multi_path_lhs.py") &&
+           isFile("script/ctle_multi_path_lhs.ocn") &&
+           isFile("script/ctle_multi_path_v03.json")
+      error("Run from Inverse-main root with the three original v0.3 files present.\n"))
+    when(getShellEnvVar("LD_LIBRARY_PATH")
+      setShellEnvVar("CTLE_CADENCE_LD_LIBRARY_PATH" getShellEnvVar("LD_LIBRARY_PATH")))
+    when(getShellEnvVar("LD_PRELOAD")
+      setShellEnvVar("CTLE_CADENCE_LD_PRELOAD" getShellEnvVar("LD_PRELOAD")))
+    command=strcat(
+      strcat(
+        "env -u LD_LIBRARY_PATH -u LD_PRELOAD python3 -c 'exec(\"# Embedded planner; uses the original v0.3 Python helper unchanged.\\n"
+        "import copy\\n"
+        "import csv\\n"
+        "import hashlib\\n"
+        "import itertools\\n"
+        "import json\\n"
+        "import math\\n"
+        "import os\\n"
+        "import sys\\n"
+        "from pathlib import Path\\n"
+        "import numpy as np\\n"
+        "\\n"
+        "ROOT = Path.cwd()\\n"
+        "sys.path.insert(0, str(ROOT / '\"'\"'script'\"'\"'))\\n"
+        "import ctle_multi_path_lhs as old\\n"
+      )
+      strcat(
+        "\\n"
+        "BASE = ROOT / '\"'\"'dataset'\"'\"' / '\"'\"'setup'\"'\"' / '\"'\"'Multi-path'\"'\"'\\n"
+        "N = 200\\n"
+        "SEED = int(os.getenv('\"'\"'CTLE_FOLLOWUP_SEED'\"'\"', '\"'\"'42'\"'\"'))\\n"
+        "NREF = int(os.getenv('\"'\"'CTLE_FOLLOWUP_NREF'\"'\"', '\"'\"'4'\"'\"'))\\n"
+        "if not 3 <= NREF <= 5:\\n"
+        "    raise ValueError('\"'\"'CTLE_FOLLOWUP_NREF must be 3, 4 or 5'\"'\"')\\n"
+        "if not 0 <= SEED <= 2**32 - 1:\\n"
+        "    raise ValueError('\"'\"'Invalid seed'\"'\"')\\n"
+        "FIELDS = old.FIELDS\\n"
+        "FOCUS = {'\"'\"'rs_ohm'\"'\"': (500., 1000.), '\"'\"'cs_f'\"'\"': (100e-15, 300e-15),\\n"
+        "         '\"'\"'l_m'\"'\"': (30e-9, 90e-9), '\"'\"'ibiass_a'\"'\"': (60e-6, 100e-6)}\\n"
+        "GRIDS = [\\n"
+        "    ('\"'\"'step2_rmul_cmul'\"'\"', '\"'\"'rmul_ohm'\"'\"', [v*1e3 for v in (1,2,3,4.6,5.5,7,10)],\\n"
+        "     '\"'\"'cmul_f'\"'\"', [v*1e-15 for v in (50,100,200,300,450,600,900)]),\\n"
+      )
+      strcat(
+        "    ('\"'\"'step3_ws_ibiass'\"'\"', '\"'\"'ws_finger_m'\"'\"', [v*1e-6 for v in (.3,.7,1,1.4,1.8,2.2,2.7)],\\n"
+        "     '\"'\"'ibiass_a'\"'\"', [v*1e-6 for v in (30,50,75,100,125,150,200)]),\\n"
+        "    ('\"'\"'step4_rs_cs'\"'\"', '\"'\"'rs_ohm'\"'\"', [500.,750.,1000.,1200.,1500.,1750.,2000.],\\n"
+        "     '\"'\"'cs_f'\"'\"', [v*1e-15 for v in (100,150,200,300,400,500,600)])]\\n"
+        "\\n"
+        "def read_csv(path):\\n"
+        "    with path.open(newline='\"'\"''\"'\"', encoding='\"'\"'utf-8-sig'\"'\"') as f:\\n"
+        "        return list(csv.DictReader(f))\\n"
+        "\\n"
+        "def reference_batch():\\n"
+        "    explicit = os.getenv('\"'\"'CTLE_MULTI_PATH_REFERENCE_BATCH'\"'\"')\\n"
+        "    if explicit:\\n"
+        "        return Path(explicit).expanduser().resolve()\\n"
+        "    preferred = BASE / '\"'\"'lhs_v03_o2rdd1xd'\"'\"'\\n"
+        "    if (preferred / '\"'\"'CTLE_Dataset'\"'\"' / old.SECTION / '\"'\"'ac_response.npz'\"'\"').is_file():\\n"
+      )
+      strcat(
+        "        return preferred.resolve()\\n"
+        "    candidates = []\\n"
+        "    for d in sorted(BASE.glob('\"'\"'lhs_v03_*'\"'\"')):\\n"
+        "        p = d / '\"'\"'CTLE_Dataset'\"'\"' / old.SECTION / '\"'\"'parameters.csv'\"'\"'\\n"
+        "        if p.is_file() and len(read_csv(p)) == 500:\\n"
+        "            candidates.append(d.resolve())\\n"
+        "    if len(candidates) != 1:\\n"
+        "        raise ValueError('\"'\"'Cannot uniquely locate original Stage 3 batch; set CTLE_MULTI_PATH_REFERENCE_BATCH to its batch directory'\"'\"')\\n"
+        "    return candidates[0]\\n"
+        "\\n"
+        "def refs(topology, batch):\\n"
+        "    dataset = batch / '\"'\"'CTLE_Dataset'\"'\"'\\n"
+        "    d = dataset / old.SECTION\\n"
+        "    parameters = read_csv(d / '\"'\"'parameters.csv'\"'\"')\\n"
+        "    validations = read_csv(d / '\"'\"'validation.csv'\"'\"')\\n"
+      )
+      strcat(
+        "    if len(parameters) != 500 or len(validations) != 500:\\n"
+        "        raise ValueError('\"'\"'Reference batch must contain the original 500 Stage 3 attempts'\"'\"')\\n"
+        "    pmap = {r['\"'\"'sample_id'\"'\"']: r for r in parameters}\\n"
+        "    vmap = {r['\"'\"'sample_id'\"'\"']: r for r in validations}\\n"
+        "    if len(pmap) != 500 or len(vmap) != 500 or set(pmap) != set(vmap):\\n"
+        "        raise ValueError('\"'\"'Invalid reference sample IDs'\"'\"')\\n"
+        "    ref_top = old.load_json(d / '\"'\"'topology.json'\"'\"')\\n"
+        "    if ref_top['\"'\"'variant_id'\"'\"'] != topology['\"'\"'variant_id'\"'\"']:\\n"
+        "        raise ValueError('\"'\"'Reference topology/variant mismatch'\"'\"')\\n"
+        "    freq = np.load(str(dataset / '\"'\"'frequency.npy'\"'\"'), allow_pickle=False)\\n"
+        "    if freq.shape != old.GRID.shape or not np.allclose(freq, old.GRID, rtol=1e-8, atol=0):\\n"
+        "        raise ValueError('\"'\"'Reference AC frequency grid mismatch'\"'\"')\\n"
+        "    records = []\\n"
+        "    with np.load(str(d / '\"'\"'ac_response.npz'\"'\"'), allow_pickle=False) as z:\\n"
+        "        ids = z['\"'\"'sample_ids'\"'\"'].tolist()\\n"
+      )
+      strcat(
+        "        h = z['\"'\"'H_real'\"'\"'] + 1j*z['\"'\"'H_imag'\"'\"']\\n"
+        "        if len(set(ids)) != len(ids) or h.shape != (len(ids), len(freq)):\\n"
+        "            raise ValueError('\"'\"'Invalid reference AC archive'\"'\"')\\n"
+        "        for sid, response in zip(ids, h):\\n"
+        "            v = vmap[sid]\\n"
+        "            if not (v['\"'\"'dc_operating_valid'\"'\"'] == '\"'\"'pass'\"'\"' and v['\"'\"'ac_data_pass'\"'\"'] == '\"'\"'pass'\"'\"' and v['\"'\"'run_status'\"'\"'] == '\"'\"'completed'\"'\"'):\\n"
+        "                continue\\n"
+        "            if not np.all(np.isfinite(response)) or abs(response[0]) <= 0:\\n"
+        "                continue\\n"
+        "            point = {f: float(pmap[sid][f]) for f in FIELDS}\\n"
+        "            old.validate_point(point, topology)\\n"
+        "            mag = 20*np.log10(np.maximum(np.abs(response), 1e-300))\\n"
+        "            k = int(np.argmax(mag))\\n"
+        "            records.append({'\"'\"'source_sample_id'\"'\"': sid, '\"'\"'parameters'\"'\"': point,\\n"
+        "                            '\"'\"'peaking_db'\"'\"': float(mag[k]-mag[0]),\\n"
+      )
+      strcat(
+        "                            '\"'\"'peak_frequency_hz'\"'\"': float(freq[k])})\\n"
+        "    if len(records) < NREF:\\n"
+        "        raise ValueError('\"'\"'Not enough OP-compliant reference samples'\"'\"')\\n"
+        "    # Select response diversity using normalized peaking and log peak frequency.\\n"
+        "    records.sort(key=lambda r: r['\"'\"'source_sample_id'\"'\"'])\\n"
+        "    a = np.asarray([[r['\"'\"'peaking_db'\"'\"'], math.log10(r['\"'\"'peak_frequency_hz'\"'\"'])] for r in records])\\n"
+        "    span = np.ptp(a, axis=0)\\n"
+        "    q = (a-a.min(axis=0))/np.where(span>0, span, 1.)\\n"
+        "    selected = [int(np.argmin(a[:,0])), int(np.argmax(a[:,0]))]\\n"
+        "    selected = list(dict.fromkeys(selected))\\n"
+        "    while len(selected) < NREF:\\n"
+        "        dist = np.min(np.sum((q[:,None,:]-q[selected][None,:,:])**2, axis=2), axis=1)\\n"
+        "        dist[selected] = -1\\n"
+        "        selected.append(int(np.argmax(dist)))\\n"
+        "    chosen = [records[i] for i in selected]\\n"
+      )
+      strcat(
+        "    chosen.sort(key=lambda r: (r['\"'\"'peaking_db'\"'\"'], r['\"'\"'source_sample_id'\"'\"']))\\n"
+        "    return chosen, len(records)\\n"
+        "\\n"
+        "def build_plan(topology):\\n"
+        "    specs = copy.deepcopy(topology['\"'\"'parameters'\"'\"'])\\n"
+        "    if tuple(s['\"'\"'field'\"'\"'] for s in specs) != tuple(FIELDS):\\n"
+        "        raise ValueError('\"'\"'Original parameter field order changed'\"'\"')\\n"
+        "    original = {s['\"'\"'field'\"'\"']: s for s in specs}\\n"
+        "    targeted = copy.deepcopy(specs)\\n"
+        "    for s in targeted:\\n"
+        "        if s['\"'\"'field'\"'\"'] in FOCUS:\\n"
+        "            lo, hi = FOCUS[s['\"'\"'field'\"'\"']]\\n"
+        "            if lo < s['\"'\"'min'\"'\"'] or hi > s['\"'\"'max'\"'\"']:\\n"
+        "                raise ValueError('\"'\"'Step 1 would exceed original bounds: '\"'\"'+s['\"'\"'field'\"'\"'])\\n"
+        "            s.update(min=lo,max=hi)\\n"
+      )
+      strcat(
+        "    batch = reference_batch()\\n"
+        "    chosen, eligible = refs(topology, batch)\\n"
+        "    rng = np.random.RandomState(SEED)\\n"
+        "    strata = np.column_stack([rng.permutation(N) for f in FIELDS])\\n"
+        "    u = (strata+rng.random_sample((N,len(FIELDS))))/float(N)\\n"
+        "    samples, annotations, seen, repairs = [], {}, set(), 0\\n"
+        "    def add(point, step, reference=None, axes=None):\\n"
+        "        sid = '\"'\"'MP_%06d'\"'\"' % (len(samples)+1)\\n"
+        "        outside = [f for f in FIELDS if not original[f]['\"'\"'min'\"'\"'] <= point[f] <= original[f]['\"'\"'max'\"'\"']]\\n"
+        "        samples.append(dict(point, sample_id=sid))\\n"
+        "        annotations[sid] = {'\"'\"'experiment'\"'\"': step, '\"'\"'reference_sample_id'\"'\"': reference,\\n"
+        "                            '\"'\"'scan_axes'\"'\"': axes or {}, '\"'\"'outside_original_bounds'\"'\"': outside}\\n"
+        "    for i in range(N):\\n"
+        "        for attempt in range(257):\\n"
+        "            point = old.map_lhs_row(u[i], targeted, old.LHS_SCALES)\\n"
+      )
+      strcat(
+        "            key = tuple(point[f] for f in FIELDS)\\n"
+        "            if key not in seen:\\n"
+        "                break\\n"
+        "            if attempt == 256:\\n"
+        "                raise ValueError('\"'\"'Cannot repair duplicate targeted LHS row'\"'\"')\\n"
+        "            repairs += 1\\n"
+        "            u[i] = (strata[i]+rng.random_sample(len(FIELDS)))/float(N)\\n"
+        "        old.validate_point(point, topology)\\n"
+        "        seen.add(key)\\n"
+        "        add(point, '\"'\"'step1_targeted_lhs'\"'\"')\\n"
+        "    for step, x, xs, y, ys in GRIDS:\\n"
+        "        # Only the two explicit grid axes can exceed the original bounds.\\n"
+        "        # Canonicalize endpoints to avoid float rounding at original boundaries.\\n"
+        "        def canon(f, value):\\n"
+        "            for b in (original[f]['\"'\"'min'\"'\"'], original[f]['\"'\"'max'\"'\"']):\\n"
+      )
+      strcat(
+        "                if math.isclose(value,b,rel_tol=1e-12,abs_tol=0):\\n"
+        "                    return float(b)\\n"
+        "            return float(value)\\n"
+        "        allowed = copy.deepcopy(topology)\\n"
+        "        for s in allowed['\"'\"'parameters'\"'\"']:\\n"
+        "            vals = xs if s['\"'\"'field'\"'\"']==x else ys if s['\"'\"'field'\"'\"']==y else None\\n"
+        "            if vals is not None:\\n"
+        "                vals = [canon(s['\"'\"'field'\"'\"'],v) for v in vals]\\n"
+        "                s['\"'\"'min'\"'\"'] = min(s['\"'\"'min'\"'\"'],min(vals))\\n"
+        "                s['\"'\"'max'\"'\"'] = max(s['\"'\"'max'\"'\"'],max(vals))\\n"
+        "        for ref in chosen:\\n"
+        "            for a,b in itertools.product(xs,ys):\\n"
+        "                point = dict(ref['\"'\"'parameters'\"'\"'])\\n"
+        "                point[x],point[y] = canon(x,a),canon(y,b)\\n"
+        "                old.validate_point(point, allowed)\\n"
+      )
+      strcat(
+        "                add(point,step,ref['\"'\"'source_sample_id'\"'\"'],{x:point[x],y:point[y]})\\n"
+        "    if len(samples) != N+3*NREF*49:\\n"
+        "        raise ValueError('\"'\"'Unexpected experiment count'\"'\"')\\n"
+        "    return {'\"'\"'mode'\"'\"':'\"'\"'lhs_joint_v1'\"'\"', # legacy OCEAN/finish compatibility tag only\\n"
+        "            '\"'\"'stage'\"'\"':4,'\"'\"'experiment_mode'\"'\"':'\"'\"'targeted_lhs_and_three_reference_grids'\"'\"',\\n"
+        "            '\"'\"'sample_count'\"'\"':len(samples),'\"'\"'seed'\"'\"':SEED,'\"'\"'field_order'\"'\"':list(FIELDS),\\n"
+        "            '\"'\"'methods'\"'\"':dict(old.LHS_SCALES),'\"'\"'baseline'\"'\"':dict(zip(FIELDS,old.BASELINE_VALUES)),\\n"
+        "            '\"'\"'baseline_sample_id'\"'\"':None,'\"'\"'baseline_source'\"'\"':'\"'\"'original pilot; not injected'\"'\"',\\n"
+        "            '\"'\"'bounds_and_steps'\"'\"':specs,'\"'\"'targeted_bounds_and_steps'\"'\"':targeted,\\n"
+        "            '\"'\"'reference_batch'\"'\"':str(batch),'\"'\"'reference_candidate_count'\"'\"':eligible,\\n"
+        "            '\"'\"'reference_policy'\"'\"':'\"'\"'completed + dc_operating_valid=pass + ac_data_pass=pass; diversity in peaking and log peak frequency'\"'\"',\\n"
+        "            '\"'\"'peaking_definition'\"'\"':'\"'\"'max magnitude dB minus magnitude at 100 kHz; first max on ties'\"'\"',\\n"
+        "            '\"'\"'references'\"'\"':chosen,'\"'\"'step1_normalized_samples'\"'\"':u.tolist(),\\n"
+        "            '\"'\"'step1_duplicate_repairs'\"'\"':repairs,'\"'\"'sample_annotations'\"'\"':annotations,\\n"
+        "            '\"'\"'pre_screening'\"'\"':'\"'\"'only references are OP screened; all new attempted samples retained'\"'\"',\\n"
+      )
+      strcat(
+        "            '\"'\"'duplicate_policy'\"'\"':'\"'\"'unique within step1; retain grid repeats across experiments/references for traceability'\"'\"',\\n"
+        "            '\"'\"'samples'\"'\"':samples}\\n"
+        "\\n"
+        "def main():\\n"
+        "    old.build_plan = build_plan\\n"
+        "    # Keep new batches separate from original Stage 3 data.\\n"
+        "    os.environ.setdefault('\"'\"'CTLE_MULTI_PATH_OUTPUT'\"'\"',str(BASE/'\"'\"'followup'\"'\"'))\\n"
+        "    batch = old.prepare()\\n"
+        "    work = batch/'\"'\"'CTLE_Work'\"'\"'\\n"
+        "    top = old.load_json(work/'\"'\"'topology.json'\"'\"')\\n"
+        "    plan = top['\"'\"'sweep'\"'\"']\\n"
+        "    cfg = old.load_json(work/'\"'\"'config.json'\"'\"')\\n"
+        "    cfg['\"'\"'stage'\"'\"'] = 4\\n"
+        "    cfg['\"'\"'sampling_method'\"'\"'] = '\"'\"'200 targeted LHS + three 7x7 reference grids'\"'\"'\\n"
+        "    cfg['\"'\"'lhs_sample_count'\"'\"'] = N\\n"
+      )
+      strcat(
+        "    cfg['\"'\"'followup_sample_count'\"'\"'] = plan['\"'\"'sample_count'\"'\"']\\n"
+        "    cfg['\"'\"'reference_count'\"'\"'] = NREF\\n"
+        "    cfg['\"'\"'exploration_policy'\"'\"'] = '\"'\"'Only declared grid axes may exceed original range; not PDK-qualified'\"'\"'\\n"
+        "    old.save_json(work/'\"'\"'config.json'\"'\"',cfg)\\n"
+        "    top['\"'\"'config_sha256'\"'\"'] = old.digest(work/'\"'\"'config.json'\"'\"')\\n"
+        "    old.save_json(work/'\"'\"'topology.json'\"'\"',top)\\n"
+        "    print(str(batch),flush=True)\\n"
+        "\\n"
+        "if __name__ == '\"'\"'__main__'\"'\"':\\n"
+        "    main()\\n"
+        "\")'"
+      )
+    )
+    job=ipcBeginProcess(command)
+    ipcWait(job)
+    reply=ipcReadProcess(job)
+    unless(ipcGetExitStatus(job)==0 && stringp(reply)
+      error("Multi-path follow-up preparation failed: %L %L\n" reply ipcReadProcess(job)))
+    batch=car(parseString(reply "\r\n"))
+    unless(stringp(batch) && isFile(strcat(batch "/CTLE_Work/mapping.il"))
+      error("Invalid prepared follow-up batch: %L\n" reply))
+    setShellEnvVar("CTLE_MULTI_PATH_LHS_BATCH" batch)
+    printf("Multi-path follow-up batch: %s\n" batch)
+  )
+)
+
+ctleFollowupResult=errset(ctleMultiPathFollowupPrepare() t)
+unless(ctleFollowupResult exit(1))
+; The existing OCEAN entry sees the preprepared batch and runs the unchanged
+; simulation, PSF extraction and finish pipeline. It owns the final exit code.
+load("script/ctle_multi_path_lhs.ocn")
