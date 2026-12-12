@@ -1,0 +1,324 @@
+{
+  "mode": "sd_stage4_test_v1",
+  "count": 10,
+  "seed": 42,
+  "rng": "numpy.RandomState(MT19937)",
+  "numpy_version": "1.19.5",
+  "parameter_order": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a"
+  ],
+  "baseline": {
+    "w_finger_m": 1.61e-06,
+    "l_m": 3e-08,
+    "rl_ohm": 336.4102564,
+    "rs_ohm": 298.1012658,
+    "cs_f": 7.430379747e-14,
+    "ibias_a": 0.001
+  },
+  "baseline_policy": "Reference only; not forced into joint sampling.",
+  "sampling_scales": {
+    "w_finger_m": "linear",
+    "l_m": "linear",
+    "rl_ohm": "log",
+    "rs_ohm": "log",
+    "cs_f": "log",
+    "ibias_a": "log"
+  },
+  "parameter_specs": {
+    "w_finger_m": {
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "step": 1e-08
+    },
+    "l_m": {
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "step": 1e-09
+    },
+    "rl_ohm": {
+      "min": 100,
+      "max": 600
+    },
+    "rs_ohm": {
+      "min": 50,
+      "max": 2000
+    },
+    "cs_f": {
+      "min": 1e-14,
+      "max": 6e-13
+    },
+    "ibias_a": {
+      "min": 0.0001,
+      "max": 0.0015
+    }
+  },
+  "duplicate_policy": "Reserve first unique original designs; redraw duplicates in original strata, then supplemental one-row LHS if necessary.",
+  "initial_duplicate_count": 0,
+  "repairs": [],
+  "supplemental_draws": 0,
+  "strict_lhs_after_repairs": true,
+  "samples": [
+    {
+      "parameters": {
+        "w_finger_m": 2.26e-06,
+        "l_m": 1.5100000000000002e-07,
+        "rl_ohm": 463.8241350972971,
+        "rs_ohm": 149.52550458176367,
+        "cs_f": 1.3169602315189768e-13,
+        "ibias_a": 0.00017486113533175053,
+        "sample_id": "SD_TEST_000001"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.8155994520336203,
+        0.6524774660258389,
+        0.8563288217845539,
+        0.2969584627764559,
+        0.6296273505704082,
+        0.20635583502860239
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 5.5e-07,
+        "l_m": 7.5e-08,
+        "rl_ohm": 375.5753741861254,
+        "rs_ohm": 66.55044024419007,
+        "cs_f": 2.4267062658962716e-14,
+        "ibias_a": 0.0012446765063340727,
+        "sample_id": "SD_TEST_000002"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.10580836121681995,
+        0.23998609717152553,
+        0.7385416502539917,
+        0.07751328233611146,
+        0.21652669390630025,
+        0.9310982321715663
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.7100000000000001e-06,
+        "l_m": 1.8000000000000002e-07,
+        "rl_ohm": 245.6507198409985,
+        "rs_ohm": 309.2483331689228,
+        "cs_f": 7.795716099462049e-14,
+        "ibias_a": 0.0007269564723868226,
+        "sample_id": "SD_TEST_000003"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.5866176145774935,
+        0.8046665663213615,
+        0.5015966252220214,
+        0.4939498941564189,
+        0.5015636406741194,
+        0.7325183322026747
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 4.4e-07,
+        "l_m": 1.78e-07,
+        "rl_ohm": 178.4072122253671,
+        "rs_ohm": 1330.3769359035923,
+        "cs_f": 3.146358372348899e-13,
+        "ibias_a": 0.0004719043432008257,
+        "sample_id": "SD_TEST_000004"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.06011150117432088,
+        0.7973755518841459,
+        0.32308938256221487,
+        0.8894827350427649,
+        0.842340148070637,
+        0.5729606178338064
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.15e-06,
+        "l_m": 2.02e-07,
+        "rl_ohm": 124.90233338949314,
+        "rs_ohm": 570.1552958846942,
+        "cs_f": 4.0147756518195274e-14,
+        "ibias_a": 0.0010371834641114614,
+        "sample_id": "SD_TEST_000005"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.7708072577796046,
+        0.9232771340430304,
+        0.12410254660260116,
+        0.6597899978811086,
+        0.339488151817557,
+        0.8637557471355214
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 7.8e-07,
+        "l_m": 1.25e-07,
+        "rl_ohm": 113.02336575969315,
+        "rs_ohm": 444.3137801909154,
+        "cs_f": 1.1276819693118849e-14,
+        "ibias_a": 0.00028653105105110906,
+        "sample_id": "SD_TEST_000006"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.20205844942958023,
+        0.5090606434532821,
+        0.06832635188254582,
+        0.5921874235023117,
+        0.02934881747180381,
+        0.38872127425763264
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 2.69e-06,
+        "l_m": 6.000000000000001e-08,
+        "rl_ohm": 559.5038657775079,
+        "rs_ohm": 1428.8973349925457,
+        "cs_f": 4.007188116672552e-13,
+        "ibias_a": 0.00011364145474983132,
+        "sample_id": "SD_TEST_000007"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.9969909852161993,
+        0.16183860093330873,
+        0.960999665778262,
+        0.9088492502051919,
+        0.9014079822715084,
+        0.04722149251619493
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.46e-06,
+        "l_m": 9.3e-08,
+        "rl_ohm": 340.1934256457107,
+        "rs_ohm": 162.54949778077813,
+        "cs_f": 1.9057374226007097e-13,
+        "ibias_a": 0.0001354174091987569,
+        "sample_id": "SD_TEST_000008"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.4832442640800422,
+        0.3382461991267163,
+        0.6833194911736165,
+        0.31959828624191455,
+        0.7198842404088805,
+        0.11195942459383017
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.07e-06,
+        "l_m": 4.8e-08,
+        "rl_ohm": 147.61165253862612,
+        "rs_ohm": 672.4464129737067,
+        "cs_f": 6.882525964045544e-14,
+        "ibias_a": 0.0006159406278924356,
+        "sample_id": "SD_TEST_000009"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.3212339110678276,
+        0.09832308858067881,
+        0.21733646535077722,
+        0.7045227288910538,
+        0.471134195274865,
+        0.6713244787222995
+      ],
+      "origin": "initial_lhs"
+    },
+    {
+      "parameters": {
+        "w_finger_m": 1.78e-06,
+        "l_m": 1.1299999999999999e-07,
+        "rl_ohm": 219.62963014751952,
+        "rs_ohm": 81.52595111365278,
+        "cs_f": 2.0812310070842567e-14,
+        "ibias_a": 0.0003630042988726947,
+        "sample_id": "SD_TEST_000010"
+      },
+      "groups": [
+        "global_lhs"
+      ],
+      "normalized": [
+        0.6181824967207101,
+        0.44667628932479797,
+        0.4391060607573241,
+        0.13253303307632644,
+        0.17901755405312056,
+        0.47607850486168973
+      ],
+      "origin": "initial_lhs"
+    }
+  ],
+  "region_policy": "Record raw region; no region-based simulation or AC retention gate. Unverified mapping remains unknown.",
+  "stage": "stage4_test",
+  "topology": "SD-CTLE",
+  "sampling_group": "global_lhs",
+  "include_in_formal_stage4": false,
+  "mapping_sha256": "a714c007705bff949987f72f98f9028d1f1ba4c30bd9a825dc46f16141ed9e1e",
+  "code_sha256": {
+    "sd_ctle_stage4_test.py": "56cdbc621f6fcc7ba07e09c64ec75ee11f9b9e833ce8a371416c073199caa8f2",
+    "sd_ctle_five.py": "719e43b6d872bebb06945e822258ce7f7fd926de47d8f7bf03c59cf614db95e8",
+    "sd_ctle_joint.py": "eb6f418ffdb274edf75bd655f73963bd80ebb01503d649ef9f0312e62645e626",
+    "sd_ctle_stage4_test_v03.json": "d93547a2fb70de4a55f2d3e543616dd4fff0645c436dcf479a80b2369c2576b4",
+    "sd_ctle_stage4_test.ocn": "7675ff122af359b64ff8f6fed8f457e51c42d562257ddc8aaf78acd142776fb7",
+    "sd_ctle_v03.json": "540e802cd71a5993efc09bdd51f160af61fec2d82165425fb967c90364746061"
+  },
+  "historical_template": "/mnt/hgfs/Inverse-main/dataset/setup/SD-CTLE/joint500_v03_g6th_4zh/CTLE_Dataset/01_SD_CTLE/template.scs",
+  "input_sha256": {
+    "SD_TEST_000001": "5d0ee84393da39592cbea91552e6bba35d5f9d76c204ef8b1b795a7060a0d0ec",
+    "SD_TEST_000002": "dec950ddb31a7b9991ac6e3276686e944ad8bb35539f9b07b70bdccfd5b8c84c",
+    "SD_TEST_000003": "4a6919a230119fd433ce7e04d16079a584416f403de17835c02dc75fd88bff37",
+    "SD_TEST_000004": "fc54324878edcba55f2ff8f24483e4589d46c90f57b29bdf4054abf63ccd446f",
+    "SD_TEST_000005": "a7443208b0f71e442b240a56c76041fe87e07331b051c4f5b8d22c3b9a6b11e0",
+    "SD_TEST_000006": "4f40249a4698c5cceddd50164bdb1f1a7df805784b86ddbe637fb5d54b248f46",
+    "SD_TEST_000007": "7be32d0e03bdae722e04aecdab9c90b2f7dd5313923f5b6ea2ca29c4b4e106f4",
+    "SD_TEST_000008": "0cc48edd6bb04274d210a3a0bd51dfa5b0e4f408bf171bc7f0f579817428a310",
+    "SD_TEST_000009": "2f4944518669269888dae8b647ed364702670aa4395abd42a0bb0454c7640ae7",
+    "SD_TEST_000010": "425f8b906dd28fd13de6e1e5819a925c3d6a158a7879354f17c87e395cd4547c"
+  }
+}

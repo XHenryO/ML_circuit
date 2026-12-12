@@ -1,0 +1,37 @@
+{
+  "stage": "stage4_test",
+  "topology": "SD-CTLE",
+  "include_in_formal_stage4": false,
+  "random_seed": 42,
+  "planned_count": 10,
+  "attempted_count": 10,
+  "completed_count": 10,
+  "ac_valid_count": 10,
+  "ac_invalid_count": 0,
+  "op_data_complete_count": 10,
+  "provisional_op_pass_count": 6,
+  "provisional_op_not_pass_count": 4,
+  "ac_valid_and_provisional_op_pass_count": 6,
+  "failed_count": 0,
+  "failed_definition": "Non-completed status, invalid AC, incomplete OP extraction or MODEL_RANGE; numerical OP noncompliance alone is not execution failure.",
+  "run_status_counts": {
+    "completed": 10
+  },
+  "region_unknown_count": 10,
+  "diagnostic_sample_ids": [],
+  "data_sha256": {
+    "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "ac_response.npz": "9c7ada3769bc17c2d8192a1e81d0814ac4571c0fffc4a5d0438b958a016e1ea1",
+    "parameters.csv": "440a1686cb70ff56e832f259e8c0bc31da01cf344bbc396fa97fae02ee0126cb",
+    "circuit_op.csv": "0de06654f0421a408b3565c413469cf00f8fc52bec765c98503365eb78a5a72a",
+    "mos_op.csv": "b95b59c556eed08dad6a4a109262670ca80f1d3a5bc77f4e8f097b3229987415",
+    "validation.csv": "16360f582a6ab3f72daddd1ba1d6b4909398976142f2e572d9ab322b9cab5365",
+    "response_metrics.csv": "de3d4f05afb80ae85d6f1a3aded556d147f08c950e422b666ed923287399eb48",
+    "sampling_manifest.csv": "60c57fe560b2864ccd89b7be753553ef6cae895ec9c7545ee60c53b21486f2ab"
+  },
+  "topology_sha256": "2f5d1b9f4b72e952fafc1c69fba42895a49b6ab44dc43f339d3f30ae7539f367",
+  "sampling_plan_sha256": "6121215271c8140b7b9598b2e85628e08b9d57bf3394a24d3de5b3fa2c50a07f",
+  "publication_verified": true,
+  "cleanup_status": "pending",
+  "temporary_files_retained": true
+}
