@@ -1,0 +1,408 @@
+{
+  "schema_version": "0.3",
+  "topology_id": "ctle_add_rc_01",
+  "sample_prefix": "ARC_TEST",
+  "variant_id": "ctle_add_rc_01_nf8_m1",
+  "config_sha256": "fde65f7a8ad4c6f3487dc8426e77e03524b0e1c87b855556e4bfc8f52ec4ef67",
+  "template_sha256": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+  "template_file": "template.scs",
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "port_aliases": {
+    "in_p": [
+      "net3"
+    ],
+    "in_n": [
+      "net4"
+    ],
+    "out_p": [
+      "Vout+"
+    ],
+    "out_n": [
+      "Vout-"
+    ]
+  },
+  "response_definition": "(out_p-out_n)/(in_p-in_n)",
+  "nodes": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-",
+    "vdd": "vdd!",
+    "ground": "0",
+    "source1": "net1",
+    "source2": "net2"
+  },
+  "sources": {
+    "supply": "V0",
+    "bias1": "I8",
+    "bias2": "I9"
+  },
+  "devices": [
+    {
+      "name": "M2",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout+",
+      "g": "net3",
+      "s": "net1",
+      "b": "net1",
+      "op_path": "M2",
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    },
+    {
+      "name": "M3",
+      "role": "amplifier",
+      "expected_region": null,
+      "d": "Vout-",
+      "g": "net4",
+      "s": "net2",
+      "b": "net2",
+      "op_path": "M3",
+      "nr_expression": "8",
+      "multi_expression": "1",
+      "nr": 8.0,
+      "multi": 1.0
+    }
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "uniform_grid",
+      "step": 1e-08,
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "uniform_grid",
+      "step": 1e-09,
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 100,
+      "max": 600,
+      "distribution": "log_uniform",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 2000,
+      "distribution": "log_uniform",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 6e-13,
+      "distribution": "log_uniform",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "log_uniform",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "rlf_ohm",
+      "netlist": "RLF",
+      "min": 250,
+      "max": 1000,
+      "distribution": "log_uniform",
+      "bounds_status": "stage4_candidate",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "clf_f",
+      "netlist": "CLF",
+      "min": 1e-14,
+      "max": 8e-14,
+      "distribution": "log_uniform",
+      "bounds_status": "stage4_candidate",
+      "sampling_scale": "log"
+    }
+  ],
+  "body_layout_status": "unverified",
+  "region_mapping": null,
+  "current_sign_conventions": "Supply current negates mapped source positive-terminal current; bias sinks use their positive-terminal currents. Verify against ADE.",
+  "capacitance_definitions": null,
+  "native_voltage_sources": "Primitive OP; unavailable vgd/vgb/vbd derived from same primitive vgs/vds/vbs.",
+  "geometry_status": "unverified",
+  "topology_name": "CTLE-RC",
+  "dc_all_nodes": [
+    "Vout+",
+    "Vout-",
+    "net1",
+    "net2",
+    "net3",
+    "net4",
+    "net5",
+    "vdd!"
+  ],
+  "design_parameter_bindings": [
+    {
+      "instance": "M2",
+      "pins": [
+        "Vout+",
+        "net3",
+        "net1",
+        "net1"
+      ],
+      "kind": "nmos_rf_ulvt_nw",
+      "attribute": "wr",
+      "symbol": "W",
+      "field": "w_finger_m"
+    },
+    {
+      "instance": "M2",
+      "pins": [
+        "Vout+",
+        "net3",
+        "net1",
+        "net1"
+      ],
+      "kind": "nmos_rf_ulvt_nw",
+      "attribute": "lr",
+      "symbol": "L",
+      "field": "l_m"
+    },
+    {
+      "instance": "M3",
+      "pins": [
+        "Vout-",
+        "net4",
+        "net2",
+        "net2"
+      ],
+      "kind": "nmos_rf_ulvt_nw",
+      "attribute": "wr",
+      "symbol": "W",
+      "field": "w_finger_m"
+    },
+    {
+      "instance": "M3",
+      "pins": [
+        "Vout-",
+        "net4",
+        "net2",
+        "net2"
+      ],
+      "kind": "nmos_rf_ulvt_nw",
+      "attribute": "lr",
+      "symbol": "L",
+      "field": "l_m"
+    },
+    {
+      "instance": "CL2",
+      "pins": [
+        "Vout-",
+        "0"
+      ],
+      "kind": "capacitor",
+      "attribute": "c",
+      "symbol": "CL",
+      "field": "cl_per_output_f"
+    },
+    {
+      "instance": "CL",
+      "pins": [
+        "Vout+",
+        "0"
+      ],
+      "kind": "capacitor",
+      "attribute": "c",
+      "symbol": "CL",
+      "field": "cl_per_output_f"
+    },
+    {
+      "instance": "RL2",
+      "pins": [
+        "vdd!",
+        "Vout-"
+      ],
+      "kind": "resistor",
+      "attribute": "r",
+      "symbol": "RL",
+      "field": "rl_ohm"
+    },
+    {
+      "instance": "RL1",
+      "pins": [
+        "vdd!",
+        "Vout+"
+      ],
+      "kind": "resistor",
+      "attribute": "r",
+      "symbol": "RL",
+      "field": "rl_ohm"
+    },
+    {
+      "instance": "RS",
+      "pins": [
+        "net1",
+        "net2"
+      ],
+      "kind": "resistor",
+      "attribute": "r",
+      "symbol": "Rs",
+      "field": "rs_ohm"
+    },
+    {
+      "instance": "CS",
+      "pins": [
+        "net1",
+        "net2"
+      ],
+      "kind": "capacitor",
+      "attribute": "c",
+      "symbol": "CS",
+      "field": "cs_f"
+    },
+    {
+      "instance": "RLF",
+      "pins": [
+        "net1",
+        "net5"
+      ],
+      "kind": "resistor",
+      "attribute": "r",
+      "symbol": "RLF",
+      "field": "rlf_ohm"
+    },
+    {
+      "instance": "CLF",
+      "pins": [
+        "net5",
+        "net2"
+      ],
+      "kind": "capacitor",
+      "attribute": "c",
+      "symbol": "CLF",
+      "field": "clf_f"
+    },
+    {
+      "instance": "I8",
+      "pins": [
+        "net1",
+        "0"
+      ],
+      "kind": "isource",
+      "attribute": "dc",
+      "symbol": "ibias",
+      "field": "ibias_a"
+    },
+    {
+      "instance": "I9",
+      "pins": [
+        "net2",
+        "0"
+      ],
+      "kind": "isource",
+      "attribute": "dc",
+      "symbol": "ibias",
+      "field": "ibias_a"
+    }
+  ],
+  "additional_rc_connectivity_verified": true,
+  "additional_rc_elements": [
+    {
+      "name": "RLF",
+      "pins": [
+        "net1",
+        "net5"
+      ],
+      "kind": "resistor",
+      "properties": "r=RLF"
+    },
+    {
+      "name": "CLF",
+      "pins": [
+        "net5",
+        "net2"
+      ],
+      "kind": "capacitor",
+      "properties": "c=CLF"
+    }
+  ],
+  "circuit_op_extra_fields": [
+    "node.Vout+",
+    "node.Vout-",
+    "node.net1",
+    "node.net2",
+    "node.net3",
+    "node.net4",
+    "node.net5",
+    "node.vdd!"
+  ],
+  "parameter_declaration_policy": {
+    "existing": [],
+    "injected_in_generated_deck": [
+      "CL",
+      "CLF",
+      "CS",
+      "L",
+      "RL",
+      "RLF",
+      "Rs",
+      "Vdc",
+      "Vdd",
+      "Vin",
+      "W",
+      "ibias"
+    ],
+    "source": "Verified circuit bindings and v0.3 configuration / sample parameters"
+  },
+  "fixed_design_variables": {},
+  "inductive_elements": [],
+  "source_netlist": "/home/minlei/simulation/4-ctle-add-RC/spectre/schematic/netlist/netlist",
+  "region_policy": "Raw region only; saturation margin diagnostic; subthreshold accepted for pilot; AC independent.",
+  "sampling_mode": "stage4_test_global_lhs_v1",
+  "sampling_plan_sha256": "3e5505e15326cbd07a934548621087bc1f2fe6743cbd298549ec757a346882dd",
+  "parameter_symbols": {
+    "Vdd": "vdd_v",
+    "Vin": "vin_cm_v",
+    "Vdc": "vac_per_side_v",
+    "W": "w_finger_m",
+    "L": "l_m",
+    "CL": "cl_per_output_f",
+    "RL": "rl_ohm",
+    "Rs": "rs_ohm",
+    "CS": "cs_f",
+    "RLF": "rlf_ohm",
+    "CLF": "clf_f",
+    "ibias": "ibias_a"
+  },
+  "mapping_sha256": "62fc5a55b4e1d32d0c8fc35fef55197b6d0d8256055c0944e253f78149dcf639",
+  "input_sha256_by_sample": {
+    "ARC_TEST_000001": "c2781f3f18fb45d31ee86d492e30a9322db327827bef4f2929709f4ecc0f96c7",
+    "ARC_TEST_000002": "c766f2701f229b54006a81aa01bb37e8f5f56e520b0b5a4dc0346a8fa4df18b4",
+    "ARC_TEST_000003": "e7820a67eb2946836a909bedc09647598074c1feeae71385d0c5d4b316e0a7d4",
+    "ARC_TEST_000004": "538d1c0c7d3c6a3f6dc8564177ad130be5b328a751820b37a3698d315b0007f0",
+    "ARC_TEST_000005": "43f4c08ab30b65c072a3e99427e55e9477a58652380e22543bb63eeb2d1db76e",
+    "ARC_TEST_000006": "829df355ac5201b79ffa6431c8e43b7924df887fc5d062e73eafe9b63fb76aa0",
+    "ARC_TEST_000007": "4ccdba81daa6d120686104aed4491fbcfa54cc03038a626ebea6e9fbf028dd3b",
+    "ARC_TEST_000008": "8404b0f349593cacb8ef2ab8a590cfcc285369285e53bf296aa83abc0e5c8bcc",
+    "ARC_TEST_000009": "dd38511faf04ac0043dee10e5900d54530d12c5ff72e7d7a9a4ca486488caa97",
+    "ARC_TEST_000010": "67108efd45712b417de9db2c72aa0c4d4b92fe07738008089e450453d4684d64"
+  }
+}
