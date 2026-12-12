@@ -1,0 +1,122 @@
+{
+  "stage": "stage4a",
+  "topology": "CTLE-IND",
+  "count": 1000,
+  "seed": 4102,
+  "include_in_formal_stage4": true,
+  "parameters": {
+    "w_finger_m": {
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "scale": "linear",
+      "step": 1e-08
+    },
+    "l_m": {
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "scale": "linear",
+      "step": 1e-09
+    },
+    "rl_ohm": {
+      "min": 75,
+      "max": 600,
+      "scale": "log"
+    },
+    "rs_ohm": {
+      "min": 50,
+      "max": 1000,
+      "scale": "log"
+    },
+    "cs_f": {
+      "min": 1e-14,
+      "max": 3e-13,
+      "scale": "log"
+    },
+    "ibias_a": {
+      "min": 0.0001,
+      "max": 0.0015,
+      "scale": "log"
+    },
+    "ind_h": {
+      "min": 2e-10,
+      "max": 3.6e-09,
+      "scale": "log"
+    }
+  },
+  "sampling_method": "lhs",
+  "sampling_config_version": "v01",
+  "batch_assignment_seed": 410206,
+  "groups": [
+    {
+      "name": "global_lhs",
+      "count": 650,
+      "batch_001": 325,
+      "batch_002": 325,
+      "overrides": {}
+    },
+    {
+      "name": "high_frequency_extension",
+      "count": 105,
+      "batch_001": 53,
+      "batch_002": 52,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          110
+        ],
+        "ind_h": [
+          2e-10,
+          3e-10
+        ]
+      }
+    },
+    {
+      "name": "high_frequency_tradeoff",
+      "count": 120,
+      "batch_001": 60,
+      "batch_002": 60,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          110
+        ],
+        "ind_h": [
+          3e-10,
+          4e-10
+        ]
+      }
+    },
+    {
+      "name": "high_frequency_transition",
+      "count": 75,
+      "batch_001": 37,
+      "batch_002": 38,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          110
+        ],
+        "ind_h": [
+          4e-10,
+          5.5e-10
+        ]
+      }
+    },
+    {
+      "name": "high_peaking",
+      "count": 50,
+      "batch_001": 25,
+      "batch_002": 25,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          160
+        ],
+        "ind_h": [
+          2.2e-09,
+          3.6e-09
+        ]
+      }
+    }
+  ]
+}
