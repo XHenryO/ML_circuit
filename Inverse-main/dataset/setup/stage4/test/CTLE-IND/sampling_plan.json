@@ -1,0 +1,299 @@
+{
+  "mode": "ind_stage4_test_global_lhs_v1",
+  "stage": "stage4_test",
+  "topology": "CTLE-IND",
+  "sampling_source": "global_lhs",
+  "count": 10,
+  "seed": 40402,
+  "rng": "numpy.random.RandomState(MT19937)",
+  "numpy_version": "1.19.5",
+  "fields": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "parameter_header": [
+    "sample_id",
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "parameter_specs": {
+    "w_finger_m": {
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "scale": "linear",
+      "step": 1e-08
+    },
+    "l_m": {
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "scale": "linear",
+      "step": 1e-09
+    },
+    "rl_ohm": {
+      "min": 75,
+      "max": 600,
+      "scale": "log"
+    },
+    "rs_ohm": {
+      "min": 50,
+      "max": 1000,
+      "scale": "log"
+    },
+    "cs_f": {
+      "min": 1e-14,
+      "max": 3e-13,
+      "scale": "log"
+    },
+    "ibias_a": {
+      "min": 0.0001,
+      "max": 0.0015,
+      "scale": "log"
+    },
+    "ind_h": {
+      "min": 2e-10,
+      "max": 3.6e-09,
+      "scale": "log"
+    }
+  },
+  "duplicate_count": 0,
+  "duplicate_policy": "full seven-parameter tuple after geometry quantization (.13g); within test only; abort, no refill",
+  "include_in_formal_stage4": false,
+  "samples": [
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000001",
+        "w_finger_m": 1.5599999999999999e-06,
+        "l_m": 9.2e-08,
+        "rl_ohm": 341.01031427567636,
+        "rs_ohm": 809.9619083575651,
+        "cs_f": 2.427720115994637e-13,
+        "ibias_a": 0.00021567754570479608,
+        "ind_h": 1.98130055530115e-09
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.5239023271327714,
+        "l_m": 0.3323362653188088,
+        "rl_ohm": 0.728284291757064,
+        "rs_ohm": 0.9296438934142625,
+        "cs_f": 0.9377690642904584,
+        "ibias_a": 0.2838257067842382,
+        "ind_h": 0.7933897711803028
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000002",
+        "w_finger_m": 8.1e-07,
+        "l_m": 8.3e-08,
+        "rl_ohm": 227.91186207084868,
+        "rs_ohm": 127.09458506309562,
+        "cs_f": 1.9546469303956718e-13,
+        "ibias_a": 0.0007742570012003199,
+        "ind_h": 2.53447442755451e-09
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.21107607678754925,
+        "l_m": 0.28713465127845633,
+        "rl_ohm": 0.5345045044729463,
+        "rs_ohm": 0.3114125305332246,
+        "cs_f": 0.874043561213629,
+        "ibias_a": 0.7557960611472478,
+        "ind_h": 0.8785804783195322
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000003",
+        "w_finger_m": 3.6e-07,
+        "l_m": 1.79e-07,
+        "rl_ohm": 119.06251951189137,
+        "rs_ohm": 228.76886180545054,
+        "cs_f": 4.6666607968455084e-14,
+        "ibias_a": 0.000616654350566452,
+        "ind_h": 1.4850729650216512e-09
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.024178613570943273,
+        "l_m": 0.8015065216179498,
+        "rl_ohm": 0.22225227610426215,
+        "rs_ohm": 0.5076185094151346,
+        "cs_f": 0.45291219834313995,
+        "ibias_a": 0.6717521227715465,
+        "ind_h": 0.6936484252239337
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000004",
+        "w_finger_m": 1.1e-06,
+        "l_m": 1.16e-07,
+        "rl_ohm": 188.35045660449447,
+        "rs_ohm": 85.73208626912897,
+        "cs_f": 2.046263661592365e-14,
+        "ibias_a": 0.0010434010884404492,
+        "ind_h": 5.910639117631207e-10
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.33155261865035124,
+        "l_m": 0.46423150166666155,
+        "rl_ohm": 0.44281900999681245,
+        "rs_ohm": 0.17999076789053575,
+        "cs_f": 0.21051866320540916,
+        "ibias_a": 0.8659628048299046,
+        "ind_h": 0.3749022193363338
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000005",
+        "w_finger_m": 6e-07,
+        "l_m": 2.14e-07,
+        "rl_ohm": 172.11795885450243,
+        "rs_ohm": 517.6097683142617,
+        "cs_f": 1.223490159069985e-13,
+        "ibias_a": 0.00025220227065216776,
+        "ind_h": 2.9686651256023607e-10
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.12630970311704498,
+        "l_m": 0.9900974968258455,
+        "rl_ohm": 0.39947837862339974,
+        "rs_ohm": 0.7801760626394322,
+        "cs_f": 0.7362973601894577,
+        "ibias_a": 0.3415967844704735,
+        "ind_h": 0.1366485876712588
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000006",
+        "w_finger_m": 2.13e-06,
+        "l_m": 1.44e-07,
+        "rl_ohm": 471.7707556411684,
+        "rs_ohm": 107.57726657878843,
+        "cs_f": 2.880405286779231e-14,
+        "ibias_a": 0.0004486263495872531,
+        "ind_h": 4.1334658745242716e-10
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.7614161337649019,
+        "l_m": 0.614823812122542,
+        "rl_ohm": 0.8843744967115039,
+        "rs_ohm": 0.25575928449694346,
+        "cs_f": 0.31104663743631245,
+        "ibias_a": 0.554280777785787,
+        "ind_h": 0.25116806075298714
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000007",
+        "w_finger_m": 1.96e-06,
+        "l_m": 4.2e-08,
+        "rl_ohm": 598.5484272136204,
+        "rs_ohm": 62.11069985975234,
+        "cs_f": 8.942707709248376e-14,
+        "ibias_a": 0.00010892711669408051,
+        "ind_h": 3.1972828011700954e-09
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.6926800327712862,
+        "l_m": 0.06326449228452599,
+        "rl_ohm": 0.9988351587988975,
+        "rs_ohm": 0.07240141953374701,
+        "cs_f": 0.6441373943466977,
+        "ibias_a": 0.031575787765895515,
+        "ind_h": 0.9589559645131581
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000008",
+        "w_finger_m": 2.52e-06,
+        "l_m": 1.79e-07,
+        "rl_ohm": 292.4466192070803,
+        "rs_ohm": 217.1238163553926,
+        "cs_f": 7.02903872811249e-14,
+        "ibias_a": 0.001488851514394588,
+        "ind_h": 2.249360041881771e-10
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.9252891085502091,
+        "l_m": 0.7989791079857722,
+        "rl_ohm": 0.6544036034521614,
+        "rs_ohm": 0.490178905718087,
+        "cs_f": 0.5733421907395885,
+        "ibias_a": 0.997245220538437,
+        "ind_h": 0.0406517151464571
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000009",
+        "w_finger_m": 1.4000000000000001e-06,
+        "l_m": 5.5e-08,
+        "rl_ohm": 105.43225856840841,
+        "rs_ohm": 358.82273393308697,
+        "cs_f": 1.6049583189931536e-14,
+        "ibias_a": 0.0003292492581596112,
+        "ind_h": 1.098621351996668e-09
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.4575980698585888,
+        "l_m": 0.13496195054133966,
+        "rl_ohm": 0.16378461593744226,
+        "rs_ohm": 0.6578710324566905,
+        "cs_f": 0.13909742178470602,
+        "ibias_a": 0.440037965701609,
+        "ind_h": 0.5893684731592734
+      }
+    },
+    {
+      "parameters": {
+        "sample_id": "IND_TEST_000010",
+        "w_finger_m": 2.28e-06,
+        "l_m": 1.25e-07,
+        "rl_ohm": 85.96220453215817,
+        "rs_ohm": 721.573795020546,
+        "cs_f": 1.3476019039287387e-14,
+        "ibias_a": 0.00013551449291525095,
+        "ind_h": 7.845771501395791e-10
+      },
+      "lhs_unit_coordinates": {
+        "w_finger_m": 0.8265591046430891,
+        "l_m": 0.5121315873163923,
+        "rl_ohm": 0.06560396202443247,
+        "rs_ohm": 0.8910714989859336,
+        "cs_f": 0.08771224127920314,
+        "ibias_a": 0.11222406706951941,
+        "ind_h": 0.4728898765797701
+      }
+    }
+  ],
+  "metric_policy": "LF=100 kHz; global sampled maximum; first post-peak -3 dB crossing; interpolation in log frequency and dB; no performance filtering",
+  "source_dataset": "dataset/setup/Ind/stage3_lhs_v03_isyirp2s/CTLE_Dataset",
+  "source_template_sha256": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f",
+  "netlist_parameter_mapping": {
+    "Vdd": "vdd_v",
+    "Vin": "vin_cm_v",
+    "Vdc": "vac_per_side_v",
+    "W": "w_finger_m",
+    "L": "l_m",
+    "CL": "cl_per_output_f",
+    "RL": "rl_ohm",
+    "Rs": "rs_ohm",
+    "CS": "cs_f",
+    "ibias": "ibias_a",
+    "IND": "ind_h"
+  }
+}

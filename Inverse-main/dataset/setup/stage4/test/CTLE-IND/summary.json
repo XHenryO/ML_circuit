@@ -1,0 +1,43 @@
+{
+  "stage": "stage4_test",
+  "topology": "CTLE-IND",
+  "sampling_source": "global_lhs",
+  "seed": 40402,
+  "include_in_formal_stage4": false,
+  "planned_count": 10,
+  "attempted_count": 10,
+  "spectre_completed_count": 10,
+  "run_status_counts": {
+    "completed": 10
+  },
+  "ac_valid_count": 10,
+  "ac_invalid_count": 0,
+  "numeric_op_pass_count": 5,
+  "numeric_op_not_pass_count": 5,
+  "ac_and_numeric_op_pass_count": 5,
+  "frequency_points": 1201,
+  "parameter_duplicates": 0,
+  "diagnostic_sample_ids": [],
+  "parameter_and_response_integrity_pass": true,
+  "metadata_file_sha256": {
+    "config.json": "1a324d1124c376d0a44e69d65b6d643f943c9a86d6da9524b8ff44c67f1b17e4",
+    "topology.json": "e77c74f88e5dd554d507d5a69040e49f7c19793fae38dd74ffd84e7cdc1dfbb1",
+    "sampling_plan.json": "5792fb537cd1ee5bebab354037bd23f81634d8236affdb1844ab738fc3826a1e",
+    "mapping.il": "44b1af943a392a37fca4a3ee8ce8f6128892f18d7578caea74145404f7b1b2b4",
+    "template.scs": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f"
+  },
+  "data_file_sha256": {
+    "ac_response.npz": "fcbbb04f3dc8d0ff459d0c767d30db41d10ff3e3c5f969dc28b9005fe9a2ad55",
+    "circuit_op.csv": "ce9d6b2a8f8b9288f6da386a2e8ce71ecaa14a365b6296300f9ee416debfa25b",
+    "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "mos_op.csv": "87e01361eee45aca6757d143b8088e303283b45d2889cb34e009ba58d5df2663",
+    "parameters.csv": "9bffb7e10715b7dd6969c0783566e5c45bca2f1d839f3c759493d4e054c13b2f",
+    "response_metrics.csv": "367a78f3b00256c8036115fde0298f65fb0c9a6031a9cd040236409180e0161b",
+    "sampling_manifest.csv": "4c9fbaa69e285229b2bab28ce154065d50cddae6b75161ba5984a07d2e86b703",
+    "validation.csv": "5ed39b505da1c444f9711876a655c2d76b36cf07cf8b5e8f3f350e2199924142"
+  },
+  "engineering_test_pass": true,
+  "performance_filter_applied": false,
+  "diagnostic_file_sha256": {},
+  "cleanup_policy": "Only after verified publication and OCEAN exit; run cleanup separately when OCEAN launches the batch."
+}
