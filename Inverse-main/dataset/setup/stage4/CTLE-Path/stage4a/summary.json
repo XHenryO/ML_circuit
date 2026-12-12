@@ -1,0 +1,122 @@
+{
+  "topology": "CTLE-Path",
+  "stage": "stage4a",
+  "schema_version": "v01",
+  "include_in_formal_stage4": true,
+  "duplicate_count_after_quantization": 0,
+  "sampling_group_counts": {
+    "global_lhs": {
+      "planned_count": 650,
+      "attempted_count": 650,
+      "spectre_completed_count": 650,
+      "completed_count": 650,
+      "ac_valid_count": 650,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 650,
+      "numeric_op_pass_count": 441,
+      "numeric_op_not_pass_count": 209,
+      "ac_and_numeric_op_pass_count": 441,
+      "failed_count": 0
+    },
+    "high_frequency_A": {
+      "planned_count": 200,
+      "attempted_count": 200,
+      "spectre_completed_count": 200,
+      "completed_count": 200,
+      "ac_valid_count": 200,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 200,
+      "numeric_op_pass_count": 200,
+      "numeric_op_not_pass_count": 0,
+      "ac_and_numeric_op_pass_count": 200,
+      "failed_count": 0
+    },
+    "moderate_peaking": {
+      "planned_count": 100,
+      "attempted_count": 100,
+      "spectre_completed_count": 100,
+      "completed_count": 100,
+      "ac_valid_count": 100,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 100,
+      "numeric_op_pass_count": 88,
+      "numeric_op_not_pass_count": 12,
+      "ac_and_numeric_op_pass_count": 88,
+      "failed_count": 0
+    },
+    "transition_B": {
+      "planned_count": 50,
+      "attempted_count": 50,
+      "spectre_completed_count": 50,
+      "completed_count": 50,
+      "ac_valid_count": 50,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 50,
+      "numeric_op_pass_count": 46,
+      "numeric_op_not_pass_count": 4,
+      "ac_and_numeric_op_pass_count": 46,
+      "failed_count": 0
+    }
+  },
+  "batch_summaries": [
+    {
+      "batch_id": "batch_001",
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 394,
+      "numeric_op_not_pass_count": 106,
+      "ac_and_numeric_op_pass_count": 394,
+      "failed_count": 0
+    },
+    {
+      "batch_id": "batch_002",
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 381,
+      "numeric_op_not_pass_count": 119,
+      "ac_and_numeric_op_pass_count": 381,
+      "failed_count": 0
+    }
+  ],
+  "frequency_points": 1201,
+  "integrity_verified": true,
+  "cleanup_status": "complete",
+  "data_sha256": {
+    "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "ac_response.npz": "261b04b2094edfae4cd62f87eb25171eddd6b3b04d5667da2bb6c4f14530b148",
+    "parameters.csv": "80904ddbb424a4e25097753e0bb674744fb4ab1f36d5a8e5b4ee24abd14782ff",
+    "mos_op.csv": "d641f5abe5b8e791fa27c4951f5947089cc1f880b35016e1df7a13e69a3cd8e3",
+    "circuit_op.csv": "869046ebd3f90eabe028970ea581e2395ce5de64cff9442e53c56cc53997f403",
+    "validation.csv": "64214f8b2a5bf98c775814acc79bb3f9844d9e77ed7ae95b72983b3323051e00",
+    "response_metrics.csv": "b087fc7e6908d232aaf826dd07b3efd503fff5d026d11c0bcb6aba2e30c0b435",
+    "sampling_manifest.csv": "fb07761990bed1bcdc8fc6efd558b06ae2e080663718739dadd0923d7d323114"
+  },
+  "metadata_sha256": {
+    "config.json": "836ac3fb426bbaab3cf1a2da165bb4257124ecdac82b59056f374cdf36063733",
+    "topology.json": "de03754556fc6b96a5c68f9ea9e72fb484a2003c586c0a440dc9fc34752f653b",
+    "sampling_plan.json": "bb38fc3dfd7b4fa1129f825bc3d1a1655f10d67561a4edf0543a702732c94cd6",
+    "template.scs": "c8b547bc8e199d7f3a86eaebb8b3054ec0b0928aa616bedfeb5fbbec6b2047ab",
+    "mapping.il": "456923ad6e366e6f99d8b7dc6c068ac792d97cc8a05649aa8f503bfc3d4abd28"
+  },
+  "planned_count": 1000,
+  "attempted_count": 1000,
+  "spectre_completed_count": 1000,
+  "completed_count": 1000,
+  "ac_valid_count": 1000,
+  "ac_invalid_count": 0,
+  "op_data_complete_count": 1000,
+  "numeric_op_pass_count": 775,
+  "numeric_op_not_pass_count": 225,
+  "ac_and_numeric_op_pass_count": 775,
+  "failed_count": 0
+}
