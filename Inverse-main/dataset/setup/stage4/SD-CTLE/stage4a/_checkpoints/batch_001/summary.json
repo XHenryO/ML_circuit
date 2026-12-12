@@ -1,0 +1,69 @@
+{
+  "planned_count": 500,
+  "attempted_count": 500,
+  "spectre_completed_count": 500,
+  "completed_count": 500,
+  "ac_valid_count": 500,
+  "ac_invalid_count": 0,
+  "op_data_complete_count": 500,
+  "numeric_op_pass_count": 388,
+  "numeric_op_not_pass_count": 112,
+  "ac_and_numeric_op_pass_count": 388,
+  "failed_count": 0,
+  "topology": "SD-CTLE",
+  "stage": "stage4a",
+  "schema_version": "0.3",
+  "sampling_config_version": "v01",
+  "random_seed": 4101,
+  "include_in_formal_stage4": true,
+  "duplicate_count_after_quantization": 0,
+  "frequency_points": 1201,
+  "integrity_verified": true,
+  "cleanup_status": "pending",
+  "sampling_group_counts": {
+    "global_lhs": {
+      "planned_count": 275,
+      "attempted_count": 275,
+      "ac_valid_count": 275,
+      "numeric_op_pass_count": 183
+    },
+    "high_frequency_tradeoff": {
+      "planned_count": 125,
+      "attempted_count": 125,
+      "ac_valid_count": 125,
+      "numeric_op_pass_count": 111
+    },
+    "high_frequency_extension": {
+      "planned_count": 50,
+      "attempted_count": 50,
+      "ac_valid_count": 50,
+      "numeric_op_pass_count": 44
+    },
+    "high_peaking": {
+      "planned_count": 50,
+      "attempted_count": 50,
+      "ac_valid_count": 50,
+      "numeric_op_pass_count": 50
+    }
+  },
+  "data_sha256": {
+    "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "ac_response.npz": "7f0401ae7d99eae5118e68fe4aa0ad3b4ce772bae39c019fe4f14d76a4ec2841",
+    "parameters.csv": "c03acd482a1a7d303a1ccb4931146bee63c2d3334314c94d3b0e78bb921a6559",
+    "circuit_op.csv": "e986bb79983be66a952279cc87594217b951121b708ca04a3e57a2534db143f8",
+    "mos_op.csv": "6cdbcf2f0d1209d006d5f1837d8ceb5db5d194171cb7285629ff65f02350fbbe",
+    "validation.csv": "e320f7fcece7c8b6bcf25c3c0b1ce830d5f1295ff24e766a1416da5a1e65e70c",
+    "response_metrics.csv": "28e416af728494c6102e9f5bd35a81b9e419920354bb299e78c0df996b91b540",
+    "sampling_manifest.csv": "0bbdf50ef2cafdd2fe22c35c7c64b7e2c7543af884f68875ce3a3d9c69464137"
+  },
+  "metadata_sha256": {
+    "config.json": "9921f2ceeddff60c053ce41e299830e01618e76f1b5282cc32e9ea64d85aa0a4",
+    "topology.json": "77467270b2b6a30582882698e262940d2c259456a98c055f53debfac84033277",
+    "sampling_plan.json": "c1e10a9d067007022426ca0d35d6f9eafb7405b9489c86fceb476631e54181ea",
+    "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+    "mapping.il": "53ddba093336c7b1cd5f63156ad85666367316bd839cd69f13cbf336a562a195"
+  },
+  "diagnostic_sample_ids": [],
+  "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+  "batch_id": "001"
+}
