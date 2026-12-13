@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "seed": 42,
+  "root": "D:\\git_ML_circuit\\Inverse-main",
+  "targets": {
+    "main": [
+      5,
+      60,
+      3,
+      10
+    ],
+    "core": [
+      10,
+      40,
+      3,
+      10
+    ],
+    "mid_high": [
+      20,
+      35,
+      3,
+      Infinity
+    ],
+    "gap": [
+      35,
+      48,
+      3,
+      Infinity
+    ],
+    "extension": [
+      48,
+      60,
+      3,
+      Infinity
+    ],
+    "strong": [
+      5,
+      60,
+      10,
+      15
+    ],
+    "extreme": [
+      5,
+      60,
+      15,
+      Infinity
+    ]
+  },
+  "frequency_bins": [
+    0.0001,
+    0.1,
+    1.0,
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    35.0,
+    40.0,
+    48.0,
+    60.0,
+    100.00000000000001
+  ],
+  "peaking_bins": [
+    0.0,
+    1.0,
+    3.0,
+    6.0,
+    10.0,
+    15.0,
+    20.0,
+    Infinity
+  ],
+  "mag_thresholds": [
+    0.1,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "phase_thresholds": [
+    2,
+    5,
+    10,
+    20
+  ],
+  "tsne_perplexity": 30,
+  "tsne_iterations": 1000,
+  "skip_tsne": false,
+  "convergence_repeats": 20,
+  "phase_weight": "equal total between-sample variance, train-only for classification",
+  "historical_op": "explicit numeric_op_pass or reconstructed recorded flags; historical threshold equivalence not established; unknown if required fields absent",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}
