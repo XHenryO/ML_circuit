@@ -1,0 +1,677 @@
+{
+  "planned_count": 4000,
+  "attempted_count": 4000,
+  "spectre_completed_count": 4000,
+  "completed_count": 4000,
+  "ac_valid_count": 4000,
+  "ac_invalid_count": 0,
+  "op_data_complete_count": 4000,
+  "numeric_op_pass_count": 3032,
+  "numeric_op_not_pass_count": 968,
+  "ac_and_numeric_op_pass_count": 3032,
+  "failed_count": 0,
+  "topology": "SD-CTLE",
+  "stage": "stage4b",
+  "schema_version": "0.3",
+  "sampling_config_version": "v01",
+  "random_seed": 4201,
+  "include_in_formal_stage4": true,
+  "duplicate_count_after_quantization": 0,
+  "frequency_points": 1201,
+  "integrity_verified": true,
+  "cleanup_status": "complete",
+  "sampling_group_counts": {
+    "global_lhs": {
+      "planned_count": 2400,
+      "attempted_count": 2400,
+      "ac_valid_count": 2400,
+      "numeric_op_pass_count": 1621
+    },
+    "high_frequency_tradeoff": {
+      "planned_count": 950,
+      "attempted_count": 950,
+      "ac_valid_count": 950,
+      "numeric_op_pass_count": 809
+    },
+    "high_frequency_extension": {
+      "planned_count": 50,
+      "attempted_count": 50,
+      "ac_valid_count": 50,
+      "numeric_op_pass_count": 45
+    },
+    "high_frequency_long_channel": {
+      "planned_count": 200,
+      "attempted_count": 200,
+      "ac_valid_count": 200,
+      "numeric_op_pass_count": 174
+    },
+    "high_peaking": {
+      "planned_count": 400,
+      "attempted_count": 400,
+      "ac_valid_count": 400,
+      "numeric_op_pass_count": 383
+    }
+  },
+  "data_sha256": {
+    "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "ac_response.npz": "34c71929b4f3be667ac5e641cfdf8c8cd64b36d6f37957206df4cad1963c848e",
+    "parameters.csv": "6cd1c32183c27efd44ec06eeef550867d4f939017861db9f4776debbbdf8b3b9",
+    "circuit_op.csv": "01ba1d36621c929b57e29dcd1532e90446a3b2c21fb1e1edbee08229197eef73",
+    "mos_op.csv": "ed2ae8b0c289ad5548197398340a36da5d9ff48576446bc003a238adc342a4d8",
+    "validation.csv": "2906c3ac5cf5e84389491386a51c82177476a52834ead85e56c89c4575f8651b",
+    "response_metrics.csv": "252323eb32b3f9aad86e50c1013e7042a6992c16e001ded0ed688a5e48a57552",
+    "sampling_manifest.csv": "e988b19398ebfae7529c892f001e5e72a9809895379303cdd70d8bf0b55468e5"
+  },
+  "metadata_sha256": {
+    "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+    "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+    "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+    "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+    "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+  },
+  "diagnostic_sample_ids": [],
+  "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+  "batch_summaries": [
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 378,
+      "numeric_op_not_pass_count": 122,
+      "ac_and_numeric_op_pass_count": 378,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 203
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 119,
+          "attempted_count": 119,
+          "ac_valid_count": 119,
+          "numeric_op_pass_count": 102
+        },
+        "high_frequency_extension": {
+          "planned_count": 6,
+          "attempted_count": 6,
+          "ac_valid_count": 6,
+          "numeric_op_pass_count": 6
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 21
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 46
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "e268e6d49d45a6c0937ce0ff2e11535fca971080a7597a3d4f8d6dc844c597d5",
+        "parameters.csv": "9df79664865bc63c81bcebdb2b9001b0cbab3dbf14199c3582302f97c9a7564e",
+        "circuit_op.csv": "414753d212cf4897a08112d3e5458c22d3076eb7ba3f0c72b6ed1f0227e5ea8a",
+        "mos_op.csv": "83d7dc2019a0cab2027283c4043420f2a6c519738c336aea6a4ab6308984255a",
+        "validation.csv": "c33c26badc1f5ad806db5a929f62f0c89c7410571d2e76cbbf96703ea4e06535",
+        "response_metrics.csv": "986e3a7e95740c81bc380d78dc95b45057a1f188edeb80bddc9b1059b0b8d683",
+        "sampling_manifest.csv": "ce84be5f8ceb2d63a3d85863052a195ea59a0284bd87c1c2ab4b0e0679ffee1a"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "001"
+    },
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 379,
+      "numeric_op_not_pass_count": 121,
+      "ac_and_numeric_op_pass_count": 379,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 200
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 119,
+          "attempted_count": 119,
+          "ac_valid_count": 119,
+          "numeric_op_pass_count": 101
+        },
+        "high_frequency_extension": {
+          "planned_count": 6,
+          "attempted_count": 6,
+          "ac_valid_count": 6,
+          "numeric_op_pass_count": 6
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 24
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 48
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "4260759ca2fa97abee3104b2ac66500e17c4d7d6c37b31c796f924610f8c81fe",
+        "parameters.csv": "2888fd3b4dca7db133f163177b20264c23c3c2d8101c59e029e749e322d66435",
+        "circuit_op.csv": "e8801d770593e8606802234a4bffbbe4ba398ec15f616633517d6cf0a74f694b",
+        "mos_op.csv": "cc3b6911399a005f0214966440493c2d8dc81169d48badbe672f41b165c6a7fc",
+        "validation.csv": "481c95885b671a584d3efce888fcf28852d149a0cd26257b14c8d78ab5fcf372",
+        "response_metrics.csv": "427fa9c1fc2e192249b527fd131e287ac677731780ef81016f3e27551900ad3a",
+        "sampling_manifest.csv": "e7c7121eb17acd6d49e2f3adbdf570db751bea1ff414026238488a7c3179de79"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "002"
+    },
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 382,
+      "numeric_op_not_pass_count": 118,
+      "ac_and_numeric_op_pass_count": 382,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 212
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 119,
+          "attempted_count": 119,
+          "ac_valid_count": 119,
+          "numeric_op_pass_count": 94
+        },
+        "high_frequency_extension": {
+          "planned_count": 6,
+          "attempted_count": 6,
+          "ac_valid_count": 6,
+          "numeric_op_pass_count": 4
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 22
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 50
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "e6eea3a0c87991ac09e21d3f3aecb1c2200aa9658fe1716d42bbfdc44103ef5a",
+        "parameters.csv": "58ca8fb58732ad0cadc1e34a0fa716ccc5a99b4ca2ab8e20797f5af9513b42fd",
+        "circuit_op.csv": "585b108e389179d6536af319ebc2b56cf8950a6515b5e96a0d4903e6110eec0f",
+        "mos_op.csv": "81eab8563fbb2e23e996780342fb3804eda0926e803fc8b9ef61b182de4015a9",
+        "validation.csv": "74880aaa203e51614beeecd108c85c50d5e6f5695ecf4d5dc01b3f4d053e0ddb",
+        "response_metrics.csv": "9e259e6b51ef1f7f4ca7d91679f59f440507938db979aff361d9cb22171165bb",
+        "sampling_manifest.csv": "5945f28297e632e6639d96c785a2fbb630b271fdf56b8b993572d49b71d80721"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "003"
+    },
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 377,
+      "numeric_op_not_pass_count": 123,
+      "ac_and_numeric_op_pass_count": 377,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 194
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 119,
+          "attempted_count": 119,
+          "ac_valid_count": 119,
+          "numeric_op_pass_count": 106
+        },
+        "high_frequency_extension": {
+          "planned_count": 6,
+          "attempted_count": 6,
+          "ac_valid_count": 6,
+          "numeric_op_pass_count": 6
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 23
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 48
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "a992994ef7e368871116c0c4163c3a342dbd2eedc57bbd9418b1bc21faec9afe",
+        "parameters.csv": "18ffbd4570772ccd35d56c353481481784a3aa92c8974fe2fe45a53e28247c2c",
+        "circuit_op.csv": "f2a3c95c500d5378b945bc074c09f3c8ad36edc985d424762f280f8885d317ed",
+        "mos_op.csv": "e2a89706c5c4561c6824d282bd3bf797cbbe4b8c601d77177c9051436818b293",
+        "validation.csv": "6d4d45973fe6eced33749dda946ed6da1edd649c61dfa0958b8e4f3bf443ecba",
+        "response_metrics.csv": "e210597498cdd021b7131b0a232c5879a6780db5590d9d4b1e990ff1bdf511b5",
+        "sampling_manifest.csv": "8dfe753555a2b5e7343e501bd75bb77c6d0509fd89079ff330c3a191914d991f"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "004"
+    },
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 382,
+      "numeric_op_not_pass_count": 118,
+      "ac_and_numeric_op_pass_count": 382,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 207
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 119,
+          "attempted_count": 119,
+          "ac_valid_count": 119,
+          "numeric_op_pass_count": 101
+        },
+        "high_frequency_extension": {
+          "planned_count": 6,
+          "attempted_count": 6,
+          "ac_valid_count": 6,
+          "numeric_op_pass_count": 5
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 23
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 46
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "4122e067d4e536b54b7a651eb219de21ae44c3daad7c510a7e61fb0b0c30243c",
+        "parameters.csv": "23c046ff77a5de9799884524221feba8415622ca428dd88359e6470808dbf328",
+        "circuit_op.csv": "9979c61eb7cc4a8aa3700f7d70797d2ecb87bc80c936da5aab194ccd043fcaaf",
+        "mos_op.csv": "295a85e4c8b603942ca597428de595f574885273ee0572a370ca507e8e7b10ac",
+        "validation.csv": "825a1aa221485585a678c9cb4bf87a5754b7c4f6cead6e017488646a9cb5894d",
+        "response_metrics.csv": "717e9bda8c1dcad4bccba43afb737e7ddc92e94463cbddd50560e6f32ee88b9a",
+        "sampling_manifest.csv": "891574ab5b8560fe9192e6749f2d316ae9d76ab01706a9368df1e36b957d0b3e"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "005"
+    },
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 392,
+      "numeric_op_not_pass_count": 108,
+      "ac_and_numeric_op_pass_count": 392,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 216
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 119,
+          "attempted_count": 119,
+          "ac_valid_count": 119,
+          "numeric_op_pass_count": 101
+        },
+        "high_frequency_extension": {
+          "planned_count": 6,
+          "attempted_count": 6,
+          "ac_valid_count": 6,
+          "numeric_op_pass_count": 5
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 20
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 50
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "5c70a01a6a5c73eaf4ede273114612c465f1af396b9ad5c943dd0dd776353878",
+        "parameters.csv": "5bb78b756df6d44e6cd26af6e9446f4135ca5568ba2fcf99462a84f38eccffaa",
+        "circuit_op.csv": "ce775b00f4ef6671888edc416c34207b580822310b1332c1fe10a158e48d84f4",
+        "mos_op.csv": "83083e01c63fce5784c1388833d4c1b6d9500fd8a021fffaf0653e6866902e37",
+        "validation.csv": "a7052baebe8d1d7d6d2477d4ac8fc4f97c1bcbbb2b7467ece568655fdf2571c4",
+        "response_metrics.csv": "33e07024614b867a5b3973fb4a072357b00daede292f11e1d461778761469048",
+        "sampling_manifest.csv": "c3eac54fb3f2df286c46f0937bd2ae90ddfff528edfbfa31e00bb2a69506296d"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "006"
+    },
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 369,
+      "numeric_op_not_pass_count": 131,
+      "ac_and_numeric_op_pass_count": 369,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 194
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 118,
+          "attempted_count": 118,
+          "ac_valid_count": 118,
+          "numeric_op_pass_count": 100
+        },
+        "high_frequency_extension": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "ac_valid_count": 7,
+          "numeric_op_pass_count": 7
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 20
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 48
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "f1c5ecee6bbefeb20f63567a8f005fc274cfaee38040900e1d8f5e31a3d8789b",
+        "parameters.csv": "6ab59c7d39da7a5ece4ffaa985a7ebe014a9c2a5bf5675d8619741410a3768f7",
+        "circuit_op.csv": "342a063c8f7678cfd78651cf74fe43f7c0683e2fd681aaeb575a2126c195b63c",
+        "mos_op.csv": "9854e025c114c2a82fa5943fb749bd50c1fc71381177ac630460ca815508ccea",
+        "validation.csv": "ae4c53139b613496dc58327282cc3847ef068c145449789340b4ed239e62e248",
+        "response_metrics.csv": "a729c7428d9d70d01db9b70d21e4ae9b733bd46b77832d9e9a7fb5669c9f1386",
+        "sampling_manifest.csv": "61184035415a5a1d7fdd45f1e14bf8fbe5329ba1fd1b25bc8c1e4ffd066357ef"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "007"
+    },
+    {
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 373,
+      "numeric_op_not_pass_count": 127,
+      "ac_and_numeric_op_pass_count": 373,
+      "failed_count": 0,
+      "topology": "SD-CTLE",
+      "stage": "stage4b",
+      "schema_version": "0.3",
+      "sampling_config_version": "v01",
+      "random_seed": 4201,
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 300,
+          "attempted_count": 300,
+          "ac_valid_count": 300,
+          "numeric_op_pass_count": 195
+        },
+        "high_frequency_tradeoff": {
+          "planned_count": 118,
+          "attempted_count": 118,
+          "ac_valid_count": 118,
+          "numeric_op_pass_count": 104
+        },
+        "high_frequency_extension": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "ac_valid_count": 7,
+          "numeric_op_pass_count": 6
+        },
+        "high_frequency_long_channel": {
+          "planned_count": 25,
+          "attempted_count": 25,
+          "ac_valid_count": 25,
+          "numeric_op_pass_count": 21
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "ac_valid_count": 50,
+          "numeric_op_pass_count": 47
+        }
+      },
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "d6ef8bc233e5a92e88b177edec7e90b060e00a6c3ae186274ceb906d4ee10ab3",
+        "parameters.csv": "78d00fabd3e3fd37ef3d8157648aac7532d6d983285261564c0ba57d54920b1c",
+        "circuit_op.csv": "903f5b40f2596e7767cd54db32c55a087e4c84526f7a5f6ec9e19e54b32a9871",
+        "mos_op.csv": "ded77221ded8fb9c731618b319f6cd5580f5f02ca7a7c5bf2e11c451bf8d3dc2",
+        "validation.csv": "ec985d278c103f0bbc93db550fc93cef07dfb1bbb15f86cf9082ee7be2214b45",
+        "response_metrics.csv": "be94092bbce8a9f79c796617249a70d57a9e843d6de5dab930b2c7d75df68557",
+        "sampling_manifest.csv": "aed4e06bbac8def7094bc584dba10972de3a359f36b402fa9c25287a69c76c6d"
+      },
+      "metadata_sha256": {
+        "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+        "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+        "sampling_plan.json": "2f94c8512db70e90686f5de055b0814fe81296641c6ab9ddc83c0beefdb7a9e5",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+      },
+      "diagnostic_sample_ids": [],
+      "failed_definition": "Non-completed run, invalid AC, incomplete OP extraction, or MODEL_RANGE; numeric OP noncompliance alone is not execution failure.",
+      "batch_id": "008"
+    }
+  ],
+  "checkpoint_cleanup_started": true
+}
