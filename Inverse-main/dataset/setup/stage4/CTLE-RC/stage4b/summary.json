@@ -1,0 +1,1792 @@
+{
+  "topology": "CTLE-RC",
+  "stage": "stage4b",
+  "schema_version": "stage4b_v01",
+  "include_in_formal_stage4": true,
+  "duplicate_count_after_quantization": 0,
+  "frequency_points": 1201,
+  "integrity_verified": true,
+  "cleanup_status": "complete",
+  "data_sha256": {
+    "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "ac_response.npz": "00b737ac8a08f2035ca155120034574ba87967a825b85c5d8e44d61e527e9401",
+    "parameters.csv": "38dc36054ed45d16c1b19ec317ab5fd177a9a4b03fa875541be192a35a35ceb4",
+    "circuit_op.csv": "b75e00bd4a066dcd6527739eded9a55dbd55d5a73634047a3e6543480680b685",
+    "mos_op.csv": "b23b10d6197cfbf1456bbdfedb89f5e7d45c73c31d721295110c70e8a4e1089a",
+    "validation.csv": "4ed896337ef90725c16efadbbf0099c1dd89d96aa8a3092ba273172f862c0c77",
+    "response_metrics.csv": "2da15887b52178b890c49d97dbe0116a014f132e53ee8190adf39423b36bc8d1",
+    "sampling_manifest.csv": "92bae39e076ee4c7764612566b22088e1ab6be0c460a597a61619172079d3ab2"
+  },
+  "metadata_sha256": {
+    "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+    "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+    "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+    "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+    "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+  },
+  "diagnostics_sha256": {},
+  "sampling_group_counts": {
+    "global_lhs": {
+      "planned_count": 2100,
+      "attempted_count": 2100,
+      "spectre_completed_count": 2100,
+      "completed_count": 2100,
+      "ac_valid_count": 2100,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 2100,
+      "numeric_op_pass_count": 1385,
+      "numeric_op_not_pass_count": 715,
+      "ac_and_numeric_op_pass_count": 1385,
+      "failed_count": 0
+    },
+    "moderate_peaking": {
+      "planned_count": 700,
+      "attempted_count": 700,
+      "spectre_completed_count": 700,
+      "completed_count": 700,
+      "ac_valid_count": 700,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 700,
+      "numeric_op_pass_count": 641,
+      "numeric_op_not_pass_count": 59,
+      "ac_and_numeric_op_pass_count": 641,
+      "failed_count": 0
+    },
+    "high_frequency": {
+      "planned_count": 300,
+      "attempted_count": 300,
+      "spectre_completed_count": 300,
+      "completed_count": 300,
+      "ac_valid_count": 300,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 300,
+      "numeric_op_pass_count": 201,
+      "numeric_op_not_pass_count": 99,
+      "ac_and_numeric_op_pass_count": 201,
+      "failed_count": 0
+    },
+    "dual_objective": {
+      "planned_count": 300,
+      "attempted_count": 300,
+      "spectre_completed_count": 300,
+      "completed_count": 300,
+      "ac_valid_count": 300,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 300,
+      "numeric_op_pass_count": 280,
+      "numeric_op_not_pass_count": 20,
+      "ac_and_numeric_op_pass_count": 280,
+      "failed_count": 0
+    },
+    "high_peaking": {
+      "planned_count": 400,
+      "attempted_count": 400,
+      "spectre_completed_count": 400,
+      "completed_count": 400,
+      "ac_valid_count": 400,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 400,
+      "numeric_op_pass_count": 278,
+      "numeric_op_not_pass_count": 122,
+      "ac_and_numeric_op_pass_count": 278,
+      "failed_count": 0
+    },
+    "low_rlf": {
+      "planned_count": 80,
+      "attempted_count": 80,
+      "spectre_completed_count": 80,
+      "completed_count": 80,
+      "ac_valid_count": 80,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 80,
+      "numeric_op_pass_count": 55,
+      "numeric_op_not_pass_count": 25,
+      "ac_and_numeric_op_pass_count": 55,
+      "failed_count": 0
+    },
+    "low_clf": {
+      "planned_count": 60,
+      "attempted_count": 60,
+      "spectre_completed_count": 60,
+      "completed_count": 60,
+      "ac_valid_count": 60,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 60,
+      "numeric_op_pass_count": 42,
+      "numeric_op_not_pass_count": 18,
+      "ac_and_numeric_op_pass_count": 42,
+      "failed_count": 0
+    },
+    "high_clf": {
+      "planned_count": 60,
+      "attempted_count": 60,
+      "spectre_completed_count": 60,
+      "completed_count": 60,
+      "ac_valid_count": 60,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 60,
+      "numeric_op_pass_count": 42,
+      "numeric_op_not_pass_count": 18,
+      "ac_and_numeric_op_pass_count": 42,
+      "failed_count": 0
+    }
+  },
+  "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+  "history_check": {
+    "sources": [
+      {
+        "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+        "stage": "stage4a",
+        "rows": 1000,
+        "unique_parameter_keys": 1000,
+        "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+      },
+      {
+        "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+        "stage": "stage3a",
+        "rows": 500,
+        "unique_parameter_keys": 500,
+        "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+      },
+      {
+        "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+        "stage": "stage3b",
+        "rows": 592,
+        "unique_parameter_keys": 592,
+        "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+      },
+      {
+        "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+        "stage": "stage3_supplement",
+        "rows": 52,
+        "unique_parameter_keys": 52,
+        "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+      },
+      {
+        "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+        "stage": "stage2",
+        "rows": 54,
+        "unique_parameter_keys": 54,
+        "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+      },
+      {
+        "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+        "stage": "stage1",
+        "rows": 5,
+        "unique_parameter_keys": 5,
+        "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+      }
+    ],
+    "rows": 2203,
+    "unique_parameter_keys": 2201,
+    "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+  },
+  "duplicate_count_against_history": 0,
+  "history_duplicates_rejected": 0,
+  "internal_duplicates_rejected": 0,
+  "planned_count": 4000,
+  "attempted_count": 4000,
+  "spectre_completed_count": 4000,
+  "completed_count": 4000,
+  "ac_valid_count": 4000,
+  "ac_invalid_count": 0,
+  "op_data_complete_count": 4000,
+  "numeric_op_pass_count": 2924,
+  "numeric_op_not_pass_count": 1076,
+  "ac_and_numeric_op_pass_count": 2924,
+  "failed_count": 0,
+  "batch_summaries": [
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "2e483df462a0427749d29c29a8bbcb7c86fd679657d6793607199548190e18ed",
+        "parameters.csv": "80cf1075b696ca53adab81e9f90a15782b218e75ce58361f810c549bb5d562ec",
+        "circuit_op.csv": "56d9d1ab155cae3b61078dae5c97c6e9515c2238d091ebfd55b0db6f67c5f45f",
+        "mos_op.csv": "425505bb7f202b3b6701b1cf8a87850e26e084347f450d4649c2af195efd15fc",
+        "validation.csv": "ce3649da9158bef968c95c115e107e061affb0b99c64ba7d0c8a338309e930e0",
+        "response_metrics.csv": "2abe3053daea47cb4678402b657341926ad8badacc50663084366dff83f8af15",
+        "sampling_manifest.csv": "f83c2b7e0778b845b86543dd1c5e70aa5d0ffcb405edd003b1171d37b92c5302"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 263,
+          "attempted_count": 263,
+          "spectre_completed_count": 263,
+          "completed_count": 263,
+          "ac_valid_count": 263,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 263,
+          "numeric_op_pass_count": 176,
+          "numeric_op_not_pass_count": 87,
+          "ac_and_numeric_op_pass_count": 176,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 87,
+          "attempted_count": 87,
+          "spectre_completed_count": 87,
+          "completed_count": 87,
+          "ac_valid_count": 87,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 87,
+          "numeric_op_pass_count": 79,
+          "numeric_op_not_pass_count": 8,
+          "ac_and_numeric_op_pass_count": 79,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 23,
+          "numeric_op_not_pass_count": 15,
+          "ac_and_numeric_op_pass_count": 23,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 33,
+          "numeric_op_not_pass_count": 4,
+          "ac_and_numeric_op_pass_count": 33,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 30,
+          "numeric_op_not_pass_count": 20,
+          "ac_and_numeric_op_pass_count": 30,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 7,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 7,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 4,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 4,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 358,
+      "numeric_op_not_pass_count": 142,
+      "ac_and_numeric_op_pass_count": 358,
+      "failed_count": 0,
+      "batch_id": "batch_001"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "696f73a44fc61e29577108f3594e1e6ea18bbcbb1cff557450045567f32bd118",
+        "parameters.csv": "6ab5bfddf78801bac10dd48fedfeec29bbac5f8403f4cd5c92bc6de3aa9e45ef",
+        "circuit_op.csv": "628cd42107e338cf3228cea29a16f71de9930c8579b3152acecace8b459d895d",
+        "mos_op.csv": "5f0c569b36a2925352ba7b77788bfe379c62fd10ff75a37d17f5fbf11bfe179f",
+        "validation.csv": "7b554d0de0862715a0d0f4ab0ad21c8fecf529796f6237ef664aa92294698701",
+        "response_metrics.csv": "e4d79151a377b1eee2430af57940c088a8eb6f58557cbe5690338f9e8523f2c5",
+        "sampling_manifest.csv": "bb530c73d2eea4b7185aa315c84e12798705f5692df4807b4ee7618078e9a361"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 263,
+          "attempted_count": 263,
+          "spectre_completed_count": 263,
+          "completed_count": 263,
+          "ac_valid_count": 263,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 263,
+          "numeric_op_pass_count": 162,
+          "numeric_op_not_pass_count": 101,
+          "ac_and_numeric_op_pass_count": 162,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 87,
+          "attempted_count": 87,
+          "spectre_completed_count": 87,
+          "completed_count": 87,
+          "ac_valid_count": 87,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 87,
+          "numeric_op_pass_count": 81,
+          "numeric_op_not_pass_count": 6,
+          "ac_and_numeric_op_pass_count": 81,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 30,
+          "numeric_op_not_pass_count": 8,
+          "ac_and_numeric_op_pass_count": 30,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 36,
+          "numeric_op_not_pass_count": 1,
+          "ac_and_numeric_op_pass_count": 36,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 35,
+          "numeric_op_not_pass_count": 15,
+          "ac_and_numeric_op_pass_count": 35,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 7,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 7,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 5,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 5,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 4,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 4,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 360,
+      "numeric_op_not_pass_count": 140,
+      "ac_and_numeric_op_pass_count": 360,
+      "failed_count": 0,
+      "batch_id": "batch_002"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "837851a108097d84bd863a356298104c3742facf775471fed26df2a34558eaa9",
+        "parameters.csv": "fa103acb26eefac4c08c95f4d256ff696ac515e4cfd5cef0e0d016888465e614",
+        "circuit_op.csv": "2351ad3049ab15a68430bce12c022b320a1b89bafd24f42e7bd6ce100f09e558",
+        "mos_op.csv": "734df99adaa00716dd70819388d6806aa626fd1ce8fac7bc15290c766fe55c5e",
+        "validation.csv": "0b2755127765d073f7b3ea8cee702f37ea2ad28b0af974ec77ea06e7adc01e2b",
+        "response_metrics.csv": "ba45fe255c698d853a8bc53a7f95be0ca5be2cf3c1d1b75f248fb19b94f8fa5f",
+        "sampling_manifest.csv": "ff90f553443a3b9d487e0fff7465fb0cbdc9fcdaaaf40e06cfc248b8bc42708c"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 263,
+          "attempted_count": 263,
+          "spectre_completed_count": 263,
+          "completed_count": 263,
+          "ac_valid_count": 263,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 263,
+          "numeric_op_pass_count": 173,
+          "numeric_op_not_pass_count": 90,
+          "ac_and_numeric_op_pass_count": 173,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 87,
+          "attempted_count": 87,
+          "spectre_completed_count": 87,
+          "completed_count": 87,
+          "ac_valid_count": 87,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 87,
+          "numeric_op_pass_count": 79,
+          "numeric_op_not_pass_count": 8,
+          "ac_and_numeric_op_pass_count": 79,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 25,
+          "numeric_op_not_pass_count": 13,
+          "ac_and_numeric_op_pass_count": 25,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 36,
+          "numeric_op_not_pass_count": 1,
+          "ac_and_numeric_op_pass_count": 36,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 36,
+          "numeric_op_not_pass_count": 14,
+          "ac_and_numeric_op_pass_count": 36,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 4,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 5,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 5,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 1,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 366,
+      "numeric_op_not_pass_count": 134,
+      "ac_and_numeric_op_pass_count": 366,
+      "failed_count": 0,
+      "batch_id": "batch_003"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "dfda37326b3dc34c4282548c7fc4d6aaed48e07c5719ef416a774272c2d63558",
+        "parameters.csv": "79a457c2777c0a0e934b6aa791c9a9c4963b50491ccb1f6a8273da3ab57edfff",
+        "circuit_op.csv": "68271fb12ee7543eae0fff701b8a89a8c88d92ddab571cce54c9a91d2ee4e22f",
+        "mos_op.csv": "6bbb51bdcea9a76c868be616759af01ebfd0c1040264925fed6761c62c110417",
+        "validation.csv": "cd6fc082bf8eabf3d599be23f042b8a089db0fff4235b8d2f5596d7fbf947588",
+        "response_metrics.csv": "1434af26902ff3c0c0549cf3be1949ea82c077f13ca75b72b0727f34a04e7598",
+        "sampling_manifest.csv": "8890513016a98984ac0e1a2430f1bb855487b37b0b0e6e00ba154c5857b5cbfb"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 263,
+          "attempted_count": 263,
+          "spectre_completed_count": 263,
+          "completed_count": 263,
+          "ac_valid_count": 263,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 263,
+          "numeric_op_pass_count": 180,
+          "numeric_op_not_pass_count": 83,
+          "ac_and_numeric_op_pass_count": 180,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 87,
+          "attempted_count": 87,
+          "spectre_completed_count": 87,
+          "completed_count": 87,
+          "ac_valid_count": 87,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 87,
+          "numeric_op_pass_count": 80,
+          "numeric_op_not_pass_count": 7,
+          "ac_and_numeric_op_pass_count": 80,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 24,
+          "numeric_op_not_pass_count": 14,
+          "ac_and_numeric_op_pass_count": 24,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 36,
+          "numeric_op_not_pass_count": 1,
+          "ac_and_numeric_op_pass_count": 36,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 34,
+          "numeric_op_not_pass_count": 16,
+          "ac_and_numeric_op_pass_count": 34,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 8,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 8,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 7,
+          "numeric_op_not_pass_count": 0,
+          "ac_and_numeric_op_pass_count": 7,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 375,
+      "numeric_op_not_pass_count": 125,
+      "ac_and_numeric_op_pass_count": 375,
+      "failed_count": 0,
+      "batch_id": "batch_004"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "ceef5488a7f232c7e0139bdba13eb75fb3d73f6af8d5dd2d8ae39267902aab44",
+        "parameters.csv": "e3dd551e60ec19f00a14b2dfe1b5e4a0e0cf1b502cb796ebf07fca124fd7b778",
+        "circuit_op.csv": "89ac8a7e2fffb9391bc1d07249d2d49eae5f628d1c88b579c1d14c45f2e883ec",
+        "mos_op.csv": "e82b42d987ba1d8f061ac590a0d691b14de17107bf996038ea011cf79f7426d3",
+        "validation.csv": "75f22f6ba8c40e6e226aa13454832b41c63353fae45d7f2209317d6b8996e252",
+        "response_metrics.csv": "34914f6403f4de08a36691c324bff63bb3b9511825ae192be9e9450d2e386d30",
+        "sampling_manifest.csv": "1afcd330ced8a8105c824b8c039b85c52b4310dd27525335e47101a2c80f032f"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 262,
+          "attempted_count": 262,
+          "spectre_completed_count": 262,
+          "completed_count": 262,
+          "ac_valid_count": 262,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 262,
+          "numeric_op_pass_count": 166,
+          "numeric_op_not_pass_count": 96,
+          "ac_and_numeric_op_pass_count": 166,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 88,
+          "attempted_count": 88,
+          "spectre_completed_count": 88,
+          "completed_count": 88,
+          "ac_valid_count": 88,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 88,
+          "numeric_op_pass_count": 80,
+          "numeric_op_not_pass_count": 8,
+          "ac_and_numeric_op_pass_count": 80,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 23,
+          "numeric_op_not_pass_count": 14,
+          "ac_and_numeric_op_pass_count": 23,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 36,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 36,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 31,
+          "numeric_op_not_pass_count": 19,
+          "ac_and_numeric_op_pass_count": 31,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 4,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 3,
+          "numeric_op_not_pass_count": 4,
+          "ac_and_numeric_op_pass_count": 3,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 5,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 5,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 350,
+      "numeric_op_not_pass_count": 150,
+      "ac_and_numeric_op_pass_count": 350,
+      "failed_count": 0,
+      "batch_id": "batch_005"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "7dc2e3313d45e49c78e97498d8ebf10d4f708030b3bc6471d391e0bc0122880a",
+        "parameters.csv": "d083fe393a5702ab47af4c4438a02b6b03bdd3cf12c61585a7bd62eae3a16162",
+        "circuit_op.csv": "e28126ab05cbba202b5619cf1108f5abaa361bd335eb28b3e576e8888f0eac73",
+        "mos_op.csv": "5de52fdf7728bff904ef3ebe9b2308565e1a665645e26dca7a675f0a3c262276",
+        "validation.csv": "8dace2987db00a71e50daa937ff9686b5fe44559129c32b67cb98fa6f62a13cc",
+        "response_metrics.csv": "45b1f06727b2d8c9c9168198f3937ad3c98295444a81c10673c8779b841c91ed",
+        "sampling_manifest.csv": "9fb73c6ae23c8168754b73e614fe15b297406d3be5f931cc19381e394b2cea9c"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 262,
+          "attempted_count": 262,
+          "spectre_completed_count": 262,
+          "completed_count": 262,
+          "ac_valid_count": 262,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 262,
+          "numeric_op_pass_count": 176,
+          "numeric_op_not_pass_count": 86,
+          "ac_and_numeric_op_pass_count": 176,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 88,
+          "attempted_count": 88,
+          "spectre_completed_count": 88,
+          "completed_count": 88,
+          "ac_valid_count": 88,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 88,
+          "numeric_op_pass_count": 83,
+          "numeric_op_not_pass_count": 5,
+          "ac_and_numeric_op_pass_count": 83,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 24,
+          "numeric_op_not_pass_count": 13,
+          "ac_and_numeric_op_pass_count": 24,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 34,
+          "numeric_op_not_pass_count": 4,
+          "ac_and_numeric_op_pass_count": 34,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 39,
+          "numeric_op_not_pass_count": 11,
+          "ac_and_numeric_op_pass_count": 39,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 7,
+          "numeric_op_not_pass_count": 3,
+          "ac_and_numeric_op_pass_count": 7,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 1,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 375,
+      "numeric_op_not_pass_count": 125,
+      "ac_and_numeric_op_pass_count": 375,
+      "failed_count": 0,
+      "batch_id": "batch_006"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "fc907fa80c018328ba1df8320d9cc13cb8b18fe122aa1acfadde455aa14b4c6f",
+        "parameters.csv": "6c9318b3fe25bd242d8afc16ec69504a2ceb2b23c2ddd676ccf90898b65f7966",
+        "circuit_op.csv": "89b65d7619139ca5f0477249ba63285628a73a6ada8c7f87c6ae70d65ea5bc63",
+        "mos_op.csv": "8ef753d2f71dc0a234a685bc6b1236dbf249af66cc9d048086d86d05faf69f13",
+        "validation.csv": "30c70fd28fd547a2f370e37a5c4e10bff01cd432a908d5ed3e6a90b4a9d0c892",
+        "response_metrics.csv": "ded04127c43b5054ef949be84d1d9d76d8a990bdfd9538e570abe158ca3f8358",
+        "sampling_manifest.csv": "020c1978ee80c54ac621fa17e9c81a35eb3fd100dfe7d5b020981919399186d6"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 262,
+          "attempted_count": 262,
+          "spectre_completed_count": 262,
+          "completed_count": 262,
+          "ac_valid_count": 262,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 262,
+          "numeric_op_pass_count": 175,
+          "numeric_op_not_pass_count": 87,
+          "ac_and_numeric_op_pass_count": 175,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 88,
+          "attempted_count": 88,
+          "spectre_completed_count": 88,
+          "completed_count": 88,
+          "ac_valid_count": 88,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 88,
+          "numeric_op_pass_count": 78,
+          "numeric_op_not_pass_count": 10,
+          "ac_and_numeric_op_pass_count": 78,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 28,
+          "numeric_op_not_pass_count": 9,
+          "ac_and_numeric_op_pass_count": 28,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 36,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 36,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 34,
+          "numeric_op_not_pass_count": 16,
+          "ac_and_numeric_op_pass_count": 34,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 4,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 1,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 6,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 6,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 369,
+      "numeric_op_not_pass_count": 131,
+      "ac_and_numeric_op_pass_count": 369,
+      "failed_count": 0,
+      "batch_id": "batch_007"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "stage4b",
+      "schema_version": "stage4b_v01",
+      "include_in_formal_stage4": true,
+      "duplicate_count_after_quantization": 0,
+      "frequency_points": 1201,
+      "integrity_verified": true,
+      "cleanup_status": "complete",
+      "data_sha256": {
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "ac_response.npz": "854c173edf9c5a516a3bf29657150e7c178a2affdf78051636bd9c05c3a6357c",
+        "parameters.csv": "1cf1af96a342ef98bd2e6dcf9f273e851d4e6d68f0e5222114809bec1673ea85",
+        "circuit_op.csv": "989938f34116056220eb25f3aa64c97443fc3bc699b5ce7cb5b950e82ad6325d",
+        "mos_op.csv": "dc16f78d95b895e701a4add2b30d85c516a9633320060c638a08f09246b05f98",
+        "validation.csv": "7c8e851763d87a68ee98ea2390dff36e1448946767e7576797a4141efbe74322",
+        "response_metrics.csv": "2e1642fcbd099f9b20cb1229bb3377f29963f252aa4e3d035ac8e5257f45a321",
+        "sampling_manifest.csv": "ec3400ee22e08d8900e7e5e195d0dbc091a3a1f3bfe725f25662acc1739b05c2"
+      },
+      "metadata_sha256": {
+        "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+        "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+        "sampling_plan.json": "3651b0116e9e571fa97f2d6f40ef3da7ff73a1c34b367e4995caebd0f2d73793",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+      },
+      "diagnostics_sha256": {},
+      "sampling_group_counts": {
+        "global_lhs": {
+          "planned_count": 262,
+          "attempted_count": 262,
+          "spectre_completed_count": 262,
+          "completed_count": 262,
+          "ac_valid_count": 262,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 262,
+          "numeric_op_pass_count": 177,
+          "numeric_op_not_pass_count": 85,
+          "ac_and_numeric_op_pass_count": 177,
+          "failed_count": 0
+        },
+        "moderate_peaking": {
+          "planned_count": 88,
+          "attempted_count": 88,
+          "spectre_completed_count": 88,
+          "completed_count": 88,
+          "ac_valid_count": 88,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 88,
+          "numeric_op_pass_count": 81,
+          "numeric_op_not_pass_count": 7,
+          "ac_and_numeric_op_pass_count": 81,
+          "failed_count": 0
+        },
+        "high_frequency": {
+          "planned_count": 37,
+          "attempted_count": 37,
+          "spectre_completed_count": 37,
+          "completed_count": 37,
+          "ac_valid_count": 37,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 37,
+          "numeric_op_pass_count": 24,
+          "numeric_op_not_pass_count": 13,
+          "ac_and_numeric_op_pass_count": 24,
+          "failed_count": 0
+        },
+        "dual_objective": {
+          "planned_count": 38,
+          "attempted_count": 38,
+          "spectre_completed_count": 38,
+          "completed_count": 38,
+          "ac_valid_count": 38,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 38,
+          "numeric_op_pass_count": 33,
+          "numeric_op_not_pass_count": 5,
+          "ac_and_numeric_op_pass_count": 33,
+          "failed_count": 0
+        },
+        "high_peaking": {
+          "planned_count": 50,
+          "attempted_count": 50,
+          "spectre_completed_count": 50,
+          "completed_count": 50,
+          "ac_valid_count": 50,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 50,
+          "numeric_op_pass_count": 39,
+          "numeric_op_not_pass_count": 11,
+          "ac_and_numeric_op_pass_count": 39,
+          "failed_count": 0
+        },
+        "low_rlf": {
+          "planned_count": 10,
+          "attempted_count": 10,
+          "spectre_completed_count": 10,
+          "completed_count": 10,
+          "ac_valid_count": 10,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 10,
+          "numeric_op_pass_count": 8,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 8,
+          "failed_count": 0
+        },
+        "low_clf": {
+          "planned_count": 7,
+          "attempted_count": 7,
+          "spectre_completed_count": 7,
+          "completed_count": 7,
+          "ac_valid_count": 7,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 7,
+          "numeric_op_pass_count": 5,
+          "numeric_op_not_pass_count": 2,
+          "ac_and_numeric_op_pass_count": 5,
+          "failed_count": 0
+        },
+        "high_clf": {
+          "planned_count": 8,
+          "attempted_count": 8,
+          "spectre_completed_count": 8,
+          "completed_count": 8,
+          "ac_valid_count": 8,
+          "ac_invalid_count": 0,
+          "op_data_complete_count": 8,
+          "numeric_op_pass_count": 4,
+          "numeric_op_not_pass_count": 4,
+          "ac_and_numeric_op_pass_count": 4,
+          "failed_count": 0
+        }
+      },
+      "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+      "history_check": {
+        "sources": [
+          {
+            "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv",
+            "stage": "stage4a",
+            "rows": 1000,
+            "unique_parameter_keys": 1000,
+            "sha256": "bc0e741699a056e56fa19e2bdadc1710636b9660a60d8f27ce079167b37a8d1e"
+          },
+          {
+            "path": "dataset/setup/add_rc/lhs500_v03_urc2h5t2/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3a",
+            "rows": 500,
+            "unique_parameter_keys": 500,
+            "sha256": "7a0596df5632075115ce61f629bb22dba9bdc6bca39c3b34b5bb043f1be7c5c0"
+          },
+          {
+            "path": "dataset/setup/add_rc/stage3b592_v03_3bb9c0ku/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3b",
+            "rows": 592,
+            "unique_parameter_keys": 592,
+            "sha256": "046299e0f1753f48b180b5f9730f3ca537fc17d5ff9756db48b0cacc2a2a563f"
+          },
+          {
+            "path": "dataset/setup/add_rc/cs_clf52_v03_jh7icnpx/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage3_supplement",
+            "rows": 52,
+            "unique_parameter_keys": 52,
+            "sha256": "d6f4b7ef13bd19259dabd832c1c44ccf0c0ccb2c34e79db289d556dc1f2ebab2"
+          },
+          {
+            "path": "dataset/setup/add_rc/single54_v03_hhdo78ls/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage2",
+            "rows": 54,
+            "unique_parameter_keys": 54,
+            "sha256": "be7aa3639da89ce10350edf63fb6799db4f8f2afd52d299be87007dc3e49797e"
+          },
+          {
+            "path": "dataset/setup/add_rc/smoke5_v03_1a97hkae/CTLE_Dataset/04_CTLE_ADD_RC/parameters.csv",
+            "stage": "stage1",
+            "rows": 5,
+            "unique_parameter_keys": 5,
+            "sha256": "fee7e2640a9ef2298693e6787371f72e41b9fe7dbaeded097bff57338c9d0717"
+          }
+        ],
+        "rows": 2203,
+        "unique_parameter_keys": 2201,
+        "comparison": "SI float64 parsed and formatted to 15 significant digits for comparison only; no rounding of saved parameters"
+      },
+      "duplicate_count_against_history": 0,
+      "history_duplicates_rejected": 0,
+      "internal_duplicates_rejected": 0,
+      "planned_count": 500,
+      "attempted_count": 500,
+      "spectre_completed_count": 500,
+      "completed_count": 500,
+      "ac_valid_count": 500,
+      "ac_invalid_count": 0,
+      "op_data_complete_count": 500,
+      "numeric_op_pass_count": 371,
+      "numeric_op_not_pass_count": 129,
+      "ac_and_numeric_op_pass_count": 371,
+      "failed_count": 0,
+      "batch_id": "batch_008"
+    }
+  ]
+}
