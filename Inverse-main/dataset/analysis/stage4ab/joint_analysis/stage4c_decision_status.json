@@ -1,0 +1,12 @@
+{
+  "status": "pending_research_review",
+  "required_new_per_topology": {
+    "SD-CTLE": 5000,
+    "CTLE-IND": 5000,
+    "CTLE-RC": 5000,
+    "CTLE-Path": 5000
+  },
+  "total_new": 20000,
+  "reason": "Actual group statistics produced. No automatic quotas: requires review of convergence, OP, phase ablation, and verified group parameter bounds. Stage4C final additionally requires ML evidence.",
+  "evidence": "sampling_group_evaluation.csv"
+}

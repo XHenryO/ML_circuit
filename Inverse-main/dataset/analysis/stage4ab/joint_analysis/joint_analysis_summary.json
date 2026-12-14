@@ -1,0 +1,20 @@
+{
+  "version": "2.0.1",
+  "signature": "8e3f12afa274a6435d1c",
+  "ac_valid": 24704,
+  "formal_ac_valid": 20000,
+  "historical_ac_valid": 4704,
+  "formal_numeric_op_pass": 14713,
+  "completed_modules": [
+    "traditional_metrics",
+    "novelty",
+    "cross_topology",
+    "phase_ablation",
+    "parameter_coverage",
+    "convergence",
+    "visualization",
+    "inverse_ambiguity",
+    "sampling_decision"
+  ],
+  "status": "calculation_outputs_only; research report and provisional allocation after review"
+}

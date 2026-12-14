@@ -3,6 +3,12 @@
   "modules": {
     "traditional_metrics": "completed",
     "novelty": "completed",
-    "cross_topology": "running"
+    "cross_topology": "completed",
+    "phase_ablation": "completed",
+    "parameter_coverage": "completed",
+    "convergence": "completed",
+    "visualization": "completed",
+    "inverse_ambiguity": "completed",
+    "sampling_decision": "completed"
   }
 }

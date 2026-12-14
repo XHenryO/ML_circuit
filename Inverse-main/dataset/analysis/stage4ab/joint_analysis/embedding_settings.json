@@ -1,0 +1,6 @@
+{
+  "joint_phase_weight": 6.860092131034491,
+  "tsne": "shared AB PCA max 50 dimensions, all eligible samples, separate A/AB t-SNE fits not metrically comparable",
+  "pca_max": 256,
+  "seed": 42
+}
