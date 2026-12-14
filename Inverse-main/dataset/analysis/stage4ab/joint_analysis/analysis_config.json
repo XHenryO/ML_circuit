@@ -1,11 +1,9 @@
 {
-  "version": "2.0.0",
-  "signature": "d371145db475bb9a3184",
+  "version": "2.0.1",
+  "signature": "8e3f12afa274a6435d1c",
   "history_included": true,
   "step1_approval": true,
-  "blockers": [
-    "formal config differences: output_external_resistance_ohm"
-  ],
+  "blockers": [],
   "seed": 42,
   "repeats": 20,
   "holdout": 500,

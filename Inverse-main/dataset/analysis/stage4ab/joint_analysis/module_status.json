@@ -1,0 +1,8 @@
+{
+  "signature": "8e3f12afa274a6435d1c",
+  "modules": {
+    "traditional_metrics": "completed",
+    "novelty": "completed",
+    "cross_topology": "running"
+  }
+}

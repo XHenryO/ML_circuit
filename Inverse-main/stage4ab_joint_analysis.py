@@ -17,7 +17,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-VERSION='2.0.0'
+VERSION='2.0.1'
 T=['SD-CTLE','CTLE-IND','CTLE-RC','CTLE-Path']
 COLORS=['tab:blue','tab:orange','tab:green','tab:purple']
 MT=np.array([.1,.25,.5,1.,2.,3.]); PT=np.array([2.,5.,10.,20.,30.]); CT=np.array([.01,.025,.05,.1,.2,.5])
@@ -67,6 +67,14 @@ def sources(setup,old,history):
                 if len(ps)!=n:raise ValueError(f'{root}: expected merged or {n} checkpoint files; found {len(ps)}')
                 for p in ps:yield t,st,p
 
+def config_differences(cfgs, fields):
+    # Compare decoded JSON values before pandas converts None to missing data.
+    # All explicit JSON nulls are equal; null vs a numeric resistance is not.
+    # Missing required keys still raise rather than being silently treated as null.
+    if not cfgs:
+        raise ValueError('No formal configurations found')
+    return [k for k in fields if any(row[k] != cfgs[0][k] for row in cfgs[1:])]
+
 def read_stage4_configs(setup,old):
     fields=['pdk_library','mos_cell','model_section','corner','temperature_c','tnom_c','vdd_v','vin_cm_v','vac_per_side_v','phase_plus_deg','phase_minus_deg','source_resistance_per_side_ohm','cl_per_output_f','output_external_resistance_ohm','number_of_fingers','multiplicity','f_start_hz','f_stop_hz','ac_sweep','points_per_decade','expected_points']
     cfgs=[];plans={}; hashes=[];bounds_rows=[]
@@ -85,7 +93,10 @@ def read_stage4_configs(setup,old):
                 b={k:([v['min'],v['max']] if isinstance(v,dict) else v) for k,v in b.items()}; groups[x['name']]=dict(count=int(x['count']),bounds=b)
                 for k,v in b.items():bounds_rows.append(dict(topology=t,sampling_group=x['name'],planned_n=x['count'],parameter=k,lower=v[0],upper=v[1],scale=scales[k],scale_source=scale_src))
             plans[t]=dict(groups=groups,scales=scales,scale_source=scale_src)
-    df=pd.DataFrame(cfgs); bad=[k for k in fields if df[k].astype(str).nunique()!=1]
+    bad=config_differences(cfgs,fields)
+    for k in bad:
+        log('Formal config difference',k,':',[(row['topology'],row['stage'],row[k]) for row in cfgs])
+    df=pd.DataFrame(cfgs)
     return df,plans,hashes,bounds_rows,bad
 
 class Data:
@@ -622,7 +633,7 @@ def main():
     with threadpool_limits(limits=args.n_jobs):
         D=Data(args,old)
         if args.module=='audit':return
-        if D.blockers:raise ValueError('Unresolved formal record count blockers: '+str(D.blockers))
+        if D.blockers:raise ValueError('Unresolved formal data/configuration blockers: '+str(D.blockers))
         fun={'traditional_metrics':traditional,'novelty':novelty,'cross_topology':cross,'phase_ablation':lambda d:cross(d,True),'parameter_coverage':parameter,'convergence':convergence,'visualization':embedding,'inverse_ambiguity':inverse,'sampling_decision':decision}
         donepath=D.out/'module_status.json';done=json.loads(donepath.read_text()) if donepath.exists() else {};done=done if done.get('signature')==D.sig else {'signature':D.sig,'modules':{}}
         mods=MODULES[1:] if args.module=='all' else [args.module]
