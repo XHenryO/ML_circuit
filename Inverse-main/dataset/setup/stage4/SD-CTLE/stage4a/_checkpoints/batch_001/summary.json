@@ -19,7 +19,7 @@
   "duplicate_count_after_quantization": 0,
   "frequency_points": 1201,
   "integrity_verified": true,
-  "cleanup_status": "pending",
+  "cleanup_status": "complete",
   "sampling_group_counts": {
     "global_lhs": {
       "planned_count": 275,

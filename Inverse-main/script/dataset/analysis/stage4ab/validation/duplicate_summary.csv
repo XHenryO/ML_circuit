@@ -1,0 +1,6 @@
+﻿kind,category,groups,records,pairs
+parameter_exact_float64,none,0.0,0.0,
+parameter_13_significant_digits,none,0.0,0.0,
+complex_response_exact,none,0.0,0.0,
+strict_numeric_near_response,cross_topology,,,0.0
+strict_numeric_near_response,within_topology,,,0.0

@@ -1,0 +1,50 @@
+Actual Stage4A output audit (GitHub XHenryO/ML_circuit, Inverse-main)
+===================================================================
+SD-CTLE: root has config/topology/plan/template/mapping, two checkpoints,
+_work_tmp and _ocean_active.json; no root data/ or summary.json.
+IND, RC, Path: root has all common data files and summary; cleanup complete.
+SD checkpoint summaries: planned 500 each, AC valid 500 each, numeric OP
+388 and 384, 0 execution/extraction failures, both cleanup pending.
+IND: 1000 AC, 682 numeric OP; RC: 1000 AC, 735 numeric OP; Path: 1000 AC,
+775 numeric OP. All final summaries integrity_verified=true.
+
+Item                       SD (checkpoint)         IND / RC / Path
+NPZ names                  sample_ids,H_real,H_imag same three keys
+NPZ IDs dtype              U12 (500,)              U13 / U13 / U12 (1000,)
+NPZ H_real / H_imag        float64 (500,1201)       float64 (1000,1201)
+NPZ audit method           Read ZIP central directory and decompress actual
+                           NPY header prefixes; not a complete array decode.
+Validation headers         27 including numeric_op_pass, identical all four
+MOS OP headers             34, identical all four
+Circuit OP                 15 base SD; IND same, RC adds internal-node voltages,
+                           Path has additional source nodes and bias currents
+Parameters                 SD six; IND adds ind_h; RC adds rlf_ohm/clf_f;
+                           Path adds main/aux device and path variables
+Response metrics           13 common; RC same, IND adds bandwidth fields,
+                           Path adds diagnostic_flags
+Observed peak_location     lower_boundary/interior (Path interior only)
+Observed post_peak status  crossed / not_reached_by_100ghz across all four
+Manifest                   identical first 17 public fields in all four;
+                           topology-specific parameters and extensions follow
+Batch assignment extension SD batch_shuffle_seed; others batch_assignment_seed
+Summary schema_version     SD/IND 0.3; RC stage4a_v01; Path v01
+Summary diagnostic extras  IND diagnostic_sha256; RC diagnostics_sha256;
+                           SD diagnostic_sample_ids; Path no extra hashes
+All required public summary fields are present in SD checkpoint and other
+final summaries; SD lacked a combined summary due to blocked finalization.
+Metadata: config.json includes fixed settings; actual SD and test template
+hashes identical, ports net3/net4 -> Vout+/Vout-, devices M2/M3. Other topology
+mapping and extra metadata differ by topology. No attempt to unify circuits.
+
+Stage4B correction:
+- Final one data/ plus root summary for all 8 batches; publication separated
+  from pending cleanup. Verified NPZ/CSV contents, ordered sample IDs, counts
+  and SHA-256. All checkpoints kept until full final verification.
+- Preserve common 27 validation fields, 34 MOS fields, 15 SD circuit fields,
+  13 metrics fields, 17 manifest common prefix and six original SI parameters.
+- Preserve SD extensions sampling_origin, group_row, batch_shuffle_seed;
+  add batch_assignment_seed (same value) and exploratory_group (bool CSV).
+- Keep original schema_version 0.3, sampling_config_version v01. Different
+  existing summary schema labels do not imply different common column semantics.
+- Force UTF-8 LF CSV, dynamic Unicode dtype, float64 response data; state/boolean
+  conventions unchanged. No artificial response for failed AC.

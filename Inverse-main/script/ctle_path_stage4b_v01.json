@@ -1,0 +1,405 @@
+{
+  "topology": "CTLE-Path",
+  "stage": "stage4b",
+  "sampling_config_version": "v01",
+  "seed": 4204,
+  "batch_assignment_seed": 420400,
+  "batch_size": 500,
+  "batch_count": 8,
+  "fields": [
+    "w_finger_m",
+    "l_m",
+    "ws_finger_m",
+    "ls_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "rmul_ohm",
+    "cmul_f",
+    "ibiass_a"
+  ],
+  "display_units": [
+    "um",
+    "nm",
+    "um",
+    "nm",
+    "ohm",
+    "ohm",
+    "fF",
+    "uA",
+    "kohm",
+    "fF",
+    "uA"
+  ],
+  "si_factors": [
+    1e-06,
+    1e-09,
+    1e-06,
+    1e-09,
+    1,
+    1,
+    1e-15,
+    1e-06,
+    1000,
+    1e-15,
+    1e-06
+  ],
+  "scales": {
+    "w_finger_m": "linear",
+    "l_m": "linear",
+    "ws_finger_m": "linear",
+    "ls_m": "linear",
+    "rl_ohm": "log",
+    "rs_ohm": "log",
+    "cs_f": "log",
+    "ibias_a": "log",
+    "rmul_ohm": "log",
+    "cmul_f": "log",
+    "ibiass_a": "log"
+  },
+  "geometry_steps_si": {
+    "w_finger_m": 1e-08,
+    "l_m": 1e-09,
+    "ws_finger_m": 1e-08,
+    "ls_m": 1e-09
+  },
+  "groups": [
+    {
+      "name": "global_lhs",
+      "count": 2650,
+      "group_seed": 420401,
+      "batch_counts": [
+        332,
+        332,
+        331,
+        331,
+        331,
+        331,
+        331,
+        331
+      ],
+      "bounds": {
+        "w_finger_m": [
+          0.3,
+          2.7
+        ],
+        "l_m": [
+          30,
+          216
+        ],
+        "ws_finger_m": [
+          0.3,
+          2.7
+        ],
+        "ls_m": [
+          30,
+          216
+        ],
+        "rl_ohm": [
+          100,
+          600
+        ],
+        "rs_ohm": [
+          50,
+          1000
+        ],
+        "cs_f": [
+          10,
+          300
+        ],
+        "ibias_a": [
+          100,
+          1500
+        ],
+        "rmul_ohm": [
+          3,
+          7
+        ],
+        "cmul_f": [
+          300,
+          900
+        ],
+        "ibiass_a": [
+          30,
+          100
+        ]
+      },
+      "exploratory": false
+    },
+    {
+      "name": "high_frequency_A",
+      "count": 650,
+      "group_seed": 420402,
+      "batch_counts": [
+        81,
+        81,
+        82,
+        82,
+        81,
+        81,
+        81,
+        81
+      ],
+      "bounds": {
+        "w_finger_m": [
+          1.7,
+          2.7
+        ],
+        "l_m": [
+          150,
+          216
+        ],
+        "ws_finger_m": [
+          0.3,
+          2.7
+        ],
+        "ls_m": [
+          30,
+          216
+        ],
+        "rl_ohm": [
+          100,
+          160
+        ],
+        "rs_ohm": [
+          50,
+          1000
+        ],
+        "cs_f": [
+          10,
+          300
+        ],
+        "ibias_a": [
+          100,
+          250
+        ],
+        "rmul_ohm": [
+          3,
+          7
+        ],
+        "cmul_f": [
+          300,
+          900
+        ],
+        "ibiass_a": [
+          30,
+          100
+        ]
+      },
+      "exploratory": false
+    },
+    {
+      "name": "moderate_peaking",
+      "count": 500,
+      "group_seed": 420403,
+      "batch_counts": [
+        62,
+        62,
+        62,
+        62,
+        63,
+        63,
+        63,
+        63
+      ],
+      "bounds": {
+        "w_finger_m": [
+          0.9,
+          2.7
+        ],
+        "l_m": [
+          50,
+          180
+        ],
+        "ws_finger_m": [
+          0.5,
+          2.7
+        ],
+        "ls_m": [
+          50,
+          210
+        ],
+        "rl_ohm": [
+          110,
+          350
+        ],
+        "rs_ohm": [
+          200,
+          800
+        ],
+        "cs_f": [
+          30,
+          220
+        ],
+        "ibias_a": [
+          150,
+          850
+        ],
+        "rmul_ohm": [
+          3,
+          7
+        ],
+        "cmul_f": [
+          300,
+          900
+        ],
+        "ibiass_a": [
+          30,
+          100
+        ]
+      },
+      "exploratory": false
+    },
+    {
+      "name": "transition_B",
+      "count": 100,
+      "group_seed": 420404,
+      "batch_counts": [
+        13,
+        13,
+        13,
+        13,
+        12,
+        12,
+        12,
+        12
+      ],
+      "bounds": {
+        "w_finger_m": [
+          1.7,
+          2.7
+        ],
+        "l_m": [
+          150,
+          216
+        ],
+        "ws_finger_m": [
+          0.3,
+          2.7
+        ],
+        "ls_m": [
+          30,
+          216
+        ],
+        "rl_ohm": [
+          100,
+          160
+        ],
+        "rs_ohm": [
+          50,
+          1000
+        ],
+        "cs_f": [
+          10,
+          300
+        ],
+        "ibias_a": [
+          250,
+          500
+        ],
+        "rmul_ohm": [
+          3,
+          7
+        ],
+        "cmul_f": [
+          300,
+          900
+        ],
+        "ibiass_a": [
+          30,
+          100
+        ]
+      },
+      "exploratory": false
+    },
+    {
+      "name": "mid_high_frequency",
+      "count": 100,
+      "group_seed": 420405,
+      "batch_counts": [
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13
+      ],
+      "bounds": {
+        "w_finger_m": [
+          1.7,
+          2.7
+        ],
+        "l_m": [
+          140,
+          216
+        ],
+        "ws_finger_m": [
+          0.3,
+          2.7
+        ],
+        "ls_m": [
+          30,
+          216
+        ],
+        "rl_ohm": [
+          100,
+          150
+        ],
+        "rs_ohm": [
+          75,
+          850
+        ],
+        "cs_f": [
+          10,
+          200
+        ],
+        "ibias_a": [
+          150,
+          360
+        ],
+        "rmul_ohm": [
+          3,
+          7
+        ],
+        "cmul_f": [
+          300,
+          900
+        ],
+        "ibiass_a": [
+          30,
+          100
+        ]
+      },
+      "exploratory": true
+    }
+  ],
+  "historical_sources": [
+    {
+      "name": "stage4a",
+      "glob": "dataset/setup/stage4/CTLE-Path/stage4a/data/parameters.csv",
+      "minimum_rows": 1000
+    },
+    {
+      "name": "stage3a",
+      "glob": "dataset/setup/Multi-path/lhs_v03_*/CTLE_Dataset/03_CTLE_MULTI_PATH/parameters.csv",
+      "minimum_rows": 500
+    },
+    {
+      "name": "stage3b",
+      "glob": "dataset/setup/Multi-path/followup/**/CTLE_Dataset/03_CTLE_MULTI_PATH/parameters.csv",
+      "minimum_rows": 788
+    },
+    {
+      "name": "pre_stage4_highfreq",
+      "glob": "dataset/setup/Multi-path/pre_stage4_highfreq/**/CTLE_Dataset/03_CTLE_MULTI_PATH/parameters.csv",
+      "minimum_rows": 100
+    }
+  ],
+  "duplicate_key": "SI geometry ticks (10nm/1nm); other values formatted to 15 significant decimal digits; exact equality of canonical tuple",
+  "duplicate_repair": "resample normalized coordinates within the same LHS strata before assigning batches; at most 256 retries per row; abort if exhausted",
+  "history_policy": "required sources must exist and meet minimum row count; all matching canonical parameter files are read, all 11 fields required; no historical writes",
+  "mid_high_frequency_note": "Retrospective exploratory region; not independently LHS validated before this stage."
+}

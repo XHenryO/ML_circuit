@@ -1,0 +1,183 @@
+{
+  "stage": "stage4b",
+  "topology": "CTLE-IND",
+  "count": 4000,
+  "seed": 4202,
+  "include_in_formal_stage4": true,
+  "parameters": {
+    "w_finger_m": {
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "scale": "linear",
+      "step": 1e-08
+    },
+    "l_m": {
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "scale": "linear",
+      "step": 1e-09
+    },
+    "rl_ohm": {
+      "min": 75,
+      "max": 600,
+      "scale": "log"
+    },
+    "rs_ohm": {
+      "min": 50,
+      "max": 1000,
+      "scale": "log"
+    },
+    "cs_f": {
+      "min": 1e-14,
+      "max": 3e-13,
+      "scale": "log"
+    },
+    "ibias_a": {
+      "min": 0.0001,
+      "max": 0.0015,
+      "scale": "log"
+    },
+    "ind_h": {
+      "min": 2e-10,
+      "max": 3.6e-09,
+      "scale": "log"
+    }
+  },
+  "sampling_method": "lhs",
+  "sampling_config_version": "v01",
+  "batch_assignment_seed": 420207,
+  "groups": [
+    {
+      "name": "global_lhs",
+      "count": 2400,
+      "batch_001": 300,
+      "batch_002": 300,
+      "overrides": {},
+      "batch_003": 300,
+      "batch_004": 300,
+      "batch_005": 300,
+      "batch_006": 300,
+      "batch_007": 300,
+      "batch_008": 300
+    },
+    {
+      "name": "high_frequency_extension",
+      "count": 320,
+      "batch_001": 40,
+      "batch_002": 40,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          110
+        ],
+        "ind_h": [
+          2e-10,
+          3e-10
+        ]
+      },
+      "batch_003": 40,
+      "batch_004": 40,
+      "batch_005": 40,
+      "batch_006": 40,
+      "batch_007": 40,
+      "batch_008": 40
+    },
+    {
+      "name": "high_frequency_tradeoff",
+      "count": 560,
+      "batch_001": 70,
+      "batch_002": 70,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          110
+        ],
+        "ind_h": [
+          3e-10,
+          4e-10
+        ]
+      },
+      "batch_003": 70,
+      "batch_004": 70,
+      "batch_005": 70,
+      "batch_006": 70,
+      "batch_007": 70,
+      "batch_008": 70
+    },
+    {
+      "name": "high_frequency_transition",
+      "count": 400,
+      "batch_001": 50,
+      "batch_002": 50,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          110
+        ],
+        "ind_h": [
+          4e-10,
+          5.5e-10
+        ]
+      },
+      "batch_003": 50,
+      "batch_004": 50,
+      "batch_005": 50,
+      "batch_006": 50,
+      "batch_007": 50,
+      "batch_008": 50
+    },
+    {
+      "name": "high_peaking",
+      "count": 80,
+      "batch_001": 10,
+      "batch_002": 10,
+      "overrides": {
+        "rl_ohm": [
+          75,
+          160
+        ],
+        "ind_h": [
+          2.2e-09,
+          3.6e-09
+        ]
+      },
+      "batch_003": 10,
+      "batch_004": 10,
+      "batch_005": 10,
+      "batch_006": 10,
+      "batch_007": 10,
+      "batch_008": 10
+    },
+    {
+      "name": "midband_gain_tradeoff",
+      "count": 240,
+      "batch_001": 30,
+      "batch_002": 30,
+      "batch_003": 30,
+      "batch_004": 30,
+      "batch_005": 30,
+      "batch_006": 30,
+      "batch_007": 30,
+      "batch_008": 30,
+      "overrides": {
+        "w_finger_m": [
+          8e-07,
+          2.7e-06
+        ],
+        "l_m": [
+          3e-08,
+          1.2e-07
+        ],
+        "rl_ohm": [
+          75,
+          180
+        ],
+        "ind_h": [
+          4e-10,
+          9e-10
+        ]
+      },
+      "sampling_evidence_status": "retrospective_only_not_independent_lhs"
+    }
+  ]
+}

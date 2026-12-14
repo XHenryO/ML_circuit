@@ -1,0 +1,66 @@
+{
+  "version": "2.0.0",
+  "signature": "d371145db475bb9a3184",
+  "history_included": true,
+  "step1_approval": true,
+  "blockers": [
+    "formal config differences: output_external_resistance_ohm"
+  ],
+  "seed": 42,
+  "repeats": 20,
+  "holdout": 500,
+  "mag_thresholds": [
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "phase_thresholds": [
+    2.0,
+    5.0,
+    10.0,
+    20.0,
+    30.0
+  ],
+  "complex_thresholds": [
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "bands": {
+    "all": [
+      100000.0,
+      100000000000.0
+    ],
+    "1_60": [
+      1000000000.0,
+      60000000000.0
+    ],
+    "5_60": [
+      5000000000.0,
+      60000000000.0
+    ],
+    "10_40": [
+      10000000000.0,
+      40000000000.0
+    ],
+    "20_35": [
+      20000000000.0,
+      35000000000.0
+    ],
+    "35_60": [
+      35000000000.0,
+      60000000000.0
+    ]
+  },
+  "phase_offset": "remove phase at 100 kHz; circular difference; not physical polarity correction",
+  "op": "formal recorded numeric only",
+  "distance": "native grid float64; exact exhaustive magnitude and phase chord-bound verified candidates",
+  "parameter_scaling": "actual Stage4B global_lhs bounds, configured transforms; RC transforms documented assumption; no clipping",
+  "source_old": "D:\\git_ML_circuit\\Inverse-main\\stage4a_joint_analysis.py"
+}

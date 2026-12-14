@@ -1,0 +1,660 @@
+{
+  "version": "1.0.0",
+  "created_utc": "2026-12-14T06:52:16.172739+00:00",
+  "project": "D:\\git_ML_circuit\\Inverse-main\\script",
+  "git_commit": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "code_sha256": {
+    "stage4ab_joint_validation.py": "bb86bbacb119940322c18379b92b24e1a7420e686592d11552fbf0e63d342f6b",
+    "ctle_dataset_loader.py": "724be8aa6f9c014fb3f402402c713d59d4a74d663a142e3757b40d97fb2b76b0"
+  },
+  "settings": {
+    "project": "D:\\git_ML_circuit\\Inverse-main\\script",
+    "output": null,
+    "topology": [
+      "SD-CTLE",
+      "CTLE-IND",
+      "CTLE-RC",
+      "CTLE-Path"
+    ],
+    "stage": [
+      "3A",
+      "3B",
+      "pre4",
+      "4A",
+      "4B"
+    ],
+    "frequency_rtol": 1e-08,
+    "mag_tol": 1e-05,
+    "phase_tol": 0.0001,
+    "param_rtol": 1e-12,
+    "duplicate_rtol": 1e-08,
+    "duplicate_atol": 1e-12
+  },
+  "status": "FAIL",
+  "formal_status": "FAIL",
+  "counts": {
+    "SD-CTLE": {
+      "3A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "3B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "pre4": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "history": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 4
+      },
+      "4A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "all": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 6
+      }
+    },
+    "CTLE-IND": {
+      "3A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "3B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 3
+      },
+      "pre4": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "history": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 6
+      },
+      "4A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "all": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 8
+      }
+    },
+    "CTLE-RC": {
+      "3A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "3B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "pre4": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "history": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 4
+      },
+      "4A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "all": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 6
+      }
+    },
+    "CTLE-Path": {
+      "3A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "3B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "pre4": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "history": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 4
+      },
+      "4A": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4B": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "all": {
+        "npz_rows": 0,
+        "attempted": null,
+        "spectre_success": null,
+        "ac_valid": 0,
+        "op_complete_declared": null,
+        "op_complete_measured": null,
+        "numeric_op_pass_ac": 0,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 6
+      }
+    }
+  },
+  "total_npz_rows": 0,
+  "total_ac_valid": 0,
+  "issue_counts": {
+    "FAIL": 22,
+    "NOT_VERIFIED": 4
+  },
+  "duplicates": [
+    {
+      "kind": "parameter_exact_float64",
+      "category": "none",
+      "groups": 0,
+      "records": 0
+    },
+    {
+      "kind": "parameter_13_significant_digits",
+      "category": "none",
+      "groups": 0,
+      "records": 0
+    },
+    {
+      "kind": "complex_response_exact",
+      "category": "none",
+      "groups": 0,
+      "records": 0
+    },
+    {
+      "kind": "strict_numeric_near_response",
+      "category": "cross_topology",
+      "pairs": 0
+    },
+    {
+      "kind": "strict_numeric_near_response",
+      "category": "within_topology",
+      "pairs": 0
+    }
+  ],
+  "limitations": [
+    "Magnitude and phase are usually derived; no independent stored array implies no independent pointwise verification.",
+    "Retained summary hashes and ID/metric checks are not an independent replay of Spectre.",
+    "Strict numerical near duplicates are screened on five anchors and checked on the entire grid; broader approximate response redundancy, lineage-aware neighbor groups and ML splits are Step 2.",
+    "Historic numeric OP flags are reconstructed, not assumed equivalent.",
+    "Physical polarity and PDK reliability require source/schematic review."
+  ],
+  "next_actions": [
+    {
+      "topology": "SD-CTLE",
+      "stage": "3A",
+      "source": "dataset\\setup\\SD-CTLE\\joint500_v03_g6th_4zh\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "SD-CTLE",
+      "stage": "3B",
+      "source": "dataset\\setup\\SD-CTLE\\stage3b_both_v03_tohupl03\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "SD-CTLE",
+      "stage": "pre4",
+      "source": "dataset\\setup\\SD-CTLE\\rl_cs_pre_stage4_v03_3wd8j1bw\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "SD-CTLE",
+      "stage": "4A",
+      "source": "dataset\\setup\\stage4\\SD-CTLE\\stage4a",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "SD-CTLE",
+      "stage": "4B",
+      "source": "dataset\\setup\\stage4\\SD-CTLE\\stage4b",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "3A",
+      "source": "dataset\\setup\\Ind\\stage3_lhs_v03_isyirp2s\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "3B",
+      "source": "dataset\\setup\\Ind\\stage3b_step1_v03_900xbd0z\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "3B",
+      "source": "dataset\\setup\\Ind\\stage3b_step2_v03_d458xwdq\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "3B",
+      "source": "dataset\\setup\\Ind\\stage3b_step3_v03_1b6gh469\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "pre4",
+      "source": "dataset\\setup\\Ind\\pre_stage4_small_ind_v03_zpkbgh3b\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "4A",
+      "source": "dataset\\setup\\stage4\\CTLE-IND\\stage4a",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "4B",
+      "source": "dataset\\setup\\stage4\\CTLE-IND\\stage4b",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "3A",
+      "source": "dataset\\setup\\add_rc\\lhs500_v03_urc2h5t2\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "3B",
+      "source": "dataset\\setup\\add_rc\\stage3b592_v03_3bb9c0ku\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "pre4",
+      "source": "dataset\\setup\\add_rc\\cs_clf52_v03_jh7icnpx\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "4A",
+      "source": "dataset\\setup\\stage4\\CTLE-RC\\stage4a",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "4B",
+      "source": "dataset\\setup\\stage4\\CTLE-RC\\stage4b",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "CTLE-Path",
+      "stage": "3A",
+      "source": "dataset\\setup\\Multi-path\\lhs_v03_o2rdd1xd\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-Path",
+      "stage": "3B",
+      "source": "dataset\\setup\\Multi-path\\followup\\lhs_v03_04pspk_w\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-Path",
+      "stage": "pre4",
+      "source": "dataset\\setup\\Multi-path\\pre_stage4_highfreq\\lhs_v03_rm0pgax0\\CTLE_Dataset",
+      "level": "FAIL",
+      "message": "expected exactly one historical NPZ; found 0"
+    },
+    {
+      "topology": "CTLE-Path",
+      "stage": "4A",
+      "source": "dataset\\setup\\stage4\\CTLE-Path\\stage4a",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "CTLE-Path",
+      "stage": "4B",
+      "source": "dataset\\setup\\stage4\\CTLE-Path\\stage4b",
+      "level": "FAIL",
+      "message": "missing merged NPZ; unexpected checkpoint count 0"
+    },
+    {
+      "topology": "SD-CTLE",
+      "stage": "history",
+      "source": ".",
+      "level": "NOT_VERIFIED",
+      "message": "historical AC count differs from expected 1007: 0"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage": "history",
+      "source": ".",
+      "level": "NOT_VERIFIED",
+      "message": "historical AC count differs from expected 1165: 0"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage": "history",
+      "source": ".",
+      "level": "NOT_VERIFIED",
+      "message": "historical AC count differs from expected 1144: 0"
+    },
+    {
+      "topology": "CTLE-Path",
+      "stage": "history",
+      "source": ".",
+      "level": "NOT_VERIFIED",
+      "message": "historical AC count differs from expected 1388: 0"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+PASS LHS, bounds, 8 quotas, injected history duplicate rejection/regeneration
+PASS Python 3.6 grammar
+PASS checkpoint 001
+PASS checkpoint 002
+PASS checkpoint 003
+PASS checkpoint 004
+PASS checkpoint 005
+PASS checkpoint 006
+PASS checkpoint 007
+PASS checkpoint 008
+PASS injected final publication interruption; all checkpoints retained
+FINAL data/ verified for all 4000 samples; raw cleanup is independent.
+PASS recovery after interruption, final 4000 records, 3996 responses, idempotent merge
+Batch 001 cleanup complete.
+Batch 002 cleanup complete.
+Batch 003 cleanup complete.
+Batch 004 cleanup complete.
+Batch 005 cleanup complete.
+Batch 006 cleanup complete.
+Batch 007 cleanup complete.
+Batch 008 cleanup complete.
+PASS cleanup interruption and retry, data hashes preserved; no checkpoints/work left; diagnostic records retained
+NPZ <U12 (3996, 1201) (3996, 1201) SD_4B_000001 SD_4B_003999
+SUMMARY {"planned_count": 4000, "attempted_count": 4000, "ac_valid_count": 3996, "numeric_op_pass_count": 3784, "failed_count": 6, "cleanup_status": "complete", "integrity_verified": true}
+PASS LF CSV and corruption detection
