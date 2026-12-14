@@ -1,0 +1,647 @@
+{
+  "version": "1.0.0",
+  "created_utc": "2026-12-14T14:48:45.574816+00:00",
+  "project": "D:\\git_ML_circuit\\Inverse-main",
+  "git_commit": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "code_sha256": {
+    "stage4ab_joint_validation.py": "bb86bbacb119940322c18379b92b24e1a7420e686592d11552fbf0e63d342f6b",
+    "ctle_dataset_loader.py": "724be8aa6f9c014fb3f402402c713d59d4a74d663a142e3757b40d97fb2b76b0"
+  },
+  "settings": {
+    "project": "D:\\git_ML_circuit\\Inverse-main",
+    "output": null,
+    "topology": [
+      "SD-CTLE",
+      "CTLE-IND",
+      "CTLE-RC",
+      "CTLE-Path"
+    ],
+    "stage": [
+      "3A",
+      "3B",
+      "pre4",
+      "4A",
+      "4B"
+    ],
+    "frequency_rtol": 1e-08,
+    "mag_tol": 1e-05,
+    "phase_tol": 0.0001,
+    "param_rtol": 1e-12,
+    "duplicate_rtol": 1e-08,
+    "duplicate_atol": 1e-12
+  },
+  "status": "FAIL",
+  "formal_status": "FAIL",
+  "counts": {
+    "SD-CTLE": {
+      "3A": {
+        "npz_rows": 500,
+        "attempted": 500,
+        "spectre_success": null,
+        "ac_valid": 500,
+        "op_complete_declared": 500,
+        "op_complete_measured": 500,
+        "numeric_op_pass_ac": 336,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "3B": {
+        "npz_rows": 445,
+        "attempted": 445,
+        "spectre_success": null,
+        "ac_valid": 445,
+        "op_complete_declared": 445,
+        "op_complete_measured": 445,
+        "numeric_op_pass_ac": 438,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "pre4": {
+        "npz_rows": 62,
+        "attempted": 62,
+        "spectre_success": null,
+        "ac_valid": 62,
+        "op_complete_declared": 62,
+        "op_complete_measured": 62,
+        "numeric_op_pass_ac": 62,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "history": {
+        "npz_rows": 1007,
+        "attempted": 1007,
+        "spectre_success": null,
+        "ac_valid": 1007,
+        "op_complete_declared": 1007,
+        "op_complete_measured": 1007,
+        "numeric_op_pass_ac": 836,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 3
+      },
+      "4A": {
+        "npz_rows": 1000,
+        "attempted": 1000,
+        "spectre_success": 1000,
+        "ac_valid": 1000,
+        "op_complete_declared": 1000,
+        "op_complete_measured": 1000,
+        "numeric_op_pass_ac": 772,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 503
+      },
+      "4B": {
+        "npz_rows": 4000,
+        "attempted": 4000,
+        "spectre_success": 4000,
+        "ac_valid": 4000,
+        "op_complete_declared": 4000,
+        "op_complete_measured": 4000,
+        "numeric_op_pass_ac": 3032,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 5000,
+        "attempted": 5000,
+        "spectre_success": 5000,
+        "ac_valid": 5000,
+        "op_complete_declared": 5000,
+        "op_complete_measured": 5000,
+        "numeric_op_pass_ac": 3804,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 504
+      },
+      "all": {
+        "npz_rows": 6007,
+        "attempted": 6007,
+        "spectre_success": null,
+        "ac_valid": 6007,
+        "op_complete_declared": 6007,
+        "op_complete_measured": 6007,
+        "numeric_op_pass_ac": 4640,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 507
+      }
+    },
+    "CTLE-IND": {
+      "3A": {
+        "npz_rows": 500,
+        "attempted": 500,
+        "spectre_success": null,
+        "ac_valid": 500,
+        "op_complete_declared": 500,
+        "op_complete_measured": 500,
+        "numeric_op_pass_ac": 336,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "3B": {
+        "npz_rows": 592,
+        "attempted": 592,
+        "spectre_success": null,
+        "ac_valid": 592,
+        "op_complete_declared": 592,
+        "op_complete_measured": 592,
+        "numeric_op_pass_ac": 536,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 3
+      },
+      "pre4": {
+        "npz_rows": 73,
+        "attempted": 73,
+        "spectre_success": null,
+        "ac_valid": 73,
+        "op_complete_declared": 73,
+        "op_complete_measured": 73,
+        "numeric_op_pass_ac": 73,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "history": {
+        "npz_rows": 1165,
+        "attempted": 1165,
+        "spectre_success": null,
+        "ac_valid": 1165,
+        "op_complete_declared": 1165,
+        "op_complete_measured": 1165,
+        "numeric_op_pass_ac": 945,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 5
+      },
+      "4A": {
+        "npz_rows": 1000,
+        "attempted": 1000,
+        "spectre_success": 1000,
+        "ac_valid": 1000,
+        "op_complete_declared": 1000,
+        "op_complete_measured": 1000,
+        "numeric_op_pass_ac": 682,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 2
+      },
+      "4B": {
+        "npz_rows": 4000,
+        "attempted": 4000,
+        "spectre_success": 4000,
+        "ac_valid": 4000,
+        "op_complete_declared": 4000,
+        "op_complete_measured": 4000,
+        "numeric_op_pass_ac": 2711,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 5000,
+        "attempted": 5000,
+        "spectre_success": 5000,
+        "ac_valid": 5000,
+        "op_complete_declared": 5000,
+        "op_complete_measured": 5000,
+        "numeric_op_pass_ac": 3393,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 3
+      },
+      "all": {
+        "npz_rows": 6165,
+        "attempted": 6165,
+        "spectre_success": null,
+        "ac_valid": 6165,
+        "op_complete_declared": 6165,
+        "op_complete_measured": 6165,
+        "numeric_op_pass_ac": 4338,
+        "numeric_op_unknown_ac": 0,
+        "status": "FAIL",
+        "issues": 8
+      }
+    },
+    "CTLE-RC": {
+      "3A": {
+        "npz_rows": 500,
+        "attempted": 500,
+        "spectre_success": null,
+        "ac_valid": 500,
+        "op_complete_declared": 500,
+        "op_complete_measured": 500,
+        "numeric_op_pass_ac": 333,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "3B": {
+        "npz_rows": 592,
+        "attempted": 592,
+        "spectre_success": null,
+        "ac_valid": 592,
+        "op_complete_declared": 592,
+        "op_complete_measured": 592,
+        "numeric_op_pass_ac": 579,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 5
+      },
+      "pre4": {
+        "npz_rows": 52,
+        "attempted": 52,
+        "spectre_success": null,
+        "ac_valid": 52,
+        "op_complete_declared": 52,
+        "op_complete_measured": 52,
+        "numeric_op_pass_ac": 52,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 2
+      },
+      "history": {
+        "npz_rows": 1144,
+        "attempted": 1144,
+        "spectre_success": null,
+        "ac_valid": 1144,
+        "op_complete_declared": 1144,
+        "op_complete_measured": 1144,
+        "numeric_op_pass_ac": 964,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 8
+      },
+      "4A": {
+        "npz_rows": 1000,
+        "attempted": 1000,
+        "spectre_success": 1000,
+        "ac_valid": 1000,
+        "op_complete_declared": 1000,
+        "op_complete_measured": 1000,
+        "numeric_op_pass_ac": 735,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "4B": {
+        "npz_rows": 4000,
+        "attempted": 4000,
+        "spectre_success": 4000,
+        "ac_valid": 4000,
+        "op_complete_declared": 4000,
+        "op_complete_measured": 4000,
+        "numeric_op_pass_ac": 2924,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 5000,
+        "attempted": 5000,
+        "spectre_success": 5000,
+        "ac_valid": 5000,
+        "op_complete_declared": 5000,
+        "op_complete_measured": 5000,
+        "numeric_op_pass_ac": 3659,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 2
+      },
+      "all": {
+        "npz_rows": 6144,
+        "attempted": 6144,
+        "spectre_success": null,
+        "ac_valid": 6144,
+        "op_complete_declared": 6144,
+        "op_complete_measured": 6144,
+        "numeric_op_pass_ac": 4623,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 10
+      }
+    },
+    "CTLE-Path": {
+      "3A": {
+        "npz_rows": 500,
+        "attempted": 500,
+        "spectre_success": null,
+        "ac_valid": 500,
+        "op_complete_declared": 500,
+        "op_complete_measured": 500,
+        "numeric_op_pass_ac": 340,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "3B": {
+        "npz_rows": 788,
+        "attempted": 788,
+        "spectre_success": null,
+        "ac_valid": 788,
+        "op_complete_declared": 788,
+        "op_complete_measured": 788,
+        "numeric_op_pass_ac": 621,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 6
+      },
+      "pre4": {
+        "npz_rows": 100,
+        "attempted": 100,
+        "spectre_success": null,
+        "ac_valid": 100,
+        "op_complete_declared": 100,
+        "op_complete_measured": 100,
+        "numeric_op_pass_ac": 97,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "history": {
+        "npz_rows": 1388,
+        "attempted": 1388,
+        "spectre_success": null,
+        "ac_valid": 1388,
+        "op_complete_declared": 1388,
+        "op_complete_measured": 1388,
+        "numeric_op_pass_ac": 1058,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 8
+      },
+      "4A": {
+        "npz_rows": 1000,
+        "attempted": 1000,
+        "spectre_success": 1000,
+        "ac_valid": 1000,
+        "op_complete_declared": 1000,
+        "op_complete_measured": 1000,
+        "numeric_op_pass_ac": 775,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "4B": {
+        "npz_rows": 4000,
+        "attempted": 4000,
+        "spectre_success": 4000,
+        "ac_valid": 4000,
+        "op_complete_declared": 4000,
+        "op_complete_measured": 4000,
+        "numeric_op_pass_ac": 3082,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 1
+      },
+      "4AB": {
+        "npz_rows": 5000,
+        "attempted": 5000,
+        "spectre_success": 5000,
+        "ac_valid": 5000,
+        "op_complete_declared": 5000,
+        "op_complete_measured": 5000,
+        "numeric_op_pass_ac": 3857,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 2
+      },
+      "all": {
+        "npz_rows": 6388,
+        "attempted": 6388,
+        "spectre_success": null,
+        "ac_valid": 6388,
+        "op_complete_declared": 6388,
+        "op_complete_measured": 6388,
+        "numeric_op_pass_ac": 4915,
+        "numeric_op_unknown_ac": 0,
+        "status": "PASS_WITH_WARNINGS",
+        "issues": 10
+      }
+    }
+  },
+  "total_npz_rows": 24704,
+  "total_ac_valid": 24704,
+  "issue_counts": {
+    "PASS_WITH_WARNINGS": 534,
+    "FAIL": 1
+  },
+  "duplicates": [
+    {
+      "kind": "parameter_exact_float64",
+      "topologies": "SD-CTLE",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_exact_float64",
+      "topologies": "SD-CTLE",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_exact_float64",
+      "topologies": "CTLE-IND",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_exact_float64",
+      "topologies": "CTLE-IND",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 16,
+      "records": 32,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_exact_float64",
+      "topologies": "CTLE-RC",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_exact_float64",
+      "topologies": "CTLE-RC",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_13_significant_digits",
+      "topologies": "SD-CTLE",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_13_significant_digits",
+      "topologies": "SD-CTLE",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_13_significant_digits",
+      "topologies": "CTLE-IND",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_13_significant_digits",
+      "topologies": "CTLE-IND",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 16,
+      "records": 32,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_13_significant_digits",
+      "topologies": "CTLE-RC",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "parameter_13_significant_digits",
+      "topologies": "CTLE-RC",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "complex_response_exact",
+      "topologies": "SD-CTLE",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "complex_response_exact",
+      "topologies": "SD-CTLE",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "complex_response_exact",
+      "topologies": "CTLE-IND",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "complex_response_exact",
+      "topologies": "CTLE-IND",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 16,
+      "records": 32,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "complex_response_exact",
+      "topologies": "CTLE-RC",
+      "stages": "3A;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "complex_response_exact",
+      "topologies": "CTLE-RC",
+      "stages": "3B;pre4",
+      "category": "cross_stage",
+      "groups": 1,
+      "records": 2,
+      "same_parameter": true,
+      "same_response": true
+    },
+    {
+      "kind": "strict_numeric_near_response",
+      "category": "cross_topology",
+      "pairs": 0
+    },
+    {
+      "kind": "strict_numeric_near_response",
+      "category": "within_topology",
+      "pairs": 0
+    }
+  ],
+  "limitations": [
+    "Magnitude and phase are usually derived; no independent stored array implies no independent pointwise verification.",
+    "Retained summary hashes and ID/metric checks are not an independent replay of Spectre.",
+    "Strict numerical near duplicates are screened on five anchors and checked on the entire grid; broader approximate response redundancy, lineage-aware neighbor groups and ML splits are Step 2.",
+    "Historic numeric OP flags are reconstructed, not assumed equivalent.",
+    "Physical polarity and PDK reliability require source/schematic review."
+  ],
+  "next_actions": [
+    {
+      "topology": "CTLE-IND",
+      "stage": "4A",
+      "source": "dataset\\setup\\stage4\\CTLE-IND\\stage4a\\data",
+      "level": "FAIL",
+      "message": "peak_frequency_hz cross-check mismatch: 1 samples"
+    }
+  ]
+}
