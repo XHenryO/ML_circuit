@@ -1,0 +1,28 @@
+experiment: GNN-03
+dataset_root: bundles/GNN-03
+results_root: results
+seed: 42  # Frozen Step 2.5 split
+gnn:
+  mode: raw
+  points: 200
+  min_hz: 100000
+  max_hz: 100000000000
+dimension: 400
+model:
+  hidden_dim: 256
+  num_layers: 4
+training:
+  seed: 42
+  device: auto
+  epochs: 1000
+  batch_size: 256
+  optimizer: Adam
+  lr: 0.001
+  weight_decay: 0.0
+  early_stopping: 7
+  scheduler: {mode: min, factor: 0.5, patience: 3, min_lr: 0.000001}
+curve:
+  per_topology: [500, 1000, 2000, 3000, 4000]
+  subset_seeds: [42]
+  training_seeds: [42]
+small_group_n: 30

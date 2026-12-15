@@ -1,0 +1,250 @@
+{
+  "fields": {
+    "train": [
+      "int64",
+      [
+        16000
+      ]
+    ],
+    "val": [
+      "int64",
+      [
+        2000
+      ]
+    ],
+    "test": [
+      "int64",
+      [
+        2000
+      ]
+    ],
+    "seed": [
+      "int64",
+      []
+    ],
+    "manifest_sha": [
+      "<U64",
+      []
+    ]
+  },
+  "version": "ctle-2.5.1",
+  "blocks": [
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data/ac_response.npz",
+      "rows": 500,
+      "op": 388,
+      "batch": {
+        "001": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_002/data/ac_response.npz",
+      "rows": 500,
+      "op": 384,
+      "batch": {
+        "002": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4b/data/ac_response.npz",
+      "rows": 4000,
+      "op": 3032,
+      "batch": {
+        "001": 500,
+        "002": 500,
+        "003": 500,
+        "004": 500,
+        "005": 500,
+        "006": 500,
+        "007": 500,
+        "008": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4a/data/ac_response.npz",
+      "rows": 1000,
+      "op": 682,
+      "batch": {
+        "001": 500,
+        "002": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4b/data/ac_response.npz",
+      "rows": 4000,
+      "op": 2711,
+      "batch": {
+        "001": 500,
+        "002": 500,
+        "003": 500,
+        "004": 500,
+        "005": 500,
+        "006": 500,
+        "007": 500,
+        "008": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4a/data/ac_response.npz",
+      "rows": 1000,
+      "op": 735,
+      "batch": {
+        "batch_001": 500,
+        "batch_002": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4b/data/ac_response.npz",
+      "rows": 4000,
+      "op": 2924,
+      "batch": {
+        "batch_001": 500,
+        "batch_002": 500,
+        "batch_003": 500,
+        "batch_004": 500,
+        "batch_005": 500,
+        "batch_006": 500,
+        "batch_007": 500,
+        "batch_008": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4a/data/ac_response.npz",
+      "rows": 1000,
+      "op": 775,
+      "batch": {
+        "batch_001": 500,
+        "batch_002": 500
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4b/data/ac_response.npz",
+      "rows": 4000,
+      "op": 3082,
+      "batch": {
+        "batch_001": 500,
+        "batch_002": 500,
+        "batch_003": 500,
+        "batch_004": 500,
+        "batch_005": 500,
+        "batch_006": 500,
+        "batch_007": 500,
+        "batch_008": 500
+      }
+    }
+  ],
+  "topologies": {
+    "SD-CTLE": {
+      "rows": 5000,
+      "op": 3804,
+      "mos": 10000,
+      "median_phase": -179.99403731325174,
+      "power_max": 9.996344030316351e-17,
+      "peak_max": 5.329070518200751e-15,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a"
+      ],
+      "missing_3db": 340,
+      "split": {
+        "train": 4000,
+        "test": 500,
+        "val": 500
+      }
+    },
+    "CTLE-IND": {
+      "rows": 5000,
+      "op": 3393,
+      "mos": 10000,
+      "median_phase": 179.99909757363253,
+      "power_max": 9.985502008591496e-17,
+      "peak_max": 5.329070518200751e-15,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "missing_3db": 157,
+      "split": {
+        "train": 4000,
+        "test": 500,
+        "val": 500
+      }
+    },
+    "CTLE-RC": {
+      "rows": 5000,
+      "op": 3659,
+      "mos": 10000,
+      "median_phase": -179.9961249696831,
+      "power_max": 9.990923019453923e-17,
+      "peak_max": 3.552713678800501e-15,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rlf_ohm",
+        "clf_f"
+      ],
+      "missing_3db": 218,
+      "split": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      }
+    },
+    "CTLE-Path": {
+      "rows": 5000,
+      "op": 3857,
+      "mos": 20000,
+      "median_phase": 0.06824099619644906,
+      "power_max": 9.996344030316351e-17,
+      "peak_max": 5.329070518200751e-15,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "ws_finger_m",
+        "ls_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rmul_ohm",
+        "cmul_f",
+        "ibiass_a"
+      ],
+      "missing_3db": 942,
+      "split": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      }
+    }
+  },
+  "ties": [
+    {
+      "uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000513",
+      "recorded": 100000.0,
+      "grid": 110917.4815262401,
+      "delta": 2.6645352591003757e-15
+    }
+  ],
+  "data_modules/netlist2graph.py": [
+    "preprocess_netlist",
+    "parse_netlist_line",
+    "extract_attributes"
+  ],
+  "utils/encoders.py": [
+    "EdgeEncoder"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-15",
+  "version": "ctle-2.5.1",
+  "scope": "Stage 4A+B / Windows CPU",
+  "step25": "PASS_WITH_WARNINGS",
+  "mlp": "PASS",
+  "gnn": "PASS_WITH_WARNINGS",
+  "step3a": "可进入 200 点幅度分类",
+  "step3b": "可进入 200 点幅度前向基线。全 1201 点实验另建包",
+  "rows": 20000,
+  "op_pass": 14713,
+  "op_not_pass": 5287,
+  "split": {
+    "train": 16000,
+    "val": 2000,
+    "development_test": 2000
+  },
+  "frequency_points": 1201,
+  "default_model_points": 200,
+  "full_response_complex_points": 24020000,
+  "issues": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 4
+  },
+  "original_files_compared": 120596,
+  "changes": 0,
+  "checks": [
+    {
+      "item": "原始数据整合",
+      "status": "PASS_WITH_WARNINGS",
+      "evidence": "9 块，20,000 行，保留 IND 历史告警",
+      "impact": "否"
+    },
+    {
+      "item": "全量数据数值一致性",
+      "status": "PASS",
+      "evidence": "160,000 参数，24,020,000 复频点，无超差",
+      "impact": "否"
+    },
+    {
+      "item": "参数与频响对应关系",
+      "status": "PASS",
+      "evidence": "原 ID、文件、行号到 UID 全对齐",
+      "impact": "否"
+    },
+    {
+      "item": "FALCON 目录及数据结构",
+      "status": "PASS_WITH_WARNINGS",
+      "evidence": "单层拓扑和 NPZ，原始两级扫描器不能直读",
+      "impact": "否，使用 demo"
+    },
+    {
+      "item": "FALCON 函数调用逻辑",
+      "status": "PASS_WITH_WARNINGS",
+      "evidence": "模型与图转换字节一致，前处理已重构，训练入口待接",
+      "impact": "否"
+    },
+    {
+      "item": "数据划分",
+      "status": "PASS",
+      "evidence": "每类 4,000/500/500，种子 42 重放一致",
+      "impact": "否"
+    },
+    {
+      "item": "数据泄漏检查",
+      "status": "PASS",
+      "evidence": "同拓扑精确参数及 float32 向量无重复，统计量只用训练行",
+      "impact": "否，test 仅开发用"
+    },
+    {
+      "item": "MLP 输入特征",
+      "status": "PASS",
+      "evidence": "全量 200 点 dB 标准化后 float32 完全相等",
+      "impact": "否"
+    },
+    {
+      "item": "MLP 标签",
+      "status": "PASS",
+      "evidence": "原拓扑逐项核对，整数 0–3，批次 long",
+      "impact": "否"
+    },
+    {
+      "item": "MLP Scaler",
+      "status": "PASS",
+      "evidence": "200 个单列对象，各见 16,000 行",
+      "impact": "否"
+    },
+    {
+      "item": "MLP DataLoader",
+      "status": "PASS",
+      "evidence": "三组各 256 条",
+      "impact": "否"
+    },
+    {
+      "item": "MLP Forward 及 Loss",
+      "status": "PASS",
+      "evidence": "[256,4]，交叉熵有限，训练批梯度有限",
+      "impact": "否"
+    },
+    {
+      "item": "GNN 真实网表",
+      "status": "PASS",
+      "evidence": "8 份阶段模板，4 组相同指纹，62 个实例",
+      "impact": "否"
+    },
+    {
+      "item": "GNN 图结构",
+      "status": "PASS",
+      "evidence": "四图共 38 节点、82 边，独立实例端点及属性核对",
+      "impact": "否"
+    },
+    {
+      "item": "GNN 器件参数映射",
+      "status": "PASS",
+      "evidence": "6/7/8/11 维，全部图逐边核对",
+      "impact": "否"
+    },
+    {
+      "item": "GNN 数据预处理",
+      "status": "PASS",
+      "evidence": "全量 20,000 个 PyG 对象、全局与局部位置均正确",
+      "impact": "否，当前 200 点"
+    },
+    {
+      "item": "GNN Scaler",
+      "status": "PASS",
+      "evidence": "独立 PKL 与包内统计均通过",
+      "impact": "否"
+    },
+    {
+      "item": "GNN DataLoader",
+      "status": "PASS",
+      "evidence": "12 个单拓扑批及 3 个混合批检查偏移、特征和目标",
+      "impact": "否"
+    },
+    {
+      "item": "GNN Forward 及 Loss",
+      "status": "PASS_WITH_WARNINGS",
+      "evidence": "混合 [4,200]，masked MSE 有限，原版 lin_msg 未参与",
+      "impact": "否"
+    },
+    {
+      "item": "逆向优化参数映射",
+      "status": "PASS_WITH_WARNINGS",
+      "evidence": "四个测试样本 32 个分量均有非零模型梯度",
+      "impact": "映射不阻塞，闭环另需权重与约束"
+    },
+    {
+      "item": "相对路径",
+      "status": "PASS_WITH_WARNINGS",
+      "evidence": "Windows 三个启动位置及独立副本通过",
+      "impact": "否，Linux 未测"
+    },
+    {
+      "item": "可重复执行",
+      "status": "PASS",
+      "evidence": "两次整合、all 及分别重跑，语义一致",
+      "impact": "否"
+    },
+    {
+      "item": "Stage 4C 扩展能力",
+      "status": "NOT_VERIFIED",
+      "evidence": "已有静态分支，阶段数量硬编码，尚无实数运行",
+      "impact": "不阻塞 4A+B"
+    },
+    {
+      "item": "全量端口波形重算",
+      "status": "BLOCKED",
+      "evidence": "500 行可重算，另 19,500 行无本地四端口 TSV",
+      "impact": "不影响 NPZ 整合验收"
+    },
+    {
+      "item": "完整 1,201 点正式 GNN 包",
+      "status": "NOT_VERIFIED",
+      "evidence": "正式包 200 点，80 条临时样本通过 1,201 点及 2,402 维测试",
+      "impact": "全点实验需另建包"
+    },
+    {
+      "item": "正式训练及逆向闭环",
+      "status": "NOT_VERIFIED",
+      "evidence": "本轮无权重训练、优化或新仿真",
+      "impact": "不影响数据放行"
+    }
+  ],
+  "runs": [
+    {
+      "command": "demo\\.venv\\Scripts\\python.exe -B -X utf8 demo/audit/snapshot.py before",
+      "final_exit": 0
+    },
+    {
+      "command": "demo\\.venv\\Scripts\\python.exe -B -X utf8 demo/audit/replay.py",
+      "final_exit": 0
+    },
+    {
+      "command": "demo\\.venv\\Scripts\\python.exe -B -X utf8 demo/audit/audit_step25.py",
+      "final_exit": 0
+    },
+    {
+      "command": "demo\\.venv\\Scripts\\python.exe -B -X utf8 demo/audit/modes.py",
+      "final_exit": 0
+    },
+    {
+      "command": "demo\\.venv\\Scripts\\python.exe -B -X utf8 demo/audit/crosscheck.py",
+      "final_exit": 0
+    },
+    {
+      "command": "demo\\.venv\\Scripts\\python.exe -B -X utf8 demo/audit/snapshot.py after",
+      "final_exit": 0
+    }
+  ],
+  "training": false
+}

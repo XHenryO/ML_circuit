@@ -1,0 +1,28 @@
+experiment: MLP-01
+dataset_root: dataset
+results_root: results
+seed: 42  # Frozen Step 2.5 split
+mlp:
+  mode: magnitude
+  points: 200
+  min_hz: 100000
+  max_hz: 100000000000
+dimension: 200
+model:
+  hidden_dim: 256
+  dropout: 0.2
+training:
+  seed: 42
+  device: auto
+  epochs: 200
+  batch_size: 256
+  optimizer: Adam
+  lr: 0.0001
+  weight_decay: 0.0
+  early_stopping: null
+  scheduler: null
+curve:
+  per_topology: [500, 1000, 2000, 3000, 4000]
+  subset_seeds: [42]
+  training_seeds: [42]
+small_group_n: 30

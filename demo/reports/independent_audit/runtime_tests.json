@@ -1,0 +1,109 @@
+[
+  {
+    "command": [
+      "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "demo\\prepare_dataset.py",
+      "--source-root",
+      "Inverse-main",
+      "--dataset-root",
+      "demo\\audit\\isolated-0uz9kktg\\portable\\dataset"
+    ],
+    "cwd": "D:\\git_ML_circuit",
+    "seconds": 7.777826100122184,
+    "exit": 0,
+    "stdout": "SD-CTLE {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a'], 'numeric_op_pass': 3804}\nCTLE-IND {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a', 'ind_h'], 'numeric_op_pass': 3393}\nCTLE-RC {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a', 'rlf_ohm', 'clf_f'], 'numeric_op_pass': 3659}\nCTLE-Path {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'ws_finger_m', 'ls_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a', 'rmul_ohm', 'cmul_f', 'ibiass_a'], 'numeric_op_pass': 3857}\n"
+  },
+  {
+    "command": [
+      "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "prepare_dataset.py",
+      "--source-root",
+      "..\\Inverse-main",
+      "--dataset-root",
+      "audit\\isolated-0uz9kktg\\portable\\dataset"
+    ],
+    "cwd": "D:\\git_ML_circuit\\demo",
+    "seconds": 8.346770700067282,
+    "exit": 0,
+    "stdout": "SD-CTLE {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a'], 'numeric_op_pass': 3804}\nCTLE-IND {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a', 'ind_h'], 'numeric_op_pass': 3393}\nCTLE-RC {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a', 'rlf_ohm', 'clf_f'], 'numeric_op_pass': 3659}\nCTLE-Path {'rows': 5000, 'stages': {'4B': 4000, '4A': 1000}, 'order': ['w_finger_m', 'l_m', 'ws_finger_m', 'ls_m', 'rl_ohm', 'rs_ohm', 'cs_f', 'ibias_a', 'rmul_ohm', 'cmul_f', 'ibiass_a'], 'numeric_op_pass': 3857}\nIdentical raw dataset verified. No changes.\n"
+  },
+  {
+    "command": [
+      "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "portable/preprocess.py",
+      "all",
+      "--dataset-root",
+      "portable/dataset"
+    ],
+    "cwd": "D:\\git_ML_circuit\\demo\\audit\\isolated-0uz9kktg",
+    "seconds": 11.463039000052959,
+    "exit": 0,
+    "stdout": "split      test  train  val\ntopology                   \nCTLE-IND    500   4000  500\nCTLE-Path   500   4000  500\nCTLE-RC     500   4000  500\nSD-CTLE     500   4000  500\nmlp (20000, 200) fit rows 16000\ngnn (20000, 200) fit rows 16000\n"
+  },
+  {
+    "command": [
+      "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "portable/preprocess.py",
+      "splits"
+    ],
+    "cwd": "D:\\git_ML_circuit\\demo\\audit\\isolated-0uz9kktg",
+    "seconds": 4.08625190006569,
+    "exit": 0,
+    "stdout": "split      test  train  val\ntopology                   \nCTLE-IND    500   4000  500\nCTLE-Path   500   4000  500\nCTLE-RC     500   4000  500\nSD-CTLE     500   4000  500\n"
+  },
+  {
+    "command": [
+      "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "portable/preprocess.py",
+      "mlp"
+    ],
+    "cwd": "D:\\git_ML_circuit\\demo\\audit\\isolated-0uz9kktg",
+    "seconds": 5.058707899879664,
+    "exit": 0,
+    "stdout": "mlp (20000, 200) fit rows 16000\n"
+  },
+  {
+    "command": [
+      "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "portable/preprocess.py",
+      "gnn"
+    ],
+    "cwd": "D:\\git_ML_circuit\\demo\\audit\\isolated-0uz9kktg",
+    "seconds": 7.22785189980641,
+    "exit": 0,
+    "stdout": "gnn (20000, 200) fit rows 16000\n"
+  },
+  {
+    "command": [
+      "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "-c",
+      "import sys,torch,numpy as np,joblib\nfrom pathlib import Path\nsys.path.insert(0,'portable')\nimport preprocess as p\nref=Path(sys.argv[1])\nroot=p.DATA\nassert (root/'manifest.json').read_bytes()==(ref/'manifest.json').read_bytes()\nfor f in p.old.jread(root/'manifest.json')['files']:\n    assert p.old.sha(root/f)==p.old.sha(ref/f),f\nfor f in ['splits.csv','data_splits.npz']:\n    assert p.old.sha(root/f)==p.old.sha(ref/f)\nfor kind in ['mlp','gnn']:\n    a,s,m=p.load_bundle(kind)\n    b,r,n=p.load_bundle(kind,ref)\n    for k in m:\n        if k!='files':assert m[k]==n[k]\n    for x,y in zip(s,r,strict=True):\n        for key in ('mean_','var_','scale_','n_samples_seen_','n_features_in_'):\n            assert np.array_equal(getattr(x,key),getattr(y,key))\n    for part in a:\n        if kind=='mlp':\n            assert all(torch.equal(x,y) and i==j for (x,i),(y,j) in zip(a[part],b[part],strict=True))\n        else:\n            x,y=a[part],b[part]\n            assert np.array_equal(x.indices,y.indices) and torch.equal(x.normalized,y.normalized)\n            x,y=x.base_dataset,y.base_dataset\n            assert x.records==y.records and torch.equal(x.targets,y.targets) and x.param_templates==y.param_templates\n            for t in x.params:\n                assert x.params[t][0]==y.params[t][0] and torch.equal(x.params[t][1],y.params[t][1])\n                assert x.graphs[t][2]==y.graphs[t][2] and all(torch.equal(u,v) for u,v in zip(x.graphs[t][:2],y.graphs[t][:2]))\n    print(kind,'all split contents equal')\nfor kind in ['mlp','gnn']:\n    cfg=p.yaml.safe_load((root.parent/'config.yaml').read_text())\n    cfg[kind]['points']=400\n    for fn in [lambda:p.load_bundle(kind,root,cfg),lambda:p.build(root,kind,cfg)]:\n        try:fn()\n        except ValueError as e:print('expected',e)\n        else:raise AssertionError\n    # substitute in memory a different file digest when testing the guard\n    real=p.old.sha\n    p.old.sha=lambda f: 'changed' if str(f).endswith('.pkl') else real(f)\n    try:p.load_bundle(kind)\n    except ValueError as e:print('expected',e)\n    else:raise AssertionError\n    finally:p.old.sha=real\n",
+      "D:\\git_ML_circuit\\demo\\dataset"
+    ],
+    "cwd": "D:\\git_ML_circuit\\demo\\audit\\isolated-0uz9kktg",
+    "seconds": 9.547839199658483,
+    "exit": 0,
+    "stdout": "mlp all split contents equal\ngnn all split contents equal\nexpected rebuild for this config\nexpected mlp configuration changed. Pass --replace to regenerate this model bundle.\nexpected bundle mismatch\nexpected rebuild for this config\nexpected gnn configuration changed. Pass --replace to regenerate this model bundle.\nexpected bundle mismatch\n"
+  }
+]

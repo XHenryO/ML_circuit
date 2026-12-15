@@ -1,0 +1,486 @@
+{
+  "graphs": {
+    "SD-CTLE": {
+      "nodes": 8,
+      "edges": 17,
+      "instances": 13,
+      "bindings": {
+        "rl_ohm": [
+          "RL2.r",
+          "RL1.r"
+        ],
+        "rs_ohm": [
+          "RS.r"
+        ],
+        "cs_f": [
+          "CS.c"
+        ],
+        "l_m": [
+          "M2.l",
+          "M3.l"
+        ],
+        "w_finger_m": [
+          "M2.w",
+          "M3.w"
+        ],
+        "ibias_a": [
+          "I9.dc",
+          "I8.dc"
+        ]
+      },
+      "edge_gradient_multiplicity": [
+        6,
+        6,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    "CTLE-IND": {
+      "nodes": 10,
+      "edges": 19,
+      "instances": 15,
+      "bindings": {
+        "rl_ohm": [
+          "RL2.r",
+          "RL1.r"
+        ],
+        "rs_ohm": [
+          "RS.r"
+        ],
+        "cs_f": [
+          "CS.c"
+        ],
+        "l_m": [
+          "M2.l",
+          "M3.l"
+        ],
+        "w_finger_m": [
+          "M2.w",
+          "M3.w"
+        ],
+        "ibias_a": [
+          "I9.dc",
+          "I8.dc"
+        ],
+        "ind_h": [
+          "L1.l",
+          "L0.l"
+        ]
+      },
+      "edge_gradient_multiplicity": [
+        6,
+        6,
+        2,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    "CTLE-RC": {
+      "nodes": 9,
+      "edges": 19,
+      "instances": 15,
+      "bindings": {
+        "rlf_ohm": [
+          "RLF.r"
+        ],
+        "rl_ohm": [
+          "RL2.r",
+          "RL1.r"
+        ],
+        "rs_ohm": [
+          "RS.r"
+        ],
+        "clf_f": [
+          "CLF.c"
+        ],
+        "cs_f": [
+          "CS.c"
+        ],
+        "l_m": [
+          "M2.l",
+          "M3.l"
+        ],
+        "w_finger_m": [
+          "M2.w",
+          "M3.w"
+        ],
+        "ibias_a": [
+          "I9.dc",
+          "I8.dc"
+        ]
+      },
+      "edge_gradient_multiplicity": [
+        6,
+        6,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    "CTLE-Path": {
+      "nodes": 11,
+      "edges": 27,
+      "instances": 19,
+      "bindings": {
+        "rmul_ohm": [
+          "Rmul2.r",
+          "Rmul1.r"
+        ],
+        "rl_ohm": [
+          "RL2.r",
+          "RL1.r"
+        ],
+        "rs_ohm": [
+          "RS.r"
+        ],
+        "cmul_f": [
+          "Cmul.c"
+        ],
+        "cs_f": [
+          "CS.c"
+        ],
+        "ls_m": [
+          "M6.l",
+          "M7.l"
+        ],
+        "ws_finger_m": [
+          "M6.w",
+          "M7.w"
+        ],
+        "l_m": [
+          "M2.l",
+          "M3.l"
+        ],
+        "w_finger_m": [
+          "M2.w",
+          "M3.w"
+        ],
+        "ibiass_a": [
+          "I14.dc"
+        ],
+        "ibias_a": [
+          "I9.dc",
+          "I8.dc"
+        ]
+      },
+      "edge_gradient_multiplicity": [
+        6,
+        6,
+        6,
+        6,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  "batches": [
+    {
+      "split": "train",
+      "types": [
+        "SD-CTLE",
+        "CTLE-IND",
+        "CTLE-RC",
+        "CTLE-Path"
+      ],
+      "nodes": 38,
+      "edges": 82,
+      "params": 32,
+      "shape": [
+        4,
+        200
+      ],
+      "loss": 0.41912877559661865
+    },
+    {
+      "split": "train",
+      "types": [
+        "SD-CTLE",
+        "SD-CTLE"
+      ],
+      "nodes": 16,
+      "edges": 34,
+      "params": 12,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 0.364827960729599
+    },
+    {
+      "split": "train",
+      "types": [
+        "CTLE-IND",
+        "CTLE-IND"
+      ],
+      "nodes": 20,
+      "edges": 38,
+      "params": 14,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 1.1285945177078247
+    },
+    {
+      "split": "train",
+      "types": [
+        "CTLE-RC",
+        "CTLE-RC"
+      ],
+      "nodes": 18,
+      "edges": 38,
+      "params": 16,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 1.2565333843231201
+    },
+    {
+      "split": "train",
+      "types": [
+        "CTLE-Path",
+        "CTLE-Path"
+      ],
+      "nodes": 22,
+      "edges": 54,
+      "params": 22,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 0.8487170338630676
+    },
+    {
+      "split": "val",
+      "types": [
+        "SD-CTLE",
+        "CTLE-IND",
+        "CTLE-RC",
+        "CTLE-Path"
+      ],
+      "nodes": 38,
+      "edges": 82,
+      "params": 32,
+      "shape": [
+        4,
+        200
+      ],
+      "loss": 0.5173729658126831
+    },
+    {
+      "split": "val",
+      "types": [
+        "SD-CTLE",
+        "SD-CTLE"
+      ],
+      "nodes": 16,
+      "edges": 34,
+      "params": 12,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 0.2946990728378296
+    },
+    {
+      "split": "val",
+      "types": [
+        "CTLE-IND",
+        "CTLE-IND"
+      ],
+      "nodes": 20,
+      "edges": 38,
+      "params": 14,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 0.4128539562225342
+    },
+    {
+      "split": "val",
+      "types": [
+        "CTLE-RC",
+        "CTLE-RC"
+      ],
+      "nodes": 18,
+      "edges": 38,
+      "params": 16,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 0.06440337002277374
+    },
+    {
+      "split": "val",
+      "types": [
+        "CTLE-Path",
+        "CTLE-Path"
+      ],
+      "nodes": 22,
+      "edges": 54,
+      "params": 22,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 1.3809837102890015
+    },
+    {
+      "split": "test",
+      "types": [
+        "SD-CTLE",
+        "CTLE-IND",
+        "CTLE-RC",
+        "CTLE-Path"
+      ],
+      "nodes": 38,
+      "edges": 82,
+      "params": 32,
+      "shape": [
+        4,
+        200
+      ],
+      "loss": 0.6824496984481812
+    },
+    {
+      "split": "test",
+      "types": [
+        "SD-CTLE",
+        "SD-CTLE"
+      ],
+      "nodes": 16,
+      "edges": 34,
+      "params": 12,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 0.32502374053001404
+    },
+    {
+      "split": "test",
+      "types": [
+        "CTLE-IND",
+        "CTLE-IND"
+      ],
+      "nodes": 20,
+      "edges": 38,
+      "params": 14,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 1.5612645149230957
+    },
+    {
+      "split": "test",
+      "types": [
+        "CTLE-RC",
+        "CTLE-RC"
+      ],
+      "nodes": 18,
+      "edges": 38,
+      "params": 16,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 0.9391749501228333
+    },
+    {
+      "split": "test",
+      "types": [
+        "CTLE-Path",
+        "CTLE-Path"
+      ],
+      "nodes": 22,
+      "edges": 54,
+      "params": 22,
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 2.318662166595459
+    }
+  ],
+  "gradient": {
+    "SD-CTLE": {
+      "uid": "SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_002429",
+      "nonzero": 6,
+      "num": 6
+    },
+    "CTLE-IND": {
+      "uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_003702",
+      "nonzero": 7,
+      "num": 7
+    },
+    "CTLE-RC": {
+      "uid": "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001030",
+      "nonzero": 8,
+      "num": 8
+    },
+    "CTLE-Path": {
+      "uid": "CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_002240",
+      "nonzero": 11,
+      "num": 11
+    }
+  },
+  "train_zero_count": 0,
+  "min_scale": 3.1943970032213387,
+  "all_mean_diff_max": 0.008627424566540753,
+  "splits": {
+    "train": {
+      "rows": 16000,
+      "max_abs64": 2.377515837537203e-07,
+      "unequal_float32": 0,
+      "max_inverse_error_db": 1.597637989902978e-06
+    },
+    "val": {
+      "rows": 2000,
+      "max_abs64": 1.6082429432628942e-07,
+      "unequal_float32": 0,
+      "max_inverse_error_db": 7.998004276643655e-07
+    },
+    "test": {
+      "rows": 2000,
+      "max_abs64": 2.3729184661647196e-07,
+      "unequal_float32": 0,
+      "max_inverse_error_db": 1.5909414159409607e-06
+    }
+  },
+  "rounding": [
+    {
+      "uid": "SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_002250",
+      "index": 1043,
+      "complex_abs": -8.36268264242916e-08,
+      "hypot": -8.362682545996411e-08,
+      "difference_float32": 7.105427357601002e-15
+    }
+  ],
+  "raw_max_error": 1.9053131339319407e-06,
+  "unused_parameters": [
+    "gnn_layers.0.0.weight",
+    "gnn_layers.0.0.bias",
+    "gnn_layers.1.0.weight",
+    "gnn_layers.1.0.bias",
+    "gnn_layers.2.0.weight",
+    "gnn_layers.2.0.bias",
+    "gnn_layers.3.0.weight",
+    "gnn_layers.3.0.bias"
+  ]
+}

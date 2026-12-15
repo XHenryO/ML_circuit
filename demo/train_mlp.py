@@ -1,0 +1,6 @@
+"""CTLE MLP baseline. See reports/step3_implementation_report.md."""
+
+from train.baseline import main
+
+if __name__ == "__main__":
+    main("mlp")

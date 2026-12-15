@@ -196,8 +196,11 @@ print(val_data.shape)
 def get_batch(split):
     # generate a small batch of data of inputs x and targets y
     data = train_data if split == 'train' else val_data
+    # ix 生成长度为batch_size的随机整数， 大小在len(data)以内； 有可能会重复
     ix = torch.randint(len(data), (batch_size,))
+    # :-1：选择从第一个元素到倒数第二个元素，即删除最后一个元素。
     x = torch.stack([data[i,:-1] for i in ix])
+    # 1: 表示从索引1开始，一直到最后，即删除第一个 Token
     y = torch.stack([data[i,1:] for i in ix])
     x, y = x.to(device), y.to(device)
     return x, y

@@ -1,0 +1,182 @@
+[
+  {
+    "cfg": {
+      "min_hz": 100000.0,
+      "max_hz": 100000000000.0,
+      "points": 200,
+      "mode": "magnitude"
+    },
+    "width": 200,
+    "points": 200,
+    "first": 100000.0,
+    "last": 100000000000.0,
+    "rows": 80,
+    "max_error": 7.105427357601002e-15,
+    "reference": null,
+    "mlp": [
+      4,
+      4
+    ],
+    "gnn": [
+      8,
+      200
+    ]
+  },
+  {
+    "cfg": {
+      "min_hz": 100000.0,
+      "max_hz": 100000000000.0,
+      "points": 200,
+      "mode": "raw"
+    },
+    "width": 400,
+    "points": 200,
+    "first": 100000.0,
+    "last": 100000000000.0,
+    "rows": 80,
+    "max_error": 7.105427357601002e-15,
+    "reference": null,
+    "mlp": [
+      4,
+      4
+    ],
+    "gnn": [
+      8,
+      400
+    ]
+  },
+  {
+    "cfg": {
+      "min_hz": 100000.0,
+      "max_hz": 100000000000.0,
+      "points": 200,
+      "mode": "relative"
+    },
+    "width": 400,
+    "points": 200,
+    "first": 100000.0,
+    "last": 100000000000.0,
+    "rows": 80,
+    "max_error": 1.1368683772161603e-13,
+    "reference": 100000.0,
+    "mlp": [
+      4,
+      4
+    ],
+    "gnn": [
+      8,
+      400
+    ]
+  },
+  {
+    "cfg": {
+      "min_hz": 100000.0,
+      "max_hz": 100000000000.0,
+      "points": 1201,
+      "mode": "magnitude"
+    },
+    "width": 1201,
+    "points": 1201,
+    "first": 100000.0,
+    "last": 100000000000.0,
+    "rows": 80,
+    "max_error": 7.105427357601002e-15,
+    "reference": null,
+    "mlp": [
+      4,
+      4
+    ],
+    "gnn": [
+      8,
+      1201
+    ]
+  },
+  {
+    "cfg": {
+      "min_hz": 10000000000.0,
+      "max_hz": 40000000000.0,
+      "points": null,
+      "mode": "magnitude"
+    },
+    "width": 121,
+    "points": 121,
+    "first": 10000000000.0,
+    "last": 39810717055.34985,
+    "rows": 80,
+    "max_error": 3.552713678800501e-15,
+    "reference": null,
+    "mlp": [
+      4,
+      4
+    ],
+    "gnn": [
+      8,
+      121
+    ]
+  },
+  {
+    "cfg": {
+      "min_hz": 10000000000.0,
+      "max_hz": 40000000000.0,
+      "points": null,
+      "mode": "relative"
+    },
+    "width": 242,
+    "points": 121,
+    "first": 10000000000.0,
+    "last": 39810717055.34985,
+    "rows": 80,
+    "max_error": 1.1368683772161603e-13,
+    "reference": 100000.0,
+    "mlp": [
+      4,
+      4
+    ],
+    "gnn": [
+      8,
+      242
+    ]
+  },
+  {
+    "cfg": {
+      "min_hz": 100000.0,
+      "max_hz": 100000000000.0,
+      "points": 400,
+      "mode": "unwrapped"
+    },
+    "width": 800,
+    "points": 400,
+    "first": 100000.0,
+    "last": 100000000000.0,
+    "rows": 80,
+    "max_error": 1.1368683772161603e-13,
+    "reference": null,
+    "mlp": [
+      4,
+      4
+    ],
+    "gnn": [
+      8,
+      800
+    ]
+  },
+  {
+    "cfg": {
+      "min_hz": 100000.0,
+      "max_hz": 100000000000.0,
+      "points": 1201,
+      "mode": "complex"
+    },
+    "width": 2402,
+    "points": 1201,
+    "first": 100000.0,
+    "last": 100000000000.0,
+    "rows": 80,
+    "max_error": 0.0,
+    "reference": null,
+    "gnn": [
+      8,
+      2402
+    ]
+  }
+]

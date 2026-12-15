@@ -1,4 +1,58 @@
-# CTLE × FALCON · Step 2.5
+# CTLE × FALCON · Step 3A / 3B
+
+**实现及静态检查已完成，训练、评价、前向传播、绘图和学习曲线均为 NOT_RUN。** 本轮没有新模型或准确率结果。参阅[中文实现报告](reports/step3_implementation_report.md)和[架构与配置速查表](reports/step3_configuration.md)。下列命令仅供后续确认后执行，工作目录为 demo，python 指已安装 requirements.txt 的环境。已有正式包可直接使用，无需执行下方 Step 2.5 重建命令。
+
+### 基线入口
+
+```sh
+python train_mlp.py --config configs/mlp_01.yaml
+python train_gnn.py --config configs/gnn_01.yaml
+```
+
+两个入口都默认使用正式 200 点幅度包。模型在训练集更新，仅按验证损失选模。常规训练结束会加载验证最优权重，分别输出 validation 和 development_test。后者只能用于冻结方案的开发评价。学习曲线默认仅报告 validation。
+
+- 设备可用 `--device auto`、`--device cpu` 或 `--device cuda`。默认 auto，显式 cuda 需要支持 CUDA 的 PyTorch。没有检查或测试本机 GPU。
+- 调整配置的 training.batch_size、training.epochs，或传 `--batch-size 128 --epochs 200`。GNN 使用 BatchNorm，不能留下只有一图的训练批。更改基线请另记实验。
+- 配置中的 dataset_root、results_root 相对 demo 解析，显式命令行文件路径相对启动目录。默认输出 results/模型名/实验编号/run_时间_随机后缀/。新训练、恢复和单独评价均另建目录。
+
+### 单独评价和恢复
+
+把 RUN 换成实际运行目录名。仅使用可信的本地检查点和数据包，保留完整运行目录，包括 config.yaml、samples.csv、scaler.pkl、best.pt 和 last.pt。评价与恢复默认从检查点旁读取配置，支持显式指定同一实验配置。以下示例用验证集评价 MLP，用开发测试集评价 GNN，均可通过 `--split val` 或 `--split test` 切换。
+
+```sh
+python train_mlp.py --evaluate results/mlp/MLP-01/RUN/best.pt --split val
+python train_gnn.py --evaluate results/gnn/GNN-01/RUN/best.pt --split test
+python train_mlp.py --resume results/mlp/MLP-01/RUN/last.pt --epochs 200
+python train_gnn.py --resume results/gnn/GNN-01/RUN/last.pt --epochs 1000
+```
+
+恢复按完整 epoch 继续，epochs 指目标总轮数，须高于已保存轮数。训练超参数除设备和总轮数外须一致。恢复还会校验源码、标签、Scaler、样本、图模板和频率配置。若源码发生变化，需使用对应版本或新开实验。
+
+### 学习曲线
+
+```sh
+python learning_curve.py mlp --config configs/mlp_01.yaml
+python learning_curve.py gnn --config configs/gnn_01.yaml
+```
+
+每拓扑依次取 500、1000、2000、3000、4000 个训练样本。可追加 `--subset-seeds 42 43 --training-seeds 42 43`，对两类种子取笛卡尔积，每个模型共 20 次训练。各规模使用独立训练子集 Scaler。固定划分的 seed 仍为 42。每个子运行的 samples.csv 中筛选 split=train 即本次训练 UID。
+
+### 更换表示
+
+configs 中 MLP-02 至 06、GNN-02 至 05 仅提供配置。每份配置可同时给 Step 2.5 preprocess.py 和对应训练入口使用。先将整个原始 dataset 复制到一个尚不存在的实验目录，再在副本中构建目标包。以 MLP-03 和 GNN-02 为例，以下命令只用于未来的其他表示实验。
+
+```sh
+python -c "import shutil; shutil.copytree('dataset','bundles/MLP-03')"
+python preprocess.py mlp --config configs/mlp_03.yaml --dataset-root bundles/MLP-03 --replace
+python train_mlp.py --config configs/mlp_03.yaml
+python -c "import shutil; shutil.copytree('dataset','bundles/GNN-02')"
+python preprocess.py gnn --config configs/gnn_02.yaml --dataset-root bundles/GNN-02 --replace
+python train_gnn.py --config configs/gnn_02.yaml
+```
+
+保留已验收的 data_splits.npz 字节不变。切换时一并核对 mode、points、min_hz、max_hz、dimension 和 dataset_root。MLP-06 暂设 10–40 GHz 内 121 点幅度，可调整。GNN-03 暂用原始相位。不同表示不会自动生成，缺包或签名不一致会停止。以下为原有 Step 2.5 数据工程说明。
+
+## CTLE × FALCON · Step 2.5
 
 本目录已有四拓扑 Stage 4A+B 数据、两套默认模型输入、FALCON 模型和验收代码。日常加载只需本目录。默认 200 点幅度，4 类，训练 / 验证 / 开发测试为 16,000 / 2,000 / 2,000。当前 test 曾参与联合分析，只用于开发。
 

@@ -1,0 +1,5 @@
+Issue ID,文件路径,函数及代码行,实际问题,证据,严重等级,阻塞MLP,阻塞GNN,修复建议
+A01,demo/preprocess.py,generate_splits 89–109 / load_bundle 264–288,splits.csv 是辅助追溯表但加载时不验证它是否仍与二进制索引一致,crosscheck.json 的 without_splits_csv 显示两个包均可独立加载。当前全表位置已逐行核对无误,P2,否,否,以 NPZ 和 sample_index 为权威。需要使用 CSV 时先核对 UID 与 split 和 position 或直接派生
+A02,demo/preprocess.py,build 214–260 / load_bundle 264–288,签名未包含预处理源码版本且加载不比较当前 CLASSES 与 meta.classes,mlp_config.json 和 gnn_config.json 的 signature 仅含配置、种子、split 与 manifest 哈希、kind 和 schema。当前版本一致,P2,否,否,新增可追溯的处理版本与标签兼容性校验。保留历史包读取路径
+A03,demo/models/circuit_gnn.py,CircuitGNN.__init__ 20–27 / forward 76–82,原版四层各注册一个未使用的 lin_msg,gnn_validation.json 的 unused_parameters 中 8 个张量梯度为 None。两份模型字节相同,P2,否,否,记录继承行为并测试实际参与梯度的参数。保持原始对照及权重兼容
+A04,demo/ctle_dataset_loader.py,load_block 162 / prepare_dataset.py assemble 253–255,辅助 power_w 经过 pd.to_numeric 后有极小精度损失。op_data.csv 的 p_vdd_w 完整保留,raw_validation.json 的 power_max 最高 9.996344030316351e-17 W,P2,否,否,统计直接读取原始 p_vdd_w。未来整合版本用可往返转换并核对冗余列

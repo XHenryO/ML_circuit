@@ -1,0 +1,46 @@
+{
+  "ports": {
+    "count": 500,
+    "max_grid_relative": 8.282263763703668e-14,
+    "max_h": 0.0,
+    "first": "SD_4A_000501",
+    "last": "SD_4A_001000"
+  },
+  "counts": {
+    "falcon_code": {
+      "graph.json": 20,
+      "values.yaml": 17,
+      "netlist": 20,
+      "dataset.csv": 20,
+      "*.pt": 4
+    },
+    "demo": {
+      "graph.json": 4,
+      "values.yaml": 4,
+      "netlist": 4,
+      "dataset.csv": 4,
+      "*.pt": 3
+    }
+  },
+  "files_with_machine_path": [],
+  "without_splits_csv": [
+    [
+      "mlp",
+      16000
+    ],
+    [
+      "gnn",
+      16000
+    ]
+  ],
+  "real_batch_losses": [
+    0.8918452262878418,
+    0.8918452262878418
+  ],
+  "zero_target_loss": [
+    0.0,
+    1.0
+  ],
+  "corrupt_mlp": "bundle mismatch",
+  "corrupt_gnn": "bundle mismatch"
+}
