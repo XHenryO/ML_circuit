@@ -1,0 +1,17 @@
+resistor:
+- r
+capacitor:
+- c
+nmos:
+- l
+- m
+- nf
+- w
+vsource:
+- dc
+- mag
+- phase
+isource:
+- dc
+inductor:
+- l

@@ -1,0 +1,186 @@
+{
+  "version": "ctle-2.5.1",
+  "stages": [
+    "4A",
+    "4B"
+  ],
+  "classes": {
+    "SD-CTLE": 0,
+    "CTLE-IND": 1,
+    "CTLE-RC": 2,
+    "CTLE-Path": 3
+  },
+  "source": "Inverse-main",
+  "blocks": [
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data",
+      "sha256": "7f0401ae7d99eae5118e68fe4aa0ad3b4ce772bae39c019fe4f14d76a4ec2841",
+      "rows": 500,
+      "checkpoint": true
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_002/data",
+      "sha256": "ee633c023c9cc7d538d1a519ebf5bf5cabff988e821693699bdca9b11c10d142",
+      "rows": 500,
+      "checkpoint": true
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4b/data",
+      "sha256": "34c71929b4f3be667ac5e641cfdf8c8cd64b36d6f37957206df4cad1963c848e",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4a/data",
+      "sha256": "8879af00706d612413b955ee41c5c29e281569e7a92f57681d4602e22395664b",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4b/data",
+      "sha256": "d8a09830d11adc6c3c2227c924117eb9a3924a519a4ce07aab6276ea5e859c9a",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4a/data",
+      "sha256": "102d0d6f810045c22a61de28c15426a016994eb0a599a2d0d9878fb3b4124806",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4b/data",
+      "sha256": "00b737ac8a08f2035ca155120034574ba87967a825b85c5d8e44d61e527e9401",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4a/data",
+      "sha256": "261b04b2094edfae4cd62f87eb25171eddd6b3b04d5667da2bb6c4f14530b148",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4b/data",
+      "sha256": "2de92fd250cd3eddb05a31638015421f67ca3fddf6da8cf381647027f70a4d78",
+      "rows": 4000,
+      "checkpoint": false
+    }
+  ],
+  "topologies": {
+    "SD-CTLE": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a"
+      ],
+      "numeric_op_pass": 3804
+    },
+    "CTLE-IND": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "numeric_op_pass": 3393
+    },
+    "CTLE-RC": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rlf_ohm",
+        "clf_f"
+      ],
+      "numeric_op_pass": 3659
+    },
+    "CTLE-Path": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "ws_finger_m",
+        "ls_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rmul_ohm",
+        "cmul_f",
+        "ibiass_a"
+      ],
+      "numeric_op_pass": 3857
+    }
+  },
+  "peak_review": [
+    {
+      "uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000513",
+      "recorded_hz": 100000.0,
+      "grid_hz": 110917.4815262401,
+      "delta_db": 2.6645352591003757e-15
+    }
+  ],
+  "points": 1201,
+  "rows": 20000,
+  "duplicate_excess": 0,
+  "files": {
+    "CTLE-IND/ac_response.npz": "247304a6f2ecba886cab8d692970eb22963a9c34966db36347c9b3c27db06b1e",
+    "CTLE-IND/dataset.csv": "bc2178f473ca1c5cbb3ad75884ab97c95a4262f458f627635f4f1adb81c70bca",
+    "CTLE-IND/design.json": "78c3a494fb4f5d8b20868b8a48c0f6ce72216c5d78695d9c9f050233832c659f",
+    "CTLE-IND/mos_op.csv": "ad4bf50533781a28891dba02b713d6eb0e4f68f2d3260aa19b8353115feb8910",
+    "CTLE-IND/op_data.csv": "3fa90daf00c6b7a0e742edf32fa66860ad8c16495f3df6785d24e6c74ad2bf4e",
+    "CTLE-IND/template.scs": "665c2bb9950b902d6f8958895e22ebf97fdcfb30023c0c74656ce1f665132b91",
+    "CTLE-IND/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "CTLE-Path/ac_response.npz": "2227c98ab307a42c673d531d0d8060b2319ac9a60175cfcfafb8865fdde5172c",
+    "CTLE-Path/dataset.csv": "de2bdfd252412104e40850ac2ea9b421dedd32bc3abeca19ed019857f824a4e5",
+    "CTLE-Path/design.json": "8dfbf167fdeec086a4b3fd9d6625f424adeae5014c4308cbaa49ebccfb605cd2",
+    "CTLE-Path/mos_op.csv": "bf0690c336adf4472e504a5fa749fad8ca88385951db2a59d231f311674571ea",
+    "CTLE-Path/op_data.csv": "05e723794ff2934181a3cc1e0af178a20a903d048343e247f35bfc0b0fe9ca4f",
+    "CTLE-Path/template.scs": "4800c14a636b937843681fcca6a0eae2046f6b29deeab3fdc71b759a6f6925e6",
+    "CTLE-Path/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "CTLE-RC/ac_response.npz": "3773f7d133ac530ad7d356ab0fc9dc2d0fdec051bb7880fec647a825a6971503",
+    "CTLE-RC/dataset.csv": "f40dd3b84f9e1aed3e7a134145e20aa6b5b58b51b4b27be70f17f75bba5cb3ba",
+    "CTLE-RC/design.json": "bc99c6c09850e1f10e2b57160b92a9c8ebbf2f9fa49f4bea881fb5edc4c933e4",
+    "CTLE-RC/mos_op.csv": "216d16858272be15296a00be61f0786a5e3f294de473a477ddf069c162b2f5f0",
+    "CTLE-RC/op_data.csv": "a10f197b52dc0080a6cf97ef9452cefcdbb5c072cdd56902b911b857c026c329",
+    "CTLE-RC/template.scs": "5c2271c7095962c2c9c6a346da8b0839d3608c9b259f184b2f5cbe71335a517e",
+    "CTLE-RC/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "sample_index.csv": "99d32dc466647740ac2d6fe841bcf47ad9fe1f62c41e7f9e162a977abf84a818",
+    "SD-CTLE/ac_response.npz": "48fa3b67f5ceb0aec713ffdab8c9f2559c2a85a20bef98522934fa92e13da517",
+    "SD-CTLE/dataset.csv": "2a7c7532a699b7e829cbe105119fc0eff372c7238f234e9a9ea1a7f37baa9424",
+    "SD-CTLE/design.json": "068f458bb806231892f2c4f9625db72fae1169fae759b423471ca0244078e94d",
+    "SD-CTLE/mos_op.csv": "7cd0bab179e7b3343ac148337a592c5168d5607c150083b36794941b91299523",
+    "SD-CTLE/op_data.csv": "92c84e7fac074d762fc39c82af2a68dd01692f4a06c35abe927875fd15b39ba4",
+    "SD-CTLE/template.scs": "99383c1bae01f34955b2c784f2b96aef564ab4fe451000300afd3cf16f1a307c",
+    "SD-CTLE/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6"
+  }
+}
