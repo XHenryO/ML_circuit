@@ -1,0 +1,15 @@
+RLF (net1 net5) resistor r=rlf_ohm
+RL2 (vdd! Vout-) resistor r=rl_ohm
+RL1 (vdd! Vout+) resistor r=rl_ohm
+RS (net1 net2) resistor r=rs_ohm
+CLF (net5 net2) capacitor c=clf_f
+CS (net1 net2) capacitor c=cs_f
+CL2 (Vout- 0) capacitor c=CL
+CL (Vout+ 0) capacitor c=CL
+M2 (Vout+ net3 net1 net1) nmos w=w_finger_m l=l_m nf=8 m=1
+M3 (Vout- net4 net2 net2) nmos w=w_finger_m l=l_m nf=8 m=1
+I9 (net2 0) isource dc=ibias_a type=dc
+I8 (net1 0) isource dc=ibias_a type=dc
+V0 (vdd! 0) vsource dc=Vdd type=dc mag=0 phase=0
+Vin+ (net3 0) vsource dc=Vin mag=Vdc type=dc phase=0
+Vin- (net4 0) vsource dc=Vin mag=Vdc phase=180 type=dc
