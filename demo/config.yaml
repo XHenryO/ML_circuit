@@ -1,0 +1,11 @@
+seed: 42
+mlp:
+  mode: magnitude
+  points: 200
+  min_hz: 100000
+  max_hz: 100000000000
+gnn:
+  mode: magnitude
+  points: 200
+  min_hz: 100000
+  max_hz: 100000000000

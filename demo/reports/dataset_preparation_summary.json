@@ -1,0 +1,360 @@
+{
+  "version": "ctle-2.5.1",
+  "stages": [
+    "4A",
+    "4B"
+  ],
+  "classes": {
+    "SD-CTLE": 0,
+    "CTLE-IND": 1,
+    "CTLE-RC": 2,
+    "CTLE-Path": 3
+  },
+  "source": "Inverse-main",
+  "blocks": [
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data",
+      "sha256": "7f0401ae7d99eae5118e68fe4aa0ad3b4ce772bae39c019fe4f14d76a4ec2841",
+      "rows": 500,
+      "checkpoint": true
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_002/data",
+      "sha256": "ee633c023c9cc7d538d1a519ebf5bf5cabff988e821693699bdca9b11c10d142",
+      "rows": 500,
+      "checkpoint": true
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4b/data",
+      "sha256": "34c71929b4f3be667ac5e641cfdf8c8cd64b36d6f37957206df4cad1963c848e",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4a/data",
+      "sha256": "8879af00706d612413b955ee41c5c29e281569e7a92f57681d4602e22395664b",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4b/data",
+      "sha256": "d8a09830d11adc6c3c2227c924117eb9a3924a519a4ce07aab6276ea5e859c9a",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4a/data",
+      "sha256": "102d0d6f810045c22a61de28c15426a016994eb0a599a2d0d9878fb3b4124806",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4b/data",
+      "sha256": "00b737ac8a08f2035ca155120034574ba87967a825b85c5d8e44d61e527e9401",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4a/data",
+      "sha256": "261b04b2094edfae4cd62f87eb25171eddd6b3b04d5667da2bb6c4f14530b148",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4b/data",
+      "sha256": "2de92fd250cd3eddb05a31638015421f67ca3fddf6da8cf381647027f70a4d78",
+      "rows": 4000,
+      "checkpoint": false
+    }
+  ],
+  "topologies": {
+    "SD-CTLE": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a"
+      ],
+      "numeric_op_pass": 3804,
+      "mos_rows": 10000,
+      "censored_3db": 340,
+      "median_abs_phase_100k_deg": 179.99931894853438,
+      "split": {
+        "train": 4000,
+        "test": 500,
+        "val": 500
+      },
+      "nodes": 8,
+      "edges": 17,
+      "types": {
+        "resistor": 3,
+        "capacitor": 3,
+        "nmos_DG": 2,
+        "nmos_DS": 2,
+        "vsource": 3,
+        "nmos_GS": 2,
+        "isource": 2
+      }
+    },
+    "CTLE-IND": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "numeric_op_pass": 3393,
+      "mos_rows": 10000,
+      "censored_3db": 157,
+      "median_abs_phase_100k_deg": 179.9997050684156,
+      "split": {
+        "train": 4000,
+        "test": 500,
+        "val": 500
+      },
+      "nodes": 10,
+      "edges": 19,
+      "types": {
+        "resistor": 3,
+        "capacitor": 3,
+        "nmos_DG": 2,
+        "nmos_DS": 2,
+        "inductor": 2,
+        "nmos_GS": 2,
+        "isource": 2,
+        "vsource": 3
+      }
+    },
+    "CTLE-RC": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rlf_ohm",
+        "clf_f"
+      ],
+      "numeric_op_pass": 3659,
+      "mos_rows": 10000,
+      "censored_3db": 218,
+      "median_abs_phase_100k_deg": 179.9991146211641,
+      "split": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      },
+      "nodes": 9,
+      "edges": 19,
+      "types": {
+        "resistor": 4,
+        "capacitor": 4,
+        "nmos_DS": 2,
+        "nmos_GS": 2,
+        "isource": 2,
+        "nmos_DG": 2,
+        "vsource": 3
+      }
+    },
+    "CTLE-Path": {
+      "rows": 5000,
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "ws_finger_m",
+        "ls_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rmul_ohm",
+        "cmul_f",
+        "ibiass_a"
+      ],
+      "numeric_op_pass": 3857,
+      "mos_rows": 20000,
+      "censored_3db": 942,
+      "median_abs_phase_100k_deg": 0.06824099619644906,
+      "split": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      },
+      "nodes": 11,
+      "edges": 27,
+      "types": {
+        "resistor": 5,
+        "capacitor": 4,
+        "nmos_DG": 4,
+        "nmos_GS": 4,
+        "vsource": 3,
+        "nmos_DS": 4,
+        "isource": 3
+      }
+    }
+  },
+  "peak_review": [
+    {
+      "uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000513",
+      "recorded_hz": 100000.0,
+      "grid_hz": 110917.4815262401,
+      "delta_db": 2.6645352591003757e-15
+    }
+  ],
+  "points": 1201,
+  "rows": 20000,
+  "duplicate_excess": 0,
+  "exact_response_excess": 0,
+  "strata": 87,
+  "small_strata": 9,
+  "split_sizes": {
+    "train": 16000,
+    "val": 2000,
+    "test": 2000
+  },
+  "mlp": {
+    "mode": "magnitude",
+    "dimension": 200,
+    "points": 200,
+    "forward": [
+      32,
+      4
+    ],
+    "fit_rows": 16000,
+    "max_abs_inverse_error": 1.597637989902978e-06
+  },
+  "gnn": {
+    "mode": "magnitude",
+    "dimension": 200,
+    "points": 200,
+    "forward": [
+      4,
+      200
+    ],
+    "fit_rows": 16000,
+    "max_abs_inverse_error": 1.597637989902978e-06
+  },
+  "validation": {
+    "source_rows_verified": 20000,
+    "seed": 42,
+    "split_definition": "80/10/10, test = development",
+    "numeric_op_pass": 14713,
+    "numeric_op_fail_retained": 5287,
+    "mlp_sample_label": "int, batched as int64 [B]",
+    "scaler": "StandardScaler per column on train only, including zeros",
+    "tested": [
+      "split replay and duplicate guard",
+      "all representation modes",
+      "zero values",
+      "all MLP and PyG items",
+      "scaler statistics and inverse",
+      "mixed PyG batches",
+      "shared parameter gradients",
+      "CPU forwards"
+    ],
+    "not_tested": [
+      "training",
+      "inverse optimization",
+      "PDK sign-off",
+      "Stage 4C",
+      "Linux"
+    ],
+    "warnings": [
+      "Step 1 IND 4A peak tie, see peak_review",
+      "Path absolute phase offset",
+      "RC group-specific bounds",
+      "censored 3 dB and optional OP fields"
+    ],
+    "reports": [
+      "dataset_preparation_report.md",
+      "falcon_adaptation.md",
+      "missing_inputs.md"
+    ]
+  },
+  "artifacts": [
+    "CTLE-IND/ac_response.npz",
+    "CTLE-IND/dataset.csv",
+    "CTLE-IND/design.json",
+    "CTLE-IND/graph.json",
+    "CTLE-IND/mos_op.csv",
+    "CTLE-IND/netlist",
+    "CTLE-IND/op_data.csv",
+    "CTLE-IND/template.scs",
+    "CTLE-IND/values.yaml",
+    "CTLE-Path/ac_response.npz",
+    "CTLE-Path/dataset.csv",
+    "CTLE-Path/design.json",
+    "CTLE-Path/graph.json",
+    "CTLE-Path/mos_op.csv",
+    "CTLE-Path/netlist",
+    "CTLE-Path/op_data.csv",
+    "CTLE-Path/template.scs",
+    "CTLE-Path/values.yaml",
+    "CTLE-RC/ac_response.npz",
+    "CTLE-RC/dataset.csv",
+    "CTLE-RC/design.json",
+    "CTLE-RC/graph.json",
+    "CTLE-RC/mos_op.csv",
+    "CTLE-RC/netlist",
+    "CTLE-RC/op_data.csv",
+    "CTLE-RC/template.scs",
+    "CTLE-RC/values.yaml",
+    "SD-CTLE/ac_response.npz",
+    "SD-CTLE/dataset.csv",
+    "SD-CTLE/design.json",
+    "SD-CTLE/graph.json",
+    "SD-CTLE/mos_op.csv",
+    "SD-CTLE/netlist",
+    "SD-CTLE/op_data.csv",
+    "SD-CTLE/template.scs",
+    "SD-CTLE/values.yaml",
+    "data_splits.npz",
+    "gnn_config.json",
+    "gnn_data.pt",
+    "gnn_test_data.pt",
+    "manifest.json",
+    "mlp_config.json",
+    "param_templates.yaml",
+    "performance_class_data.pt",
+    "performance_scaler_gnn.pkl",
+    "performance_scaler_mlp.pkl",
+    "sample_index.csv",
+    "splits.csv",
+    "str_params_templates.yaml"
+  ],
+  "status": {
+    "raw": "PASS_WITH_WARNINGS",
+    "splits": "PASS",
+    "mlp_data": "PASS",
+    "mlp_interface": "PASS",
+    "gnn_graph": "PASS",
+    "gnn_data": "PASS",
+    "gnn_interface": "PASS",
+    "inverse_dependencies": "PASS_WITH_WARNINGS"
+  }
+}

@@ -1,0 +1,2 @@
+# Keep checksummed artifacts byte-identical across systems.
+dataset/** -text
