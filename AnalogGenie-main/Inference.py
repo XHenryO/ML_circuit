@@ -179,6 +179,9 @@ print("Index to device mapping:", itos)
 encode = lambda s: [stoi[c] for c in s] # encoder: take a string, output a list of integers
 decode = lambda l: '->'.join([itos[i] for i in l]) + '->'
 
+
+# ******************************************************************************************************************************************************************************************************************************
+# ******************************************************************************************************************************************************************************************************************************
 model = GPTLanguageModel(vocab_size, n_embd, block_size, n_head, n_layer, dropout)
 m = model.to(device)
 print(sum(p.numel() for p in m.parameters())/1e6, 'M parameters')
@@ -188,6 +191,10 @@ model.load_state_dict(torch.load(savemodel_name),strict=False)
 run = 1000
 os.makedirs(filename, exist_ok=True)
 for i in range(run):
+    # 第一个 1	Batch Size = 1
+    # 第二个 1	当前 Sequence Length = 1
+    # 1003	VSS 对应的 Token ID
+    # torch.long	整数数据类型
     context = torch.full((1, 1), 1003, dtype=torch.long, device=device)
     save_dir = filename + '/run'+str(i)+'.txt'
     sequence = m.generate(context, max_new_tokens=1024)[0].tolist()

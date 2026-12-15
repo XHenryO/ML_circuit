@@ -7,6 +7,8 @@ from Models.GPT import GPTLanguageModel
 
 # hyperparameters
 batch_size = 64
+# 指的是模型一次能够处理的最大 Sequence 长度，也就是最大上下文窗口
+# 太长的训练数据我们不要， 太短的会补一个truncate补件补齐剩下的位置
 block_size = 1024
 max_iters = 100000
 eval_interval = 500
@@ -18,6 +20,8 @@ n_embd = 384
 n_head = 6
 n_layer = 6
 dropout = 0.2
+# vocab_size代表着我们一共有多少个元件类型
+# vocab_size = len(devices)
 # ------------
 
 filename = 'Pretrain'
@@ -175,6 +179,7 @@ devices.extend(additional_entries)
 # Create a mapping from device names to integers and vice versa
 stoi = { device: i for i, device in enumerate(devices) }
 itos = { i:device for i,device in enumerate(devices) }
+# vocab_size代表着我们一共有多少个元件类型
 vocab_size = len(devices)
 
 # Print the results

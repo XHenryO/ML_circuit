@@ -1,6 +1,6 @@
-# CTLE × FALCON · Step 3A / 3B
+# CTLE × FALCON · Step 3A / 3B / 3C
 
-**实现及静态检查已完成，训练、评价、前向传播、绘图和学习曲线均为 NOT_RUN。** 本轮没有新模型或准确率结果。参阅[中文实现报告](reports/step3_implementation_report.md)和[架构与配置速查表](reports/step3_configuration.md)。下列命令仅供后续确认后执行，工作目录为 demo，python 指已安装 requirements.txt 的环境。已有正式包可直接使用，无需执行下方 Step 2.5 重建命令。
+**Step 3A/B 已有正式运行记录。Step 3C 仅完成代码与静态检查，学习曲线为 NOT_RUN。** 参阅[基线实现报告](reports/step3_implementation_report.md)、[架构与配置速查表](reports/step3_configuration.md)和[学习曲线说明](reports/learning_curve_implementation.md)。下列命令工作目录为 demo，python 指已安装 requirements.txt 的环境。已有正式包可直接使用，无需执行下方 Step 2.5 重建命令。
 
 ### 基线入口
 
@@ -28,7 +28,9 @@ python train_gnn.py --resume results/gnn/GNN-01/RUN/last.pt --epochs 1000
 
 恢复按完整 epoch 继续，epochs 指目标总轮数，须高于已保存轮数。训练超参数除设备和总轮数外须一致。恢复还会校验源码、标签、Scaler、样本、图模板和频率配置。若源码发生变化，需使用对应版本或新开实验。
 
-### 学习曲线
+### Step 3C 学习曲线
+
+以下两条默认共训练 10 次。各追加 `--training-seeds 42 43 44` 则共训练 30 次。用 `--sizes 500 1000` 限定每拓扑规模，用 `--device cpu` 或 `--device cuda` 选择设备。
 
 ```sh
 python learning_curve.py mlp --config configs/mlp_01.yaml
@@ -36,6 +38,8 @@ python learning_curve.py gnn --config configs/gnn_01.yaml
 ```
 
 每拓扑依次取 500、1000、2000、3000、4000 个训练样本。可追加 `--subset-seeds 42 43 --training-seeds 42 43`，对两类种子取笛卡尔积，每个模型共 20 次训练。各规模使用独立训练子集 Scaler。固定划分的 seed 仍为 42。每个子运行的 samples.csv 中筛选 split=train 即本次训练 UID。
+
+结果写入 `results/<模型>/<编号>/curves/run_*/`。以包含 plan.yaml 的父目录为参数，`python learning_curve.py mlp --summarize <父目录>` 仅刷新汇总表与图，`--retry-missing <父目录>` 按原计划补跑。GNN 将 mlp 换为 gnn。详见[指标、统计口径与 PowerShell 命令](reports/learning_curve_implementation.md)。
 
 ### 更换表示
 
