@@ -1,0 +1,609 @@
+{
+  "x": [
+    [
+      0.0
+    ],
+    [
+      1.0
+    ],
+    [
+      2.0
+    ],
+    [
+      3.0
+    ],
+    [
+      4.0
+    ],
+    [
+      5.0
+    ],
+    [
+      6.0
+    ],
+    [
+      7.0
+    ],
+    [
+      8.0
+    ],
+    [
+      9.0
+    ],
+    [
+      10.0
+    ]
+  ],
+  "edge_index": [
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      8,
+      9
+    ],
+    [
+      1,
+      2,
+      6,
+      10,
+      4,
+      7,
+      9,
+      3,
+      4,
+      10,
+      6,
+      8,
+      9,
+      5,
+      9,
+      10,
+      7,
+      6,
+      9,
+      9,
+      10,
+      8,
+      8,
+      8,
+      9,
+      9,
+      10
+    ]
+  ],
+  "node_mapping": {
+    "net7": 0,
+    "net4": 1,
+    "net6": 2,
+    "net3": 3,
+    "Vout+": 4,
+    "vdd!": 5,
+    "Vout-": 6,
+    "net2": 7,
+    "net1": 8,
+    "GND": 9,
+    "net5": 10
+  },
+  "edge_attr_dict": {
+    "(0, 1, 0)": {
+      "component": "resistor",
+      "name": "Rmul2",
+      "numeric_attrs": {},
+      "parametric_attrs": {
+        "r": "rmul_ohm"
+      },
+      "computing_attrs": {}
+    },
+    "(0, 2, 0)": {
+      "component": "capacitor",
+      "name": "Cmul",
+      "numeric_attrs": {},
+      "parametric_attrs": {
+        "c": "cmul_f"
+      },
+      "computing_attrs": {}
+    },
+    "(0, 6, 0)": {
+      "component": "nmos_DG",
+      "name": "M6",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "ws_finger_m",
+        "l": "ls_m"
+      },
+      "computing_attrs": {}
+    },
+    "(0, 10, 0)": {
+      "component": "nmos_GS",
+      "name": "M6",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "ws_finger_m",
+        "l": "ls_m"
+      },
+      "computing_attrs": {}
+    },
+    "(1, 4, 0)": {
+      "component": "nmos_DG",
+      "name": "M3",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "w_finger_m",
+        "l": "l_m"
+      },
+      "computing_attrs": {}
+    },
+    "(1, 7, 0)": {
+      "component": "nmos_GS",
+      "name": "M3",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "w_finger_m",
+        "l": "l_m"
+      },
+      "computing_attrs": {}
+    },
+    "(1, 9, 0)": {
+      "component": "vsource",
+      "name": "Vin-",
+      "numeric_attrs": {
+        "dc": 0.5,
+        "mag": 0.5,
+        "phase": 180.0,
+        "type": "dc"
+      },
+      "parametric_attrs": {},
+      "computing_attrs": {}
+    },
+    "(2, 3, 0)": {
+      "component": "resistor",
+      "name": "Rmul1",
+      "numeric_attrs": {},
+      "parametric_attrs": {
+        "r": "rmul_ohm"
+      },
+      "computing_attrs": {}
+    },
+    "(2, 4, 0)": {
+      "component": "nmos_DG",
+      "name": "M7",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "ws_finger_m",
+        "l": "ls_m"
+      },
+      "computing_attrs": {}
+    },
+    "(2, 10, 0)": {
+      "component": "nmos_GS",
+      "name": "M7",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "ws_finger_m",
+        "l": "ls_m"
+      },
+      "computing_attrs": {}
+    },
+    "(3, 6, 0)": {
+      "component": "nmos_DG",
+      "name": "M2",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "w_finger_m",
+        "l": "l_m"
+      },
+      "computing_attrs": {}
+    },
+    "(3, 8, 0)": {
+      "component": "nmos_GS",
+      "name": "M2",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "w_finger_m",
+        "l": "l_m"
+      },
+      "computing_attrs": {}
+    },
+    "(3, 9, 0)": {
+      "component": "vsource",
+      "name": "Vin+",
+      "numeric_attrs": {
+        "dc": 0.5,
+        "mag": 0.5,
+        "type": "dc",
+        "phase": 0.0
+      },
+      "parametric_attrs": {},
+      "computing_attrs": {}
+    },
+    "(4, 5, 0)": {
+      "component": "resistor",
+      "name": "RL2",
+      "numeric_attrs": {},
+      "parametric_attrs": {
+        "r": "rl_ohm"
+      },
+      "computing_attrs": {}
+    },
+    "(4, 9, 0)": {
+      "component": "capacitor",
+      "name": "CL",
+      "numeric_attrs": {
+        "c": 4e-14
+      },
+      "parametric_attrs": {},
+      "computing_attrs": {}
+    },
+    "(4, 10, 0)": {
+      "component": "nmos_DS",
+      "name": "M7",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "ws_finger_m",
+        "l": "ls_m"
+      },
+      "computing_attrs": {}
+    },
+    "(4, 7, 0)": {
+      "component": "nmos_DS",
+      "name": "M3",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "w_finger_m",
+        "l": "l_m"
+      },
+      "computing_attrs": {}
+    },
+    "(5, 6, 0)": {
+      "component": "resistor",
+      "name": "RL1",
+      "numeric_attrs": {},
+      "parametric_attrs": {
+        "r": "rl_ohm"
+      },
+      "computing_attrs": {}
+    },
+    "(5, 9, 0)": {
+      "component": "vsource",
+      "name": "V0",
+      "numeric_attrs": {
+        "dc": 0.9,
+        "type": "dc",
+        "mag": 0.0,
+        "phase": 0.0
+      },
+      "parametric_attrs": {},
+      "computing_attrs": {}
+    },
+    "(6, 9, 0)": {
+      "component": "capacitor",
+      "name": "CL2",
+      "numeric_attrs": {
+        "c": 4e-14
+      },
+      "parametric_attrs": {},
+      "computing_attrs": {}
+    },
+    "(6, 10, 0)": {
+      "component": "nmos_DS",
+      "name": "M6",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "ws_finger_m",
+        "l": "ls_m"
+      },
+      "computing_attrs": {}
+    },
+    "(6, 8, 0)": {
+      "component": "nmos_DS",
+      "name": "M2",
+      "numeric_attrs": {
+        "nf": 8.0,
+        "m": 1.0
+      },
+      "parametric_attrs": {
+        "w": "w_finger_m",
+        "l": "l_m"
+      },
+      "computing_attrs": {}
+    },
+    "(7, 8, 0)": {
+      "component": "resistor",
+      "name": "RS",
+      "numeric_attrs": {},
+      "parametric_attrs": {
+        "r": "rs_ohm"
+      },
+      "computing_attrs": {}
+    },
+    "(7, 8, 1)": {
+      "component": "capacitor",
+      "name": "CS",
+      "numeric_attrs": {},
+      "parametric_attrs": {
+        "c": "cs_f"
+      },
+      "computing_attrs": {}
+    },
+    "(7, 9, 0)": {
+      "component": "isource",
+      "name": "I9",
+      "numeric_attrs": {
+        "type": "dc"
+      },
+      "parametric_attrs": {
+        "dc": "ibias_a"
+      },
+      "computing_attrs": {}
+    },
+    "(8, 9, 0)": {
+      "component": "isource",
+      "name": "I8",
+      "numeric_attrs": {
+        "type": "dc"
+      },
+      "parametric_attrs": {
+        "dc": "ibias_a"
+      },
+      "computing_attrs": {}
+    },
+    "(9, 10, 0)": {
+      "component": "isource",
+      "name": "I14",
+      "numeric_attrs": {
+        "type": "dc"
+      },
+      "parametric_attrs": {
+        "dc": "ibiass_a"
+      },
+      "computing_attrs": {}
+    }
+  },
+  "instances": {
+    "Rmul2": {
+      "model": "resistor",
+      "terminals": [
+        "net4",
+        "net7"
+      ]
+    },
+    "Rmul1": {
+      "model": "resistor",
+      "terminals": [
+        "net3",
+        "net6"
+      ]
+    },
+    "RL2": {
+      "model": "resistor",
+      "terminals": [
+        "vdd!",
+        "Vout+"
+      ]
+    },
+    "RL1": {
+      "model": "resistor",
+      "terminals": [
+        "vdd!",
+        "Vout-"
+      ]
+    },
+    "RS": {
+      "model": "resistor",
+      "terminals": [
+        "net1",
+        "net2"
+      ]
+    },
+    "Cmul": {
+      "model": "capacitor",
+      "terminals": [
+        "net6",
+        "net7"
+      ]
+    },
+    "CS": {
+      "model": "capacitor",
+      "terminals": [
+        "net1",
+        "net2"
+      ]
+    },
+    "CL2": {
+      "model": "capacitor",
+      "terminals": [
+        "Vout-",
+        "0"
+      ]
+    },
+    "CL": {
+      "model": "capacitor",
+      "terminals": [
+        "Vout+",
+        "0"
+      ]
+    },
+    "M6": {
+      "model": "nmos_rf_ulvt_nw",
+      "terminals": [
+        "Vout-",
+        "net7",
+        "net5",
+        "net5"
+      ]
+    },
+    "M7": {
+      "model": "nmos_rf_ulvt_nw",
+      "terminals": [
+        "Vout+",
+        "net6",
+        "net5",
+        "net5"
+      ]
+    },
+    "M2": {
+      "model": "nmos_rf_ulvt_nw",
+      "terminals": [
+        "Vout-",
+        "net3",
+        "net1",
+        "net1"
+      ]
+    },
+    "M3": {
+      "model": "nmos_rf_ulvt_nw",
+      "terminals": [
+        "Vout+",
+        "net4",
+        "net2",
+        "net2"
+      ]
+    },
+    "I14": {
+      "model": "isource",
+      "terminals": [
+        "net5",
+        "0"
+      ]
+    },
+    "I9": {
+      "model": "isource",
+      "terminals": [
+        "net2",
+        "0"
+      ]
+    },
+    "I8": {
+      "model": "isource",
+      "terminals": [
+        "net1",
+        "0"
+      ]
+    },
+    "V0": {
+      "model": "vsource",
+      "terminals": [
+        "vdd!",
+        "0"
+      ]
+    },
+    "Vin+": {
+      "model": "vsource",
+      "terminals": [
+        "net3",
+        "0"
+      ]
+    },
+    "Vin-": {
+      "model": "vsource",
+      "terminals": [
+        "net4",
+        "0"
+      ]
+    }
+  },
+  "bindings": {
+    "w_finger_m": [
+      "M2.w",
+      "M3.w"
+    ],
+    "l_m": [
+      "M2.l",
+      "M3.l"
+    ],
+    "ws_finger_m": [
+      "M6.w",
+      "M7.w"
+    ],
+    "ls_m": [
+      "M6.l",
+      "M7.l"
+    ],
+    "rl_ohm": [
+      "RL2.r",
+      "RL1.r"
+    ],
+    "rs_ohm": [
+      "RS.r"
+    ],
+    "cs_f": [
+      "CS.c"
+    ],
+    "ibias_a": [
+      "I9.dc",
+      "I8.dc"
+    ],
+    "rmul_ohm": [
+      "Rmul2.r",
+      "Rmul1.r"
+    ],
+    "cmul_f": [
+      "Cmul.c"
+    ],
+    "ibiass_a": [
+      "I14.dc"
+    ]
+  },
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  }
+}
