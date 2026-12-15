@@ -1,0 +1,8 @@
+metric,value
+top_1,0.798
+top_2,0.952
+top_3,1.0
+macro_precision,0.8134621398707395
+macro_recall,0.798
+macro_f1,0.8025704111975098
+weighted_f1,0.8025704111975098

@@ -1,0 +1,3 @@
+Issue,文件及代码位置,问题,实际证据,严重程度,影响范围,修复建议
+S3-01,demo/train/baseline.py fit 181–219；demo/learning_curve.py main 46–58,学习曲线未显式记录实际 optimizer 更新次数和预算口径,history 仅含 epoch/lr/best_epoch 与 train/val 指标。曲线摘要只存 best_epoch 和 training_count。各规模每轮批数不同且 GNN 可能早停,P2,不阻塞基线及 Smoke Test。正式学习曲线需清楚标注固定 epoch 规则,记录每轮及累计更新数和实际完成轮次。恢复时延续累计数。保留现有 FALCON 超参数
+S3-02,demo/evaluation/metrics.py circuit_metrics 108–145；evaluate_gnn 235–236,局部频带的首点增益及局部峰值使用全频指标名称,lf_gain_db 无条件取 mag[:,0]。若 GNN 改到 10–40 GHz 则 10 GHz 被写为低频增益，peaking 也以此为基准。分组却用 282 行完整真值，口径需要区分,P2,当前五个 GNN 配置均覆盖完整频带，因此默认基线不受影响。启用局部 GNN 时需修正指标语义,记录实际参考频率和评估范围。局部指标改为 band_start_gain/band_peaking 或将不可得全频指标置空。保留全频默认口径
