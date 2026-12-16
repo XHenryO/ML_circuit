@@ -1,0 +1,8 @@
+﻿model,parent,planned,complete,failed_records,missing,learning_curve.csv,curve_summary.csv,topology_curve.csv,coverage_curve.csv,confusion_curve.csv,band_curve.csv,group_curve.csv,circuit_curve.csv,marginal_gain.csv,failures.jsonl
+gnn,run_20261215T082654Z_a018fa1c,5,5,0,0,True,True,True,True,False,True,True,True,True,False
+gnn,run_20261215T083226Z_c7dafff6,15,15,0,0,True,True,True,True,False,True,True,True,True,False
+gnn,run_20261215T091733Z_d87c6b50,2,0,2,2,False,False,False,False,False,False,False,False,False,True
+gnn,run_20261215T110139Z_d52480a5,2,2,0,0,True,True,True,True,False,True,True,True,True,False
+mlp,run_20261215T082640Z_84f8742d,5,5,0,0,True,True,True,True,True,False,False,False,True,False
+mlp,run_20261215T083214Z_7f2c6aee,15,15,0,0,True,True,True,True,True,False,False,False,True,False
+mlp,run_20261215T083405Z_6de3e0a6,2,2,0,0,True,True,True,True,True,False,False,False,True,False

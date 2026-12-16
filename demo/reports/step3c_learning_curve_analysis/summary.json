@@ -1,0 +1,117 @@
+{
+  "generated": "2026-12-16",
+  "scope": "saved Validation only",
+  "parents": 7,
+  "completed_all": {
+    "mlp": 22,
+    "gnn": 22
+  },
+  "selected": {
+    "mlp": 15,
+    "gnn": 15
+  },
+  "failed_attempt_records": 2,
+  "subset_seeds": [
+    42
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "sizes_per_topology": [
+    500,
+    1000,
+    2000,
+    3000,
+    4000
+  ],
+  "validation_n": 2000,
+  "all_validation_checks_pass": true,
+  "gnn_environment_mixed": true,
+  "learning_curve": {
+    "500": {
+      "mlp_accuracy": 0.7703333333333333,
+      "mlp_accuracy_sd": 0.002753785273643,
+      "mlp_top2": 0.9356666666666666,
+      "gnn_rmse_db": 1.406508376312088,
+      "gnn_rmse_sd_db": 0.4907898286134617,
+      "gnn_p95_db": 2.2940105982823225
+    },
+    "1000": {
+      "mlp_accuracy": 0.7839999999999999,
+      "mlp_accuracy_sd": 0.0018027756377319,
+      "mlp_top2": 0.9453333333333332,
+      "gnn_rmse_db": 0.9781043885444272,
+      "gnn_rmse_sd_db": 0.0899079847266042,
+      "gnn_p95_db": 1.6133178583358274
+    },
+    "2000": {
+      "mlp_accuracy": 0.7931666666666667,
+      "mlp_accuracy_sd": 0.0055075705472861,
+      "mlp_top2": 0.952,
+      "gnn_rmse_db": 0.8734747565513756,
+      "gnn_rmse_sd_db": 0.0241842722853057,
+      "gnn_p95_db": 1.4064667884380542
+    },
+    "3000": {
+      "mlp_accuracy": 0.7943333333333333,
+      "mlp_accuracy_sd": 0.0030138568866708,
+      "mlp_top2": 0.9501666666666666,
+      "gnn_rmse_db": 0.8013860464197172,
+      "gnn_rmse_sd_db": 0.0269996078727582,
+      "gnn_p95_db": 1.3152899806323477
+    },
+    "4000": {
+      "mlp_accuracy": 0.7998333333333334,
+      "mlp_accuracy_sd": 0.0016072751268321,
+      "mlp_top2": 0.9508333333333332,
+      "gnn_rmse_db": 0.7566727132190555,
+      "gnn_rmse_sd_db": 0.0090951868325769,
+      "gnn_p95_db": 1.2854395444968112
+    }
+  },
+  "topology": {
+    "SD-CTLE": {
+      "mlp_recall": 0.6486666666666667,
+      "gnn_rmse_db": 0.4151150133162588,
+      "gnn_core_rmse_db": 0.3630481351725845,
+      "gnn_last_interval_gain_db": 0.05186808925039682
+    },
+    "CTLE-IND": {
+      "mlp_recall": 0.7893333333333334,
+      "gnn_rmse_db": 0.4163989347095367,
+      "gnn_core_rmse_db": 0.5741612774854583,
+      "gnn_last_interval_gain_db": 0.0769093605090097
+    },
+    "CTLE-RC": {
+      "mlp_recall": 0.7613333333333333,
+      "gnn_rmse_db": 0.3543777104971488,
+      "gnn_core_rmse_db": 0.4953282214784547,
+      "gnn_last_interval_gain_db": 0.06861655494082153
+    },
+    "CTLE-Path": {
+      "mlp_recall": 1.0,
+      "gnn_rmse_db": 1.3486121418801984,
+      "gnn_core_rmse_db": 0.5767725898490025,
+      "gnn_last_interval_gain_db": 0.039308538278750804
+    }
+  },
+  "sd_rc_confusion_share_final": 0.7160480953449181,
+  "path_sse_share_final": 0.7941539705568094,
+  "path_low_frequency_sse_share": 0.8334910429778931,
+  "stage4c_new_per_topology": {
+    "SD-CTLE": 5000,
+    "CTLE-IND": 5000,
+    "CTLE-RC": 5000,
+    "CTLE-Path": 5000
+  },
+  "stage4c_status": "group priorities proposed; integer quota decision pending research review",
+  "limitations": [
+    "one subset seed",
+    "GNN mixed software environment",
+    "unequal optimizer updates",
+    "GNN early stopping",
+    "no group-specific causal augmentation"
+  ]
+}

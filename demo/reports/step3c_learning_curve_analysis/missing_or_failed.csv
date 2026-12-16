@@ -1,0 +1,3 @@
+﻿parent,model,subset_seed,seed,size,failure
+run_20261215T091733Z_d87c6b50,gnn,42,42,500,AssertionError('Torch not compiled with CUDA enabled')
+run_20261215T091733Z_d87c6b50,gnn,42,42,1000,AssertionError('Torch not compiled with CUDA enabled')
