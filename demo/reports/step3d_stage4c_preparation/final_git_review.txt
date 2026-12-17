@@ -1,0 +1,13 @@
+Step 3D final Git review
+Protected unstaged diff hash: 
+457f3fdce66c476999aea0e97420ff24cf8ad9ec
+Protected staged diff hash: 
+23a7ddd4d68596b2af530aacd0dec6cab8e97ef3
+Both match pre-experiment snapshot. Protected status excerpt also matched.
+Pre-existing workspace changes were retained.
+New artifact scopes:
+?? demo/diagnostics/step3d/
+?? demo/reports/step3d_stage4c_preparation/
+?? demo/results/gnn/GNN-01/diagnostics/step3d/
+Scoped tracked diff stat:
+Scoped git diff --check: PASS

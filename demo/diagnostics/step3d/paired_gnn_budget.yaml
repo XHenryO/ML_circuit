@@ -1,0 +1,19 @@
+source_config: ../../configs/gnn_01.yaml
+data:
+  subset_seed: 42
+  per_topology: 4000
+  validation: frozen official validation split
+  development_test_for_decisions: false
+seeds: [42, 43, 44]
+device: cuda-required
+baseline:
+  inherits: ../../configs/gnn_01.yaml
+extended:
+  epochs: 2000
+  early_stopping: 28
+  scheduler:
+    mode: min
+    factor: 0.5
+    patience: 6
+    min_lr: 0.000001
+model_optimizer_batch_scaler_loss: unchanged from inherited baseline

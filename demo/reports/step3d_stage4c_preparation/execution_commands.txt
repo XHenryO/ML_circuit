@@ -1,0 +1,16 @@
+# Step 3D executed commands (repository root; log redirection omitted)
+demo/.venv/Scripts/python.exe -u -X utf8 demo/diagnostics/step3d/paired_budget.py --run-id run_20261216T_step3d
+demo/.venv/Scripts/python.exe -u -X utf8 demo/diagnostics/step3d/paired_budget.py --seeds 43 --run-id run_20261216T_step3d_seed43
+demo/.venv/Scripts/python.exe -u -X utf8 demo/diagnostics/step3d/paired_budget.py --seeds 44 --run-id run_20261216T_step3d_seed44
+
+# Serial checkpoint resumes, after interruption of the extended runs
+demo/.venv/Scripts/python.exe -u -X utf8 demo/diagnostics/step3d/resume_budget.py --checkpoint demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed44/extended/run_20261216T070927Z_c73b3c91/last.pt --run-id resume_20261216_seed44_extended --append-record-to-source
+demo/.venv/Scripts/python.exe -u -X utf8 demo/diagnostics/step3d/resume_budget.py --checkpoint demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed43/extended/run_20261216T081801Z_420a5c46/last.pt --run-id resume_20261216_seed43_extended --append-record-to-source
+
+# Paired summary and final-checkpoint validation
+demo/.venv/Scripts/python.exe -X utf8 demo/diagnostics/step3d/summarize_pairs.py --runs demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed43 demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed44 --output demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_summary
+demo/.venv/Scripts/python.exe -u -X utf8 demo/diagnostics/step3d/last_validation.py --runs demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed43 demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed44 --output demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_last_validation
+demo/.venv/Scripts/python.exe -X utf8 demo/diagnostics/step3d/write_report.py
+
+# Retry final-checkpoint validation after correcting the PyG DataLoader import
+demo/.venv/Scripts/python.exe -u -X utf8 demo/diagnostics/step3d/last_validation.py --runs demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed43 demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed44 --output demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_last_validation_v2

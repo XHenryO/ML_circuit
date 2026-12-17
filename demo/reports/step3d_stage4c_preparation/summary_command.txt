@@ -1,0 +1,2 @@
+demo/.venv/Scripts/python.exe -X utf8 demo/diagnostics/step3d/summarize_pairs.py --runs demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed43 demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_seed44 --output demo/results/gnn/GNN-01/diagnostics/step3d/run_20261216T_step3d_summary
+demo/.venv/Scripts/python.exe -X utf8 demo/diagnostics/step3d/write_report.py
