@@ -1,0 +1,48 @@
+{
+  "offline_only": true,
+  "checks": [
+    {
+      "topology": "SD-CTLE",
+      "stage4b_manifest_n": 4000,
+      "proposed_total": 5000,
+      "development": 4500,
+      "blind": 500,
+      "bound_parameters": 30,
+      "status": "pass"
+    },
+    {
+      "topology": "CTLE-IND",
+      "stage4b_manifest_n": 4000,
+      "proposed_total": 5000,
+      "development": 4500,
+      "blind": 500,
+      "bound_parameters": 42,
+      "status": "pass"
+    },
+    {
+      "topology": "CTLE-RC",
+      "stage4b_manifest_n": 4000,
+      "proposed_total": 5000,
+      "development": 4500,
+      "blind": 500,
+      "bound_parameters": 64,
+      "status": "pass"
+    },
+    {
+      "topology": "CTLE-Path",
+      "stage4b_manifest_n": 4000,
+      "proposed_total": 5000,
+      "development": 4500,
+      "blind": 500,
+      "bound_parameters": 55,
+      "status": "pass"
+    }
+  ],
+  "four_topology_total": 20000,
+  "blind_total": 2000,
+  "development_total": 18000,
+  "sampling_simulation_executed": false,
+  "historical_candidate_collision_check": "pending_candidate_generation",
+  "netlist_binding_revalidation": "required_before_formal_script",
+  "status": "static_pass_with_runtime_checks_pending"
+}
