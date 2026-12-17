@@ -1,0 +1,101 @@
+{
+  "blind_count": 2000,
+  "candidate_count": 20000,
+  "checks": {
+    "batch": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 8
+    },
+    "blind_isolation": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20001
+    },
+    "bounds": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20000
+    },
+    "collision_repair": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 1
+    },
+    "duplicate": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20000
+    },
+    "hash": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20002
+    },
+    "historical": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20000
+    },
+    "identity": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20001
+    },
+    "lhs": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20376
+    },
+    "mapping": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 4
+    },
+    "mos_geometry": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20000
+    },
+    "quantization": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20000
+    },
+    "quota": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 48
+    },
+    "reserve": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 1537
+    },
+    "stage4b_envelope": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20000
+    },
+    "transform": {
+      "failed": 0,
+      "failure_uids": [],
+      "passed": 20000
+    }
+  },
+  "development_count": 18000,
+  "lhs_strata_vectors_checked": 376,
+  "limitations": [
+    "MOS geometry checked against Stage 4B topology bounds, not independent PDK signoff",
+    "Static template binding does not establish Spectre success"
+  ],
+  "offline_checks_status": "PASS",
+  "reserve_unscheduled_count": 1536,
+  "spectre_executed": false,
+  "status": "STATIC_PASS_PENDING_RESEARCH_REVIEW",
+  "synthetic_collision_test": {
+    "historical_collisions": 1,
+    "same_manifest_on_repeat": true,
+    "trigger": "first SD development candidate inserted into temporary history"
+  }
+}

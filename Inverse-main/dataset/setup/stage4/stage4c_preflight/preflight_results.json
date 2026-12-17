@@ -1,0 +1,188 @@
+{
+  "blind_count": 2000,
+  "blind_sha256": "cd374faab2128390a2c4d12bfeeedc0104ae4c23e258eb4998be663953e4bf61",
+  "candidate_count": 20000,
+  "development_count": 18000,
+  "development_sha256": "d48d668a726fa02599ab5ddaecc1e4ae0b40bb5e3d55a6e29bc57185449eb9e6",
+  "groups": [
+    {
+      "blind": 500,
+      "blind_manifest_sha256": "e836db5c053e1ac123a8d1bcfcd11c63a8f3d31a1d8bb6e843035fef6ceac53a",
+      "collisions": {},
+      "development": 4500,
+      "development_manifest_sha256": "8fcdf5d98be5f49c8c4be4d99d6252dc63e752f161c86371237187b0bc17e90d",
+      "groups": {
+        "global_lhs": {
+          "blind": 200,
+          "development": 2300
+        },
+        "high_frequency_extension": {
+          "blind": 20,
+          "development": 80
+        },
+        "high_frequency_long_channel": {
+          "blind": 80,
+          "development": 370
+        },
+        "high_frequency_tradeoff": {
+          "blind": 200,
+          "development": 1150
+        },
+        "high_peaking": {
+          "blind": 0,
+          "development": 600
+        }
+      },
+      "historical_parameter_paths": [
+        "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/data/parameters.csv",
+        "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data/parameters.csv",
+        "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_002/data/parameters.csv"
+      ],
+      "mapping_errors": [],
+      "reserve_n": 320,
+      "reserve_sha256": "0b6f4408976a1a30390f044d5265ba6a5b99a4748104c44806867741d43c3774",
+      "template_sha256": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+      "topology": "SD-CTLE",
+      "topology_sha256": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9"
+    },
+    {
+      "blind": 500,
+      "blind_manifest_sha256": "4e8ccee1dadda500c336543184cef55128bb760cf7c687fd509cff62e6848a7d",
+      "collisions": {},
+      "development": 4500,
+      "development_manifest_sha256": "537b69544ebeaf7fda18b66613f71c22096787e17a5db5106e13911632481aa2",
+      "groups": {
+        "global_lhs": {
+          "blind": 160,
+          "development": 1740
+        },
+        "high_frequency_extension": {
+          "blind": 30,
+          "development": 370
+        },
+        "high_frequency_tradeoff": {
+          "blind": 50,
+          "development": 600
+        },
+        "high_frequency_transition": {
+          "blind": 120,
+          "development": 780
+        },
+        "high_peaking": {
+          "blind": 10,
+          "development": 90
+        },
+        "midband_gain_tradeoff": {
+          "blind": 130,
+          "development": 920
+        }
+      },
+      "historical_parameter_paths": [
+        "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/data/parameters.csv",
+        "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4a/data/parameters.csv"
+      ],
+      "mapping_errors": [],
+      "reserve_n": 384,
+      "reserve_sha256": "b4d9099cbba3220dcbc448a59132f34768bb4fba7adcb7db14465b5a2ccc8a4a",
+      "template_sha256": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f",
+      "topology": "CTLE-IND",
+      "topology_sha256": "ef93ae924a3389a2ec7f82b58264b2699c4c4354ea40884260e144dc01b04b33"
+    },
+    {
+      "blind": 500,
+      "blind_manifest_sha256": "e25d62b703284b990fcb22c572f80648e0aa46fad484332d6f53a513da6c5b96",
+      "collisions": {},
+      "development": 4500,
+      "development_manifest_sha256": "2cd85eebb6f03d5051a3bc07d7468c7431389d6bc9e2e3abfbfe3d977c5dbb2c",
+      "groups": {
+        "dual_objective": {
+          "blind": 100,
+          "development": 550
+        },
+        "global_lhs": {
+          "blind": 150,
+          "development": 1850
+        },
+        "high_clf": {
+          "blind": 10,
+          "development": 190
+        },
+        "high_frequency": {
+          "blind": 80,
+          "development": 370
+        },
+        "high_peaking": {
+          "blind": 20,
+          "development": 330
+        },
+        "low_clf": {
+          "blind": 10,
+          "development": 240
+        },
+        "low_rlf": {
+          "blind": 10,
+          "development": 240
+        },
+        "moderate_peaking": {
+          "blind": 120,
+          "development": 730
+        }
+      },
+      "historical_parameter_paths": [
+        "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/data/parameters.csv",
+        "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4a/data/parameters.csv"
+      ],
+      "mapping_errors": [],
+      "reserve_n": 512,
+      "reserve_sha256": "7eaf8969f0460a625a313401c7b71eb1bc83e5a9db14c3fed671a4d449db3340",
+      "template_sha256": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+      "topology": "CTLE-RC",
+      "topology_sha256": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe"
+    },
+    {
+      "blind": 500,
+      "blind_manifest_sha256": "92ed64be6e85b0f8b5a26d13ee75d5a259d7e7113529c21c3ce00f5e9311dc03",
+      "collisions": {},
+      "development": 4500,
+      "development_manifest_sha256": "d433c03daaf56e4031b7a6b543ecb52eded4630c6e9191d56c3ae16938ddf113",
+      "groups": {
+        "global_lhs": {
+          "blind": 240,
+          "development": 2160
+        },
+        "high_frequency_A": {
+          "blind": 105,
+          "development": 945
+        },
+        "mid_high_frequency": {
+          "blind": 25,
+          "development": 225
+        },
+        "moderate_peaking": {
+          "blind": 105,
+          "development": 945
+        },
+        "transition_B": {
+          "blind": 25,
+          "development": 225
+        }
+      },
+      "historical_parameter_paths": [
+        "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/data/parameters.csv",
+        "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4a/data/parameters.csv"
+      ],
+      "mapping_errors": [],
+      "reserve_n": 320,
+      "reserve_sha256": "910104332b2bc6ffef679e5b8894cecddf75de6fc64b343fef06a8806a58da4d",
+      "template_sha256": "c8b547bc8e199d7f3a86eaebb8b3054ec0b0928aa616bedfeb5fbbec6b2047ab",
+      "topology": "CTLE-Path",
+      "topology_sha256": "02f4cccea08533400399f101e5b781c8a6251a0b9495c1cbac05b717a2650441"
+    }
+  ],
+  "numpy_version": "2.4.6",
+  "reproducibility": "PASS",
+  "reserve_sha256": "b5959e7d820dbb8b3ac84bacb5edcdf712e9de2b7d3705dc44de69b2f138073f",
+  "reserve_unscheduled_count": 1536,
+  "spectre_executed": false,
+  "status": "STATIC_PASS_PENDING_RESEARCH_REVIEW"
+}

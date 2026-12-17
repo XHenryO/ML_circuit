@@ -1,0 +1,48 @@
+topology,field,symbol,declared,declaration_mode,used,unit,template
+SD-CTLE,w_finger_m,W,True,template,True,SI,Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+SD-CTLE,l_m,L,True,template,True,SI,Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+SD-CTLE,rl_ohm,RL,True,template,True,SI,Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+SD-CTLE,rs_ohm,Rs,True,template,True,SI,Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+SD-CTLE,cs_f,CS,True,template,True,SI,Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+SD-CTLE,ibias_a,ibias,True,template,True,SI,Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+SD-CTLE,differential_input,Vin+ / Vin-,True,,True,deg,Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+SD-CTLE,mos_geometry,all_MOS,True,,True,"nr=8,multi=1",Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs
+CTLE-IND,w_finger_m,W,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,l_m,L,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,rl_ohm,RL,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,rs_ohm,Rs,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,cs_f,CS,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,ibias_a,ibias,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,ind_h,IND,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,shared_inductor,L0,True,,True,H,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,shared_inductor,L1,True,,True,H,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,differential_input,Vin+ / Vin-,True,,True,deg,Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-IND,mos_geometry,all_MOS,True,,True,"nr=8,multi=1",Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs
+CTLE-RC,w_finger_m,W,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,l_m,L,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,rl_ohm,RL,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,rs_ohm,Rs,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,cs_f,CS,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,ibias_a,ibias,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,rlf_ohm,RLF,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,clf_f,CLF,True,stage4b_script_injection,True,SI,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,additional_rc_branch,RLF,True,,True,ohm,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,additional_rc_branch,CLF,True,,True,F,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,differential_input,Vin+ / Vin-,True,,True,deg,Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-RC,mos_geometry,all_MOS,True,,True,"nr=8,multi=1",Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs
+CTLE-Path,w_finger_m,W,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,l_m,L,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,ws_finger_m,Ws,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,ls_m,Ls,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,rl_ohm,RL,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,rs_ohm,Rs,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,cs_f,CS,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,ibias_a,ibias,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,rmul_ohm,Rmul,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,cmul_f,Cmul,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,ibiass_a,ibiass,True,template,True,SI,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,shared_bias,I8,True,,True,A,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,shared_bias,I9,True,,True,A,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,shared_bias,I14,True,,True,A,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,differential_input,Vin+ / Vin-,True,,True,deg,Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs
+CTLE-Path,mos_geometry,all_MOS,True,,True,"nr=8,multi=1",Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs

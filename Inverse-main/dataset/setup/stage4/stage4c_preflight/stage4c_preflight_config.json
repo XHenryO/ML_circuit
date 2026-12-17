@@ -1,0 +1,1878 @@
+{
+  "approval_status": "pending_review",
+  "blind_composition_status": "pending_review",
+  "numpy_version": "2.4.6",
+  "public_source_sha256": "c38ad728d1fe5c9bf735b3d49c6701f83a05a02fe7a3bdd33ee6ba33e233d418",
+  "rng": "numpy.random.RandomState(MT19937)",
+  "topologies": [
+    {
+      "groups": [
+        {
+          "blind_count": 200,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 2300,
+          "development_seed": 450001,
+          "method": "independent_group_lhs",
+          "name": "global_lhs",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "保留完整参数覆盖、尾部响应与逆向候选空间",
+          "stage4b_count": 2400,
+          "total_count": 2500
+        },
+        {
+          "blind_count": 200,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 1150,
+          "development_seed": 450002,
+          "method": "independent_group_lhs",
+          "name": "high_frequency_tradeoff",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3.5e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 1e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0006,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 9e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 200.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 500.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 8e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.2e-06
+            }
+          },
+          "rationale": "历史核心命中较高；控制响应重复风险",
+          "stage4b_count": 950,
+          "total_count": 1350
+        },
+        {
+          "blind_count": 20,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 80,
+          "development_seed": 450003,
+          "method": "independent_group_lhs",
+          "name": "high_frequency_extension",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3.5e-14
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0005,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 6e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 160.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 300.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "小额检验频段外缘，避免低样本证据过度外推",
+          "stage4b_count": 50,
+          "total_count": 100
+        },
+        {
+          "blind_count": 80,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 370,
+          "development_seed": 450004,
+          "method": "independent_group_lhs",
+          "name": "high_frequency_long_channel",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0007
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.2e-07,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 180.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 500.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.5e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "补足具有参数新颖性的长沟道区域",
+          "stage4b_count": 200,
+          "total_count": 450
+        },
+        {
+          "blind_count": 0,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 600,
+          "development_seed": 450005,
+          "method": "independent_group_lhs",
+          "name": "high_peaking",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 9e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.2e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "探索响应多样性；目标核心命中低，限制配额",
+          "stage4b_count": 400,
+          "total_count": 600
+        }
+      ],
+      "stage4b_template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs",
+      "stage4b_topology": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/topology.json",
+      "topology": "SD-CTLE"
+    },
+    {
+      "groups": [
+        {
+          "blind_count": 160,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 1740,
+          "development_seed": 450101,
+          "method": "independent_group_lhs",
+          "name": "global_lhs",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "ind_h": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 2e-10,
+              "quantization_step": null,
+              "unit": "H",
+              "upper": 3.6e-09
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 75.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "保留完整参数覆盖、尾部响应与逆向候选空间",
+          "stage4b_count": 2400,
+          "total_count": 1900
+        },
+        {
+          "blind_count": 30,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 370,
+          "development_seed": 450102,
+          "method": "independent_group_lhs",
+          "name": "high_frequency_extension",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "ind_h": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 2e-10,
+              "quantization_step": null,
+              "unit": "H",
+              "upper": 3e-10
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 75.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 110.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "小额检验频段外缘，避免低样本证据过度外推",
+          "stage4b_count": 320,
+          "total_count": 400
+        },
+        {
+          "blind_count": 50,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 600,
+          "development_seed": 450103,
+          "method": "independent_group_lhs",
+          "name": "high_frequency_tradeoff",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "ind_h": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-10,
+              "quantization_step": null,
+              "unit": "H",
+              "upper": 4e-10
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 75.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 110.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "历史核心命中较高；控制响应重复风险",
+          "stage4b_count": 560,
+          "total_count": 650
+        },
+        {
+          "blind_count": 120,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 780,
+          "development_seed": 450104,
+          "method": "independent_group_lhs",
+          "name": "high_frequency_transition",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "ind_h": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 4e-10,
+              "quantization_step": null,
+              "unit": "H",
+              "upper": 5.5e-10
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 75.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 110.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "补足高频过渡与核心频段",
+          "stage4b_count": 400,
+          "total_count": 900
+        },
+        {
+          "blind_count": 10,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 90,
+          "development_seed": 450105,
+          "method": "independent_group_lhs",
+          "name": "high_peaking",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "ind_h": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 2.2e-09,
+              "quantization_step": null,
+              "unit": "H",
+              "upper": 3.6e-09
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 75.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 160.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "探索响应多样性；目标核心命中低，限制配额",
+          "stage4b_count": 80,
+          "total_count": 100
+        },
+        {
+          "blind_count": 130,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 920,
+          "development_seed": 450106,
+          "method": "independent_group_lhs",
+          "name": "midband_gain_tradeoff",
+          "parameter_bounds": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "ind_h": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 4e-10,
+              "quantization_step": null,
+              "unit": "H",
+              "upper": 9e-10
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 1.2e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 75.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 180.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 8e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "OP 与核心命中较均衡，兼顾绝对增益",
+          "stage4b_count": 240,
+          "total_count": 1050
+        }
+      ],
+      "stage4b_template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs",
+      "stage4b_topology": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/topology.json",
+      "topology": "CTLE-IND"
+    },
+    {
+      "groups": [
+        {
+          "blind_count": 150,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 1850,
+          "development_seed": 450201,
+          "method": "independent_group_lhs",
+          "name": "global_lhs",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 8e-14
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 250.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "保留完整参数覆盖、尾部响应与逆向候选空间",
+          "stage4b_count": 2100,
+          "total_count": 2000
+        },
+        {
+          "blind_count": 120,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 730,
+          "development_seed": 450202,
+          "method": "independent_group_lhs",
+          "name": "moderate_peaking",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 8e-14
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 5e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 9e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 300.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 250.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 600.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "补足中等峰值及可行工作点",
+          "stage4b_count": 700,
+          "total_count": 850
+        },
+        {
+          "blind_count": 80,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 370,
+          "development_seed": 450203,
+          "method": "independent_group_lhs",
+          "name": "high_frequency",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 8e-14
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 2e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 1.1e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 160.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 250.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 300.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "补足核心与高频响应",
+          "stage4b_count": 300,
+          "total_count": 450
+        },
+        {
+          "blind_count": 100,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 550,
+          "development_seed": 450204,
+          "method": "independent_group_lhs",
+          "name": "dual_objective",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 4e-14
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 2e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 4e-14
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0006,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 9e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 300.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 250.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 500.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.2e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "OP 与目标命中较高，验证双目标区域",
+          "stage4b_count": 300,
+          "total_count": 650
+        },
+        {
+          "blind_count": 20,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 330,
+          "development_seed": 450205,
+          "method": "independent_group_lhs",
+          "name": "high_peaking",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 8e-14
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 250.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "探索响应多样性；目标核心命中低，限制配额",
+          "stage4b_count": 400,
+          "total_count": 350
+        },
+        {
+          "blind_count": 10,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 240,
+          "development_seed": 450206,
+          "method": "independent_group_lhs",
+          "name": "low_rlf",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 8e-14
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 125.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 250.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "少量检查附加 RC 支路电阻边界",
+          "stage4b_count": 80,
+          "total_count": 250
+        },
+        {
+          "blind_count": 10,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 240,
+          "development_seed": 450207,
+          "method": "independent_group_lhs",
+          "name": "low_clf",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 2e-14
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 250.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "少量检查附加 RC 支路电容下界",
+          "stage4b_count": 60,
+          "total_count": 250
+        },
+        {
+          "blind_count": 10,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 190,
+          "development_seed": 450208,
+          "method": "independent_group_lhs",
+          "name": "high_clf",
+          "parameter_bounds": {
+            "clf_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 8e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 1.2e-13
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rlf_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 250.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "少量检查附加 RC 支路电容上界",
+          "stage4b_count": 60,
+          "total_count": 200
+        }
+      ],
+      "stage4b_template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs",
+      "stage4b_topology": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/topology.json",
+      "topology": "CTLE-RC"
+    },
+    {
+      "groups": [
+        {
+          "blind_count": 240,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 2160,
+          "development_seed": 450301,
+          "method": "independent_group_lhs",
+          "name": "global_lhs",
+          "parameter_bounds": {
+            "cmul_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 9e-13
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "ibiass_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-05,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0001
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "ls_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rmul_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 7000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            },
+            "ws_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "保留完整参数覆盖、尾部响应与逆向候选空间",
+          "stage4b_count": 2650,
+          "total_count": 2400
+        },
+        {
+          "blind_count": 105,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 945,
+          "development_seed": 450302,
+          "method": "independent_group_lhs",
+          "name": "high_frequency_A",
+          "parameter_bounds": {
+            "cmul_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 9e-13
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.00025
+            },
+            "ibiass_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-05,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0001
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.5000000000000002e-07,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "ls_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 160.0
+            },
+            "rmul_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 7000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.6999999999999998e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            },
+            "ws_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "保持高 OP 可行性的高频路径区域",
+          "stage4b_count": 650,
+          "total_count": 1050
+        },
+        {
+          "blind_count": 105,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 945,
+          "development_seed": 450303,
+          "method": "independent_group_lhs",
+          "name": "moderate_peaking",
+          "parameter_bounds": {
+            "cmul_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 9e-13
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3.0000000000000005e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 2.2000000000000002e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.00015,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.00085
+            },
+            "ibiass_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-05,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0001
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 5.0000000000000004e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 1.8000000000000002e-07
+            },
+            "ls_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 5.0000000000000004e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.1e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 110.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 350.0
+            },
+            "rmul_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 7000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 200.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 800.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 9e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            },
+            "ws_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 5e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "补足中等峰值及可行工作点",
+          "stage4b_count": 500,
+          "total_count": 1050
+        },
+        {
+          "blind_count": 25,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 225,
+          "development_seed": 450304,
+          "method": "independent_group_lhs",
+          "name": "transition_B",
+          "parameter_bounds": {
+            "cmul_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 9e-13
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.00025,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0005
+            },
+            "ibiass_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-05,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0001
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.5000000000000002e-07,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "ls_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 160.0
+            },
+            "rmul_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 7000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.6999999999999998e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            },
+            "ws_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "补足主路径偏置过渡区",
+          "stage4b_count": 100,
+          "total_count": 250
+        },
+        {
+          "blind_count": 25,
+          "bounds_change_from_stage4b": "none",
+          "development_count": 225,
+          "development_seed": 450305,
+          "method": "independent_group_lhs",
+          "name": "mid_high_frequency",
+          "parameter_bounds": {
+            "cmul_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 9e-13
+            },
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 2e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.00015,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.00035999999999999997
+            },
+            "ibiass_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3e-05,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0001
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.4e-07,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "ls_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 150.0
+            },
+            "rmul_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 7000.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 75.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 850.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.6999999999999998e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            },
+            "ws_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          },
+          "rationale": "探索中高频，历史样本仅 100 组",
+          "stage4b_count": 100,
+          "total_count": 250
+        }
+      ],
+      "stage4b_template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs",
+      "stage4b_topology": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/topology.json",
+      "topology": "CTLE-Path"
+    }
+  ],
+  "version": "stage4c_preflight_v1"
+}

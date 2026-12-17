@@ -1,0 +1,410 @@
+[
+  {
+    "field": "w_finger_m",
+    "symbol": "W",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "l_m",
+    "symbol": "L",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "rl_ohm",
+    "symbol": "RL",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "rs_ohm",
+    "symbol": "Rs",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "cs_f",
+    "symbol": "CS",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "ibias_a",
+    "symbol": "ibias",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "differential_input",
+    "symbol": "Vin+ / Vin-",
+    "declared": true,
+    "used": true,
+    "unit": "deg",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "mos_geometry",
+    "symbol": "all_MOS",
+    "declared": true,
+    "used": true,
+    "unit": "nr=8,multi=1",
+    "template": "Inverse-main/dataset/setup/stage4/SD-CTLE/stage4b/template.scs"
+  },
+  {
+    "field": "w_finger_m",
+    "symbol": "W",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "l_m",
+    "symbol": "L",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "rl_ohm",
+    "symbol": "RL",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "rs_ohm",
+    "symbol": "Rs",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "cs_f",
+    "symbol": "CS",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "ibias_a",
+    "symbol": "ibias",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "ind_h",
+    "symbol": "IND",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "shared_inductor",
+    "symbol": "L0",
+    "declared": true,
+    "used": true,
+    "unit": "H",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "shared_inductor",
+    "symbol": "L1",
+    "declared": true,
+    "used": true,
+    "unit": "H",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "differential_input",
+    "symbol": "Vin+ / Vin-",
+    "declared": true,
+    "used": true,
+    "unit": "deg",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "mos_geometry",
+    "symbol": "all_MOS",
+    "declared": true,
+    "used": true,
+    "unit": "nr=8,multi=1",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-IND/stage4b/template.scs"
+  },
+  {
+    "field": "w_finger_m",
+    "symbol": "W",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "l_m",
+    "symbol": "L",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "rl_ohm",
+    "symbol": "RL",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "rs_ohm",
+    "symbol": "Rs",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "cs_f",
+    "symbol": "CS",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "ibias_a",
+    "symbol": "ibias",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "rlf_ohm",
+    "symbol": "RLF",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "clf_f",
+    "symbol": "CLF",
+    "declared": true,
+    "declaration_mode": "stage4b_script_injection",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "additional_rc_branch",
+    "symbol": "RLF",
+    "declared": true,
+    "used": true,
+    "unit": "ohm",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "additional_rc_branch",
+    "symbol": "CLF",
+    "declared": true,
+    "used": true,
+    "unit": "F",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "differential_input",
+    "symbol": "Vin+ / Vin-",
+    "declared": true,
+    "used": true,
+    "unit": "deg",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "mos_geometry",
+    "symbol": "all_MOS",
+    "declared": true,
+    "used": true,
+    "unit": "nr=8,multi=1",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-RC/stage4b/template.scs"
+  },
+  {
+    "field": "w_finger_m",
+    "symbol": "W",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "l_m",
+    "symbol": "L",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "ws_finger_m",
+    "symbol": "Ws",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "ls_m",
+    "symbol": "Ls",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "rl_ohm",
+    "symbol": "RL",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "rs_ohm",
+    "symbol": "Rs",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "cs_f",
+    "symbol": "CS",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "ibias_a",
+    "symbol": "ibias",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "rmul_ohm",
+    "symbol": "Rmul",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "cmul_f",
+    "symbol": "Cmul",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "ibiass_a",
+    "symbol": "ibiass",
+    "declared": true,
+    "declaration_mode": "template",
+    "used": true,
+    "unit": "SI",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "shared_bias",
+    "symbol": "I8",
+    "declared": true,
+    "used": true,
+    "unit": "A",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "shared_bias",
+    "symbol": "I9",
+    "declared": true,
+    "used": true,
+    "unit": "A",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "shared_bias",
+    "symbol": "I14",
+    "declared": true,
+    "used": true,
+    "unit": "A",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "differential_input",
+    "symbol": "Vin+ / Vin-",
+    "declared": true,
+    "used": true,
+    "unit": "deg",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  },
+  {
+    "field": "mos_geometry",
+    "symbol": "all_MOS",
+    "declared": true,
+    "used": true,
+    "unit": "nr=8,multi=1",
+    "template": "Inverse-main/dataset/setup/stage4/CTLE-Path/stage4b/template.scs"
+  }
+]

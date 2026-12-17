@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "rule": ".gitignore: /private_blind/",
+  "check_ignore": {
+    "private_blind/blind_manifest.jsonl": "ignored",
+    "private_blind/private_seeds.json": "ignored",
+    "private_blind/reserve_manifest.jsonl": "ignored"
+  },
+  "git_ls_files_private_blind": [],
+  "note": "Verified locally with git check-ignore -v and git ls-files; no git add or commit was performed."
+}
