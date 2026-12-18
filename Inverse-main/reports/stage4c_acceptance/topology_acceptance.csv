@@ -1,0 +1,9 @@
+﻿topology,split,status,issue_count,planned_count,actual_attempt_count,attempted_count,technical_failure_count,replacement_count,ac_valid_count,numeric_op_pass_count,published,ac_valid,checkpoints,planned_batches,op_complete,raw_ac,raw_op,spectre_success,numeric_op_fail
+SD-CTLE,development,PASS_WITH_WARNINGS,2,4500,4500,4500,0,0,4500,3486,4500,4500,9,9,4500,4500,4500,4500,1014
+SD-CTLE,blind,NOT_RUN,0,,,,,,,,0,,,,,,,,
+CTLE-IND,development,PASS_WITH_WARNINGS,2,4500,4500,4500,0,0,4500,3277,4500,4500,9,9,4500,4500,4500,4500,1223
+CTLE-IND,blind,NOT_RUN,0,,,,,,,,0,,,,,,,,
+CTLE-RC,development,PASS_WITH_WARNINGS,2,4500,4500,4500,0,0,4500,3343,4500,4500,9,9,4500,4500,4500,4500,1157
+CTLE-RC,blind,NOT_RUN,0,,,,,,,,0,,,,,,,,
+CTLE-Path,development,PASS_WITH_WARNINGS,2,4500,4500,4500,0,0,4500,3658,4500,4500,9,9,4500,4500,4500,4500,842
+CTLE-Path,blind,NOT_RUN,0,,,,,,,,0,,,,,,,,

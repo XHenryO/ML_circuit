@@ -1,0 +1,9 @@
+﻿topology,split,severity,check,count,evidence,remedy
+SD-CTLE,development,P2,发布暂存目录仍在,1,留存内容与发布一致,归档旁路暂存目录，保留正式发布及原证据。
+SD-CTLE,development,P2,现有合并器采样计划输入,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get',"以冻结配置的组参数界限适配新计划，将开发配额设为 4,500，并保持私有盲测独立。"
+CTLE-IND,development,P2,发布暂存目录仍在,1,留存内容与发布一致,归档旁路暂存目录，保留正式发布及原证据。
+CTLE-IND,development,P2,现有合并器采样计划输入,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get',"以冻结配置的组参数界限适配新计划，将开发配额设为 4,500，并保持私有盲测独立。"
+CTLE-RC,development,P2,发布暂存目录仍在,1,留存内容与发布一致,归档旁路暂存目录，保留正式发布及原证据。
+CTLE-RC,development,P2,现有合并器采样计划输入,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get',"以冻结配置的组参数界限适配新计划，将开发配额设为 4,500，并保持私有盲测独立。"
+CTLE-Path,development,P2,发布暂存目录仍在,1,留存内容与发布一致,归档旁路暂存目录，保留正式发布及原证据。
+CTLE-Path,development,P2,现有合并器采样计划输入,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get',"以冻结配置的组参数界限适配新计划，将开发配额设为 4,500，并保持私有盲测独立。"

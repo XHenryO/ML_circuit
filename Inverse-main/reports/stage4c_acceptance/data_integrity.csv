@@ -1,0 +1,363 @@
+﻿topology,split,check,status,checked,issue_count,evidence
+ALL,shared,冻结审查记录,PASS,,0,
+ALL,shared,全局冻结 SHA-256/development,PASS,,0,
+ALL,shared,全局冻结条数/development,PASS,18000,0,
+ALL,shared,全局冻结 SHA-256/blind,PASS,,0,
+ALL,shared,全局冻结条数/blind,PASS,2000,0,
+ALL,shared,全局冻结 SHA-256/reserve,PASS,,0,
+ALL,shared,全局冻结条数/reserve,PASS,1536,0,
+ALL,shared,SD-CTLE/冻结网表绑定,PASS,5320,0,
+ALL,shared,SD-CTLE/配置及参考 SHA-256,PASS,,0,
+ALL,shared,SD-CTLE/备用总量,PASS,,0,
+ALL,shared,SD-CTLE/拓扑冻结 SHA-256,PASS,,0,
+ALL,shared,SD-CTLE/冻结身份与参数字段,PASS,5320,0,
+ALL,shared,SD-CTLE/冻结参数边界及量化,PASS,5320,0,
+ALL,shared,SD-CTLE/冻结 UID 及参数互斥,PASS,5320,0,
+ALL,shared,SD-CTLE/冻结组及批次配额,PASS,5320,0,
+ALL,shared,SD-CTLE/冻结备用顺序,PASS,5320,0,
+ALL,shared,SD-CTLE/冻结备用身份,PASS,5320,0,
+ALL,shared,CTLE-IND/冻结网表绑定,PASS,5384,0,
+ALL,shared,CTLE-IND/配置及参考 SHA-256,PASS,,0,
+ALL,shared,CTLE-IND/备用总量,PASS,,0,
+ALL,shared,CTLE-IND/拓扑冻结 SHA-256,PASS,,0,
+ALL,shared,CTLE-IND/冻结身份与参数字段,PASS,5384,0,
+ALL,shared,CTLE-IND/冻结参数边界及量化,PASS,5384,0,
+ALL,shared,CTLE-IND/冻结 UID 及参数互斥,PASS,5384,0,
+ALL,shared,CTLE-IND/冻结组及批次配额,PASS,5384,0,
+ALL,shared,CTLE-IND/冻结备用顺序,PASS,5384,0,
+ALL,shared,CTLE-IND/冻结备用身份,PASS,5384,0,
+ALL,shared,CTLE-RC/冻结网表绑定,PASS,5512,0,
+ALL,shared,CTLE-RC/配置及参考 SHA-256,PASS,,0,
+ALL,shared,CTLE-RC/备用总量,PASS,,0,
+ALL,shared,CTLE-RC/拓扑冻结 SHA-256,PASS,,0,
+ALL,shared,CTLE-RC/冻结身份与参数字段,PASS,5512,0,
+ALL,shared,CTLE-RC/冻结参数边界及量化,PASS,5512,0,
+ALL,shared,CTLE-RC/冻结 UID 及参数互斥,PASS,5512,0,
+ALL,shared,CTLE-RC/冻结组及批次配额,PASS,5512,0,
+ALL,shared,CTLE-RC/冻结备用顺序,PASS,5512,0,
+ALL,shared,CTLE-RC/冻结备用身份,PASS,5512,0,
+ALL,shared,CTLE-Path/冻结网表绑定,PASS,5320,0,
+ALL,shared,CTLE-Path/配置及参考 SHA-256,PASS,,0,
+ALL,shared,CTLE-Path/备用总量,PASS,,0,
+ALL,shared,CTLE-Path/拓扑冻结 SHA-256,PASS,,0,
+ALL,shared,CTLE-Path/冻结身份与参数字段,PASS,5320,0,
+ALL,shared,CTLE-Path/冻结参数边界及量化,PASS,5320,0,
+ALL,shared,CTLE-Path/冻结 UID 及参数互斥,PASS,5320,0,
+ALL,shared,CTLE-Path/冻结组及批次配额,PASS,5320,0,
+ALL,shared,CTLE-Path/冻结备用顺序,PASS,5320,0,
+ALL,shared,CTLE-Path/冻结备用身份,PASS,5320,0,
+ALL,shared,私有目录 Git 隔离,PASS,4,0,
+ALL,shared,公开开发及 demo 文本/NPZ 标识泄漏,PASS,1437,0,
+ALL,shared,隐私检查范围,SCOPE,,0,检查当前 Git index、公开数据及 demo 可读 CSV/JSON/JSONL/YAML/TSV、NPZ 标识，不检查 Git 历史或任意二进制内容。
+SD-CTLE,development,正式数量和 ID 唯一性,PASS,4500,0,
+SD-CTLE,development,正式数据、元数据及尝试记录哈希,PASS,,0,
+SD-CTLE,development,运行锁中的元数据哈希,PASS,,0,
+SD-CTLE,development,运行代码与当前源码哈希,PASS,,0,_locked.json / code_sha256
+SD-CTLE,development,私有备用索引哈希,PASS,,0,
+SD-CTLE,development,严格 ID 顺序/circuit_op,PASS,4500,0,
+SD-CTLE,development,严格 ID 顺序/parameters,PASS,4500,0,
+SD-CTLE,development,严格 ID 顺序/response_metrics,PASS,4500,0,
+SD-CTLE,development,严格 ID 顺序/sampling_manifest,PASS,4500,0,
+SD-CTLE,development,严格 ID 顺序/validation,PASS,4500,0,
+SD-CTLE,development,MOS 实例逐样本位置,PASS,9000,0,每样本 2 个器件
+SD-CTLE,development,参数字段顺序,PASS,,0,
+SD-CTLE,development,统一 AC 频率网格,PASS,,0,"(1201,), float64, 100000–1e+11 Hz"
+SD-CTLE,development,NPZ 全量数组/样本索引,PASS,4500,0,"键 ['H_imag', 'H_real', 'sample_ids']，H shape (4500, 1201)"
+SD-CTLE,development,AC 有效及非占位,PASS,4500,0,
+SD-CTLE,development,私有备用索引和真实冻结序列,PASS,,0,
+SD-CTLE,development,无额外尝试链,PASS,,0,
+SD-CTLE,development,原始冻结槽位及拓扑/批次/组/split,PASS,4500,0,
+SD-CTLE,development,技术失败链、重复候选或备用归属,PASS,4500,0,
+SD-CTLE,development,正式 SI 参数或实际接受候选错位,PASS,4500,0,
+SD-CTLE,development,正式 AC/OP 状态不一致,PASS,4500,0,
+SD-CTLE,development,Numeric OP 规则标签不符,PASS,4500,0,
+SD-CTLE,development,频响指标独立复算不符,PASS,4500,0,
+SD-CTLE,development,历史参数覆盖/stage4a,PASS,1000,0,2 个原始检查点
+SD-CTLE,development,历史参数覆盖/stage4b,PASS,4000,0,合并表
+SD-CTLE,development,参数向量组内重复,PASS,,0,
+SD-CTLE,development,与 Stage 4A/B 参数完全重复,PASS,,0,
+SD-CTLE,development,与另一身份冻结候选/备用参数相交,PASS,,0,
+SD-CTLE,development,正式组配额及计划逐批冻结一致,PASS,,0,
+SD-CTLE,development,检查点批次集合,PASS,9,0,
+SD-CTLE,development,批次合并与校验/development_001,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_002,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_003,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_004,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_005,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_006,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_007,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_008,PASS,500,0,
+SD-CTLE,development,批次合并与校验/development_009,PASS,500,0,
+SD-CTLE,development,发布汇总与逐记录账目,PASS,,0,
+SD-CTLE,development,额外仿真预算监控,PASS,,0,
+SD-CTLE,development,Stage 4B CSV/parameters,PASS,,0,
+SD-CTLE,development,Stage 4B CSV/circuit_op,PASS,,0,
+SD-CTLE,development,Stage 4B CSV/mos_op,PASS,,0,
+SD-CTLE,development,Stage 4B CSV/validation,PASS,,0,
+SD-CTLE,development,Stage 4B CSV/response_metrics,PASS,,0,
+SD-CTLE,development,Stage 4B CSV/sampling_manifest,PASS,,0,
+SD-CTLE,development,Stage 4B 字节一致/template.scs,PASS,,0,
+SD-CTLE,development,Stage 4B 字节一致/mapping.il,PASS,,0,
+SD-CTLE,development,网表端口、器件、共享变量和 SI 拓扑定义,PASS,,0,
+SD-CTLE,development,Stage 4B 固定仿真条件,PASS,,0,
+SD-CTLE,development,Stage 4B NPZ 键与数组类型,PASS,,0,
+SD-CTLE,development,Stage 4B 频率网格,PASS,,0,
+SD-CTLE,development,可读取 PDK 的文件哈希,PASS,0,0,
+SD-CTLE,development,Linux PDK 绝对路径,NOT_VERIFIED,,0,本机不可读取 1/1 个引用，运行 deck 仍须匹配存档。
+SD-CTLE,development,原始路径或参数绑定,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,实际 deck 与 Stage 4B 渲染不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,持久化尝试记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,Spectre 启动次数记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,执行记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,成功记录缺少谱仿真完成证据,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,提取文件哈希不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,原始四端口差分复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,接受频响缓存不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,原始 DC/MOS OP 与 CSV 绑定不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,原始 Numeric OP 标签复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,接受记录与正式 CSV 不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,正式 ID 缺少接受记录,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,原始尝试目录缺失,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,技术失败未由原始证据支持,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+SD-CTLE,development,发布暂存目录仍在,FAIL,,1,留存内容与发布一致
+SD-CTLE,development,无额外未提交工作批次,PASS,9,0,
+SD-CTLE,development,PSF 工作目录留存,INFO,,0,0 个 PSF 目录，原始 TSV 支持独立复算。
+SD-CTLE,development,Linux 进程存活,NOT_VERIFIED,,0,本机不能核实 Linux PID，核查的是已落盘发布与完成证据。
+SD-CTLE,development,现有底层开发读取器,PASS,4500,0,
+SD-CTLE,development,现有合并器采样计划输入,FAIL,,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get'
+SD-CTLE,development,现有合并器数量门槛,CONSUMER_BLOCKED,,0,"assemble() 仍要求 Stage 4C 等于 5,000 行，实有 4,500 开发行。"
+SD-CTLE,blind,盲测正式及历史输出定位,NOT_RUN,,0,
+CTLE-IND,development,正式数量和 ID 唯一性,PASS,4500,0,
+CTLE-IND,development,正式数据、元数据及尝试记录哈希,PASS,,0,
+CTLE-IND,development,运行锁中的元数据哈希,PASS,,0,
+CTLE-IND,development,运行代码与当前源码哈希,PASS,,0,_locked.json / code_sha256
+CTLE-IND,development,私有备用索引哈希,PASS,,0,
+CTLE-IND,development,严格 ID 顺序/circuit_op,PASS,4500,0,
+CTLE-IND,development,严格 ID 顺序/parameters,PASS,4500,0,
+CTLE-IND,development,严格 ID 顺序/response_metrics,PASS,4500,0,
+CTLE-IND,development,严格 ID 顺序/sampling_manifest,PASS,4500,0,
+CTLE-IND,development,严格 ID 顺序/validation,PASS,4500,0,
+CTLE-IND,development,MOS 实例逐样本位置,PASS,9000,0,每样本 2 个器件
+CTLE-IND,development,参数字段顺序,PASS,,0,
+CTLE-IND,development,统一 AC 频率网格,PASS,,0,"(1201,), float64, 100000–1e+11 Hz"
+CTLE-IND,development,NPZ 全量数组/样本索引,PASS,4500,0,"键 ['H_imag', 'H_real', 'sample_ids']，H shape (4500, 1201)"
+CTLE-IND,development,AC 有效及非占位,PASS,4500,0,
+CTLE-IND,development,私有备用索引和真实冻结序列,PASS,,0,
+CTLE-IND,development,无额外尝试链,PASS,,0,
+CTLE-IND,development,原始冻结槽位及拓扑/批次/组/split,PASS,4500,0,
+CTLE-IND,development,技术失败链、重复候选或备用归属,PASS,4500,0,
+CTLE-IND,development,正式 SI 参数或实际接受候选错位,PASS,4500,0,
+CTLE-IND,development,正式 AC/OP 状态不一致,PASS,4500,0,
+CTLE-IND,development,Numeric OP 规则标签不符,PASS,4500,0,
+CTLE-IND,development,频响指标独立复算不符,PASS,4500,0,
+CTLE-IND,development,历史参数覆盖/stage4a,PASS,1000,0,合并表
+CTLE-IND,development,历史参数覆盖/stage4b,PASS,4000,0,合并表
+CTLE-IND,development,参数向量组内重复,PASS,,0,
+CTLE-IND,development,与 Stage 4A/B 参数完全重复,PASS,,0,
+CTLE-IND,development,与另一身份冻结候选/备用参数相交,PASS,,0,
+CTLE-IND,development,正式组配额及计划逐批冻结一致,PASS,,0,
+CTLE-IND,development,检查点批次集合,PASS,9,0,
+CTLE-IND,development,批次合并与校验/development_001,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_002,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_003,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_004,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_005,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_006,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_007,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_008,PASS,500,0,
+CTLE-IND,development,批次合并与校验/development_009,PASS,500,0,
+CTLE-IND,development,发布汇总与逐记录账目,PASS,,0,
+CTLE-IND,development,额外仿真预算监控,PASS,,0,
+CTLE-IND,development,Stage 4B CSV/parameters,PASS,,0,
+CTLE-IND,development,Stage 4B CSV/circuit_op,PASS,,0,
+CTLE-IND,development,Stage 4B CSV/mos_op,PASS,,0,
+CTLE-IND,development,Stage 4B CSV/validation,PASS,,0,
+CTLE-IND,development,Stage 4B CSV/response_metrics,PASS,,0,
+CTLE-IND,development,Stage 4B CSV/sampling_manifest,PASS,,0,
+CTLE-IND,development,Stage 4B 字节一致/template.scs,PASS,,0,
+CTLE-IND,development,Stage 4B 字节一致/mapping.il,PASS,,0,
+CTLE-IND,development,网表端口、器件、共享变量和 SI 拓扑定义,PASS,,0,
+CTLE-IND,development,Stage 4B 固定仿真条件,PASS,,0,
+CTLE-IND,development,Stage 4B NPZ 键与数组类型,PASS,,0,
+CTLE-IND,development,Stage 4B 频率网格,PASS,,0,
+CTLE-IND,development,可读取 PDK 的文件哈希,PASS,0,0,
+CTLE-IND,development,Linux PDK 绝对路径,NOT_VERIFIED,,0,本机不可读取 1/1 个引用，运行 deck 仍须匹配存档。
+CTLE-IND,development,原始路径或参数绑定,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,实际 deck 与 Stage 4B 渲染不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,持久化尝试记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,Spectre 启动次数记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,执行记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,成功记录缺少谱仿真完成证据,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,提取文件哈希不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,原始四端口差分复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,接受频响缓存不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,原始 DC/MOS OP 与 CSV 绑定不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,原始 Numeric OP 标签复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,接受记录与正式 CSV 不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,正式 ID 缺少接受记录,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,原始尝试目录缺失,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,技术失败未由原始证据支持,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-IND,development,发布暂存目录仍在,FAIL,,1,留存内容与发布一致
+CTLE-IND,development,无额外未提交工作批次,PASS,9,0,
+CTLE-IND,development,PSF 工作目录留存,INFO,,0,0 个 PSF 目录，原始 TSV 支持独立复算。
+CTLE-IND,development,Linux 进程存活,NOT_VERIFIED,,0,本机不能核实 Linux PID，核查的是已落盘发布与完成证据。
+CTLE-IND,development,现有底层开发读取器,PASS,4500,0,
+CTLE-IND,development,现有合并器采样计划输入,FAIL,,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get'
+CTLE-IND,development,现有合并器数量门槛,CONSUMER_BLOCKED,,0,"assemble() 仍要求 Stage 4C 等于 5,000 行，实有 4,500 开发行。"
+CTLE-IND,blind,盲测正式及历史输出定位,NOT_RUN,,0,
+CTLE-RC,development,正式数量和 ID 唯一性,PASS,4500,0,
+CTLE-RC,development,正式数据、元数据及尝试记录哈希,PASS,,0,
+CTLE-RC,development,运行锁中的元数据哈希,PASS,,0,
+CTLE-RC,development,运行代码与当前源码哈希,PASS,,0,_locked.json / code_sha256
+CTLE-RC,development,私有备用索引哈希,PASS,,0,
+CTLE-RC,development,严格 ID 顺序/circuit_op,PASS,4500,0,
+CTLE-RC,development,严格 ID 顺序/parameters,PASS,4500,0,
+CTLE-RC,development,严格 ID 顺序/response_metrics,PASS,4500,0,
+CTLE-RC,development,严格 ID 顺序/sampling_manifest,PASS,4500,0,
+CTLE-RC,development,严格 ID 顺序/validation,PASS,4500,0,
+CTLE-RC,development,MOS 实例逐样本位置,PASS,9000,0,每样本 2 个器件
+CTLE-RC,development,参数字段顺序,PASS,,0,
+CTLE-RC,development,统一 AC 频率网格,PASS,,0,"(1201,), float64, 100000–1e+11 Hz"
+CTLE-RC,development,NPZ 全量数组/样本索引,PASS,4500,0,"键 ['H_imag', 'H_real', 'sample_ids']，H shape (4500, 1201)"
+CTLE-RC,development,AC 有效及非占位,PASS,4500,0,
+CTLE-RC,development,私有备用索引和真实冻结序列,PASS,,0,
+CTLE-RC,development,无额外尝试链,PASS,,0,
+CTLE-RC,development,原始冻结槽位及拓扑/批次/组/split,PASS,4500,0,
+CTLE-RC,development,技术失败链、重复候选或备用归属,PASS,4500,0,
+CTLE-RC,development,正式 SI 参数或实际接受候选错位,PASS,4500,0,
+CTLE-RC,development,正式 AC/OP 状态不一致,PASS,4500,0,
+CTLE-RC,development,Numeric OP 规则标签不符,PASS,4500,0,
+CTLE-RC,development,频响指标独立复算不符,PASS,4500,0,
+CTLE-RC,development,历史参数覆盖/stage4a,PASS,1000,0,合并表
+CTLE-RC,development,历史参数覆盖/stage4b,PASS,4000,0,合并表
+CTLE-RC,development,参数向量组内重复,PASS,,0,
+CTLE-RC,development,与 Stage 4A/B 参数完全重复,PASS,,0,
+CTLE-RC,development,与另一身份冻结候选/备用参数相交,PASS,,0,
+CTLE-RC,development,正式组配额及计划逐批冻结一致,PASS,,0,
+CTLE-RC,development,检查点批次集合,PASS,9,0,
+CTLE-RC,development,批次合并与校验/development_001,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_002,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_003,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_004,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_005,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_006,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_007,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_008,PASS,500,0,
+CTLE-RC,development,批次合并与校验/development_009,PASS,500,0,
+CTLE-RC,development,发布汇总与逐记录账目,PASS,,0,
+CTLE-RC,development,额外仿真预算监控,PASS,,0,
+CTLE-RC,development,Stage 4B CSV/parameters,PASS,,0,
+CTLE-RC,development,Stage 4B CSV/circuit_op,PASS,,0,
+CTLE-RC,development,Stage 4B CSV/mos_op,PASS,,0,
+CTLE-RC,development,Stage 4B CSV/validation,PASS,,0,
+CTLE-RC,development,Stage 4B CSV/response_metrics,PASS,,0,
+CTLE-RC,development,Stage 4B CSV/sampling_manifest,PASS,,0,
+CTLE-RC,development,Stage 4B 字节一致/template.scs,PASS,,0,
+CTLE-RC,development,Stage 4B 字节一致/mapping.il,PASS,,0,
+CTLE-RC,development,网表端口、器件、共享变量和 SI 拓扑定义,PASS,,0,
+CTLE-RC,development,Stage 4B 固定仿真条件,PASS,,0,
+CTLE-RC,development,Stage 4B NPZ 键与数组类型,PASS,,0,
+CTLE-RC,development,Stage 4B 频率网格,PASS,,0,
+CTLE-RC,development,可读取 PDK 的文件哈希,PASS,0,0,
+CTLE-RC,development,Linux PDK 绝对路径,NOT_VERIFIED,,0,本机不可读取 1/1 个引用，运行 deck 仍须匹配存档。
+CTLE-RC,development,原始路径或参数绑定,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,实际 deck 与 Stage 4B 渲染不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,持久化尝试记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,Spectre 启动次数记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,执行记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,成功记录缺少谱仿真完成证据,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,提取文件哈希不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,原始四端口差分复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,接受频响缓存不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,原始 DC/MOS OP 与 CSV 绑定不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,原始 Numeric OP 标签复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,接受记录与正式 CSV 不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,正式 ID 缺少接受记录,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,原始尝试目录缺失,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,技术失败未由原始证据支持,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-RC,development,发布暂存目录仍在,FAIL,,1,留存内容与发布一致
+CTLE-RC,development,无额外未提交工作批次,PASS,9,0,
+CTLE-RC,development,PSF 工作目录留存,INFO,,0,0 个 PSF 目录，原始 TSV 支持独立复算。
+CTLE-RC,development,Linux 进程存活,NOT_VERIFIED,,0,本机不能核实 Linux PID，核查的是已落盘发布与完成证据。
+CTLE-RC,development,现有底层开发读取器,PASS,4500,0,
+CTLE-RC,development,现有合并器采样计划输入,FAIL,,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get'
+CTLE-RC,development,现有合并器数量门槛,CONSUMER_BLOCKED,,0,"assemble() 仍要求 Stage 4C 等于 5,000 行，实有 4,500 开发行。"
+CTLE-RC,blind,盲测正式及历史输出定位,NOT_RUN,,0,
+CTLE-Path,development,正式数量和 ID 唯一性,PASS,4500,0,
+CTLE-Path,development,正式数据、元数据及尝试记录哈希,PASS,,0,
+CTLE-Path,development,运行锁中的元数据哈希,PASS,,0,
+CTLE-Path,development,运行代码与当前源码哈希,PASS,,0,_locked.json / code_sha256
+CTLE-Path,development,私有备用索引哈希,PASS,,0,
+CTLE-Path,development,严格 ID 顺序/circuit_op,PASS,4500,0,
+CTLE-Path,development,严格 ID 顺序/parameters,PASS,4500,0,
+CTLE-Path,development,严格 ID 顺序/response_metrics,PASS,4500,0,
+CTLE-Path,development,严格 ID 顺序/sampling_manifest,PASS,4500,0,
+CTLE-Path,development,严格 ID 顺序/validation,PASS,4500,0,
+CTLE-Path,development,MOS 实例逐样本位置,PASS,18000,0,每样本 4 个器件
+CTLE-Path,development,参数字段顺序,PASS,,0,
+CTLE-Path,development,统一 AC 频率网格,PASS,,0,"(1201,), float64, 100000–1e+11 Hz"
+CTLE-Path,development,NPZ 全量数组/样本索引,PASS,4500,0,"键 ['H_imag', 'H_real', 'sample_ids']，H shape (4500, 1201)"
+CTLE-Path,development,AC 有效及非占位,PASS,4500,0,
+CTLE-Path,development,私有备用索引和真实冻结序列,PASS,,0,
+CTLE-Path,development,无额外尝试链,PASS,,0,
+CTLE-Path,development,原始冻结槽位及拓扑/批次/组/split,PASS,4500,0,
+CTLE-Path,development,技术失败链、重复候选或备用归属,PASS,4500,0,
+CTLE-Path,development,正式 SI 参数或实际接受候选错位,PASS,4500,0,
+CTLE-Path,development,正式 AC/OP 状态不一致,PASS,4500,0,
+CTLE-Path,development,Numeric OP 规则标签不符,PASS,4500,0,
+CTLE-Path,development,频响指标独立复算不符,PASS,4500,0,
+CTLE-Path,development,历史参数覆盖/stage4a,PASS,1000,0,合并表
+CTLE-Path,development,历史参数覆盖/stage4b,PASS,4000,0,合并表
+CTLE-Path,development,参数向量组内重复,PASS,,0,
+CTLE-Path,development,与 Stage 4A/B 参数完全重复,PASS,,0,
+CTLE-Path,development,与另一身份冻结候选/备用参数相交,PASS,,0,
+CTLE-Path,development,正式组配额及计划逐批冻结一致,PASS,,0,
+CTLE-Path,development,检查点批次集合,PASS,9,0,
+CTLE-Path,development,批次合并与校验/development_001,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_002,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_003,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_004,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_005,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_006,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_007,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_008,PASS,500,0,
+CTLE-Path,development,批次合并与校验/development_009,PASS,500,0,
+CTLE-Path,development,发布汇总与逐记录账目,PASS,,0,
+CTLE-Path,development,额外仿真预算监控,PASS,,0,
+CTLE-Path,development,Stage 4B CSV/parameters,PASS,,0,
+CTLE-Path,development,Stage 4B CSV/circuit_op,PASS,,0,
+CTLE-Path,development,Stage 4B CSV/mos_op,PASS,,0,
+CTLE-Path,development,Stage 4B CSV/validation,PASS,,0,
+CTLE-Path,development,Stage 4B CSV/response_metrics,PASS,,0,
+CTLE-Path,development,Stage 4B CSV/sampling_manifest,PASS,,0,
+CTLE-Path,development,Stage 4B 字节一致/template.scs,PASS,,0,
+CTLE-Path,development,Stage 4B 字节一致/mapping.il,PASS,,0,
+CTLE-Path,development,网表端口、器件、共享变量和 SI 拓扑定义,PASS,,0,
+CTLE-Path,development,Stage 4B 固定仿真条件,PASS,,0,
+CTLE-Path,development,Stage 4B NPZ 键与数组类型,PASS,,0,
+CTLE-Path,development,Stage 4B 频率网格,PASS,,0,
+CTLE-Path,development,可读取 PDK 的文件哈希,PASS,0,0,
+CTLE-Path,development,Linux PDK 绝对路径,NOT_VERIFIED,,0,本机不可读取 1/1 个引用，运行 deck 仍须匹配存档。
+CTLE-Path,development,原始路径或参数绑定,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,实际 deck 与 Stage 4B 渲染不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,持久化尝试记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,Spectre 启动次数记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,执行记录不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,成功记录缺少谱仿真完成证据,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,提取文件哈希不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,原始四端口差分复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,接受频响缓存不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,原始 DC/MOS OP 与 CSV 绑定不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,原始 Numeric OP 标签复算不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,接受记录与正式 CSV 不符,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,正式 ID 缺少接受记录,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,原始尝试目录缺失,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,技术失败未由原始证据支持,PASS,4500,0,_work_tmp/<batch>/<sample> 与正式数据
+CTLE-Path,development,发布暂存目录仍在,FAIL,,1,留存内容与发布一致
+CTLE-Path,development,无额外未提交工作批次,PASS,9,0,
+CTLE-Path,development,PSF 工作目录留存,INFO,,0,0 个 PSF 目录，原始 TSV 支持独立复算。
+CTLE-Path,development,Linux 进程存活,NOT_VERIFIED,,0,本机不能核实 Linux PID，核查的是已落盘发布与完成证据。
+CTLE-Path,development,现有底层开发读取器,PASS,4500,0,
+CTLE-Path,development,现有合并器采样计划输入,FAIL,,1,demo/prepare_dataset.py::design: AttributeError: 'int' object has no attribute 'get'
+CTLE-Path,development,现有合并器数量门槛,CONSUMER_BLOCKED,,0,"assemble() 仍要求 Stage 4C 等于 5,000 行，实有 4,500 开发行。"
+CTLE-Path,blind,盲测正式及历史输出定位,NOT_RUN,,0,
