@@ -1,0 +1,154 @@
+[
+  {
+    "topology": "SD-CTLE",
+    "stage4a_op": 772,
+    "stage4b_op": 3032,
+    "stage4c_op": 3486,
+    "stage4b_op_rate": 0.758,
+    "stage4c_op_rate": 0.7746666666666666,
+    "abc_op": 7290,
+    "b_core": 892,
+    "c_core": 1062,
+    "ab_core": 1151,
+    "abc_core": 2213,
+    "op_cells_ab": 49,
+    "op_cells_abc": 50,
+    "op_sparse_improved": 7,
+    "top_core_group": "high_frequency_tradeoff",
+    "top_magnitude_group": "high_frequency_long_channel",
+    "low_core_yield_group": "high_peaking",
+    "matched_validation_n": 500,
+    "equal_size": [
+      {
+        "subset": "all",
+        "ab": 0.9966666666666667,
+        "abc": 0.9993333333333334,
+        "abc_equal": 0.9976666666666666,
+        "b_equal": 0.996,
+        "c_equal": 0.996
+      },
+      {
+        "subset": "OP",
+        "ab": 0.993,
+        "abc": 0.9979999999999999,
+        "abc_equal": 0.9936666666666666,
+        "b_equal": 0.9903333333333334,
+        "c_equal": 0.9886666666666667
+      }
+    ]
+  },
+  {
+    "topology": "CTLE-IND",
+    "stage4a_op": 682,
+    "stage4b_op": 2711,
+    "stage4c_op": 3277,
+    "stage4b_op_rate": 0.67775,
+    "stage4c_op_rate": 0.7282222222222222,
+    "abc_op": 6670,
+    "b_core": 978,
+    "c_core": 1432,
+    "ab_core": 1177,
+    "abc_core": 2609,
+    "op_cells_ab": 44,
+    "op_cells_abc": 45,
+    "op_sparse_improved": 3,
+    "top_core_group": "midband_gain_tradeoff",
+    "top_magnitude_group": "high_peaking",
+    "low_core_yield_group": "global_lhs",
+    "matched_validation_n": 500,
+    "equal_size": [
+      {
+        "subset": "all",
+        "ab": 0.989,
+        "abc": 0.9923333333333333,
+        "abc_equal": 0.9866666666666667,
+        "b_equal": 0.9856666666666666,
+        "c_equal": 0.9813333333333333
+      },
+      {
+        "subset": "OP",
+        "ab": 0.9846666666666666,
+        "abc": 0.9899999999999999,
+        "abc_equal": 0.9816666666666666,
+        "b_equal": 0.9780000000000001,
+        "c_equal": 0.9736666666666666
+      }
+    ]
+  },
+  {
+    "topology": "CTLE-RC",
+    "stage4a_op": 735,
+    "stage4b_op": 2924,
+    "stage4c_op": 3343,
+    "stage4b_op_rate": 0.731,
+    "stage4c_op_rate": 0.7428888888888889,
+    "abc_op": 7002,
+    "b_core": 535,
+    "c_core": 749,
+    "ab_core": 664,
+    "abc_core": 1413,
+    "op_cells_ab": 45,
+    "op_cells_abc": 46,
+    "op_sparse_improved": 8,
+    "top_core_group": "dual_objective",
+    "top_magnitude_group": "high_peaking",
+    "low_core_yield_group": "high_peaking",
+    "matched_validation_n": 500,
+    "equal_size": [
+      {
+        "subset": "all",
+        "ab": 0.997,
+        "abc": 0.999,
+        "abc_equal": 0.9979999999999999,
+        "b_equal": 0.9953333333333333,
+        "c_equal": 0.992
+      },
+      {
+        "subset": "OP",
+        "ab": 0.9893333333333333,
+        "abc": 0.9973333333333333,
+        "abc_equal": 0.9906666666666667,
+        "b_equal": 0.9853333333333333,
+        "c_equal": 0.9846666666666666
+      }
+    ]
+  },
+  {
+    "topology": "CTLE-Path",
+    "stage4a_op": 775,
+    "stage4b_op": 3082,
+    "stage4c_op": 3658,
+    "stage4b_op_rate": 0.7705,
+    "stage4c_op_rate": 0.8128888888888889,
+    "abc_op": 7515,
+    "b_core": 343,
+    "c_core": 526,
+    "ab_core": 434,
+    "abc_core": 960,
+    "op_cells_ab": 59,
+    "op_cells_abc": 59,
+    "op_sparse_improved": 8,
+    "top_core_group": "high_frequency_A",
+    "top_magnitude_group": "global_lhs",
+    "low_core_yield_group": "global_lhs",
+    "matched_validation_n": 500,
+    "equal_size": [
+      {
+        "subset": "all",
+        "ab": 0.9726666666666667,
+        "abc": 0.9806666666666667,
+        "abc_equal": 0.9716666666666667,
+        "b_equal": 0.9696666666666666,
+        "c_equal": 0.9603333333333333
+      },
+      {
+        "subset": "OP",
+        "ab": 0.965,
+        "abc": 0.9783333333333334,
+        "abc_equal": 0.9656666666666666,
+        "b_equal": 0.961,
+        "c_equal": 0.9526666666666666
+      }
+    ]
+  }
+]

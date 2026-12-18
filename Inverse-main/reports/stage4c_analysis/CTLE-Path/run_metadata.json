@@ -1,0 +1,232 @@
+{
+  "topology": "CTLE-Path",
+  "seed": 45,
+  "repetitions": 6,
+  "chunk": 192,
+  "inputs": [
+    {
+      "stage": "4A",
+      "data": "dataset/setup/stage4/CTLE-Path/stage4a/data",
+      "n": 1000,
+      "summary_keys": [
+        "ac_and_numeric_op_pass_count",
+        "ac_invalid_count",
+        "ac_valid_count",
+        "attempted_count",
+        "batch_summaries",
+        "cleanup_status",
+        "completed_count",
+        "data_sha256",
+        "duplicate_count_after_quantization",
+        "failed_count",
+        "frequency_points",
+        "include_in_formal_stage4",
+        "integrity_verified",
+        "metadata_sha256",
+        "numeric_op_not_pass_count",
+        "numeric_op_pass_count",
+        "op_data_complete_count",
+        "planned_count",
+        "sampling_group_counts",
+        "schema_version",
+        "spectre_completed_count",
+        "stage",
+        "topology"
+      ],
+      "plan_keys": [
+        "batch_assignment_seed",
+        "diagnostic_thresholds",
+        "duplicate_count_after_quantization",
+        "duplicate_repairs",
+        "groups",
+        "include_in_formal_stage4",
+        "methods",
+        "metrics_definition",
+        "numpy_version",
+        "random_seed",
+        "rng",
+        "samples",
+        "sampling_config_version",
+        "stage",
+        "topology"
+      ]
+    },
+    {
+      "stage": "4B",
+      "data": "dataset/setup/stage4/CTLE-Path/stage4b/data",
+      "n": 4000,
+      "summary_keys": [
+        "ac_and_numeric_op_pass_count",
+        "ac_invalid_count",
+        "ac_valid_count",
+        "attempted_count",
+        "batch_summaries",
+        "cleanup_status",
+        "completed_count",
+        "data_sha256",
+        "duplicate_count_after_quantization",
+        "duplicate_repair_count",
+        "failed_count",
+        "frequency_points",
+        "history_overlap_after_quantization",
+        "include_in_formal_stage4",
+        "integrity_verified",
+        "metadata_sha256",
+        "numeric_op_not_pass_count",
+        "numeric_op_pass_count",
+        "op_data_complete_count",
+        "planned_count",
+        "sampling_group_counts",
+        "schema_version",
+        "spectre_completed_count",
+        "stage",
+        "topology"
+      ],
+      "plan_keys": [
+        "batch_assignment_seed",
+        "diagnostic_thresholds",
+        "duplicate_count_after_quantization",
+        "duplicate_repairs",
+        "groups",
+        "history_audit",
+        "history_overlap_after_quantization",
+        "include_in_formal_stage4",
+        "methods",
+        "metrics_definition",
+        "numpy_version",
+        "random_seed",
+        "rng",
+        "samples",
+        "sampling_config",
+        "sampling_config_sha256",
+        "sampling_config_version",
+        "stage",
+        "topology"
+      ]
+    },
+    {
+      "stage": "4C",
+      "data": "dataset/setup/stage4/CTLE-Path/stage4c/data",
+      "n": 4500,
+      "summary_keys": [
+        "ac_valid_count",
+        "actual_attempt_count",
+        "additional_attempt_count",
+        "attempt_budget_exceeded",
+        "attempted_count",
+        "attempts_sha256",
+        "data_sha256",
+        "frequency_points",
+        "integrity_verified",
+        "metadata_sha256",
+        "numeric_op_pass_count",
+        "planned_count",
+        "replacement_count",
+        "reserve_used",
+        "sampling_group_counts",
+        "split",
+        "stage",
+        "technical_failure_count",
+        "topology"
+      ],
+      "plan_keys": [
+        "batches",
+        "count",
+        "freeze_config_sha256",
+        "global_bounds",
+        "groups",
+        "manifest_sha256",
+        "reserve_sha256",
+        "split",
+        "topology"
+      ]
+    }
+  ],
+  "parameter_scale": {
+    "w_finger_m": "linear",
+    "l_m": "linear",
+    "ws_finger_m": "linear",
+    "ls_m": "linear",
+    "rl_ohm": "log",
+    "rs_ohm": "log",
+    "cs_f": "log",
+    "ibias_a": "log",
+    "rmul_ohm": "log",
+    "cmul_f": "log",
+    "ibiass_a": "log"
+  },
+  "baseline_bounds": {
+    "w_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "l_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "ws_finger_m": [
+      3e-07,
+      2.7e-06
+    ],
+    "ls_m": [
+      3e-08,
+      2.16e-07
+    ],
+    "rl_ohm": [
+      100,
+      600
+    ],
+    "rs_ohm": [
+      50,
+      1000
+    ],
+    "cs_f": [
+      1e-14,
+      3e-13
+    ],
+    "ibias_a": [
+      0.0001,
+      0.0015
+    ],
+    "rmul_ohm": [
+      3000,
+      7000
+    ],
+    "cmul_f": [
+      3e-13,
+      9e-13
+    ],
+    "ibiass_a": [
+      3e-05,
+      0.0001
+    ]
+  },
+  "scale_source": "actual_sampling_plan",
+  "frequency_bins_ghz": [
+    0.0001,
+    0.1,
+    1.0,
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    35.0,
+    40.0,
+    48.0,
+    60.0,
+    100.00000000000001
+  ],
+  "peaking_bins_db": [
+    0,
+    1,
+    3,
+    6,
+    10,
+    15,
+    20,
+    "inf"
+  ],
+  "numpy": "2.5.4",
+  "frequency_points": 1201,
+  "target_intervals": "[lower, upper), interior peak only for peak-frequency targets"
+}
