@@ -1,0 +1,112 @@
+{
+  "status": "PASS_WITH_WARNINGS",
+  "development_n": 38000,
+  "op_pass_n": 28477,
+  "core_op_AB": 3426,
+  "core_op_ABC": 7195,
+  "fixed_queries": 3000,
+  "core_historical_feasibility": {
+    "n": 354,
+    "mean_K": 3.2598870056497176,
+    "K0": 0,
+    "K1": 40,
+    "K2": 15,
+    "K3": 112,
+    "K4": 187
+  },
+  "equal_size_cross_op_1db": {
+    "ABC_equal": 0.68786388885971,
+    "ABC_full": 0.7233902336385656,
+    "AB_equal": 0.6849442110667622,
+    "AB_full": 0.6898880912753533,
+    "B_equal": 0.678944896505444,
+    "C_equal": 0.674223234201253
+  },
+  "coverage_robust": {
+    "1": {
+      "AB": {
+        "occupied": 70,
+        "unoccupied": 7,
+        "exclusive": 18,
+        "shared": 52
+      },
+      "ABC": {
+        "occupied": 70,
+        "unoccupied": 7,
+        "exclusive": 17,
+        "shared": 53
+      }
+    },
+    "5": {
+      "AB": {
+        "occupied": 57,
+        "unoccupied": 20,
+        "exclusive": 17,
+        "shared": 40
+      },
+      "ABC": {
+        "occupied": 63,
+        "unoccupied": 14,
+        "exclusive": 18,
+        "shared": 45
+      }
+    },
+    "10": {
+      "AB": {
+        "occupied": 50,
+        "unoccupied": 27,
+        "exclusive": 18,
+        "shared": 32
+      },
+      "ABC": {
+        "occupied": 57,
+        "unoccupied": 20,
+        "exclusive": 18,
+        "shared": 39
+      }
+    }
+  },
+  "sd_rc_directional": {
+    "SD-CTLE": {
+      "B01_full_db": 0.994750656167979,
+      "B02_mlp200_db": 0.994750656167979,
+      "B03_lf_shape_db": 1.0,
+      "B04_raw_phase_deg": 1.0,
+      "B05_relative_phase_deg": 1.0,
+      "B06_complex": 0.916010498687664,
+      "B07_core_db": 1.0,
+      "B08_low_db": 1.0
+    },
+    "CTLE-RC": {
+      "B01_full_db": 1.0,
+      "B02_mlp200_db": 1.0,
+      "B03_lf_shape_db": 1.0,
+      "B04_raw_phase_deg": 1.0,
+      "B05_relative_phase_deg": 1.0,
+      "B06_complex": 0.8961748633879781,
+      "B07_core_db": 1.0,
+      "B08_low_db": 1.0
+    }
+  },
+  "rc_cheaper_share_for_sd_rc_queries": 0.4884422110552764,
+  "path_low_high_error": {
+    "ABC_equal": 0.24184947539334783,
+    "ABC_full": 0.1771273427475219,
+    "AB_equal": 0.2378476073207983,
+    "AB_full": 0.2378476073207983,
+    "B_equal": 0.2438111809502635,
+    "C_equal": 0.2793503943840065
+  },
+  "feature_purity": {
+    "B02_mlp200_db": 0.6749490835030549,
+    "B01_full_db": 0.6739986422267482,
+    "relative_phase_chord_deg": 0.714324507807196,
+    "mlp_db_plus_relative_phase_w0.25": 0.6920570264765783,
+    "mlp_db_plus_relative_phase_w1": 0.6885268160217244,
+    "mlp_db_plus_relative_phase_w4": 0.6912423625254582,
+    "B06_complex": 0.712152070604209,
+    "B07_core_db": 0.4688391038696537
+  },
+  "global_pareto_records": 69338,
+  "distance_checks": 140
+}
