@@ -1,0 +1,11 @@
+{
+  "run_id": "run_20261219T145748Z",
+  "manifest_sha256": "6b8930ca357a916688b97f323d63cd2453bb44a5ce494ba6ee609b71de5be37e",
+  "pending": [
+    "SD-CTLE",
+    "CTLE-IND",
+    "CTLE-RC",
+    "CTLE-Path"
+  ],
+  "status": "PENDING_SPECTRE"
+}

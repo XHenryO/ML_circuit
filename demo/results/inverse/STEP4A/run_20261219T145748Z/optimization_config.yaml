@@ -1,0 +1,16 @@
+experiment: STEP4A
+parameter_config_version: step4a-v1
+checkpoint: results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/best.pt
+optimizer: Adam
+learning_rate: 0.01
+max_iterations: 200
+n_starts: 3
+seed: 42
+device: auto
+full_band_weight: 0.5
+core_band_weight: 0.5
+core_hz: [10000000000, 40000000000]
+local_radius: 0.12
+domain: Source Stage and sampling-group configured box intersected with same-group OP-pass Train extrema
+distance: RMS displacement in formal design.json linear/log coordinates to nearest OP-pass Train point
+selection: Best continuous iterate including step zero per start, then lowest quantized GNN loss across starts, stable start-order tie break

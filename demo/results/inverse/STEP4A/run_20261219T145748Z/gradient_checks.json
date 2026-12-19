@@ -1,0 +1,183 @@
+[
+  {
+    "topology": "SD-CTLE",
+    "validation_uid": "SD-CTLE|4A|stage4/SD-CTLE/stage4a/_checkpoints/batch_002/data|SD_4A_000602",
+    "scaler_max_db": 0.0,
+    "replay_max_db": 5.88225145747856e-06,
+    "template_max_db": 2.1544127104533572e-06,
+    "edge_bindings": {
+      "w_finger_m": 6,
+      "l_m": 6,
+      "rl_ohm": 2,
+      "rs_ohm": 1,
+      "cs_f": 1,
+      "ibias_a": 2
+    },
+    "zero_gradient_probes": {},
+    "finite_difference": -79.72942716663044,
+    "autograd": -78.90919486112628,
+    "relative_difference": 0.010394635339363236,
+    "variable": "ibias_a",
+    "initial_loss": [
+      5.992257907283777,
+      4.34547408458986,
+      9.098151307561828
+    ],
+    "quantized_loss": [
+      2.5630738282411976,
+      0.21997111433456984,
+      0.6130731055693631
+    ],
+    "pilot_grad_max": [
+      28.744485599999997,
+      9.27012948,
+      66.04279701845142,
+      25.65321546360408,
+      13.492045665524191,
+      78.90919486112628
+    ],
+    "output_delta_db": 0.003463604646988472,
+    "state_unchanged": true
+  },
+  {
+    "topology": "CTLE-IND",
+    "validation_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002454",
+    "scaler_max_db": 0.0,
+    "replay_max_db": 6.472786632016891e-06,
+    "template_max_db": 2.1043097557793544e-06,
+    "edge_bindings": {
+      "w_finger_m": 6,
+      "l_m": 6,
+      "rl_ohm": 2,
+      "rs_ohm": 1,
+      "cs_f": 1,
+      "ibias_a": 2,
+      "ind_h": 2
+    },
+    "zero_gradient_probes": {},
+    "finite_difference": 137.68316351777443,
+    "autograd": 137.67535400612044,
+    "relative_difference": 5.67241080320105e-05,
+    "variable": "rl_ohm",
+    "initial_loss": [
+      10.606287312126799,
+      64.24127299252848,
+      52.47078335648626
+    ],
+    "quantized_loss": [
+      1.6095458881462275,
+      23.338095614625185,
+      26.215040773756776
+    ],
+    "pilot_grad_max": [
+      22.829251199999998,
+      79.141232256,
+      150.18092725769003,
+      58.86591301250346,
+      130.95110877257116,
+      459.52826490423183,
+      108.16434480729461
+    ],
+    "output_delta_db": 0.003964947020154597,
+    "state_unchanged": true
+  },
+  {
+    "topology": "CTLE-RC",
+    "validation_uid": "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003605",
+    "scaler_max_db": 0.0,
+    "replay_max_db": 6.135426255049481e-06,
+    "template_max_db": 1.9600747762638093e-06,
+    "edge_bindings": {
+      "w_finger_m": 6,
+      "l_m": 6,
+      "rl_ohm": 2,
+      "rs_ohm": 1,
+      "cs_f": 1,
+      "ibias_a": 2,
+      "rlf_ohm": 1,
+      "clf_f": 1
+    },
+    "zero_gradient_probes": {},
+    "finite_difference": 171.9504588777987,
+    "autograd": 171.95990700950566,
+    "relative_difference": 5.49438056304515e-05,
+    "variable": "rs_ohm",
+    "initial_loss": [
+      3.419319242448511,
+      58.60684643188505,
+      15.079788284836196
+    ],
+    "quantized_loss": [
+      0.530120582654835,
+      22.509094395847974,
+      6.104261992984316
+    ],
+    "pilot_grad_max": [
+      13.6243623,
+      11.700135072,
+      148.6188439972348,
+      171.95990700950566,
+      30.555103665560175,
+      57.01944212351632,
+      2.1526789641158324,
+      8.986603088938937
+    ],
+    "output_delta_db": 0.005146002162543795,
+    "state_unchanged": true
+  },
+  {
+    "topology": "CTLE-Path",
+    "validation_uid": "CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_003989",
+    "scaler_max_db": 0.0,
+    "replay_max_db": 6.463238133136429e-06,
+    "template_max_db": 4.64285655610297e-06,
+    "edge_bindings": {
+      "w_finger_m": 6,
+      "l_m": 6,
+      "ws_finger_m": 6,
+      "ls_m": 6,
+      "rl_ohm": 2,
+      "rs_ohm": 1,
+      "cs_f": 1,
+      "ibias_a": 2,
+      "rmul_ohm": 2,
+      "cmul_f": 1,
+      "ibiass_a": 1
+    },
+    "zero_gradient_probes": {
+      "ibiass_a": {
+        "max_db": 1.4048649454423412e-05,
+        "max_encoded_change": 9.918212890625e-05
+      }
+    },
+    "finite_difference": 284.99452720659235,
+    "autograd": 284.9792638116945,
+    "relative_difference": 5.3559668495440807e-05,
+    "variable": "ibias_a",
+    "initial_loss": [
+      98.80263592678938,
+      128.78225974020444,
+      32.244904055612665
+    ],
+    "quantized_loss": [
+      33.4917694383665,
+      56.243360380349316,
+      14.51449879013338
+    ],
+    "pilot_grad_max": [
+      96.64994612,
+      105.397908864,
+      14.9761692,
+      18.365672736,
+      239.41960709458823,
+      133.04018432688247,
+      76.70704585542047,
+      284.9792395629032,
+      8.731250439945502,
+      4.655832248333173,
+      0.0
+    ],
+    "output_delta_db": 0.004068793341597932,
+    "state_unchanged": true
+  }
+]
