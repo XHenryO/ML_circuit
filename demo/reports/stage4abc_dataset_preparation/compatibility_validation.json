@@ -1,0 +1,22 @@
+{
+  "mlp": {
+    "old_total": 20000,
+    "abc_total": 38000,
+    "old_manifest_sha": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+    "abc_manifest_sha": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df",
+    "legacy_checkpoint": "results/mlp/MLP-01/run_20261215T032552Z_9258b344/best.pt",
+    "old_scaler_on_abc": "bundle mismatch",
+    "wrong_config_on_abc": "rebuild for this config",
+    "abc_config_on_old": "rebuild for this config"
+  },
+  "gnn": {
+    "old_total": 20000,
+    "abc_total": 38000,
+    "old_manifest_sha": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+    "abc_manifest_sha": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df",
+    "legacy_checkpoint": "results/gnn/GNN-01/run_20261215T032617Z_ab72488b/best.pt",
+    "old_scaler_on_abc": "bundle mismatch",
+    "wrong_config_on_abc": "rebuild for this config",
+    "abc_config_on_old": "rebuild for this config"
+  }
+}

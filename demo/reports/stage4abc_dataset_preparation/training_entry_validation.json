@@ -1,0 +1,32 @@
+{
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "mlp": {
+    "loaded": {
+      "train": 30400,
+      "val": 3800,
+      "test": 3800
+    },
+    "shape": [
+      16,
+      4
+    ],
+    "split_signature": "4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+    "finite_backward": true
+  },
+  "gnn": {
+    "loaded": {
+      "train": 30400,
+      "val": 3800,
+      "test": 3800
+    },
+    "shape": [
+      4,
+      200
+    ],
+    "split_signature": "4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+    "finite_backward": true
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "mlp": {
+    "mixed": {
+      "shape": [
+        32,
+        4
+      ],
+      "loss": 1.3817298412322998,
+      "unused_parameters": []
+    }
+  },
+  "gnn": {
+    "SD-CTLE": {
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 40.88576126098633,
+      "unused_parameters": [
+        "edge_encoder.param_mlps.inductor.0.weight",
+        "edge_encoder.param_mlps.inductor.0.bias",
+        "edge_encoder.param_mlps.inductor.2.weight",
+        "edge_encoder.param_mlps.inductor.2.bias",
+        "gnn_layers.0.0.weight",
+        "gnn_layers.0.0.bias",
+        "gnn_layers.1.0.weight",
+        "gnn_layers.1.0.bias",
+        "gnn_layers.2.0.weight",
+        "gnn_layers.2.0.bias",
+        "gnn_layers.3.0.weight",
+        "gnn_layers.3.0.bias"
+      ],
+      "independent_design_gradients": 6
+    },
+    "CTLE-IND": {
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 31.64969253540039,
+      "unused_parameters": [
+        "gnn_layers.0.0.weight",
+        "gnn_layers.0.0.bias",
+        "gnn_layers.1.0.weight",
+        "gnn_layers.1.0.bias",
+        "gnn_layers.2.0.weight",
+        "gnn_layers.2.0.bias",
+        "gnn_layers.3.0.weight",
+        "gnn_layers.3.0.bias"
+      ],
+      "independent_design_gradients": 7
+    },
+    "CTLE-RC": {
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 65.90702819824219,
+      "unused_parameters": [
+        "edge_encoder.param_mlps.inductor.0.weight",
+        "edge_encoder.param_mlps.inductor.0.bias",
+        "edge_encoder.param_mlps.inductor.2.weight",
+        "edge_encoder.param_mlps.inductor.2.bias",
+        "gnn_layers.0.0.weight",
+        "gnn_layers.0.0.bias",
+        "gnn_layers.1.0.weight",
+        "gnn_layers.1.0.bias",
+        "gnn_layers.2.0.weight",
+        "gnn_layers.2.0.bias",
+        "gnn_layers.3.0.weight",
+        "gnn_layers.3.0.bias"
+      ],
+      "independent_design_gradients": 8
+    },
+    "CTLE-Path": {
+      "shape": [
+        2,
+        200
+      ],
+      "loss": 313.7940368652344,
+      "unused_parameters": [
+        "edge_encoder.param_mlps.inductor.0.weight",
+        "edge_encoder.param_mlps.inductor.0.bias",
+        "edge_encoder.param_mlps.inductor.2.weight",
+        "edge_encoder.param_mlps.inductor.2.bias",
+        "gnn_layers.0.0.weight",
+        "gnn_layers.0.0.bias",
+        "gnn_layers.1.0.weight",
+        "gnn_layers.1.0.bias",
+        "gnn_layers.2.0.weight",
+        "gnn_layers.2.0.bias",
+        "gnn_layers.3.0.weight",
+        "gnn_layers.3.0.bias"
+      ],
+      "independent_design_gradients": 11
+    },
+    "mixed": {
+      "shape": [
+        8,
+        200
+      ],
+      "loss": 113.05912780761719,
+      "unused_parameters": [
+        "gnn_layers.0.0.weight",
+        "gnn_layers.0.0.bias",
+        "gnn_layers.1.0.weight",
+        "gnn_layers.1.0.bias",
+        "gnn_layers.2.0.weight",
+        "gnn_layers.2.0.bias",
+        "gnn_layers.3.0.weight",
+        "gnn_layers.3.0.bias"
+      ]
+    }
+  }
+}

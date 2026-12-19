@@ -1,0 +1,352 @@
+{
+  "version": "ctle-4abc-development-1",
+  "stages": [
+    "4A",
+    "4B",
+    "4C"
+  ],
+  "classes": {
+    "SD-CTLE": 0,
+    "CTLE-IND": 1,
+    "CTLE-RC": 2,
+    "CTLE-Path": 3
+  },
+  "source": "Inverse-main",
+  "blocks": [
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data",
+      "sha256": "7f0401ae7d99eae5118e68fe4aa0ad3b4ce772bae39c019fe4f14d76a4ec2841",
+      "rows": 500,
+      "checkpoint": true
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4a/_checkpoints/batch_002/data",
+      "sha256": "ee633c023c9cc7d538d1a519ebf5bf5cabff988e821693699bdca9b11c10d142",
+      "rows": 500,
+      "checkpoint": true
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4b/data",
+      "sha256": "34c71929b4f3be667ac5e641cfdf8c8cd64b36d6f37957206df4cad1963c848e",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4a/data",
+      "sha256": "8879af00706d612413b955ee41c5c29e281569e7a92f57681d4602e22395664b",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4b/data",
+      "sha256": "d8a09830d11adc6c3c2227c924117eb9a3924a519a4ce07aab6276ea5e859c9a",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4a/data",
+      "sha256": "102d0d6f810045c22a61de28c15426a016994eb0a599a2d0d9878fb3b4124806",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4b/data",
+      "sha256": "00b737ac8a08f2035ca155120034574ba87967a825b85c5d8e44d61e527e9401",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4a/data",
+      "sha256": "261b04b2094edfae4cd62f87eb25171eddd6b3b04d5667da2bb6c4f14530b148",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4b/data",
+      "sha256": "2de92fd250cd3eddb05a31638015421f67ca3fddf6da8cf381647027f70a4d78",
+      "rows": 4000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/SD-CTLE/stage4c/data",
+      "sha256": "69be60dc518d20fcc7c7163c9b46da665b68c3a9b5162f2f456973a42e9847f5",
+      "rows": 4500,
+      "checkpoint": false,
+      "publication_sha256": "d24d1bcbaa14f812e15576f215ad0f9b7287f2468dc52e67ba58c8189bae96c6",
+      "data_sha256": {
+        "ac_response.npz": "69be60dc518d20fcc7c7163c9b46da665b68c3a9b5162f2f456973a42e9847f5",
+        "circuit_op.csv": "facda92fc608f4d06c709274693faf85ee1ecbc4b28905ae0b7991af3207502f",
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "mos_op.csv": "8a6f60ee9962cf77092ac8ea4389e24c11b017038bc92d8e6b5cb55613570b69",
+        "parameters.csv": "3a3e6d42910e4a3efdf9cd740137f200b6320fec59d2869bcd69e0282ca3c52b",
+        "response_metrics.csv": "67e57fa7126d1e8e4088b8f20a53d270247eb9d697ec55409360696fc9d35c04",
+        "sampling_manifest.csv": "9c3ada281d77d51f0b555fe5185c716efe10d62ac9f400daa22a628b2dc3172d",
+        "validation.csv": "405d5f63c1fe939c3b5309e711aaaa4d0cf2579d159b02edc8621c50c93417e2"
+      },
+      "metadata_sha256": {
+        "config.json": "bac2942086b72c50f04cad833dd8cc1837cd77e9c99d530e259c07760cbf470e",
+        "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7",
+        "sampling_plan.json": "ba547ee88c3c2d8a2654b09f87127b52c5262d00553f7cbb10a41a6c9b48ffbd",
+        "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+        "topology.json": "70e9dc9fdceaaae169f41bffdfa334439b8b4328ed035b18b7b192ccf523b7d2"
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4c/data",
+      "sha256": "cf140656d505a78651b99d82e2f91266987f8193f5735d62ca5dd9770275b5fb",
+      "rows": 4500,
+      "checkpoint": false,
+      "publication_sha256": "38cb7102bce2ace4f939e88a4bedfd9e32a769fa73c90aa30542e5fc833624ac",
+      "data_sha256": {
+        "ac_response.npz": "cf140656d505a78651b99d82e2f91266987f8193f5735d62ca5dd9770275b5fb",
+        "circuit_op.csv": "71a4c15cef7ddaaa822d7f1d740a280345b8ae1afa1384604a5bf395ed5a3947",
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "mos_op.csv": "2489dcefdeaefe25b422e2da9c031621257ea8ba104ac87b70a0ae6bd9747a0d",
+        "parameters.csv": "cc97a540f5f385e6e769aceaae6fd38e3e76424389b3b225a1fe1b29abdce120",
+        "response_metrics.csv": "d039e24ef05286b88dda7e6ed7d2d317506d210c6a5518eb955680b9aad7e608",
+        "sampling_manifest.csv": "4e3f83b5885acf8e075851495493353df5c49a21ebe0bec031fb85addacaac70",
+        "validation.csv": "8f3a6267f8d6e1370c91dc73319e0a9af57370195e2d9b49ec893d955ce8c780"
+      },
+      "metadata_sha256": {
+        "config.json": "08cb309939485a1f7b62c730a7e588ba44b660f3f3cf56c6282f755f50045d89",
+        "mapping.il": "b5b48426492cc7762b60d84a993a769330c9c055d80745b1562e07ab166df84e",
+        "sampling_plan.json": "65f2534a7e5904cb73fbd86d8c869666952d375a12235785930dc14d3c4cf4e0",
+        "template.scs": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f",
+        "topology.json": "f34551e7be5be8b178a77f9fff7c4686fe9aa6115121d81236675ababce261fd"
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4c/data",
+      "sha256": "aa2b591a4213cd71e24fdec3de878e0bd2a50d9c7c09bfdeeeac0acbb9d1937e",
+      "rows": 4500,
+      "checkpoint": false,
+      "publication_sha256": "24861c7fdc2025f1813b57ad67f8b87c78a52af07de7ed298cb7f802517c3aca",
+      "data_sha256": {
+        "ac_response.npz": "aa2b591a4213cd71e24fdec3de878e0bd2a50d9c7c09bfdeeeac0acbb9d1937e",
+        "circuit_op.csv": "35f2f6f4ce47632811ee7f41a69ee43d7bd5757293dad6ea82d73a3d47f2ac00",
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "mos_op.csv": "7123761940216d28ddfc1caedd59b252e4e4eb01830e0cdf697b60cdbce3b364",
+        "parameters.csv": "a5da0d633ae632b3c16a45af1024fa0c6be9234b7424d3060006f59e5eaccff8",
+        "response_metrics.csv": "a8c09ac140c8aa54e7eb7a4c61f7dcaacea7da5f02d91b528ab0adb43b5043e4",
+        "sampling_manifest.csv": "d1858acb225769baa957cac1749b8318b0d66476a0bfef4a0c61682bd16141b0",
+        "validation.csv": "a35bdcddebe06107c73bcf9a406d33d4f8d10143dca9c7250376df67c305ab60"
+      },
+      "metadata_sha256": {
+        "config.json": "1b895c9e7c17e9fe249813440a12f5862b3e6c3890dd274bbbe50ee14360dc64",
+        "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698",
+        "sampling_plan.json": "08e65d7b9bfbb6099b2456abf116b11c22bb105aa4f195908815e1a1fa16cdf8",
+        "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+        "topology.json": "af7f161319a48aa60b7615f4f334535c51f00e3837220ae993e29f169eba0a0b"
+      }
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4c/data",
+      "sha256": "7b9e522244d5f514d4380c95555b5d3ded5c860407be9ddd4035ccf7dac29459",
+      "rows": 4500,
+      "checkpoint": false,
+      "publication_sha256": "303cb74b26308d912138f4895420883b7fcec18271f2a8f65220dfcb31935857",
+      "data_sha256": {
+        "ac_response.npz": "7b9e522244d5f514d4380c95555b5d3ded5c860407be9ddd4035ccf7dac29459",
+        "circuit_op.csv": "7d1da68d97a5b800b8fb007190f52cf29575dfc3979e32d1cf40962b2dc58b1e",
+        "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+        "mos_op.csv": "2761c6f57863d37b1650e1561d9e8f5b6c60438598173c3358cab590ece99a0d",
+        "parameters.csv": "c1999ba4f31a4d6a9ad0dea38b0b5c1b909b9e339be778a3c413eb93b9869e2c",
+        "response_metrics.csv": "0c54002fd8ddeea8c1dc2730650b1450080db05834a442dfcb2d32ba73b9d1e4",
+        "sampling_manifest.csv": "f7389fb4196f8b9a18dfd6dd24684ba35978972f2003bfa0a046d72993137f29",
+        "validation.csv": "673592a205e7c1765987d37cfb01b08afefcd9083bdcff2546c3487385464d99"
+      },
+      "metadata_sha256": {
+        "config.json": "4b4a9efe7f25e4afeabcb14f2afd56b9c5bd65983b64256ac8325d66a77b1a84",
+        "mapping.il": "456923ad6e366e6f99d8b7dc6c068ac792d97cc8a05649aa8f503bfc3d4abd28",
+        "sampling_plan.json": "bc6a7ca3716622c18a7a0a49a0c56aad354df58d94a329bf5327b966eb27aa18",
+        "template.scs": "c8b547bc8e199d7f3a86eaebb8b3054ec0b0928aa616bedfeb5fbbec6b2047ab",
+        "topology.json": "660120c774e499ff169f947ab8be1420306fe5af1e76f37cd667204969ac9a98"
+      }
+    }
+  ],
+  "topologies": {
+    "SD-CTLE": {
+      "rows": 9500,
+      "stages": {
+        "4A": 1000,
+        "4B": 4000,
+        "4C": 4500
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a"
+      ],
+      "numeric_op_pass": 7290,
+      "mos_rows": 19000,
+      "censored_3db": 706,
+      "median_abs_phase_100k_deg": 179.9992868876506,
+      "nodes": 8,
+      "edges": 17,
+      "types": {
+        "resistor": 3,
+        "capacitor": 3,
+        "nmos_DG": 2,
+        "nmos_DS": 2,
+        "vsource": 3,
+        "nmos_GS": 2,
+        "isource": 2
+      }
+    },
+    "CTLE-IND": {
+      "rows": 9500,
+      "stages": {
+        "4A": 1000,
+        "4B": 4000,
+        "4C": 4500
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "numeric_op_pass": 6670,
+      "mos_rows": 19000,
+      "censored_3db": 288,
+      "median_abs_phase_100k_deg": 179.99974056505152,
+      "nodes": 10,
+      "edges": 19,
+      "types": {
+        "resistor": 3,
+        "capacitor": 3,
+        "nmos_DG": 2,
+        "nmos_DS": 2,
+        "inductor": 2,
+        "nmos_GS": 2,
+        "isource": 2,
+        "vsource": 3
+      }
+    },
+    "CTLE-RC": {
+      "rows": 9500,
+      "stages": {
+        "4A": 1000,
+        "4B": 4000,
+        "4C": 4500
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rlf_ohm",
+        "clf_f"
+      ],
+      "numeric_op_pass": 7002,
+      "mos_rows": 19000,
+      "censored_3db": 426,
+      "median_abs_phase_100k_deg": 179.9991696055762,
+      "nodes": 9,
+      "edges": 19,
+      "types": {
+        "resistor": 4,
+        "capacitor": 4,
+        "nmos_DS": 2,
+        "nmos_GS": 2,
+        "isource": 2,
+        "nmos_DG": 2,
+        "vsource": 3
+      }
+    },
+    "CTLE-Path": {
+      "rows": 9500,
+      "stages": {
+        "4A": 1000,
+        "4B": 4000,
+        "4C": 4500
+      },
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "ws_finger_m",
+        "ls_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rmul_ohm",
+        "cmul_f",
+        "ibiass_a"
+      ],
+      "numeric_op_pass": 7515,
+      "mos_rows": 38000,
+      "censored_3db": 2046,
+      "median_abs_phase_100k_deg": 0.06913638158171302,
+      "nodes": 11,
+      "edges": 27,
+      "types": {
+        "resistor": 5,
+        "capacitor": 4,
+        "nmos_DG": 4,
+        "nmos_GS": 4,
+        "vsource": 3,
+        "nmos_DS": 4,
+        "isource": 3
+      }
+    }
+  },
+  "peak_review": [
+    {
+      "uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000513",
+      "recorded_hz": 100000.0,
+      "grid_hz": 110917.4815262401,
+      "delta_db": 2.6645352591003757e-15
+    }
+  ],
+  "points": 1201,
+  "rows": 38000,
+  "duplicate_excess": 0,
+  "historical_manifest_sha": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+  "exact_response_excess": 0,
+  "mlp": {
+    "mode": "magnitude",
+    "dimension": 200,
+    "points": 200,
+    "forward": [
+      32,
+      4
+    ],
+    "fit_rows": 30400,
+    "max_abs_inverse_error": 2.3697951263557115e-06
+  },
+  "gnn": {
+    "mode": "magnitude",
+    "dimension": 200,
+    "points": 200,
+    "forward": [
+      4,
+      200
+    ],
+    "fit_rows": 30400,
+    "max_abs_inverse_error": 2.3697951263557115e-06
+  },
+  "status": "PASS_WITH_WARNINGS",
+  "split_sizes": {
+    "train": 30400,
+    "val": 3800,
+    "test": 3800
+  },
+  "historical_split_retained": 20000,
+  "numeric_op_pass": 28477,
+  "numeric_op_fail_retained": 9523,
+  "split_sha256": "4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+  "manifest_sha256": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df",
+  "warnings": [
+    "Inherited historical peak tie",
+    "Optional or censored circuit metrics remain blank"
+  ]
+}

@@ -1,0 +1,40 @@
+experiment: GNN-ABC-01
+dataset_root: dataset_4abc
+results_root: results
+seed: 42
+gnn:
+  mode: magnitude
+  points: 200
+  min_hz: 100000
+  max_hz: 100000000000
+  dataset_version: ctle-4abc-development-1
+dimension: 200
+model:
+  hidden_dim: 256
+  num_layers: 4
+training:
+  seed: 42
+  device: auto
+  epochs: 1000
+  batch_size: 256
+  optimizer: Adam
+  lr: 0.001
+  weight_decay: 0.0
+  early_stopping: 7
+  scheduler:
+    mode: min
+    factor: 0.5
+    patience: 3
+    min_lr: 1.0e-06
+curve:
+  per_topology:
+  - 500
+  - 1000
+  - 2000
+  - 3000
+  - 4000
+  subset_seeds:
+  - 42
+  training_seeds:
+  - 42
+small_group_n: 30
