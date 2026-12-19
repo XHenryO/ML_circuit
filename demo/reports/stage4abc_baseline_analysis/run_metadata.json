@@ -1,0 +1,519 @@
+{
+  "runs": [
+    {
+      "model": "MLP-ABC-01",
+      "run": "results/mlp/MLP-ABC-01/run_20261219T043918Z_a7a52e65",
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 5070 Ti",
+      "kind": "mlp",
+      "seed": 42,
+      "train_n": 30400,
+      "epochs": 200,
+      "best_epoch": 184,
+      "steps_per_epoch": 119,
+      "optimizer_updates": 23800,
+      "updates_at_best": 21896,
+      "estimated_training_seconds": 54.48,
+      "estimated_run_seconds": 55.71,
+      "run_created_utc": "2026-12-19T04:39:18.184187+00:00",
+      "best_val_loss": 0.360547810792923,
+      "last_val_loss": 0.3644739290078481,
+      "best_epoch_train_loss": 0.3733472648788901,
+      "last_train_loss": 0.37169686736179,
+      "lr_start": 0.0001,
+      "lr_final": 0.0001,
+      "lr_schedule": [
+        {
+          "epoch": 1,
+          "lr": 0.0001
+        }
+      ],
+      "uid_sha": {
+        "train": "e49507f0348f6a95888a6cc1651f02ba2538f19e9a9f600b919c513d38c3474c",
+        "val": "90245bbe7296c6d061db5b176caa992eec522d2a1f9c8e619088f50c563b8bc4",
+        "test": "77574f574fdedabbeb84fcefbd587b5c2d68b679efc10f20830f56f29fcd0499"
+      },
+      "checkpoint_sha256": "c291c9b124e2d6eec3d6fd2b8ee26454133f7162200333b0513e3c27b83d886e",
+      "scaler_sha256": "7763b6aaf839e36661fc41be1467b5e51548db765bad23d135b60f0360e02d1e",
+      "frozen_scaler_sha256": "2551df322c00662156f8cb6932171a170d90c573832e0ead9879575d09ac6988",
+      "manifest_sha256": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df",
+      "split_sha256": "4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+      "splits_csv_sha256": "0ddc52dd2a0599b0835bc7c3a4cecd9fde48896ee3d65ec2d726a727e5729ad9",
+      "source_sha256": {
+        "prepare_dataset.py": "df6262be8c25c6a7eaa5e96f06cb1107edc7b0cfa12e7b8597d60060bdf4dec8",
+        "ctle_dataset_loader.py": "724be8aa6f9c014fb3f402402c713d59d4a74d663a142e3757b40d97fb2b76b0",
+        "preprocess.py": "6db68824c05b97a0e0eb8bbea1c9ce239dd862cbfd9012a561dd3f390edf2361",
+        "data_modules/circuit_dataset.py": "9190a76aed802331e20914ab0dbba6122167f7fa920c1e7843129e0c98e837c0",
+        "data_modules/netlist2graph.py": "10a4a7757f87ef642eebcb5abb0df63fc9cbdfcdc2306b17938933d4e0c145fd",
+        "data_modules/graph_convertor.py": "c2a0f8b9a2b3fe9d037d23c25a3bb3caeb93774af7272a7ad0263f5e179487ce",
+        "utils/data_utils.py": "62065aaffa976c0301004488cd732cc9cd8a2eff09277cf247d6a3202e084bed",
+        "utils/encoders.py": "ba0f288276b1a18cb7cf7c0ec24e2a0054e906b19208108ef7523cd2243ed767",
+        "models/mlp_classifier.py": "cb9be1e8ec8c8892393b26a9e9c751cc968d7b83dc825fd211e0c551f2d02290",
+        "models/circuit_gnn.py": "de18f31f00fe514a9be06c36356d3467ccc2e5559bb02fff4471197d1daa0dc4",
+        "train/inputs.py": "c18fc1f3777086ef3edfbdc442bafb24bc80ff1534fcd62b54b7e7d44d7afc6c",
+        "train/baseline.py": "2f8d304d85be04f06f8099e89f891cb6108ed9c742567d76c0791895dffac0a7",
+        "train/epochs.py": "e5326d36551c6e4d0e037d31355629c2b8c960346b3e0a36b7efaf8c582a885c",
+        "evaluation/metrics.py": "07d15b07d49b2add57796dc1d75192bab3dc9d16c9729b0cc3339bf0caf93817",
+        "evaluation/plots.py": "3732d3d85486ae9f511b23c13c596d4664acb94e95dba5f0964e749ba8bd077e"
+      },
+      "runtime": {
+        "python": "3.13.13",
+        "device": "cuda",
+        "hardware": "NVIDIA GeForce RTX 5070 Ti",
+        "packages": {
+          "torch": "2.11.0+cu128",
+          "torch-geometric": "2.8.1",
+          "numpy": "2.5.4",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.10.0",
+          "matplotlib": "3.10.9",
+          "joblib": "1.6.0",
+          "PyYAML": "6.0.3",
+          "networkx": "3.7"
+        }
+      },
+      "native_evaluation": {
+        "best_epoch": 184,
+        "training_count": 30400,
+        "val": {
+          "loss": 0.360547810792923,
+          "accuracy": 0.8239473684210527,
+          "n": 3800,
+          "top_1": 0.8239473684210527,
+          "top_2": 0.9555263157894737,
+          "top_3": 1.0,
+          "macro_precision": 0.837568265945257,
+          "macro_recall": 0.8239473684210527,
+          "macro_f1": 0.8280484637185478,
+          "weighted_f1": 0.8280484637185478
+        },
+        "test": {
+          "loss": 0.36031870047251385,
+          "accuracy": 0.82,
+          "n": 3800,
+          "top_1": 0.82,
+          "top_2": 0.9605263157894737,
+          "top_3": 1.0,
+          "macro_precision": 0.8343028335492071,
+          "macro_recall": 0.8200000000000001,
+          "macro_f1": 0.8242896573123475,
+          "weighted_f1": 0.8242896573123476
+        }
+      }
+    },
+    {
+      "model": "GNN-ABC-01",
+      "run": "results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93",
+      "device": "cuda",
+      "hardware": "NVIDIA GeForce RTX 5070 Ti",
+      "kind": "gnn",
+      "seed": 42,
+      "train_n": 30400,
+      "epochs": 58,
+      "best_epoch": 51,
+      "steps_per_epoch": 119,
+      "optimizer_updates": 6902,
+      "updates_at_best": 6069,
+      "estimated_training_seconds": 10114.13,
+      "estimated_run_seconds": 10174.33,
+      "run_created_utc": "2026-12-19T04:40:24.370172+00:00",
+      "best_val_loss": 0.0109074839675112,
+      "last_val_loss": 0.0110639705822656,
+      "best_epoch_train_loss": 0.0153705170358482,
+      "last_train_loss": 0.0144434088743046,
+      "lr_start": 0.001,
+      "lr_final": 1.5625e-05,
+      "lr_schedule": [
+        {
+          "epoch": 1,
+          "lr": 0.001
+        },
+        {
+          "epoch": 21,
+          "lr": 0.0005
+        },
+        {
+          "epoch": 26,
+          "lr": 0.00025
+        },
+        {
+          "epoch": 32,
+          "lr": 0.000125
+        },
+        {
+          "epoch": 37,
+          "lr": 6.25e-05
+        },
+        {
+          "epoch": 50,
+          "lr": 3.125e-05
+        },
+        {
+          "epoch": 56,
+          "lr": 1.5625e-05
+        }
+      ],
+      "uid_sha": {
+        "train": "e49507f0348f6a95888a6cc1651f02ba2538f19e9a9f600b919c513d38c3474c",
+        "val": "90245bbe7296c6d061db5b176caa992eec522d2a1f9c8e619088f50c563b8bc4",
+        "test": "77574f574fdedabbeb84fcefbd587b5c2d68b679efc10f20830f56f29fcd0499"
+      },
+      "checkpoint_sha256": "a94700888289f2f940653f04fcef0778f1f6becb62a8d879f8bb9fc9a929cadc",
+      "scaler_sha256": "7763b6aaf839e36661fc41be1467b5e51548db765bad23d135b60f0360e02d1e",
+      "frozen_scaler_sha256": "2551df322c00662156f8cb6932171a170d90c573832e0ead9879575d09ac6988",
+      "manifest_sha256": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df",
+      "split_sha256": "4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+      "splits_csv_sha256": "0ddc52dd2a0599b0835bc7c3a4cecd9fde48896ee3d65ec2d726a727e5729ad9",
+      "source_sha256": {
+        "prepare_dataset.py": "df6262be8c25c6a7eaa5e96f06cb1107edc7b0cfa12e7b8597d60060bdf4dec8",
+        "ctle_dataset_loader.py": "724be8aa6f9c014fb3f402402c713d59d4a74d663a142e3757b40d97fb2b76b0",
+        "preprocess.py": "6db68824c05b97a0e0eb8bbea1c9ce239dd862cbfd9012a561dd3f390edf2361",
+        "data_modules/circuit_dataset.py": "9190a76aed802331e20914ab0dbba6122167f7fa920c1e7843129e0c98e837c0",
+        "data_modules/netlist2graph.py": "10a4a7757f87ef642eebcb5abb0df63fc9cbdfcdc2306b17938933d4e0c145fd",
+        "data_modules/graph_convertor.py": "c2a0f8b9a2b3fe9d037d23c25a3bb3caeb93774af7272a7ad0263f5e179487ce",
+        "utils/data_utils.py": "62065aaffa976c0301004488cd732cc9cd8a2eff09277cf247d6a3202e084bed",
+        "utils/encoders.py": "ba0f288276b1a18cb7cf7c0ec24e2a0054e906b19208108ef7523cd2243ed767",
+        "models/mlp_classifier.py": "cb9be1e8ec8c8892393b26a9e9c751cc968d7b83dc825fd211e0c551f2d02290",
+        "models/circuit_gnn.py": "de18f31f00fe514a9be06c36356d3467ccc2e5559bb02fff4471197d1daa0dc4",
+        "train/inputs.py": "c18fc1f3777086ef3edfbdc442bafb24bc80ff1534fcd62b54b7e7d44d7afc6c",
+        "train/baseline.py": "2f8d304d85be04f06f8099e89f891cb6108ed9c742567d76c0791895dffac0a7",
+        "train/epochs.py": "e5326d36551c6e4d0e037d31355629c2b8c960346b3e0a36b7efaf8c582a885c",
+        "evaluation/metrics.py": "07d15b07d49b2add57796dc1d75192bab3dc9d16c9729b0cc3339bf0caf93817",
+        "evaluation/plots.py": "3732d3d85486ae9f511b23c13c596d4664acb94e95dba5f0964e749ba8bd077e"
+      },
+      "runtime": {
+        "python": "3.13.13",
+        "device": "cuda",
+        "hardware": "NVIDIA GeForce RTX 5070 Ti",
+        "packages": {
+          "torch": "2.11.0+cu128",
+          "torch-geometric": "2.8.1",
+          "numpy": "2.5.4",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.10.0",
+          "matplotlib": "3.10.9",
+          "joblib": "1.6.0",
+          "PyYAML": "6.0.3",
+          "networkx": "3.7"
+        }
+      },
+      "native_evaluation": {
+        "best_epoch": 51,
+        "training_count": 30400,
+        "val": {
+          "loss": 0.01090748409299474,
+          "normalized_mse": 0.01090748409299474,
+          "n": 3800,
+          "points": 200,
+          "rmse_db": 0.6430533622203113,
+          "mae_db": 0.29750612958315537,
+          "max_abs_db": 17.884228920035433,
+          "mean_sample_rmse_db": 0.3847808334218515,
+          "sample_rmse_p50_db": 0.2301427798872886,
+          "sample_rmse_p90_db": 0.7637333530889499,
+          "sample_rmse_p95_db": 1.195411064334749,
+          "sample_rmse_p99_db": 2.555787021133551,
+          "fraction_rmse_le_0.1_db": 0.008421052631578947,
+          "fraction_rmse_le_0.25_db": 0.5694736842105264,
+          "fraction_rmse_le_0.5_db": 0.8339473684210527,
+          "fraction_rmse_le_1_db": 0.9342105263157895,
+          "fraction_rmse_le_2_db": 0.9836842105263158,
+          "both_crossed": 3457,
+          "mean_frequency_r2": 0.9891043333202599
+        },
+        "test": {
+          "loss": 0.012254443345101257,
+          "normalized_mse": 0.012254443345101257,
+          "n": 3800,
+          "points": 200,
+          "rmse_db": 0.6872672484226395,
+          "mae_db": 0.29276257579067455,
+          "max_abs_db": 28.66798794116994,
+          "mean_sample_rmse_db": 0.38039512502562656,
+          "sample_rmse_p50_db": 0.22372571885136588,
+          "sample_rmse_p90_db": 0.7636891750491457,
+          "sample_rmse_p95_db": 1.1427385966733752,
+          "sample_rmse_p99_db": 2.526728272837794,
+          "fraction_rmse_le_0.1_db": 0.0060526315789473685,
+          "fraction_rmse_le_0.25_db": 0.5873684210526315,
+          "fraction_rmse_le_0.5_db": 0.833421052631579,
+          "fraction_rmse_le_1_db": 0.935,
+          "fraction_rmse_le_2_db": 0.9855263157894737,
+          "both_crossed": 3465,
+          "mean_frequency_r2": 0.9878696645050736
+        }
+      }
+    },
+    {
+      "model": "MLP-01",
+      "run": "results/mlp/MLP-01/run_20261215T032552Z_9258b344",
+      "device": "cpu",
+      "hardware": "AMD64",
+      "kind": "mlp",
+      "seed": 42,
+      "train_n": 16000,
+      "epochs": 200,
+      "best_epoch": 182,
+      "steps_per_epoch": 63,
+      "optimizer_updates": 12600,
+      "updates_at_best": 11466,
+      "estimated_training_seconds": 65.24,
+      "estimated_run_seconds": 66.42,
+      "run_created_utc": "2026-12-15T03:25:52.775280+00:00",
+      "best_val_loss": 0.4032577127218246,
+      "last_val_loss": 0.4158645235002041,
+      "best_epoch_train_loss": 0.4014994563564422,
+      "last_train_loss": 0.4039284449721139,
+      "lr_start": 0.0001,
+      "lr_final": 0.0001,
+      "lr_schedule": [
+        {
+          "epoch": 1,
+          "lr": 0.0001
+        }
+      ],
+      "uid_sha": {
+        "train": "90763f6ef5d468d2dc17529db0d2619878e990b40ad471aec9fbc1dfc4ec0a79",
+        "val": "e39fb851ab80f78c59929b49f5866cf6f0d3e5df2816758e4faf11e95741255c",
+        "test": "ff398d3b767d60ac6eb6093fcffef07c9e5cf68eb246ef1a07ff83fe90e85d2a"
+      },
+      "checkpoint_sha256": "451c2309848b13edb8781187aa24c3a59531e083207a70b9ed7f66e3fe909efb",
+      "scaler_sha256": "909079a18b4ab0d5f05fc352b9871b772ded4eb0f76b1c5c7d19c82044ef2eb5",
+      "frozen_scaler_sha256": "2ef14aafbebd2bb5e77a914b3b1e0be81fd4af954022107e9da8f74500b7267b",
+      "manifest_sha256": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+      "split_sha256": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+      "splits_csv_sha256": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+      "source_sha256": {
+        "prepare_dataset.py": "df6262be8c25c6a7eaa5e96f06cb1107edc7b0cfa12e7b8597d60060bdf4dec8",
+        "ctle_dataset_loader.py": "724be8aa6f9c014fb3f402402c713d59d4a74d663a142e3757b40d97fb2b76b0",
+        "preprocess.py": "6db68824c05b97a0e0eb8bbea1c9ce239dd862cbfd9012a561dd3f390edf2361",
+        "data_modules/circuit_dataset.py": "9190a76aed802331e20914ab0dbba6122167f7fa920c1e7843129e0c98e837c0",
+        "data_modules/netlist2graph.py": "10a4a7757f87ef642eebcb5abb0df63fc9cbdfcdc2306b17938933d4e0c145fd",
+        "data_modules/graph_convertor.py": "c2a0f8b9a2b3fe9d037d23c25a3bb3caeb93774af7272a7ad0263f5e179487ce",
+        "utils/data_utils.py": "62065aaffa976c0301004488cd732cc9cd8a2eff09277cf247d6a3202e084bed",
+        "utils/encoders.py": "ba0f288276b1a18cb7cf7c0ec24e2a0054e906b19208108ef7523cd2243ed767",
+        "models/mlp_classifier.py": "cb9be1e8ec8c8892393b26a9e9c751cc968d7b83dc825fd211e0c551f2d02290",
+        "models/circuit_gnn.py": "de18f31f00fe514a9be06c36356d3467ccc2e5559bb02fff4471197d1daa0dc4",
+        "train/inputs.py": "c18fc1f3777086ef3edfbdc442bafb24bc80ff1534fcd62b54b7e7d44d7afc6c",
+        "train/baseline.py": "2f8d304d85be04f06f8099e89f891cb6108ed9c742567d76c0791895dffac0a7",
+        "train/epochs.py": "e5326d36551c6e4d0e037d31355629c2b8c960346b3e0a36b7efaf8c582a885c",
+        "evaluation/metrics.py": "07d15b07d49b2add57796dc1d75192bab3dc9d16c9729b0cc3339bf0caf93817",
+        "evaluation/plots.py": "3732d3d85486ae9f511b23c13c596d4664acb94e95dba5f0964e749ba8bd077e"
+      },
+      "runtime": {
+        "python": "3.13.13",
+        "device": "cpu",
+        "hardware": "AMD64",
+        "packages": {
+          "torch": "2.11.0",
+          "torch-geometric": "2.8.1",
+          "numpy": "2.4.6",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.10.0",
+          "matplotlib": "3.10.9",
+          "joblib": "1.6.0",
+          "PyYAML": "6.0.3",
+          "networkx": "3.6.1"
+        }
+      },
+      "native_evaluation": {
+        "best_epoch": 182,
+        "training_count": 16000,
+        "val": {
+          "loss": 0.40325771272182465,
+          "accuracy": 0.798,
+          "n": 2000,
+          "top_1": 0.798,
+          "top_2": 0.952,
+          "top_3": 1.0,
+          "macro_precision": 0.8134621398707395,
+          "macro_recall": 0.798,
+          "macro_f1": 0.8025704111975098,
+          "weighted_f1": 0.8025704111975098
+        },
+        "test": {
+          "loss": 0.39510588347911835,
+          "accuracy": 0.801,
+          "n": 2000,
+          "top_1": 0.801,
+          "top_2": 0.9545,
+          "top_3": 1.0,
+          "macro_precision": 0.8162172040004968,
+          "macro_recall": 0.8009999999999999,
+          "macro_f1": 0.8055727003032895,
+          "weighted_f1": 0.8055727003032896
+        }
+      }
+    },
+    {
+      "model": "GNN-01",
+      "run": "results/gnn/GNN-01/run_20261215T032617Z_ab72488b",
+      "device": "cpu",
+      "hardware": "AMD64",
+      "kind": "gnn",
+      "seed": 42,
+      "train_n": 16000,
+      "epochs": 54,
+      "best_epoch": 47,
+      "steps_per_epoch": 63,
+      "optimizer_updates": 3402,
+      "updates_at_best": 2961,
+      "estimated_training_seconds": 2240.48,
+      "estimated_run_seconds": 2273.0,
+      "run_created_utc": "2026-12-15T03:26:17.709954+00:00",
+      "best_val_loss": 0.0149552870467305,
+      "last_val_loss": 0.0151511458158493,
+      "best_epoch_train_loss": 0.0162754495292902,
+      "last_train_loss": 0.0182960229516029,
+      "lr_start": 0.001,
+      "lr_final": 1.5625e-05,
+      "lr_schedule": [
+        {
+          "epoch": 1,
+          "lr": 0.001
+        },
+        {
+          "epoch": 19,
+          "lr": 0.0005
+        },
+        {
+          "epoch": 26,
+          "lr": 0.00025
+        },
+        {
+          "epoch": 33,
+          "lr": 0.000125
+        },
+        {
+          "epoch": 38,
+          "lr": 6.25e-05
+        },
+        {
+          "epoch": 46,
+          "lr": 3.125e-05
+        },
+        {
+          "epoch": 52,
+          "lr": 1.5625e-05
+        }
+      ],
+      "uid_sha": {
+        "train": "90763f6ef5d468d2dc17529db0d2619878e990b40ad471aec9fbc1dfc4ec0a79",
+        "val": "e39fb851ab80f78c59929b49f5866cf6f0d3e5df2816758e4faf11e95741255c",
+        "test": "ff398d3b767d60ac6eb6093fcffef07c9e5cf68eb246ef1a07ff83fe90e85d2a"
+      },
+      "checkpoint_sha256": "9e1faf12a251d4328984ead38be54a5b4b1bf989e8efdcc7f4b5f35c13ced615",
+      "scaler_sha256": "909079a18b4ab0d5f05fc352b9871b772ded4eb0f76b1c5c7d19c82044ef2eb5",
+      "frozen_scaler_sha256": "2ef14aafbebd2bb5e77a914b3b1e0be81fd4af954022107e9da8f74500b7267b",
+      "manifest_sha256": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+      "split_sha256": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+      "splits_csv_sha256": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+      "source_sha256": {
+        "prepare_dataset.py": "df6262be8c25c6a7eaa5e96f06cb1107edc7b0cfa12e7b8597d60060bdf4dec8",
+        "ctle_dataset_loader.py": "724be8aa6f9c014fb3f402402c713d59d4a74d663a142e3757b40d97fb2b76b0",
+        "preprocess.py": "6db68824c05b97a0e0eb8bbea1c9ce239dd862cbfd9012a561dd3f390edf2361",
+        "data_modules/circuit_dataset.py": "9190a76aed802331e20914ab0dbba6122167f7fa920c1e7843129e0c98e837c0",
+        "data_modules/netlist2graph.py": "10a4a7757f87ef642eebcb5abb0df63fc9cbdfcdc2306b17938933d4e0c145fd",
+        "data_modules/graph_convertor.py": "c2a0f8b9a2b3fe9d037d23c25a3bb3caeb93774af7272a7ad0263f5e179487ce",
+        "utils/data_utils.py": "62065aaffa976c0301004488cd732cc9cd8a2eff09277cf247d6a3202e084bed",
+        "utils/encoders.py": "ba0f288276b1a18cb7cf7c0ec24e2a0054e906b19208108ef7523cd2243ed767",
+        "models/mlp_classifier.py": "cb9be1e8ec8c8892393b26a9e9c751cc968d7b83dc825fd211e0c551f2d02290",
+        "models/circuit_gnn.py": "de18f31f00fe514a9be06c36356d3467ccc2e5559bb02fff4471197d1daa0dc4",
+        "train/inputs.py": "c18fc1f3777086ef3edfbdc442bafb24bc80ff1534fcd62b54b7e7d44d7afc6c",
+        "train/baseline.py": "2f8d304d85be04f06f8099e89f891cb6108ed9c742567d76c0791895dffac0a7",
+        "train/epochs.py": "e5326d36551c6e4d0e037d31355629c2b8c960346b3e0a36b7efaf8c582a885c",
+        "evaluation/metrics.py": "07d15b07d49b2add57796dc1d75192bab3dc9d16c9729b0cc3339bf0caf93817",
+        "evaluation/plots.py": "3732d3d85486ae9f511b23c13c596d4664acb94e95dba5f0964e749ba8bd077e"
+      },
+      "runtime": {
+        "python": "3.13.13",
+        "device": "cpu",
+        "hardware": "AMD64",
+        "packages": {
+          "torch": "2.11.0",
+          "torch-geometric": "2.8.1",
+          "numpy": "2.4.6",
+          "pandas": "2.3.3",
+          "scikit-learn": "1.10.0",
+          "matplotlib": "3.10.9",
+          "joblib": "1.6.0",
+          "PyYAML": "6.0.3",
+          "networkx": "3.6.1"
+        }
+      },
+      "native_evaluation": {
+        "best_epoch": 47,
+        "training_count": 16000,
+        "val": {
+          "loss": 0.014955287046730518,
+          "normalized_mse": 0.014955287046730518,
+          "n": 2000,
+          "points": 200,
+          "rmse_db": 0.75606143740763,
+          "mae_db": 0.3666133732906398,
+          "max_abs_db": 14.439258345463529,
+          "mean_sample_rmse_db": 0.4654090474856865,
+          "sample_rmse_p50_db": 0.2934876575540236,
+          "sample_rmse_p90_db": 0.9051883253596813,
+          "sample_rmse_p95_db": 1.2861433593303533,
+          "sample_rmse_p99_db": 2.553493847788477,
+          "fraction_rmse_le_0.1_db": 0.0,
+          "fraction_rmse_le_0.25_db": 0.3515,
+          "fraction_rmse_le_0.5_db": 0.786,
+          "fraction_rmse_le_1_db": 0.9145,
+          "fraction_rmse_le_2_db": 0.98,
+          "both_crossed": 1833,
+          "mean_frequency_r2": 0.9844727026025424
+        },
+        "test": {
+          "loss": 0.015859565943479537,
+          "normalized_mse": 0.015859565943479537,
+          "n": 2000,
+          "points": 200,
+          "rmse_db": 0.781428771729183,
+          "mae_db": 0.3606324673576831,
+          "max_abs_db": 27.723431706270098,
+          "mean_sample_rmse_db": 0.4583153774334795,
+          "sample_rmse_p50_db": 0.2930456161619447,
+          "sample_rmse_p90_db": 0.8410523653767786,
+          "sample_rmse_p95_db": 1.2607733732821444,
+          "sample_rmse_p99_db": 2.3676948370640885,
+          "fraction_rmse_le_0.1_db": 0.0,
+          "fraction_rmse_le_0.25_db": 0.344,
+          "fraction_rmse_le_0.5_db": 0.772,
+          "fraction_rmse_le_1_db": 0.922,
+          "fraction_rmse_le_2_db": 0.9845,
+          "both_crossed": 1839,
+          "mean_frequency_r2": 0.9843839630135314
+        }
+      }
+    }
+  ],
+  "dataset_lock": {
+    "version": "ctle-4abc-development-1",
+    "manifest_sha256": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df",
+    "split_sha256": "4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+    "splits_csv_sha256": "0ddc52dd2a0599b0835bc7c3a4cecd9fde48896ee3d65ec2d726a727e5729ad9"
+  },
+  "path_flags_source": "../Inverse-main/reports/stage4c_analysis/CTLE-Path/tables/historical_validation_errors.csv",
+  "path_flags_sha256": "cbcc403fd30ae542a4c6ae5d0977ff30ed756662c16c1218b660548288c61e36",
+  "analysis_script": "evaluation/abc_baseline_analysis.py",
+  "historical_uid_alignment": {
+    "train": 16000,
+    "validation": 2000,
+    "development_test": 2000,
+    "equal_evaluation_labels": true,
+    "equal_truth_200_and_1201": true
+  },
+  "bootstrap": {
+    "seed": 42,
+    "n": 2000,
+    "interval": "paired percentile 95% on fixed validation UIDs"
+  },
+  "gnn_execution": {
+    "finished_utc": "2026-12-19T07:30:01.1976450Z",
+    "wall_seconds": 10183.5206633,
+    "started_utc": "2026-12-19T04:40:17.6769817Z",
+    "exit_code": 0
+  }
+}

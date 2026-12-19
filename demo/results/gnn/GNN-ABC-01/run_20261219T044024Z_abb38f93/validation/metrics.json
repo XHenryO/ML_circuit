@@ -1,0 +1,21 @@
+{
+  "loss": 0.01090748409299474,
+  "normalized_mse": 0.01090748409299474,
+  "n": 3800,
+  "points": 200,
+  "rmse_db": 0.6430533622203113,
+  "mae_db": 0.29750612958315537,
+  "max_abs_db": 17.884228920035433,
+  "mean_sample_rmse_db": 0.3847808334218515,
+  "sample_rmse_p50_db": 0.2301427798872886,
+  "sample_rmse_p90_db": 0.7637333530889499,
+  "sample_rmse_p95_db": 1.195411064334749,
+  "sample_rmse_p99_db": 2.555787021133551,
+  "fraction_rmse_le_0.1_db": 0.008421052631578947,
+  "fraction_rmse_le_0.25_db": 0.5694736842105264,
+  "fraction_rmse_le_0.5_db": 0.8339473684210527,
+  "fraction_rmse_le_1_db": 0.9342105263157895,
+  "fraction_rmse_le_2_db": 0.9836842105263158,
+  "both_crossed": 3457,
+  "mean_frequency_r2": 0.9891043333202599
+}

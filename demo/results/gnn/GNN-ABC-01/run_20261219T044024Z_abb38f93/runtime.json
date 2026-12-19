@@ -1,0 +1,16 @@
+{
+  "python": "3.13.13",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 5070 Ti",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "torch-geometric": "2.8.1",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.10.9",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.3",
+    "networkx": "3.7"
+  }
+}
