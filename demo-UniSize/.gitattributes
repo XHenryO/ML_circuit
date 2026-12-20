@@ -1,0 +1,3 @@
+*.py text eol=lf
+models/mlp_classifier.py -text
+configs/dataset_4abc.lock.json -text

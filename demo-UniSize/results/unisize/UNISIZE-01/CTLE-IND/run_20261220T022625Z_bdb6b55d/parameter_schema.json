@@ -1,0 +1,464 @@
+{
+  "topology": "CTLE-IND",
+  "bindings": {
+    "w_finger_m": [
+      "M2.w",
+      "M3.w"
+    ],
+    "l_m": [
+      "M2.l",
+      "M3.l"
+    ],
+    "rl_ohm": [
+      "RL2.r",
+      "RL1.r"
+    ],
+    "rs_ohm": [
+      "RS.r"
+    ],
+    "cs_f": [
+      "CS.c"
+    ],
+    "ibias_a": [
+      "I9.dc",
+      "I8.dc"
+    ],
+    "ind_h": [
+      "L1.l",
+      "L0.l"
+    ]
+  },
+  "sampling_boxes": {
+    "4A/global_lhs": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        600
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        2e-10,
+        3.6e-09
+      ]
+    ],
+    "4A/high_frequency_extension": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        110
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        2e-10,
+        3e-10
+      ]
+    ],
+    "4A/high_frequency_tradeoff": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        110
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        3e-10,
+        4e-10
+      ]
+    ],
+    "4A/high_frequency_transition": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        110
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        4e-10,
+        5.5e-10
+      ]
+    ],
+    "4A/high_peaking": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        160
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        2.2e-09,
+        3.6e-09
+      ]
+    ],
+    "4B/global_lhs": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        600
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        2e-10,
+        3.6e-09
+      ]
+    ],
+    "4B/high_frequency_extension": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        110
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        2e-10,
+        3e-10
+      ]
+    ],
+    "4B/high_frequency_tradeoff": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        110
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        3e-10,
+        4e-10
+      ]
+    ],
+    "4B/high_frequency_transition": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        110
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        4e-10,
+        5.5e-10
+      ]
+    ],
+    "4B/high_peaking": [
+      [
+        3e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        2.16e-07
+      ],
+      [
+        75,
+        160
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        2.2e-09,
+        3.6e-09
+      ]
+    ],
+    "4B/midband_gain_tradeoff": [
+      [
+        8e-07,
+        2.7e-06
+      ],
+      [
+        3e-08,
+        1.2e-07
+      ],
+      [
+        75,
+        180
+      ],
+      [
+        50,
+        1000
+      ],
+      [
+        1e-14,
+        3e-13
+      ],
+      [
+        0.0001,
+        0.0015
+      ],
+      [
+        4e-10,
+        9e-10
+      ]
+    ]
+  },
+  "order": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "lhs_linear",
+      "step": 1e-08,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "lhs_linear",
+      "step": 1e-09,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 75,
+      "max": 600,
+      "distribution": "lhs_log",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 1000,
+      "distribution": "lhs_log",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 3e-13,
+      "distribution": "lhs_log",
+      "unit": "F",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "lhs_log",
+      "unit": "A",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ind_h",
+      "netlist": "IND",
+      "distribution": "lhs_log",
+      "min": 2e-10,
+      "max": 3.6e-09,
+      "unit": "H",
+      "sampling_scale": "log"
+    }
+  ],
+  "template_sha256": "665c2bb9950b902d6f8958895e22ebf97fdcfb30023c0c74656ce1f665132b91",
+  "fixed": {
+    "Vdd": 0.9,
+    "Vin": 0.5,
+    "Vdc": 0.5,
+    "CL": 4e-14
+  },
+  "mos": {
+    "number_of_fingers": 8,
+    "multiplicity": 1,
+    "mos_cell": "nmos_rf_ulvt_nw"
+  },
+  "conditions": {
+    "phase_plus_deg": 0,
+    "phase_minus_deg": 180,
+    "corner": "TT",
+    "temperature_c": 27,
+    "points_per_decade": 200
+  },
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  }
+}

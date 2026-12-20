@@ -1,0 +1,1678 @@
+{
+  "cpu": {
+    "SD-CTLE": {
+      "parameters": 1764166,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 9.118207931518555,
+        "input.0.bias": 0.827161967754364,
+        "blocks.0.branch.0.norm.weight": 0.13338586688041687,
+        "blocks.0.branch.0.norm.bias": 0.18033261597156525,
+        "blocks.0.branch.0.mix.weight": 4.971121311187744,
+        "blocks.0.branch.0.base.weight": 1.1073248386383057,
+        "blocks.0.branch.0.base.bias": 0.24928563833236694,
+        "blocks.0.branch.2.norm.weight": 0.12473341822624207,
+        "blocks.0.branch.2.norm.bias": 0.17307810485363007,
+        "blocks.0.branch.2.mix.weight": 4.977293968200684,
+        "blocks.0.branch.2.base.weight": 1.2310047149658203,
+        "blocks.0.branch.2.base.bias": 0.25715136528015137,
+        "blocks.0.branch.3.weight": 0.1449066400527954,
+        "blocks.0.branch.3.bias": 0.15401507914066315,
+        "blocks.0.attention.in_proj_weight": 0.7312447428703308,
+        "blocks.0.attention.in_proj_bias": 0.6323013305664062,
+        "blocks.0.attention.out_proj.weight": 0.4978927671909332,
+        "blocks.0.attention.out_proj.bias": 0.7935354113578796,
+        "blocks.1.branch.0.weight": 8.436379432678223,
+        "blocks.1.branch.0.bias": 1.5961955785751343,
+        "blocks.1.branch.2.weight": 9.39153003692627,
+        "blocks.1.branch.2.bias": 4.603695869445801,
+        "blocks.1.branch.3.weight": 0.4516342580318451,
+        "blocks.1.branch.3.bias": 0.40333011746406555,
+        "blocks.2.branch.0.weight": 8.27382755279541,
+        "blocks.2.branch.0.bias": 0.607489287853241,
+        "blocks.2.branch.2.weight": 10.068856239318848,
+        "blocks.2.branch.2.bias": 1.8182804584503174,
+        "blocks.2.branch.3.weight": 0.3870970606803894,
+        "blocks.2.branch.3.bias": 0.42518946528434753,
+        "blocks.3.branch.0.weight": 9.700847625732422,
+        "blocks.3.branch.0.bias": 0.5126850008964539,
+        "blocks.3.branch.2.weight": 10.29123592376709,
+        "blocks.3.branch.2.bias": 1.382533073425293,
+        "blocks.3.branch.3.weight": 0.3539675772190094,
+        "blocks.3.branch.3.bias": 0.3948114514350891,
+        "blocks.4.branch.0.weight": 9.74398136138916,
+        "blocks.4.branch.0.bias": 0.41386693716049194,
+        "blocks.4.branch.2.weight": 12.022547721862793,
+        "blocks.4.branch.2.bias": 1.2981055974960327,
+        "blocks.4.branch.3.weight": 0.4239293336868286,
+        "blocks.4.branch.3.bias": 0.4325864613056183,
+        "output.weight": 24.667030334472656,
+        "output.bias": 0.9334192276000977
+      },
+      "qkv_norm": [
+        0.3642967641353607,
+        0.3408469259738922,
+        0.5346308946609497
+      ],
+      "rbf_active": [
+        0.9998779296875,
+        0.9998779296875
+      ],
+      "batch_delta": 4.76837158203125e-07,
+      "attention_std": 0.029435504227876663,
+      "single_token_weight": 1,
+      "initial": 2.5338666439056396,
+      "final": 0.2671251595020294,
+      "steps": 12,
+      "reload_delta": 0.0
+    },
+    "CTLE-IND": {
+      "parameters": 1764423,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 8.29394245147705,
+        "input.0.bias": 1.0535320043563843,
+        "blocks.0.branch.0.norm.weight": 0.136127308011055,
+        "blocks.0.branch.0.norm.bias": 0.16709747910499573,
+        "blocks.0.branch.0.mix.weight": 4.904204845428467,
+        "blocks.0.branch.0.base.weight": 0.7666049003601074,
+        "blocks.0.branch.0.base.bias": 0.23805226385593414,
+        "blocks.0.branch.2.norm.weight": 0.10556194186210632,
+        "blocks.0.branch.2.norm.bias": 0.13901051878929138,
+        "blocks.0.branch.2.mix.weight": 4.112477779388428,
+        "blocks.0.branch.2.base.weight": 0.9310266375541687,
+        "blocks.0.branch.2.base.bias": 0.20654407143592834,
+        "blocks.0.branch.3.weight": 0.10892544686794281,
+        "blocks.0.branch.3.bias": 0.11568570137023926,
+        "blocks.0.attention.in_proj_weight": 0.5376126170158386,
+        "blocks.0.attention.in_proj_bias": 0.35026633739471436,
+        "blocks.0.attention.out_proj.weight": 0.5281959176063538,
+        "blocks.0.attention.out_proj.bias": 0.7569341659545898,
+        "blocks.1.branch.0.weight": 7.27389669418335,
+        "blocks.1.branch.0.bias": 1.7521017789840698,
+        "blocks.1.branch.2.weight": 9.077589988708496,
+        "blocks.1.branch.2.bias": 5.892493724822998,
+        "blocks.1.branch.3.weight": 0.46922099590301514,
+        "blocks.1.branch.3.bias": 0.4138140082359314,
+        "blocks.2.branch.0.weight": 7.878116130828857,
+        "blocks.2.branch.0.bias": 0.6299452185630798,
+        "blocks.2.branch.2.weight": 10.123209953308105,
+        "blocks.2.branch.2.bias": 1.974183440208435,
+        "blocks.2.branch.3.weight": 0.38853421807289124,
+        "blocks.2.branch.3.bias": 0.41100478172302246,
+        "blocks.3.branch.0.weight": 9.62602710723877,
+        "blocks.3.branch.0.bias": 0.5360746383666992,
+        "blocks.3.branch.2.weight": 10.338888168334961,
+        "blocks.3.branch.2.bias": 1.420143723487854,
+        "blocks.3.branch.3.weight": 0.401807963848114,
+        "blocks.3.branch.3.bias": 0.4070727527141571,
+        "blocks.4.branch.0.weight": 10.185378074645996,
+        "blocks.4.branch.0.bias": 0.45602425932884216,
+        "blocks.4.branch.2.weight": 11.324366569519043,
+        "blocks.4.branch.2.bias": 1.2880293130874634,
+        "blocks.4.branch.3.weight": 0.37215784192085266,
+        "blocks.4.branch.3.bias": 0.4180985987186432,
+        "output.weight": 21.720317840576172,
+        "output.bias": 0.8513380885124207
+      },
+      "qkv_norm": [
+        0.3334093689918518,
+        0.2470734715461731,
+        0.34178972244262695
+      ],
+      "rbf_active": [
+        1.0,
+        0.999267578125
+      ],
+      "batch_delta": 4.76837158203125e-07,
+      "attention_std": 0.02940901555120945,
+      "single_token_weight": 1,
+      "initial": 2.418837785720825,
+      "final": 0.30227774381637573,
+      "steps": 12,
+      "reload_delta": 0.0
+    },
+    "CTLE-RC": {
+      "parameters": 1764680,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 7.905653476715088,
+        "input.0.bias": 0.8349498510360718,
+        "blocks.0.branch.0.norm.weight": 0.11873504519462585,
+        "blocks.0.branch.0.norm.bias": 0.1614907830953598,
+        "blocks.0.branch.0.mix.weight": 4.624267101287842,
+        "blocks.0.branch.0.base.weight": 0.8165976405143738,
+        "blocks.0.branch.0.base.bias": 0.2346842736005783,
+        "blocks.0.branch.2.norm.weight": 0.11398559808731079,
+        "blocks.0.branch.2.norm.bias": 0.1552354395389557,
+        "blocks.0.branch.2.mix.weight": 4.718636989593506,
+        "blocks.0.branch.2.base.weight": 1.086104154586792,
+        "blocks.0.branch.2.base.bias": 0.2464175522327423,
+        "blocks.0.branch.3.weight": 0.12504242360591888,
+        "blocks.0.branch.3.bias": 0.14125272631645203,
+        "blocks.0.attention.in_proj_weight": 0.714184045791626,
+        "blocks.0.attention.in_proj_bias": 0.6262431144714355,
+        "blocks.0.attention.out_proj.weight": 0.6211791634559631,
+        "blocks.0.attention.out_proj.bias": 0.9913618564605713,
+        "blocks.1.branch.0.weight": 7.534278869628906,
+        "blocks.1.branch.0.bias": 1.6926621198654175,
+        "blocks.1.branch.2.weight": 9.211788177490234,
+        "blocks.1.branch.2.bias": 5.396177291870117,
+        "blocks.1.branch.3.weight": 0.43229690194129944,
+        "blocks.1.branch.3.bias": 0.4181697368621826,
+        "blocks.2.branch.0.weight": 8.021524429321289,
+        "blocks.2.branch.0.bias": 0.6375471353530884,
+        "blocks.2.branch.2.weight": 10.200785636901855,
+        "blocks.2.branch.2.bias": 1.945250391960144,
+        "blocks.2.branch.3.weight": 0.42280063033103943,
+        "blocks.2.branch.3.bias": 0.431702196598053,
+        "blocks.3.branch.0.weight": 9.600454330444336,
+        "blocks.3.branch.0.bias": 0.5384105443954468,
+        "blocks.3.branch.2.weight": 10.474461555480957,
+        "blocks.3.branch.2.bias": 1.4259798526763916,
+        "blocks.3.branch.3.weight": 0.4231906831264496,
+        "blocks.3.branch.3.bias": 0.4214159846305847,
+        "blocks.4.branch.0.weight": 10.358186721801758,
+        "blocks.4.branch.0.bias": 0.4606080651283264,
+        "blocks.4.branch.2.weight": 11.562545776367188,
+        "blocks.4.branch.2.bias": 1.3004329204559326,
+        "blocks.4.branch.3.weight": 0.38876691460609436,
+        "blocks.4.branch.3.bias": 0.4368344247341156,
+        "output.weight": 22.793346405029297,
+        "output.bias": 0.8854908347129822
+      },
+      "qkv_norm": [
+        0.37341195344924927,
+        0.33279019594192505,
+        0.5097774267196655
+      ],
+      "rbf_active": [
+        0.9996337890625,
+        1.0
+      ],
+      "batch_delta": 9.238719940185547e-07,
+      "attention_std": 0.029990268871188164,
+      "single_token_weight": 1,
+      "initial": 2.690485715866089,
+      "final": 0.3431631028652191,
+      "steps": 12,
+      "reload_delta": 0.0
+    },
+    "CTLE-Path": {
+      "parameters": 1765451,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 5.677249431610107,
+        "input.0.bias": 0.6149840354919434,
+        "blocks.0.branch.0.norm.weight": 0.08357486873865128,
+        "blocks.0.branch.0.norm.bias": 0.10883975774049759,
+        "blocks.0.branch.0.mix.weight": 3.0622847080230713,
+        "blocks.0.branch.0.base.weight": 0.5620584487915039,
+        "blocks.0.branch.0.base.bias": 0.14433860778808594,
+        "blocks.0.branch.2.norm.weight": 0.0648449957370758,
+        "blocks.0.branch.2.norm.bias": 0.08337549865245819,
+        "blocks.0.branch.2.mix.weight": 2.6315762996673584,
+        "blocks.0.branch.2.base.weight": 0.646515429019928,
+        "blocks.0.branch.2.base.bias": 0.13014213740825653,
+        "blocks.0.branch.3.weight": 0.06945597380399704,
+        "blocks.0.branch.3.bias": 0.07430987805128098,
+        "blocks.0.attention.in_proj_weight": 0.3862876296043396,
+        "blocks.0.attention.in_proj_bias": 0.28148531913757324,
+        "blocks.0.attention.out_proj.weight": 0.3954189717769623,
+        "blocks.0.attention.out_proj.bias": 0.51788330078125,
+        "blocks.1.branch.0.weight": 5.605627536773682,
+        "blocks.1.branch.0.bias": 1.2603983879089355,
+        "blocks.1.branch.2.weight": 6.605592727661133,
+        "blocks.1.branch.2.bias": 3.911865711212158,
+        "blocks.1.branch.3.weight": 0.2925744354724884,
+        "blocks.1.branch.3.bias": 0.2901330888271332,
+        "blocks.2.branch.0.weight": 5.483790874481201,
+        "blocks.2.branch.0.bias": 0.4398278594017029,
+        "blocks.2.branch.2.weight": 6.911762237548828,
+        "blocks.2.branch.2.bias": 1.3618253469467163,
+        "blocks.2.branch.3.weight": 0.2860341966152191,
+        "blocks.2.branch.3.bias": 0.29386717081069946,
+        "blocks.3.branch.0.weight": 6.478715896606445,
+        "blocks.3.branch.0.bias": 0.36405542492866516,
+        "blocks.3.branch.2.weight": 6.784885406494141,
+        "blocks.3.branch.2.bias": 0.9308493733406067,
+        "blocks.3.branch.3.weight": 0.2786756753921509,
+        "blocks.3.branch.3.bias": 0.2734780013561249,
+        "blocks.4.branch.0.weight": 6.75495719909668,
+        "blocks.4.branch.0.bias": 0.2995245158672333,
+        "blocks.4.branch.2.weight": 7.753720760345459,
+        "blocks.4.branch.2.bias": 0.8589730262756348,
+        "blocks.4.branch.3.weight": 0.269338458776474,
+        "blocks.4.branch.3.bias": 0.2956715226173401,
+        "output.weight": 15.597761154174805,
+        "output.bias": 0.6038585305213928
+      },
+      "qkv_norm": [
+        0.171686589717865,
+        0.19776879251003265,
+        0.28395316004753113
+      ],
+      "rbf_active": [
+        1.0,
+        0.9990234375
+      ],
+      "batch_delta": 9.5367431640625e-07,
+      "attention_std": 0.02971414104104042,
+      "single_token_weight": 1,
+      "initial": 2.1395609378814697,
+      "final": 0.42815396189689636,
+      "steps": 12,
+      "reload_delta": 0.0
+    }
+  },
+  "cuda": {
+    "SD-CTLE": {
+      "parameters": 1764166,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 9.105413436889648,
+        "input.0.bias": 0.7965661883354187,
+        "blocks.0.branch.0.norm.weight": 0.1305612474679947,
+        "blocks.0.branch.0.norm.bias": 0.1790744811296463,
+        "blocks.0.branch.0.mix.weight": 4.9874067306518555,
+        "blocks.0.branch.0.base.weight": 1.1277563571929932,
+        "blocks.0.branch.0.base.bias": 0.2496885359287262,
+        "blocks.0.branch.2.norm.weight": 0.1209283173084259,
+        "blocks.0.branch.2.norm.bias": 0.16716524958610535,
+        "blocks.0.branch.2.mix.weight": 4.804986953735352,
+        "blocks.0.branch.2.base.weight": 1.1978343725204468,
+        "blocks.0.branch.2.base.bias": 0.2467392235994339,
+        "blocks.0.branch.3.weight": 0.14045196771621704,
+        "blocks.0.branch.3.bias": 0.1482134610414505,
+        "blocks.0.attention.in_proj_weight": 0.7132051587104797,
+        "blocks.0.attention.in_proj_bias": 0.6305480003356934,
+        "blocks.0.attention.out_proj.weight": 0.4958271384239197,
+        "blocks.0.attention.out_proj.bias": 0.7997581362724304,
+        "blocks.1.branch.0.weight": 8.42210578918457,
+        "blocks.1.branch.0.bias": 1.5945205688476562,
+        "blocks.1.branch.2.weight": 9.282890319824219,
+        "blocks.1.branch.2.bias": 4.526847839355469,
+        "blocks.1.branch.3.weight": 0.43791303038597107,
+        "blocks.1.branch.3.bias": 0.3981105387210846,
+        "blocks.2.branch.0.weight": 8.320389747619629,
+        "blocks.2.branch.0.bias": 0.6115244626998901,
+        "blocks.2.branch.2.weight": 10.076480865478516,
+        "blocks.2.branch.2.bias": 1.8144136667251587,
+        "blocks.2.branch.3.weight": 0.39308860898017883,
+        "blocks.2.branch.3.bias": 0.4226016104221344,
+        "blocks.3.branch.0.weight": 9.675067901611328,
+        "blocks.3.branch.0.bias": 0.5118752121925354,
+        "blocks.3.branch.2.weight": 10.215229988098145,
+        "blocks.3.branch.2.bias": 1.3729768991470337,
+        "blocks.3.branch.3.weight": 0.34808066487312317,
+        "blocks.3.branch.3.bias": 0.3920382559299469,
+        "blocks.4.branch.0.weight": 9.776268005371094,
+        "blocks.4.branch.0.bias": 0.41559264063835144,
+        "blocks.4.branch.2.weight": 11.99896240234375,
+        "blocks.4.branch.2.bias": 1.2997796535491943,
+        "blocks.4.branch.3.weight": 0.42368873953819275,
+        "blocks.4.branch.3.bias": 0.4312073290348053,
+        "output.weight": 24.641952514648438,
+        "output.bias": 0.9337652325630188
+      },
+      "qkv_norm": [
+        0.35103631019592285,
+        0.3336936831474304,
+        0.5235299468040466
+      ],
+      "rbf_active": [
+        0.9998779296875,
+        0.9998779296875
+      ],
+      "batch_delta": 6.854534149169922e-07,
+      "attention_std": 0.029435502365231514,
+      "single_token_weight": 1,
+      "initial": 2.5338666439056396,
+      "final": 0.26739320158958435,
+      "steps": 12,
+      "reload_delta": 0.0
+    },
+    "CTLE-IND": {
+      "parameters": 1764423,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 7.991374492645264,
+        "input.0.bias": 0.9763034582138062,
+        "blocks.0.branch.0.norm.weight": 0.13360200822353363,
+        "blocks.0.branch.0.norm.bias": 0.1630754917860031,
+        "blocks.0.branch.0.mix.weight": 4.827108860015869,
+        "blocks.0.branch.0.base.weight": 0.7658262252807617,
+        "blocks.0.branch.0.base.bias": 0.2346847802400589,
+        "blocks.0.branch.2.norm.weight": 0.10481979697942734,
+        "blocks.0.branch.2.norm.bias": 0.14635005593299866,
+        "blocks.0.branch.2.mix.weight": 4.084613800048828,
+        "blocks.0.branch.2.base.weight": 0.9241638779640198,
+        "blocks.0.branch.2.base.bias": 0.2058914452791214,
+        "blocks.0.branch.3.weight": 0.11344557255506516,
+        "blocks.0.branch.3.bias": 0.11724183708429337,
+        "blocks.0.attention.in_proj_weight": 0.5387576818466187,
+        "blocks.0.attention.in_proj_bias": 0.3527858257293701,
+        "blocks.0.attention.out_proj.weight": 0.5452101826667786,
+        "blocks.0.attention.out_proj.bias": 0.7701672315597534,
+        "blocks.1.branch.0.weight": 7.255677700042725,
+        "blocks.1.branch.0.bias": 1.767104148864746,
+        "blocks.1.branch.2.weight": 9.039651870727539,
+        "blocks.1.branch.2.bias": 5.83958101272583,
+        "blocks.1.branch.3.weight": 0.4560171663761139,
+        "blocks.1.branch.3.bias": 0.40956777334213257,
+        "blocks.2.branch.0.weight": 8.03513240814209,
+        "blocks.2.branch.0.bias": 0.6452993154525757,
+        "blocks.2.branch.2.weight": 10.153738021850586,
+        "blocks.2.branch.2.bias": 1.9837150573730469,
+        "blocks.2.branch.3.weight": 0.39193251729011536,
+        "blocks.2.branch.3.bias": 0.41242626309394836,
+        "blocks.3.branch.0.weight": 9.678297996520996,
+        "blocks.3.branch.0.bias": 0.5398051738739014,
+        "blocks.3.branch.2.weight": 10.32728099822998,
+        "blocks.3.branch.2.bias": 1.4211878776550293,
+        "blocks.3.branch.3.weight": 0.39814871549606323,
+        "blocks.3.branch.3.bias": 0.40689727663993835,
+        "blocks.4.branch.0.weight": 10.147345542907715,
+        "blocks.4.branch.0.bias": 0.45553910732269287,
+        "blocks.4.branch.2.weight": 11.29665470123291,
+        "blocks.4.branch.2.bias": 1.2914209365844727,
+        "blocks.4.branch.3.weight": 0.37264981865882874,
+        "blocks.4.branch.3.bias": 0.4169151484966278,
+        "output.weight": 21.67329978942871,
+        "output.bias": 0.850883960723877
+      },
+      "qkv_norm": [
+        0.34113141894340515,
+        0.23690633475780487,
+        0.3431684672832489
+      ],
+      "rbf_active": [
+        1.0,
+        0.999267578125
+      ],
+      "batch_delta": 3.725290298461914e-07,
+      "attention_std": 0.0294090136885643,
+      "single_token_weight": 1,
+      "initial": 2.4188380241394043,
+      "final": 0.30420953035354614,
+      "steps": 12,
+      "reload_delta": 0.0
+    },
+    "CTLE-RC": {
+      "parameters": 1764680,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 7.93818998336792,
+        "input.0.bias": 0.8781573176383972,
+        "blocks.0.branch.0.norm.weight": 0.12303207069635391,
+        "blocks.0.branch.0.norm.bias": 0.15796096622943878,
+        "blocks.0.branch.0.mix.weight": 4.628302574157715,
+        "blocks.0.branch.0.base.weight": 0.8090736865997314,
+        "blocks.0.branch.0.base.bias": 0.23579135537147522,
+        "blocks.0.branch.2.norm.weight": 0.11182042211294174,
+        "blocks.0.branch.2.norm.bias": 0.15040913224220276,
+        "blocks.0.branch.2.mix.weight": 4.390234470367432,
+        "blocks.0.branch.2.base.weight": 1.0123233795166016,
+        "blocks.0.branch.2.base.bias": 0.22803790867328644,
+        "blocks.0.branch.3.weight": 0.12055010348558426,
+        "blocks.0.branch.3.bias": 0.13151422142982483,
+        "blocks.0.attention.in_proj_weight": 0.6837044954299927,
+        "blocks.0.attention.in_proj_bias": 0.5661211013793945,
+        "blocks.0.attention.out_proj.weight": 0.6281502842903137,
+        "blocks.0.attention.out_proj.bias": 1.011959433555603,
+        "blocks.1.branch.0.weight": 7.597488880157471,
+        "blocks.1.branch.0.bias": 1.7259517908096313,
+        "blocks.1.branch.2.weight": 9.276651382446289,
+        "blocks.1.branch.2.bias": 5.51913595199585,
+        "blocks.1.branch.3.weight": 0.42220640182495117,
+        "blocks.1.branch.3.bias": 0.4227284789085388,
+        "blocks.2.branch.0.weight": 7.999026775360107,
+        "blocks.2.branch.0.bias": 0.638630747795105,
+        "blocks.2.branch.2.weight": 10.289437294006348,
+        "blocks.2.branch.2.bias": 1.967256784439087,
+        "blocks.2.branch.3.weight": 0.41688358783721924,
+        "blocks.2.branch.3.bias": 0.43169307708740234,
+        "blocks.3.branch.0.weight": 9.737884521484375,
+        "blocks.3.branch.0.bias": 0.5485746264457703,
+        "blocks.3.branch.2.weight": 10.581417083740234,
+        "blocks.3.branch.2.bias": 1.4445654153823853,
+        "blocks.3.branch.3.weight": 0.42728617787361145,
+        "blocks.3.branch.3.bias": 0.42449772357940674,
+        "blocks.4.branch.0.weight": 10.486586570739746,
+        "blocks.4.branch.0.bias": 0.46721208095550537,
+        "blocks.4.branch.2.weight": 11.608088493347168,
+        "blocks.4.branch.2.bias": 1.3099186420440674,
+        "blocks.4.branch.3.weight": 0.39073941111564636,
+        "blocks.4.branch.3.bias": 0.43798738718032837,
+        "output.weight": 22.74821662902832,
+        "output.bias": 0.8841544389724731
+      },
+      "qkv_norm": [
+        0.36567357182502747,
+        0.32440468668937683,
+        0.47801288962364197
+      ],
+      "rbf_active": [
+        0.9996337890625,
+        1.0
+      ],
+      "batch_delta": 4.76837158203125e-07,
+      "attention_std": 0.029990268871188164,
+      "single_token_weight": 1,
+      "initial": 2.690485715866089,
+      "final": 0.3405910134315491,
+      "steps": 12,
+      "reload_delta": 0.0
+    },
+    "CTLE-Path": {
+      "parameters": 1765451,
+      "shapes": {
+        "input": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.0.attention": [
+          [
+            1,
+            16,
+            16
+          ],
+          [
+            32,
+            16,
+            16
+          ]
+        ],
+        "blocks.0": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.1": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.2": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4.branch.3": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ],
+        "blocks.4": [
+          [
+            1,
+            256
+          ],
+          [
+            32,
+            256
+          ]
+        ]
+      },
+      "grad_norm": {
+        "input.0.weight": 5.817941188812256,
+        "input.0.bias": 0.6251384615898132,
+        "blocks.0.branch.0.norm.weight": 0.08091190457344055,
+        "blocks.0.branch.0.norm.bias": 0.10266571491956711,
+        "blocks.0.branch.0.mix.weight": 2.893928050994873,
+        "blocks.0.branch.0.base.weight": 0.5320336222648621,
+        "blocks.0.branch.0.base.bias": 0.13620561361312866,
+        "blocks.0.branch.2.norm.weight": 0.060510601848363876,
+        "blocks.0.branch.2.norm.bias": 0.0767323300242424,
+        "blocks.0.branch.2.mix.weight": 2.398960828781128,
+        "blocks.0.branch.2.base.weight": 0.5959523916244507,
+        "blocks.0.branch.2.base.bias": 0.11706294864416122,
+        "blocks.0.branch.3.weight": 0.0652778297662735,
+        "blocks.0.branch.3.bias": 0.06849229335784912,
+        "blocks.0.attention.in_proj_weight": 0.38493219017982483,
+        "blocks.0.attention.in_proj_bias": 0.20711752772331238,
+        "blocks.0.attention.out_proj.weight": 0.3841678202152252,
+        "blocks.0.attention.out_proj.bias": 0.4881933927536011,
+        "blocks.1.branch.0.weight": 5.7462544441223145,
+        "blocks.1.branch.0.bias": 1.2958269119262695,
+        "blocks.1.branch.2.weight": 6.68827486038208,
+        "blocks.1.branch.2.bias": 3.9566853046417236,
+        "blocks.1.branch.3.weight": 0.2955605387687683,
+        "blocks.1.branch.3.bias": 0.2946983277797699,
+        "blocks.2.branch.0.weight": 5.522720813751221,
+        "blocks.2.branch.0.bias": 0.44119417667388916,
+        "blocks.2.branch.2.weight": 6.9625725746154785,
+        "blocks.2.branch.2.bias": 1.3649417161941528,
+        "blocks.2.branch.3.weight": 0.28219956159591675,
+        "blocks.2.branch.3.bias": 0.29492175579071045,
+        "blocks.3.branch.0.weight": 6.457919597625732,
+        "blocks.3.branch.0.bias": 0.363414466381073,
+        "blocks.3.branch.2.weight": 6.82253885269165,
+        "blocks.3.branch.2.bias": 0.9346063137054443,
+        "blocks.3.branch.3.weight": 0.2830737233161926,
+        "blocks.3.branch.3.bias": 0.27501678466796875,
+        "blocks.4.branch.0.weight": 6.7971343994140625,
+        "blocks.4.branch.0.bias": 0.3017820715904236,
+        "blocks.4.branch.2.weight": 7.7205328941345215,
+        "blocks.4.branch.2.bias": 0.8565588593482971,
+        "blocks.4.branch.3.weight": 0.2660992741584778,
+        "blocks.4.branch.3.bias": 0.2937929034233093,
+        "output.weight": 15.541013717651367,
+        "output.bias": 0.602283775806427
+      },
+      "qkv_norm": [
+        0.18387296795845032,
+        0.20865872502326965,
+        0.2661297619342804
+      ],
+      "rbf_active": [
+        1.0,
+        0.9990234375
+      ],
+      "batch_delta": 7.152557373046875e-07,
+      "attention_std": 0.029714137315750122,
+      "single_token_weight": 1,
+      "initial": 2.139561176300049,
+      "final": 0.42189693450927734,
+      "steps": 12,
+      "reload_delta": 0.0
+    }
+  }
+}

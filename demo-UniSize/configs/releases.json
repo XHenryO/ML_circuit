@@ -1,0 +1,30 @@
+{
+  "UNISIZE-01": {
+    "experiment": "UNISIZE-01",
+    "dataset_root": "../demo/dataset",
+    "dataset_version": "ctle-2.5.1",
+    "mlp_run": "../demo/results/mlp/MLP-01/run_20261215T032552Z_9258b344",
+    "best": "451c2309848b13edb8781187aa24c3a59531e083207a70b9ed7f66e3fe909efb",
+    "bundle": "8e0a7e4d4ed381def65da8534f1ca2b83a5fff95c4d3a96a59cd290d6973c36f",
+    "graphs": {
+      "CTLE-IND": "e6f41a245f28adb11f6a14d5ecac2b096b02d753865dd6820928fd0359705c69",
+      "CTLE-Path": "140d4ffc057a1429514a69dc213c8350facb5a9fb4486c0113ef0571fe6fbc01",
+      "CTLE-RC": "dafab8e098034936cace91a4fb961eff344d5274d712e512be8a76d57663e9b8",
+      "SD-CTLE": "1912fc6fedd8c4e2dceab90b8d227570aa26d722cbe9b8f4f9f63c67d33a03b7"
+    }
+  },
+  "UNISIZE-ABC-01": {
+    "experiment": "UNISIZE-ABC-01",
+    "dataset_root": "../demo/dataset_4abc",
+    "dataset_version": "ctle-4abc-development-1",
+    "mlp_run": "../demo/results/mlp/MLP-ABC-01/run_20261219T043918Z_a7a52e65",
+    "best": "c291c9b124e2d6eec3d6fd2b8ee26454133f7162200333b0513e3c27b83d886e",
+    "bundle": "953d429bbc7b9e3489e5721cac5d79031375d288ed080c80ef187d022a3a8e3e",
+    "graphs": {
+      "CTLE-IND": "e6f41a245f28adb11f6a14d5ecac2b096b02d753865dd6820928fd0359705c69",
+      "CTLE-Path": "140d4ffc057a1429514a69dc213c8350facb5a9fb4486c0113ef0571fe6fbc01",
+      "CTLE-RC": "dafab8e098034936cace91a4fb961eff344d5274d712e512be8a76d57663e9b8",
+      "SD-CTLE": "1912fc6fedd8c4e2dceab90b8d227570aa26d722cbe9b8f4f9f63c67d33a03b7"
+    }
+  }
+}

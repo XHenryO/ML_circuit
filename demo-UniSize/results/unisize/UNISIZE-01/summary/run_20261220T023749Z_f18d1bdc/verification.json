@@ -1,0 +1,70 @@
+{
+  "version": "ctle-2.5.1",
+  "split_sha": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+  "checks": {
+    "SD-CTLE": {
+      "sha256": "9b0065131ff8fe561f0998319a54054fdb67fb16141225c285c7c207531c5046",
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "splits": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      },
+      "best_epoch": 29,
+      "scaler_train_count": 4000,
+      "val_max_abs_delta_z": 0.0,
+      "test_max_abs_delta_z": 0.0
+    },
+    "CTLE-IND": {
+      "sha256": "c33cd721ad4720210eb89e7a8396f1ead657e470eb2db69b9db1e36c0e8e3a67",
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "splits": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      },
+      "best_epoch": 21,
+      "scaler_train_count": 4000,
+      "val_max_abs_delta_z": 0.0,
+      "test_max_abs_delta_z": 0.0
+    },
+    "CTLE-RC": {
+      "sha256": "920585609fe269bd314dfccfd68a9dcb4f39088ab02930d365d428fcebd6a877",
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "splits": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      },
+      "best_epoch": 17,
+      "scaler_train_count": 4000,
+      "val_max_abs_delta_z": 0.0,
+      "test_max_abs_delta_z": 0.0
+    },
+    "CTLE-Path": {
+      "sha256": "6b0a7c4913872584ac31434dd2eeaa20fd509ca1b9df40a680d775f706501f7c",
+      "stages": {
+        "4B": 4000,
+        "4A": 1000
+      },
+      "splits": {
+        "train": 4000,
+        "val": 500,
+        "test": 500
+      },
+      "best_epoch": 20,
+      "scaler_train_count": 4000,
+      "val_max_abs_delta_z": 0.0,
+      "test_max_abs_delta_z": 0.0
+    }
+  }
+}

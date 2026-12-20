@@ -1,0 +1,6 @@
+{
+  "SD-CTLE": "results/unisize/UNISIZE-01/SD-CTLE/run_20261220T022251Z_b9ce7080/best.pt",
+  "CTLE-IND": "results/unisize/UNISIZE-01/CTLE-IND/run_20261220T022625Z_bdb6b55d/best.pt",
+  "CTLE-RC": "results/unisize/UNISIZE-01/CTLE-RC/run_20261220T022956Z_cce70a4c/best.pt",
+  "CTLE-Path": "results/unisize/UNISIZE-01/CTLE-Path/run_20261220T023334Z_6767194a/best.pt"
+}
