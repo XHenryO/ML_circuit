@@ -1,0 +1,41 @@
+{
+  "B0": {
+    "starts": 240,
+    "candidates": 80,
+    "states": 48240,
+    "projection_dimensions": 384000,
+    "manifest_sha256": "9aa6b889f1e16ce400da8071dc14c48230c2b23f990a48e38040f32340db95b7"
+  },
+  "B1": {
+    "starts": 240,
+    "candidates": 80,
+    "states": 48240,
+    "projection_dimensions": 384000,
+    "manifest_sha256": "54f6016747ef71ccc0d64d40af02ca4feb5f9e9560eb77db7753e77c6888de7a"
+  },
+  "B2": {
+    "starts": 240,
+    "candidates": 80,
+    "states": 48240,
+    "projection_dimensions": 384000,
+    "manifest_sha256": "f86d6336cf36f6d214bf157e5148581d7588c533367acf281ed6bf02a82f7d46"
+  },
+  "status": "PASS",
+  "model_and_sources_unchanged": true,
+  "new_states": 96480,
+  "new_updates": 96000,
+  "new_candidates": 160,
+  "figures": 13,
+  "spectre_runs": 0,
+  "analysis_sources": {
+    "crosscheck.py": "b027a61721c2d8d8464abbc1cb537c5e391abf6f9b2c675714ab485c5ab5a731",
+    "execute.py": "8bdf3d5b134effbf9f9b741a4d4f7e8040c898dc74a00203ea399b90b8a5dc9d",
+    "extra.py": "da5cc60ba49225facb4f654ac8f368a974fcee1eec1dc170ddfb256d7bf27cb2",
+    "metrics.py": "c3f239747dac7684a829ae0a2a6a5ae78c332d650c54b432fe9ea5b5155340ea",
+    "plots.py": "369f7fa3d16f4d43f0995afa99fcce7e22845a43c605a05cb4f887807af9edf0",
+    "report.py": "77fe1dc75e3ee27558d1cf6ea3636733f4805c02697427caf1b6d41ed284c298",
+    "run.py": "f550fe5a7c01ef0716d83a4613fb44cf7adbc8cf005b347987180ac53bb5b8b1",
+    "stats.py": "52b32b52373e2102b8319bbdc6cbe32c6622fdc73ccfe790bf568eaa48f4f734",
+    "verify.py": "56e500b8209e395d36450155a61ab267bdd11b2010d8c31e73b48ac362db09dd"
+  }
+}

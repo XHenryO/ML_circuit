@@ -1,0 +1,16 @@
+{
+  "signature": {
+    "checkpoint": "a94700888289f2f940653f04fcef0778f1f6becb62a8d879f8bb9fc9a929cadc",
+    "baseline": "6b8930ca357a916688b97f323d63cd2453bb44a5ce494ba6ee609b71de5be37e",
+    "config": "b1a771bd53b512ea2dba094d94ab8a656237450f9463697efe6436c4446b06d7",
+    "source": "f550fe5a7c01ef0716d83a4613fb44cf7adbc8cf005b347987180ac53bb5b8b1",
+    "bounds": "8d4ca6df2ffa746845c3faa66c02f840cdb14587a214b562b7e06fea7d36654f",
+    "targets": "3ddb3b6da41f808eb0edaf6a93d1c79fb85ec511652ea1a0449aeda56d4afd4d",
+    "starts": "f3f8ab842bccbd02405c9d0a613283ac622695de6d0409d2ba168f6c7b2a48f8"
+  },
+  "pool": 22777,
+  "zero_group_dims": 0,
+  "trajectories": 240,
+  "rows": 5760,
+  "nested": true
+}
