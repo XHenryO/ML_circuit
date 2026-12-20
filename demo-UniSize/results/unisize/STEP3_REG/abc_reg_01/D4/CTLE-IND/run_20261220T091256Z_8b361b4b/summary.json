@@ -1,0 +1,17 @@
+{
+  "topology": "CTLE-IND",
+  "smoke": false,
+  "epoch": 300,
+  "complete": true,
+  "best_epoch": 53,
+  "best_val_mse": 0.27593403329974725,
+  "train_n": 7600,
+  "val": {
+    "mse": 0.27593402678212947,
+    "rmse": 0.525294228772913,
+    "mae": 0.34707111655631995,
+    "r2": 0.729360163244804,
+    "r2_defined": 7,
+    "n": 950
+  }
+}
