@@ -1,0 +1,271 @@
+{
+  "config": {
+    "schema_version": "0.3",
+    "dataset_version": "1.0",
+    "pdk_library": "tsmcN28",
+    "mos_cell": "nmos_rf_ulvt_nw",
+    "model_include": "/home/minlei/iPDK/iPDK_CRN28HPC/models/spectre/toplevel.scs",
+    "model_section": "top_tt",
+    "corner": "TT",
+    "temperature_c": 27,
+    "tnom_c": 27,
+    "vdd_v": 0.9,
+    "vin_cm_v": 0.5,
+    "vac_per_side_v": 0.5,
+    "phase_plus_deg": 0,
+    "phase_minus_deg": 180,
+    "source_resistance_per_side_ohm": 0,
+    "cl_per_output_f": 4e-14,
+    "output_external_resistance_ohm": null,
+    "number_of_fingers": 8,
+    "multiplicity": 1,
+    "f_start_hz": 100000.0,
+    "f_stop_hz": 100000000000.0,
+    "ac_sweep": "log",
+    "points_per_decade": 200,
+    "expected_points": 1201,
+    "reltol": 0.001,
+    "vabstol_v": 1e-06,
+    "iabstol_a": 1e-12,
+    "timeout_s": 120,
+    "validation_rules": {
+      "node_tolerance_v": 0.001,
+      "symmetry_tolerance_v": 0.001,
+      "bias_abs_tolerance_a": 1e-06,
+      "bias_rel_tolerance": 0.01,
+      "provisional_terminal_limit_v": 0.9,
+      "body_forward_review_v": 0.01,
+      "sat_margin_min_v_exclusive": 0,
+      "sat_margin_diagnostic_v": 0.05,
+      "sink_headroom_diagnostic_v": 0.05,
+      "frequency_rtol": 1e-08,
+      "frequency_atol_hz": 0,
+      "input_min_abs_v_exclusive": 1e-12,
+      "input_rtol": 1e-06,
+      "input_atol_v": 1e-09,
+      "optional_vout_cm_guard_enabled": false,
+      "optional_vout_cm_guard_v": 0.35
+    },
+    "provenance": {
+      "spectre_version": null,
+      "extraction_backend": "OCEAN",
+      "resolved_model_files": [],
+      "effective_options": null
+    },
+    "exported_n": 4,
+    "sampling_mode": "stage4c_frozen_preflight_v01",
+    "exported_n_policy": "4 only if separately referenced; actual nr=8, multi=1 required",
+    "baseline": {
+      "w_finger_m": 1.61e-06,
+      "l_m": 3e-08,
+      "rl_ohm": 336.4102564,
+      "rs_ohm": 298.1012658,
+      "cs_f": 7.430379747e-14,
+      "ibias_a": 0.001,
+      "rlf_ohm": 500.0,
+      "clf_f": 4e-14
+    },
+    "stage": "stage4c",
+    "topology_name": "CTLE-RC",
+    "sample_count": 5000,
+    "include_in_formal_stage4": true,
+    "additional_rc_bounds_status": "Global RLF 250–1000 ohm, CLF 10–80 fF; low_rlf 125–250 ohm and high_clf 80–120 fF explicitly authorized.",
+    "metrics_definition": {
+      "lf_gain": "100 kHz",
+      "peak": "global maximum on native grid; first maximum on ties",
+      "peaking": "peak gain minus LF gain",
+      "post_peak_3db": "first crossing after global peak; dB vs log10(f); undefined if zero endpoint",
+      "target_gain": "dB vs log10(f); undefined if zero endpoint",
+      "units": "Hz and dB"
+    },
+    "sampling_config_version": "v01",
+    "batch_size": 500,
+    "numeric_op_definition": "completed; parameter_valid, dc_success, op_data_pass, saturation_pass, voltage_pass, bias_pass, node_pass, symmetry_pass, power_pass, body_junction_pass all pass; region pass/unknown; no MODEL_RANGE",
+    "batch_count": 10,
+    "csv_encoding": "UTF-8",
+    "csv_line_ending": "LF",
+    "development_count": 4500,
+    "blind_count": 500
+  },
+  "topology": {
+    "schema_version": "0.3",
+    "topology_id": "ctle_add_rc_01",
+    "sample_prefix": "ARC_4C",
+    "variant_id": "ctle_add_rc_01_nf8_m1",
+    "config_sha256": "<actual SHA-256>",
+    "template_sha256": "<actual SHA-256>",
+    "template_file": "template.scs",
+    "ports": {
+      "in_p": "inp",
+      "in_n": "inn",
+      "out_p": "outp",
+      "out_n": "outn"
+    },
+    "port_aliases": {},
+    "response_definition": "(out_p-out_n)/(in_p-in_n)",
+    "nodes": {},
+    "sources": {},
+    "devices": [],
+    "parameters": [
+      {
+        "field": "w_finger_m",
+        "netlist": "W",
+        "min": 3e-07,
+        "max": 2.7e-06,
+        "distribution": "uniform_grid",
+        "step": 1e-08,
+        "sampling_scale": "linear"
+      },
+      {
+        "field": "l_m",
+        "netlist": "L",
+        "min": 3e-08,
+        "max": 2.16e-07,
+        "distribution": "uniform_grid",
+        "step": 1e-09,
+        "sampling_scale": "linear"
+      },
+      {
+        "field": "rl_ohm",
+        "netlist": "RL",
+        "min": 100,
+        "max": 600,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "rs_ohm",
+        "netlist": "Rs",
+        "min": 50,
+        "max": 2000,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "cs_f",
+        "netlist": "CS",
+        "min": 1e-14,
+        "max": 6e-13,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "ibias_a",
+        "netlist": "ibias",
+        "min": 0.0001,
+        "max": 0.0015,
+        "distribution": "log_uniform",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "rlf_ohm",
+        "netlist": "RLF",
+        "min": 250,
+        "max": 1000,
+        "distribution": "log_uniform",
+        "bounds_status": "stage4_candidate",
+        "sampling_scale": "log"
+      },
+      {
+        "field": "clf_f",
+        "netlist": "CLF",
+        "min": 1e-14,
+        "max": 8e-14,
+        "distribution": "log_uniform",
+        "bounds_status": "stage4_candidate",
+        "sampling_scale": "log"
+      }
+    ],
+    "body_layout_status": "unverified",
+    "region_mapping": null,
+    "current_sign_conventions": null,
+    "capacitance_definitions": null,
+    "native_voltage_sources": null,
+    "geometry_status": "unverified",
+    "topology_name": "CTLE-RC"
+  },
+  "headers": {
+    "parameters": "sample_id,w_finger_m,l_m,rl_ohm,rs_ohm,cs_f,ibias_a,rlf_ohm,clf_f",
+    "mos_op": "sample_id,device_name,mos_type,role,op_path,region_raw,region_label,vg_v,vd_v,vs_v,vb_v,vgs_ext_v,vds_ext_v,vgd_ext_v,vgb_ext_v,vbs_ext_v,vbd_ext_v,vgs_v,vds_v,vgd_v,vgb_v,vbs_v,vbd_v,vth_v,vdsat_v,saturation_margin_v,id_a,gm_s,gds_s,gmb_s,cgs_f,cgd_f,cdb_f,gm_over_id_per_v,gm_over_gds",
+    "circuit_op": "sample_id,vdd_v,vin_p_v,vin_n_v,vout_p_v,vout_n_v,vsource1_v,vsource2_v,vin_cm_v,vout_cm_v,vout_diff_dc_v,i_vdd_a,i_bias1_a,i_bias2_a,p_vdd_w",
+    "validation": "sample_id,parameter_valid,run_status,dc_success,ac_success,op_data_pass,region_pass,saturation_pass,voltage_pass,bias_pass,node_pass,symmetry_pass,power_pass,body_junction_pass,frequency_grid_pass,ac_data_pass,dc_operating_valid,reliability_status,body_layout_status,reliability_verified,final_valid,release_verified,failure_reason,reasons_json,simulation_time_s,warning_count,numeric_op_pass"
+  },
+  "groups": [
+    {
+      "name": "global_lhs",
+      "development_count": 1850,
+      "blind_count": 150
+    },
+    {
+      "name": "moderate_peaking",
+      "development_count": 730,
+      "blind_count": 120
+    },
+    {
+      "name": "high_frequency",
+      "development_count": 370,
+      "blind_count": 80
+    },
+    {
+      "name": "dual_objective",
+      "development_count": 550,
+      "blind_count": 100
+    },
+    {
+      "name": "high_peaking",
+      "development_count": 330,
+      "blind_count": 20
+    },
+    {
+      "name": "low_rlf",
+      "development_count": 240,
+      "blind_count": 10
+    },
+    {
+      "name": "low_clf",
+      "development_count": 240,
+      "blind_count": 10
+    },
+    {
+      "name": "high_clf",
+      "development_count": 190,
+      "blind_count": 10
+    }
+  ],
+  "frozen_inputs": {
+    "preflight_dir": "dataset/setup/stage4/stage4c_preflight",
+    "private_dir": "dataset/setup/stage4/stage4c_preflight/private_blind",
+    "development_manifest": "development_manifest.jsonl",
+    "blind_manifest": "blind_manifest.jsonl",
+    "reserve_manifest": "reserve_manifest.jsonl",
+    "preflight_config": "stage4c_preflight_config.json",
+    "preflight_results": "preflight_results.json"
+  },
+  "runtime_revision": "v02_pinned_hmac_session",
+  "frozen_anchors": {
+    "public_files_sha256": {
+      "stage4c_preflight_config.json": "f730975f0f3ca428b7973ed61b87e3e8d0730267a479deba7de986170268c4fb",
+      "preflight_results.json": "122e61dae117c08bcc85d7d511c29eac9ec3a34ae93dc657c9e8539433bed769",
+      "validation_report.json": "097c1ee201125e3fafc3762f09ead452fa71c714d5208a174689fcc3f046e737",
+      "netlist_mapping_review.json": "cd56a1227aed46735f1b8690c982e66e4bf74b09c482fc8d13ce278c7f711bd3"
+    },
+    "global_manifest_sha256": {
+      "development": "d48d668a726fa02599ab5ddaecc1e4ae0b40bb5e3d55a6e29bc57185449eb9e6",
+      "blind": "cd374faab2128390a2c4d12bfeeedc0104ae4c23e258eb4998be663953e4bf61",
+      "reserve": "b5959e7d820dbb8b3ac84bacb5edcdf712e9de2b7d3705dc44de69b2f138073f"
+    },
+    "ctle_rc_manifest_sha256": {
+      "development": "2cd85eebb6f03d5051a3bc07d7468c7431389d6bc9e2e3abfbfe3d977c5dbb2c",
+      "blind": "e25d62b703284b990fcb22c572f80648e0aa46fad484332d6f53a513da6c5b96",
+      "reserve": "7eaf8969f0460a625a313401c7b71eb1bc83e5a9db14c3fed671a4d449db3340"
+    },
+    "stage4b_template_sha256": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+    "stage4b_topology_sha256": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe"
+  },
+  "technical_failure_budget": {
+    "topology_extra_attempts_estimate": 50,
+    "reserve_per_group_per_split": 32,
+    "hard_stop": "same-group same-split frozen reserve exhausted",
+    "estimate_is_not_hard_limit": true
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "order": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a"
+  ],
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "uniform_grid",
+      "step": 1e-08,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "uniform_grid",
+      "step": 1e-09,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 100,
+      "max": 600,
+      "distribution": "log_uniform",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 2000,
+      "distribution": "log_uniform",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 6e-13,
+      "distribution": "log_uniform",
+      "unit": "F",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "log_uniform",
+      "unit": "A",
+      "sampling_scale": "log"
+    }
+  ],
+  "fixed": {
+    "Vdd": 0.9,
+    "Vin": 0.5,
+    "Vdc": 0.5,
+    "CL": 4e-14
+  },
+  "mos": {
+    "number_of_fingers": 8,
+    "multiplicity": 1,
+    "mos_cell": "nmos_rf_ulvt_nw"
+  },
+  "conditions": {
+    "phase_plus_deg": 0,
+    "phase_minus_deg": 180,
+    "corner": "TT",
+    "temperature_c": 27,
+    "points_per_decade": 200
+  },
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "devices": [
+    {
+      "name": "M2",
+      "d": "Vout+",
+      "g": "net3",
+      "s": "net1",
+      "b": "net1",
+      "role": "amplifier"
+    },
+    {
+      "name": "M3",
+      "d": "Vout-",
+      "g": "net4",
+      "s": "net2",
+      "b": "net2",
+      "role": "amplifier"
+    }
+  ],
+  "response_definition": "(out_p-out_n)/(in_p-in_n)",
+  "sampling": {
+    "4A": {
+      "seed": 4101,
+      "groups": {
+        "global_lhs": {
+          "count": 550,
+          "bounds_si": {
+            "w_finger_m": [
+              3e-07,
+              2.7e-06
+            ],
+            "l_m": [
+              3e-08,
+              2.16e-07
+            ],
+            "rl_ohm": [
+              100.0,
+              600.0
+            ],
+            "rs_ohm": [
+              50.0,
+              2000.0
+            ],
+            "cs_f": [
+              1e-14,
+              6e-13
+            ],
+            "ibias_a": [
+              0.0001,
+              0.0015
+            ]
+          },
+          "seed": 410101
+        },
+        "high_frequency_tradeoff": {
+          "count": 250,
+          "bounds_si": {
+            "w_finger_m": [
+              8e-07,
+              2.2e-06
+            ],
+            "l_m": [
+              3e-08,
+              9e-08
+            ],
+            "rl_ohm": [
+              100.0,
+              200.0
+            ],
+            "rs_ohm": [
+              500.0,
+              1000.0
+            ],
+            "cs_f": [
+              3.5e-14,
+              1e-13
+            ],
+            "ibias_a": [
+              0.0006,
+              0.0015
+            ]
+          },
+          "seed": 410102
+        },
+        "high_frequency_extension": {
+          "count": 100,
+          "bounds_si": {
+            "w_finger_m": [
+              3e-07,
+              2.7e-06
+            ],
+            "l_m": [
+              3e-08,
+              6e-08
+            ],
+            "rl_ohm": [
+              100.0,
+              160.0
+            ],
+            "rs_ohm": [
+              300.0,
+              1000.0
+            ],
+            "cs_f": [
+              1e-14,
+              3.5e-14
+            ],
+            "ibias_a": [
+              0.0005,
+              0.0015
+            ]
+          },
+          "seed": 410103
+        },
+        "high_peaking": {
+          "count": 100,
+          "bounds_si": {
+            "w_finger_m": [
+              1.2e-06,
+              2.7e-06
+            ],
+            "l_m": [
+              3e-08,
+              9e-08
+            ],
+            "rl_ohm": [
+              100.0,
+              600.0
+            ],
+            "rs_ohm": [
+              1000.0,
+              2000.0
+            ],
+            "cs_f": [
+              1e-13,
+              6e-13
+            ],
+            "ibias_a": [
+              0.0001,
+              0.0015
+            ]
+          },
+          "seed": 410104
+        }
+      },
+      "sampling_scales": {
+        "w_finger_m": "linear",
+        "l_m": "linear",
+        "rl_ohm": "log",
+        "rs_ohm": "log",
+        "cs_f": "log",
+        "ibias_a": "log"
+      }
+    },
+    "4B": {
+      "seed": 4201,
+      "groups": {
+        "global_lhs": {
+          "count": 2400,
+          "bounds_si": {
+            "w_finger_m": [
+              3e-07,
+              2.7e-06
+            ],
+            "l_m": [
+              3e-08,
+              2.16e-07
+            ],
+            "rl_ohm": [
+              100.0,
+              600.0
+            ],
+            "rs_ohm": [
+              50.0,
+              2000.0
+            ],
+            "cs_f": [
+              1e-14,
+              6e-13
+            ],
+            "ibias_a": [
+              0.0001,
+              0.0015
+            ]
+          },
+          "seed": 420101
+        },
+        "high_frequency_tradeoff": {
+          "count": 950,
+          "bounds_si": {
+            "w_finger_m": [
+              8e-07,
+              2.2e-06
+            ],
+            "l_m": [
+              3e-08,
+              9e-08
+            ],
+            "rl_ohm": [
+              100.0,
+              200.0
+            ],
+            "rs_ohm": [
+              500.0,
+              1000.0
+            ],
+            "cs_f": [
+              3.5e-14,
+              1e-13
+            ],
+            "ibias_a": [
+              0.0006,
+              0.0015
+            ]
+          },
+          "seed": 420102
+        },
+        "high_frequency_extension": {
+          "count": 50,
+          "bounds_si": {
+            "w_finger_m": [
+              3e-07,
+              2.7e-06
+            ],
+            "l_m": [
+              3e-08,
+              6e-08
+            ],
+            "rl_ohm": [
+              100.0,
+              160.0
+            ],
+            "rs_ohm": [
+              300.0,
+              1000.0
+            ],
+            "cs_f": [
+              1e-14,
+              3.5e-14
+            ],
+            "ibias_a": [
+              0.0005,
+              0.0015
+            ]
+          },
+          "seed": 420103
+        },
+        "high_frequency_long_channel": {
+          "count": 200,
+          "bounds_si": {
+            "w_finger_m": [
+              1.5e-06,
+              2.7e-06
+            ],
+            "l_m": [
+              1.2e-07,
+              2.16e-07
+            ],
+            "rl_ohm": [
+              100,
+              180
+            ],
+            "rs_ohm": [
+              500,
+              2000
+            ],
+            "cs_f": [
+              1e-14,
+              6e-13
+            ],
+            "ibias_a": [
+              0.0001,
+              0.0007
+            ]
+          },
+          "seed": 420104
+        },
+        "high_peaking": {
+          "count": 400,
+          "bounds_si": {
+            "w_finger_m": [
+              1.2e-06,
+              2.7e-06
+            ],
+            "l_m": [
+              3e-08,
+              9e-08
+            ],
+            "rl_ohm": [
+              100.0,
+              600.0
+            ],
+            "rs_ohm": [
+              1000.0,
+              2000.0
+            ],
+            "cs_f": [
+              1e-13,
+              6e-13
+            ],
+            "ibias_a": [
+              0.0001,
+              0.0015
+            ]
+          },
+          "seed": 420105
+        }
+      },
+      "sampling_scales": {
+        "w_finger_m": "linear",
+        "l_m": "linear",
+        "rl_ohm": "log",
+        "rs_ohm": "log",
+        "cs_f": "log",
+        "ibias_a": "log"
+      }
+    },
+    "4C": {
+      "split": "development",
+      "global_bounds": {
+        "cs_f": {
+          "continuous_canonical_significant_digits": 15,
+          "distribution": "log",
+          "lower": 1e-14,
+          "quantization_step": null,
+          "unit": "F",
+          "upper": 6e-13
+        },
+        "ibias_a": {
+          "continuous_canonical_significant_digits": 15,
+          "distribution": "log",
+          "lower": 0.0001,
+          "quantization_step": null,
+          "unit": "A",
+          "upper": 0.0015
+        },
+        "l_m": {
+          "continuous_canonical_significant_digits": null,
+          "distribution": "linear",
+          "lower": 3e-08,
+          "quantization_step": 1e-09,
+          "unit": "m",
+          "upper": 2.16e-07
+        },
+        "rl_ohm": {
+          "continuous_canonical_significant_digits": 15,
+          "distribution": "log",
+          "lower": 100.0,
+          "quantization_step": null,
+          "unit": "ohm",
+          "upper": 600.0
+        },
+        "rs_ohm": {
+          "continuous_canonical_significant_digits": 15,
+          "distribution": "log",
+          "lower": 50.0,
+          "quantization_step": null,
+          "unit": "ohm",
+          "upper": 2000.0
+        },
+        "w_finger_m": {
+          "continuous_canonical_significant_digits": null,
+          "distribution": "linear",
+          "lower": 3e-07,
+          "quantization_step": 1e-08,
+          "unit": "m",
+          "upper": 2.7e-06
+        }
+      },
+      "groups": {
+        "global_lhs": {
+          "count": 2300,
+          "seed": 450001,
+          "bounds_si": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 50.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          }
+        },
+        "high_frequency_tradeoff": {
+          "count": 1150,
+          "seed": 450002,
+          "bounds_si": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 3.5e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 1e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0006,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 9e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 200.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 500.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 8e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.2e-06
+            }
+          }
+        },
+        "high_frequency_extension": {
+          "count": 80,
+          "seed": 450003,
+          "bounds_si": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 3.5e-14
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0005,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 6e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 160.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 300.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 1000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-07,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          }
+        },
+        "high_frequency_long_channel": {
+          "count": 370,
+          "seed": 450004,
+          "bounds_si": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-14,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0007
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.2e-07,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 2.16e-07
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 180.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 500.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.5e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          }
+        },
+        "high_peaking": {
+          "count": 600,
+          "seed": 450005,
+          "bounds_si": {
+            "cs_f": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1e-13,
+              "quantization_step": null,
+              "unit": "F",
+              "upper": 6e-13
+            },
+            "ibias_a": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 0.0001,
+              "quantization_step": null,
+              "unit": "A",
+              "upper": 0.0015
+            },
+            "l_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 3e-08,
+              "quantization_step": 1e-09,
+              "unit": "m",
+              "upper": 9e-08
+            },
+            "rl_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 100.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 600.0
+            },
+            "rs_ohm": {
+              "continuous_canonical_significant_digits": 15,
+              "distribution": "log",
+              "lower": 1000.0,
+              "quantization_step": null,
+              "unit": "ohm",
+              "upper": 2000.0
+            },
+            "w_finger_m": {
+              "continuous_canonical_significant_digits": null,
+              "distribution": "linear",
+              "lower": 1.2e-06,
+              "quantization_step": 1e-08,
+              "unit": "m",
+              "upper": 2.7e-06
+            }
+          }
+        }
+      },
+      "freeze_config_sha256": "60852eea0f59366ed993f5eef9cf629fe288ea82586b2ce925f2cf1063e696fe"
+    }
+  },
+  "source_template_sha256": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+  "template_sha256": "99383c1bae01f34955b2c784f2b96aef564ab4fe451000300afd3cf16f1a307c"
+}

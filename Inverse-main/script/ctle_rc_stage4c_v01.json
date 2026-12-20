@@ -1,0 +1,28 @@
+{
+  "version": "stage4c_v01",
+  "entry": "ctle_rc_stage4c",
+  "topology": "CTLE-RC",
+  "batch_size": 500,
+  "development_batches": 9,
+  "blind_batches": 1,
+  "reserve_count": 512,
+  "extra_attempt_budget": 50,
+  "fields": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "rlf_ohm",
+    "clf_f"
+  ],
+  "freeze_config_sha256": "60852eea0f59366ed993f5eef9cf629fe288ea82586b2ce925f2cf1063e696fe",
+  "freeze_report_sha256": "5bcbb8117f92e3994ccae39f4586ac6721b9d146c707b8b0d5d123e3d3047e0c",
+  "reference_sha256": {
+    "template.scs": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+    "config.json": "3fe9e10eebf7e5f6e56789c2949bff92366d2bbfe4fd3367980088ad23053dec",
+    "topology.json": "acf96c5d0f6926135f93e12f6652bc4c5ffc3bd8fa3b02233891ad68d8f174fe",
+    "mapping.il": "3880facc2917bb032880fd386fbea4c824801559e27d0579d6e2e01d9c0c6698"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": "stage4c_v01",
+  "entry": "ctle_path_stage4c",
+  "topology": "CTLE-Path",
+  "batch_size": 500,
+  "development_batches": 9,
+  "blind_batches": 1,
+  "reserve_count": 320,
+  "extra_attempt_budget": 50,
+  "fields": [
+    "w_finger_m",
+    "l_m",
+    "ws_finger_m",
+    "ls_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "rmul_ohm",
+    "cmul_f",
+    "ibiass_a"
+  ],
+  "freeze_config_sha256": "60852eea0f59366ed993f5eef9cf629fe288ea82586b2ce925f2cf1063e696fe",
+  "freeze_report_sha256": "5bcbb8117f92e3994ccae39f4586ac6721b9d146c707b8b0d5d123e3d3047e0c",
+  "reference_sha256": {
+    "template.scs": "c8b547bc8e199d7f3a86eaebb8b3054ec0b0928aa616bedfeb5fbbec6b2047ab",
+    "config.json": "112c71cb0a9d0926c0688874f2ca2af83546975cf84196f91d73266f5630216c",
+    "topology.json": "02f4cccea08533400399f101e5b781c8a6251a0b9495c1cbac05b717a2650441",
+    "mapping.il": "456923ad6e366e6f99d8b7dc6c068ac792d97cc8a05649aa8f503bfc3d4abd28"
+  }
+}

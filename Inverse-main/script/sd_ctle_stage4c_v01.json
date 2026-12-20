@@ -1,0 +1,26 @@
+{
+  "version": "stage4c_v01",
+  "entry": "sd_ctle_stage4c",
+  "topology": "SD-CTLE",
+  "batch_size": 500,
+  "development_batches": 9,
+  "blind_batches": 1,
+  "reserve_count": 320,
+  "extra_attempt_budget": 50,
+  "fields": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a"
+  ],
+  "freeze_config_sha256": "60852eea0f59366ed993f5eef9cf629fe288ea82586b2ce925f2cf1063e696fe",
+  "freeze_report_sha256": "5bcbb8117f92e3994ccae39f4586ac6721b9d146c707b8b0d5d123e3d3047e0c",
+  "reference_sha256": {
+    "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+    "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328",
+    "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+    "mapping.il": "96192f8d8dde8fc3e639b2a6c067e047b97f4d069405c9856fe143d1b51942c7"
+  }
+}

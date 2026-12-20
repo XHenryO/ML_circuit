@@ -1,0 +1,14 @@
+{
+  "public_hash_quota_batch": "PASS",
+  "linux_shell_cadence_env_handoff": "PASS",
+  "global_vs_topology_hash_prepare_blind_tamper": "PASS",
+  "deck_units_bindings_grid_phase": "PASS",
+  "stage4b_file_names_csv_npz_roundtrip": "PASS",
+  "real_private_manifest": "NOT_TESTED: original development/blind/reserve manifests absent",
+  "technical_replacement_numeric_op_no_replacement_resume": "PASS",
+  "extra_attempt_budget_monitor": "PASS",
+  "private_output_isolation": "PASS",
+  "committed_run_skips_ocean": "PASS",
+  "finalize_never_simulates": "PASS",
+  "spectre_ocean_pdk": "NOT_TESTED: no Cadence execution performed"
+}

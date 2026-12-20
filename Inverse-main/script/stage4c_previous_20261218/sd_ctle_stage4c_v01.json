@@ -1,0 +1,54 @@
+{
+  "version": "sd_stage4c_v01",
+  "topology": "SD-CTLE",
+  "batch_size": 500,
+  "development_batches": 9,
+  "blind_batches": 1,
+  "quotas": {
+    "global_lhs": [
+      2300,
+      200
+    ],
+    "high_frequency_tradeoff": [
+      1150,
+      200
+    ],
+    "high_frequency_extension": [
+      80,
+      20
+    ],
+    "high_frequency_long_channel": [
+      370,
+      80
+    ],
+    "high_peaking": [
+      600,
+      0
+    ]
+  },
+  "preflight_pins": {
+    "stage4c_preflight_config.json": "f730975f0f3ca428b7973ed61b87e3e8d0730267a479deba7de986170268c4fb",
+    "preflight_results.json": "122e61dae117c08bcc85d7d511c29eac9ec3a34ae93dc657c9e8539433bed769",
+    "validation_report.json": "097c1ee201125e3fafc3762f09ead452fa71c714d5208a174689fcc3f046e737",
+    "netlist_mapping_review.json": "cd56a1227aed46735f1b8690c982e66e4bf74b09c482fc8d13ce278c7f711bd3",
+    "netlist_mapping_review.csv": "33374f6e9f5540778c29d767e7be8ff2385ac213670dbaf74306b24c634cca2a",
+    "git_isolation_check.json": "5192af181e1268d253e740508450b65f097510f733a1c8b07486a9f34908f7a6",
+    "failure_replacement_protocol.md": "67743a823c2bb4291baed567987b4ee7c76433cb09a2ca43e9bfb268bf4e5767"
+  },
+  "stage4b_reference_pins": {
+    "template.scs": "6bc994ca882677eb74177aa6b1ed574e1dee15de6f239c310ddebe675355b0c5",
+    "topology.json": "7a3b6ba901b2d7117a1f9a250960504e498c887e18c6d8f926e00fd2135d88d9",
+    "config.json": "def01bbc45694231172c44cf2c89cbe3244f0491260e5fa0b5bea9e9954c2328"
+  },
+  "extra_simulation_budget_per_topology": 50,
+  "legacy_code_sha256": {
+    "sd_ctle_stage4c.py": "d856dcc59848f85fd4440ef23c348d427059fc1abedd22cb7a189dfe4bda8a59",
+    "sd_ctle_stage4c.ocn": "9e51c6c47d32fb8d7460f2599d4b38bc5db04e516cc694b723b8fd5e030c7e65",
+    "sd_ctle_stage4c_v01.json": "ff14ebb09bd8ff09fcfc779e9c331a49f9d593ef523f009b452f1145ef2058f2",
+    "run_sd_ctle_stage4c.sh": "ce02ed4c7e9f7d0788754f264f4001e5b44ccd9f26c2ec74837fcef98bf995f1",
+    "sd_ctle_stage4b.py": "3f2c3eb4af3149a743455e43a5bad2493744a06180d50b8d30dad0ef07238b55",
+    "sd_ctle_five.py": "719e43b6d872bebb06945e822258ce7f7fd926de47d8f7bf03c59cf614db95e8",
+    "sd_ctle_joint.py": "eb6f418ffdb274edf75bd655f73963bd80ebb01503d649ef9f0312e62645e626",
+    "sd_ctle_v03.json": "dd06f53c819272baa7702b665dd36b3d404b25e0cb58cd117831374fa4412510"
+  }
+}
