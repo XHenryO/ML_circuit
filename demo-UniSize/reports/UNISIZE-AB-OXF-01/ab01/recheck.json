@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-20T13:55:51.785746+00:00",
+  "runs": 40,
+  "checkpoints": 120,
+  "plan": "aa0f198b2ddbc7a4beab28cd6fb228e9a33f57f583e76ff167dfc6fc76cfa8cd",
+  "proxy": "22bac3c258425c5ab07864be1dd8d544b7b14d1f3805ad2e6314d6a2e09fddea",
+  "checks": "strict model load, full train/val metrics, history, predicted arrays, candidate idempotence, paired streams"
+}
