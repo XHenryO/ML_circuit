@@ -1,0 +1,29 @@
+B1: 0..1 group coordinates
+B2: design including RC approved extensions mapped to original coordinates
+active: B2
+checkpoint: results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/best.pt
+core_band_weight: 0.5
+core_hz:
+- 10000000000
+- 40000000000
+device: auto
+distance: RMS displacement in formal design.json linear/log coordinates to nearest
+  OP-pass Train point
+domain: Source Stage and sampling-group configured box intersected with same-group
+  OP-pass Train extrema
+experiment: STEP4A_1
+full_band_weight: 0.5
+learning_rate: 0.01
+local_radius: 0.12
+local_radius_applies_only: B0
+max_iterations: 200
+n_starts: 3
+optimizer: Adam
+parameter_config_version: step4a-v1
+seed: 42
+selection: Best continuous iterate including step zero per start, then lowest quantized
+  GNN loss across starts, stable start-order tie break
+variants:
+  B0: B0_reference
+  B1: B1_full_group
+  B2: B2_unified_topology
