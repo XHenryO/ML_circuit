@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "epoch": 300,
+  "seconds": 124.95770960021764,
+  "utc": "2026-12-20T13:31:29.532753+00:00",
+  "best_freq": 23,
+  "best_param": 17,
+  "hashes": {
+    "config.json": "bae7b256f31745ac3b1b73eb6479084d0534dc04887198e8b7301ec73100c773",
+    "scaler.json": "5f92fe770614622dbda970851798fa6219d6d41b8d4e66e68f03272e24c9a780",
+    "history.csv": "abc3ad67486a5455f2bda01c097051d0cbae21e66cf9d3ff542026ae531e0ffc",
+    "metrics.json": "002c18d604e688642136398c74336b010d29c21576e5644a35a7adf0f84f116c",
+    "best_freq.pt": "b86be5c3b3fc9146207a41a54451ab459a50b1fa02d7f71ceec83d311d171d7c",
+    "best_freq.npz": "0fe7d9e6247685e4e6ce611d4590b5390c0381bd1ce82060fe29b04578c54590",
+    "best_param.pt": "52e587475bf449ebd369884141eb085854bf278fd68c94a3554ebcf4aa863d13",
+    "best_param.npz": "a3ed5fc6f17eac16877bf01a0fa91ef7dca4a3f8840dc4c822f20991dec8d378",
+    "last.pt": "08381d244d482033121f9bf125aec5df016a701ca427cabb8aa97985a0ae813c",
+    "last.npz": "9dd57110560ff43ea04847ddd41b4a1acbc54bc9fcf3e732fcf621d031093aef"
+  }
+}

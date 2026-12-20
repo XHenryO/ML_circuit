@@ -1,0 +1,51 @@
+{
+  "id": 24,
+  "trial": "O1_F1",
+  "topology": "CTLE-RC",
+  "seed": 44,
+  "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O1_F1/CTLE-RC/run_ab01_24",
+  "lam": 0.026030223914314376,
+  "initial": "c8ba9efcde2c0e98f31b176378265667a057035df98974866b19cb2a03def4aa",
+  "plan_sha": "aa0f198b2ddbc7a4beab28cd6fb228e9a33f57f583e76ff167dfc6fc76cfa8cd",
+  "task": "UNISIZE-AB-OXF-01",
+  "config": {
+    "experiment": "UNISIZE-01",
+    "dataset_root": "../demo/dataset",
+    "dataset_version": "ctle-2.5.1",
+    "mlp_run": "../demo/results/mlp/MLP-01/run_20261215T032552Z_9258b344",
+    "model": {
+      "input_dim": 200,
+      "hidden_dim": 256,
+      "blocks": 5,
+      "heads": 4,
+      "attention_mode": "grouped",
+      "tokens": 16,
+      "num_groups": 16,
+      "dropout": 0.003,
+      "fastkan": {
+        "num_grids": 8,
+        "grid_min": -2.0,
+        "grid_max": 2.0,
+        "bandwidth": null,
+        "use_base_update": true
+      }
+    },
+    "training": {
+      "seed": 42,
+      "device": "auto",
+      "epochs": 300,
+      "batch_size": 32,
+      "optimizer": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0,
+      "scheduler": "CosineAnnealingLR",
+      "eta_min": 1e-06,
+      "loss": "MSE"
+    },
+    "smoke": {
+      "epochs": 4,
+      "train": 128,
+      "val": 64
+    }
+  }
+}
