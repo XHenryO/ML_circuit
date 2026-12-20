@@ -1,0 +1,17 @@
+﻿source,target,representation,match_rate
+SD-CTLE,CTLE-RC,B01_full_db,0.994750656167979
+SD-CTLE,CTLE-RC,B02_mlp200_db,0.994750656167979
+SD-CTLE,CTLE-RC,B03_lf_shape_db,1.0
+SD-CTLE,CTLE-RC,B04_raw_phase_deg,1.0
+SD-CTLE,CTLE-RC,B05_relative_phase_deg,1.0
+SD-CTLE,CTLE-RC,B06_complex,0.916010498687664
+SD-CTLE,CTLE-RC,B07_core_db,1.0
+SD-CTLE,CTLE-RC,B08_low_db,1.0
+CTLE-RC,SD-CTLE,B01_full_db,1.0
+CTLE-RC,SD-CTLE,B02_mlp200_db,1.0
+CTLE-RC,SD-CTLE,B03_lf_shape_db,1.0
+CTLE-RC,SD-CTLE,B04_raw_phase_deg,1.0
+CTLE-RC,SD-CTLE,B05_relative_phase_deg,1.0
+CTLE-RC,SD-CTLE,B06_complex,0.8961748633879781
+CTLE-RC,SD-CTLE,B07_core_db,1.0
+CTLE-RC,SD-CTLE,B08_low_db,1.0
