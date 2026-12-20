@@ -1,0 +1,115 @@
+{
+  "run_id": "run_20261220T071908Z_unisize40",
+  "manifest_sha256": "08cb12b0e6ca6fd0f7f659941a7120215e544af677a5f959378769c8fb631ce4",
+  "config_sha256": "bf7ed24796bda01d294a81460be70c5c6c7cabc8bb78b9b4d58ba39ba8b8107e",
+  "registry_sha256": "748108975940afaeb7a01e2b8c789357a0d675e97058027dd27629c0509e7ada",
+  "source_run": "run_20261219T145748Z",
+  "source_sha256": {
+    "targets.csv": "5ceac0a9a7a7c0d8d3dd52ec294563d76eac3b0dbce81e2c28fbb110b31deaa5",
+    "targets.npz": "3ddb3b6da41f808eb0edaf6a93d1c79fb85ec511652ea1a0449aeda56d4afd4d",
+    "run_metadata.json": "1d19bd21d259f59ebbdb9f71fdd4814721b761063ad6ff936b476cdd02ce1b67",
+    "spectre_candidate_manifest.json": "6b8930ca357a916688b97f323d63cd2453bb44a5ce494ba6ee609b71de5be37e"
+  },
+  "transfer_zip": "Inverse-main/unisize_step3c_run_20261220T071908Z_unisize40.zip",
+  "zip_sha256": "a5425943bc86af1516e0e3204f3b9dcb023b7c717d0d3cc7dff62c92784f6ae0",
+  "linux_files": {
+    "run_ctle_ind_unisize_step3c.sh": "3b3dcf10b641b91e6bd5ec99f398b305cbab44f6609e1cd160ed0ca7061f0915",
+    "run_ctle_path_unisize_step3c.sh": "9d7ae255b32b06166f2d418259fa85573728bf119dc54280ad482332d301dd22",
+    "run_ctle_rc_unisize_step3c.sh": "a3eb269b00d9156c85b88a7c72ccd5ac89bbb8a96ed19e07fe2d4aaa12ba967e",
+    "run_sd_ctle_unisize_step3c.sh": "a7563839d1c3ff5f411d5ebfce35ad5e0650412d3d4b6999bf820e7d923937ca",
+    "unisize_step3c.py": "1a3af46308ad3700d5d4e51a5e6f91249096456a78522a4628b846c49c17a34a",
+    "unisize_step3c_candidates.json": "08cb12b0e6ca6fd0f7f659941a7120215e544af677a5f959378769c8fb631ce4"
+  },
+  "windows_files": {
+    "demo-UniSize\\step3c.py": "7a9de1789b029f79a59f1396587044fbdbd8c90ba3155f0bea4ea188f1fc3ee0",
+    "demo-UniSize\\step3c_physical.py": "bd7f4b16d12924f4e2ab187f3467d5986b037a0424ff3042cdda1873bf30e4c1",
+    "demo-UniSize\\tests\\step3c_offline.py": "c540dd46129075dc93f9ad939db0450de41d26a3f9e30655746a87d9771b57be"
+  },
+  "topology": {
+    "SD-CTLE": {
+      "epoch": 40,
+      "target_categories": {
+        "core": 6,
+        "ordinary": 2,
+        "difficult": 2
+      },
+      "candidates": 10,
+      "width": 6,
+      "audit_rows": 60,
+      "corrected": [],
+      "quantized_fields": 20,
+      "max_validation_diff_std": 1.072883605609626e-06
+    },
+    "CTLE-IND": {
+      "epoch": 41,
+      "target_categories": {
+        "core": 6,
+        "ordinary": 2,
+        "difficult": 2
+      },
+      "candidates": 10,
+      "width": 7,
+      "audit_rows": 70,
+      "corrected": [],
+      "quantized_fields": 20,
+      "max_validation_diff_std": 1.7881393436209988e-06
+    },
+    "CTLE-RC": {
+      "epoch": 24,
+      "target_categories": {
+        "core": 6,
+        "ordinary": 2,
+        "difficult": 2
+      },
+      "candidates": 10,
+      "width": 8,
+      "audit_rows": 80,
+      "corrected": [
+        "S3C_022"
+      ],
+      "quantized_fields": 20,
+      "max_validation_diff_std": 1.1026859282606098e-06
+    },
+    "CTLE-Path": {
+      "epoch": 26,
+      "target_categories": {
+        "core": 6,
+        "ordinary": 2,
+        "difficult": 2
+      },
+      "candidates": 10,
+      "width": 11,
+      "audit_rows": 110,
+      "corrected": [],
+      "quantized_fields": 40,
+      "max_validation_diff_std": 9.536743163666354e-07
+    }
+  },
+  "checks": {
+    "real_inference": "PASS CPU eval/inference_mode, 4 batches of 10. Release/load, frozen Validation, 1201 complex, 200 physical dB and input tensors verified.",
+    "raw_vs_original": "PASS 320 predicted SI values compared per Train standard deviation. Threshold 0.0001.",
+    "grid_and_bounds": "PASS. ABC joint sampling coverage only. Zero-origin nearest-even grid. Continuous values retained unless projected.",
+    "decks": "PASS 40/40 offline using temporary model include stub. SI, MOS, RC, L, polarity, I14, TT 27C, 0.9/0.5 V, 40 fF and AC. Non-parameter lines match historical Linux input.scs.",
+    "extractors": "PASS STATIC. ctleExtract procedures match 4B, no sampling dispatcher.",
+    "transfer": "PASS flat ZIP, 6 LF no BOM, separate path with spaces, Bash -n, offline and status on all entries under Windows Git Bash, Python 3.6 grammar.",
+    "fixtures": "PASS TEST ONLY. Child process creation blocked. Lock contention mocked, interruption, retry once, corrupt checkpoint, manifest mutation, UID, all-success and mixed OP/technical outcomes, hash/order/missing/mapping rejection, 160-slot join and analysis.",
+    "historical": {
+      "published": 90,
+      "sd_checkpoints": 25,
+      "sd_psf_supplement_only": "S4A_026",
+      "missing": [
+        "S4A_027",
+        "S4A_028",
+        "S4A_029",
+        "S4A_030"
+      ],
+      "max_rmse_deviation_db": 1.0658141036401503e-14
+    },
+    "windows_evaluate": "PENDING_SPECTRE. Missing all four Step 3C publications.",
+    "native_linux": "NOT_TESTED CentOS 7, Python 3.6 runtime, HGFS locks and cleanup",
+    "cadence": "NOT_TESTED_SPECTRE. No license, PDK execution, PSF extraction or circuit validation in this run."
+  },
+  "engineering": "OFFLINE_PASS",
+  "physical": "PENDING_SPECTRE",
+  "interpretation": "Known-topology pilot on Validation used for model selection. Difficult targets selected using historical GNN errors. No independent blind sample."
+}
