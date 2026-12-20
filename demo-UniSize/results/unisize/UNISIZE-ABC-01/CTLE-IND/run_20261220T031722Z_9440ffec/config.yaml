@@ -1,0 +1,34 @@
+experiment: UNISIZE-ABC-01
+dataset_root: ../demo/dataset_4abc
+dataset_version: ctle-4abc-development-1
+mlp_run: ../demo/results/mlp/MLP-ABC-01/run_20261219T043918Z_a7a52e65
+model:
+  input_dim: 200
+  hidden_dim: 256
+  blocks: 5
+  heads: 4
+  attention_mode: grouped
+  tokens: 16
+  num_groups: 16
+  dropout: 0.003
+  fastkan:
+    num_grids: 8
+    grid_min: -2.0
+    grid_max: 2.0
+    bandwidth: null
+    use_base_update: true
+training:
+  seed: 42
+  device: auto
+  epochs: 300
+  batch_size: 32
+  optimizer: Adam
+  lr: 0.0001
+  weight_decay: 0.0
+  scheduler: CosineAnnealingLR
+  eta_min: 1.0e-06
+  loss: MSE
+smoke:
+  epochs: 4
+  train: 128
+  val: 64
