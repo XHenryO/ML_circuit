@@ -1,0 +1,16 @@
+scope,method,n,true1201_full_pooled_rank,surrogate200_full_pooled_rank,pred200_full_pooled_rank,true1201_weighted_rank
+D0,NN,38,1.0,2.0,2.0,1.0
+D0,Random_GNN,38,3.0,1.0,3.0,3.0
+D0,NN_GNN,38,2.0,3.0,1.0,2.0
+D1,NN,37,2.0,3.0,2.0,2.0
+D1,Random_GNN,37,3.0,1.0,3.0,3.0
+D1,NN_GNN,37,1.0,2.0,1.0,1.0
+D2,NN,37,1.0,2.0,2.0,1.0
+D2,Random_GNN,37,3.0,1.0,3.0,3.0
+D2,NN_GNN,37,2.0,3.0,1.0,2.0
+D3,NN,36,2.0,2.0,2.0,2.0
+D3,Random_GNN,36,3.0,3.0,3.0,3.0
+D3,NN_GNN,36,1.0,1.0,1.0,1.0
+D4,NN,32,2.0,2.0,2.0,2.0
+D4,Random_GNN,32,3.0,3.0,3.0,3.0
+D4,NN_GNN,32,1.0,1.0,1.0,1.0

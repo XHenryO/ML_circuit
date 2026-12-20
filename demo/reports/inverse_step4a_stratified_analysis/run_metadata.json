@@ -1,0 +1,28 @@
+{
+  "run_id": "run_20261219T145748Z",
+  "utc": "2026-12-20T08:57:51.221388+00:00",
+  "python": "3.13.13",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "seed": 20261220,
+  "bootstrap": 10000,
+  "args": [],
+  "v1_digest": "4146bf9f0b98469bbac3c2893bb8be3d112fb0c65c1efebe20fed0e53727a03e",
+  "manifest": "6b8930ca357a916688b97f323d63cd2453bb44a5ce494ba6ee609b71de5be37e",
+  "curves": "08d99f3ed48272a60047cd8f6a5df0acfe832e924640a58943c0d259a6c9b79d",
+  "inputs": {
+    "demo/inverse/stratified_analysis.py": "00e52d483c8e9bc111306b3f23dcf06bbc4fb5e2bc49abc49e9d4b79e3a1650b",
+    "demo/inverse/stratified_figures.py": "8c26a95f566fd654b17bb11b344011caf32c3ac3c254c1d63ba3b451b2296cf8",
+    "demo/inverse/stratified_path.py": "d03f25c999e413e7470d3f6d7a41dda7c356e308636e33538e3362eb783e2e2c",
+    "demo/inverse/stratified_verify.py": "685e6c750bf487152f79b09a945a698ca3fa684c5bd774767061b0e24d8551f7",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-IND/summary.json": "cc0855069da4c77e9f922596e9855cea2673c37602e043464ae059cc08e78c20",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-Path/summary.json": "5f09e0dcbfa226a31d8513e7601c459667e64095006627f8a8262ada3213d401",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-RC/summary.json": "df2267e99c45a7ac52766abbb6a421abe0aa9113bf0af221227d29a2d6171237",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-IND/identity.json": "953d4dbeb7cbbb821677671cb80cfba8ea0c35e633200cbc10ff54c8f241db86",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-Path/identity.json": "8c8050a0d434824ad63c90b6657aae7fda679d1a5e20a113e284f4d5cdce8485",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-RC/identity.json": "732f700bc949e90a2ccb0ea47384479d56630f6ca51210aff30db2ab1c9d5240",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/SD-CTLE/identity.json": "660de38150ac317b7c550b7604340c53fa9378e8cb0a1b3b57e869d5898818c0",
+    "demo/dataset_4abc/manifest.json": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df"
+  }
+}
