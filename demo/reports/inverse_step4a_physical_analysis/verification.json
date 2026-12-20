@@ -1,0 +1,86 @@
+{
+  "verified_ac": 116,
+  "maximum_scalar_error_db": 1.0658141036401503e-14,
+  "success": {
+    "NN": {
+      "success_0.1": 0,
+      "success_0.25": 9,
+      "success_0.5": 28,
+      "success_1": 36,
+      "success_2": 39
+    },
+    "NN_GNN": {
+      "success_0.1": 4,
+      "success_0.25": 20,
+      "success_0.5": 31,
+      "success_1": 35,
+      "success_2": 36
+    },
+    "Random_GNN": {
+      "success_0.1": 0,
+      "success_0.25": 0,
+      "success_0.5": 4,
+      "success_1": 9,
+      "success_2": 22
+    }
+  },
+  "paired": [
+    [
+      "NN_GNN_vs_NN",
+      "full",
+      29,
+      9
+    ],
+    [
+      "NN_GNN_vs_NN",
+      "core",
+      25,
+      13
+    ],
+    [
+      "NN_GNN_vs_NN",
+      "weighted",
+      28,
+      10
+    ],
+    [
+      "NN_GNN_vs_Random_GNN",
+      "full",
+      36,
+      2
+    ],
+    [
+      "NN_GNN_vs_Random_GNN",
+      "core",
+      35,
+      3
+    ],
+    [
+      "NN_GNN_vs_Random_GNN",
+      "weighted",
+      36,
+      2
+    ],
+    [
+      "Random_GNN_vs_NN",
+      "full",
+      0,
+      39
+    ],
+    [
+      "Random_GNN_vs_NN",
+      "core",
+      4,
+      35
+    ],
+    [
+      "Random_GNN_vs_NN",
+      "weighted",
+      2,
+      37
+    ]
+  ],
+  "image_pairs": 25,
+  "tables": 35,
+  "note": "PSF supplement shares the decoder and OP predicate. Scalar magnitude and metric calculations independent."
+}

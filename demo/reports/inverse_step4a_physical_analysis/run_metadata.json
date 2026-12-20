@@ -1,0 +1,51 @@
+{
+  "time_utc": "2026-12-20T07:13:57.718405+00:00",
+  "run_id": "run_20261219T145748Z",
+  "manifest_sha256": "6b8930ca357a916688b97f323d63cd2453bb44a5ce494ba6ee609b71de5be37e",
+  "environment": {
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9"
+  },
+  "inputs": [
+    "demo/results/inverse/STEP4A/run_20261219T145748Z",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z",
+    "demo/dataset_4abc"
+  ],
+  "bootstrap": 10000,
+  "seed": 20261219,
+  "strata": [
+    "topology",
+    "category"
+  ],
+  "command": "python -B -m inverse.physical_analysis --resume-analysis",
+  "evidence": {
+    "published": 90,
+    "checkpoint": 25,
+    "missing": 4,
+    "PSF_supplement": 1
+  },
+  "missing": [
+    "S4A_027",
+    "S4A_028",
+    "S4A_029",
+    "S4A_030"
+  ],
+  "inputs_sha256": {
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-IND/summary.json": "cc0855069da4c77e9f922596e9855cea2673c37602e043464ae059cc08e78c20",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-Path/summary.json": "5f09e0dcbfa226a31d8513e7601c459667e64095006627f8a8262ada3213d401",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-RC/summary.json": "df2267e99c45a7ac52766abbb6a421abe0aa9113bf0af221227d29a2d6171237",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-IND/identity.json": "953d4dbeb7cbbb821677671cb80cfba8ea0c35e633200cbc10ff54c8f241db86",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-Path/identity.json": "8c8050a0d434824ad63c90b6657aae7fda679d1a5e20a113e284f4d5cdce8485",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/CTLE-RC/identity.json": "732f700bc949e90a2ccb0ea47384479d56630f6ca51210aff30db2ab1c9d5240",
+    "Inverse-main/dataset/setup/inverse/step4a/run_20261219T145748Z/SD-CTLE/identity.json": "660de38150ac317b7c550b7604340c53fa9378e8cb0a1b3b57e869d5898818c0",
+    "demo/results/inverse/STEP4A/run_20261219T145748Z/run_metadata.json": "1d19bd21d259f59ebbdb9f71fdd4814721b761063ad6ff936b476cdd02ce1b67",
+    "demo/dataset_4abc/manifest.json": "f1f58897d602490384d06af59bdfc5a5c43d2f93ea8cc2c55010e6268b5a40df",
+    "demo/inverse/physical_analysis.py": "21f15d52b7e55b63de9f96a18d697f609a2b4cbdaf1453fc92434ae2e645c9d1",
+    "demo/inverse/physical_figures.py": "efc61db6ce1a673e8ced694abb1526ebd0c2c4899e41212d23fe063f4fb123ec",
+    "demo/inverse/physical_sd.py": "0c00d8f9cdbd3fe9849eba9de0eac87a739185995f598e8972cfcf23e4000166",
+    "demo/inverse/physical_verify.py": "b96a21323c192474afafc2005fab48b6e0d906e48501e4066c3fabdefc678d22"
+  }
+}
