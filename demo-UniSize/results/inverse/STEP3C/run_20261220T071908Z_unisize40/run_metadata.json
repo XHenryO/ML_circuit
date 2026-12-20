@@ -1,0 +1,62 @@
+{
+  "run_id": "run_20261220T071908Z_unisize40",
+  "manifest_sha256": "08cb12b0e6ca6fd0f7f659941a7120215e544af677a5f959378769c8fb631ce4",
+  "config_sha256": "bf7ed24796bda01d294a81460be70c5c6c7cabc8bb78b9b4d58ba39ba8b8107e",
+  "registry_sha256": "748108975940afaeb7a01e2b8c789357a0d675e97058027dd27629c0509e7ada",
+  "source": {
+    "targets.csv": "5ceac0a9a7a7c0d8d3dd52ec294563d76eac3b0dbce81e2c28fbb110b31deaa5",
+    "targets.npz": "3ddb3b6da41f808eb0edaf6a93d1c79fb85ec511652ea1a0449aeda56d4afd4d",
+    "run_metadata.json": "1d19bd21d259f59ebbdb9f71fdd4814721b761063ad6ff936b476cdd02ce1b67",
+    "spectre_candidate_manifest.json": "6b8930ca357a916688b97f323d63cd2453bb44a5ce494ba6ee609b71de5be37e"
+  },
+  "files": {
+    "parameter_audit.csv": "91d9f64e36fa0f539d206e4e61f66c160b32d8325e46cea5b30ca9584201df56",
+    "candidates.csv": "1ae54e0c0d1514b628a274149d5014337659f17bdb37da3f6d9005405eda276d"
+  },
+  "timing": {
+    "release_and_targets_s": 4.743350999895483,
+    "SD-CTLE": {
+      "load_s": 0.19996559992432594,
+      "forward_and_copy_s": 0.04370350018143654,
+      "projection_and_audit_s": 0.012582099996507168
+    },
+    "CTLE-IND": {
+      "load_s": 0.17113789962604642,
+      "forward_and_copy_s": 0.004931299947202206,
+      "projection_and_audit_s": 0.012150400318205357
+    },
+    "CTLE-RC": {
+      "load_s": 0.18539969995617867,
+      "forward_and_copy_s": 0.005007099825888872,
+      "projection_and_audit_s": 0.013214999809861183
+    },
+    "CTLE-Path": {
+      "load_s": 0.21460120007395744,
+      "forward_and_copy_s": 0.0189367001876235,
+      "projection_and_audit_s": 0.015856999903917313
+    }
+  },
+  "runtime": {
+    "python": "3.13.13",
+    "device": "cpu",
+    "cuda": "12.8",
+    "hardware": "AMD64",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "PyYAML": "6.0.3",
+      "joblib": "1.6.0",
+      "scikit-learn": "1.10.0",
+      "matplotlib": "3.10.9"
+    }
+  },
+  "max_diff_std": 1.7881393436209988e-06,
+  "corrected": [
+    "S3C_022"
+  ],
+  "quantized": 40,
+  "pdk": "NOT_TESTED",
+  "serialization": "UTF-8 LF. Initial CRLF formatting normalized before delivery, identical parsed content.",
+  "pre_lf_sha256": "a33182f3376e4cecec8da786859084d9422c1e507865e8050e7ff6eae355dae1"
+}
