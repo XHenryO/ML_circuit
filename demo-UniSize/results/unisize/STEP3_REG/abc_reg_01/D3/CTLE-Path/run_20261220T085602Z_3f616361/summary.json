@@ -1,0 +1,17 @@
+{
+  "topology": "CTLE-Path",
+  "smoke": false,
+  "epoch": 300,
+  "complete": true,
+  "best_epoch": 32,
+  "best_val_mse": 0.47915246198051853,
+  "train_n": 7600,
+  "val": {
+    "mse": 0.47915244648740735,
+    "rmse": 0.6922083837164986,
+    "mae": 0.5109901503546038,
+    "r2": 0.5236145251584374,
+    "r2_defined": 11,
+    "n": 950
+  }
+}
