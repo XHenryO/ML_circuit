@@ -1,0 +1,10 @@
+{
+  "task":"UNISIZE-ABC-OXF-SCALE-01", "study":"abc_scale01",
+  "ab_plan":"aa0f198b2ddbc7a4beab28cd6fb228e9a33f57f583e76ff167dfc6fc76cfa8cd",
+  "abc_split":"4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+  "gnn":"9e1faf12a251d4328984ead38be54a5b4b1bf989e8efdcc7f4b5f35c13ced615",
+  "lambda":[0.022773369074517,0.01553163037101455,0.026030223914314376,0.038418148011157886],
+  "boxes":[5,6,8,5],
+  "trials":{"O2_F1":[[6,16,26,36],[134,35,44,16],[78,42,30,16]],"O3_F1":[[8,18,28,38],[194,40,23,10],[58,42,17,16]]},
+  "updates":71400, "match":37500,"bootstrap":2000
+}

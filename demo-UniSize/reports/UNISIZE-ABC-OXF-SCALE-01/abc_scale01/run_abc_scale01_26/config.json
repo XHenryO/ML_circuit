@@ -1,0 +1,23 @@
+{
+  "id": 26,
+  "trial": "O2_F1",
+  "topology": "CTLE-RC",
+  "seed": 44,
+  "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O2_F1/CTLE-RC/run_ab01_26",
+  "lam": 0.026030223914314376,
+  "initial": "c8ba9efcde2c0e98f31b176378265667a057035df98974866b19cb2a03def4aa",
+  "archive": {
+    "config.json": "48310ce39281dd0ec86a2170deff2b9502760d73043469ce59ae1ec26bf45474",
+    "scaler.json": "5f92fe770614622dbda970851798fa6219d6d41b8d4e66e68f03272e24c9a780",
+    "history.csv": "3cea6d482f2f35773943da95e51d03c829db33619e041810e6a69430260184e2",
+    "metrics.json": "8abfeca79f092c0788bbc31ecc48d8c55fe5a111de14ed473df97590e969ba52",
+    "best_freq.pt": "d87a41a29cf0d1649d782413813fcdd07b1f9c2ae81000a8b7183d3e86c823bd",
+    "best_freq.npz": "6ccf6149756dd146afbdc418c4e0981b66c17fd98ad74e81e0cdfa7b5abbf507",
+    "best_param.pt": "f9c40581a3d887a67a944f0a5995e267e51885f400f051b5facbf850757a55ea",
+    "best_param.npz": "2077bb1bac120f83d53e32efab715dc369e600e509f69893e450f85fbf64a1cc",
+    "last.pt": "49072ca033edecf5ac209f50bbddeb3471906e83e780e38efc425a3849fdae89",
+    "last.npz": "c0a60af6ec85fc5f9d380649a476cfef8932b835cca9fb408f34cb5fdca6c537"
+  },
+  "new": "run_abc_scale01_26",
+  "plan": "81dded86d6c6417614027f3d261f7f247750f189cb1d9ecc1cfdcdc45df68a6f"
+}

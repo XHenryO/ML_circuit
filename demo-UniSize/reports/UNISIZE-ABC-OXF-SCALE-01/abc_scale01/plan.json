@@ -1,0 +1,307 @@
+{
+  "plan": {
+    "config": {
+      "task": "UNISIZE-ABC-OXF-SCALE-01",
+      "study": "abc_scale01",
+      "ab_plan": "aa0f198b2ddbc7a4beab28cd6fb228e9a33f57f583e76ff167dfc6fc76cfa8cd",
+      "abc_split": "4670f1b5bb8a07ce9756e5def42f8cee9c25a5eb2e588000eabf87412e1f8db3",
+      "gnn": "9e1faf12a251d4328984ead38be54a5b4b1bf989e8efdcc7f4b5f35c13ced615",
+      "lambda": [
+        0.022773369074517,
+        0.01553163037101455,
+        0.026030223914314376,
+        0.038418148011157886
+      ],
+      "boxes": [
+        5,
+        6,
+        8,
+        5
+      ],
+      "trials": {
+        "O2_F1": [
+          [
+            6,
+            16,
+            26,
+            36
+          ],
+          [
+            134,
+            35,
+            44,
+            16
+          ],
+          [
+            78,
+            42,
+            30,
+            16
+          ]
+        ],
+        "O3_F1": [
+          [
+            8,
+            18,
+            28,
+            38
+          ],
+          [
+            194,
+            40,
+            23,
+            10
+          ],
+          [
+            58,
+            42,
+            17,
+            16
+          ]
+        ]
+      },
+      "updates": 71400,
+      "match": 37500,
+      "bootstrap": 2000
+    },
+    "ab_plan": "aa0f198b2ddbc7a4beab28cd6fb228e9a33f57f583e76ff167dfc6fc76cfa8cd",
+    "architecture": {
+      "experiment": "UNISIZE-01",
+      "dataset_root": "../demo/dataset",
+      "dataset_version": "ctle-2.5.1",
+      "mlp_run": "../demo/results/mlp/MLP-01/run_20261215T032552Z_9258b344",
+      "model": {
+        "input_dim": 200,
+        "hidden_dim": 256,
+        "blocks": 5,
+        "heads": 4,
+        "attention_mode": "grouped",
+        "tokens": 16,
+        "num_groups": 16,
+        "dropout": 0.003,
+        "fastkan": {
+          "num_grids": 8,
+          "grid_min": -2.0,
+          "grid_max": 2.0,
+          "bandwidth": null,
+          "use_base_update": true
+        }
+      },
+      "training": {
+        "seed": 42,
+        "device": "auto",
+        "epochs": 300,
+        "batch_size": 32,
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 0.0,
+        "scheduler": "CosineAnnealingLR",
+        "eta_min": 1e-06,
+        "loss": "MSE"
+      },
+      "smoke": {
+        "epochs": 4,
+        "train": 128,
+        "val": 64
+      }
+    },
+    "source": {
+      "scale_release.py": "9eee905997f3e5f57aa4e9ff9bef2ee7f5c1992c266b0d0d3379bb40f3284091",
+      "scale_data.py": "ec87de51e4dc22a424d8ef9088659804e618ad34ce235a54093ecced6e9b84e8",
+      "scale_engine.py": "d06ffd0016b79618a1f4d366d1e7d3c6b47ecb210eebcb45311d0275b62b2649",
+      "abc_scale01.py": "a22601e0f073d5f5d83737eca07bc70f8061523b3ac7bcbbfcc6d29547adbe8f",
+      "configs/abc_scale01.json": "396664953e3d688c2c9762e7a90c0cdccc0a075f83414f69ca8e3071d94f50f0",
+      "configs/unisize_abc_01.yaml": "6148308bbcdf959a27ee42d4fa723b489cb0378feffe5ea3e7be22be6f17a5d5",
+      "configs/dataset_4abc.lock.json": "6f6410274d62e06694567e331cae7caa9a14d4b66b03dcee2a9da46d9914128c"
+    },
+    "index": [
+      {
+        "id": 6,
+        "trial": "O2_F1",
+        "topology": "SD-CTLE",
+        "seed": 42,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O2_F1/SD-CTLE/run_ab01_06",
+        "lam": 0.022773369074517,
+        "initial": "e541f247a780243aae5cfa317da6442bc5271134bb80a573e50ecce4c1049248",
+        "archive": {
+          "config.json": "735cbb5da64946c6ebdad471690dd0554f5c97a34f7aba3e536b5701782ae673",
+          "scaler.json": "950c0e881f897879110f1afe6e11a982105a685648377b612e5c1c1fa9fe38a0",
+          "history.csv": "53add3f7dbb56f51146074b013906b1e35dc6d0926e03a40626cdc626e5ed858",
+          "metrics.json": "25dcfd1e961b1d4484a509d809bdcffeb5637a66ed95efa90ab6590badc7e1e9",
+          "best_freq.pt": "b9aed253ed3e332b16bca94849b7f1c4765514f4c4990e0bdf0e46bdeb4326d1",
+          "best_freq.npz": "0ff4bfb029eb9d107d934c4c57a49b8f45aa821a28f5f3ffe495e4b435d35c46",
+          "best_param.pt": "0a4704ef259a6ab596b966a09631b2de0edc642dc2e34a89e82075cf1ea87135",
+          "best_param.npz": "1aac116a83260203e5a7fe10d98586d9830c8e3d6419e64b67f324476a238210",
+          "last.pt": "f9c2644c7a2ca08b284debfcf89eba675a16a5b75d74410bd99fdb9d249245e1",
+          "last.npz": "9eb95a8f50b462e7f8c42095f0ca29760d67e7a12d43fde45db270bab54af3ca"
+        },
+        "new": "run_abc_scale01_06"
+      },
+      {
+        "id": 8,
+        "trial": "O3_F1",
+        "topology": "SD-CTLE",
+        "seed": 42,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O3_F1/SD-CTLE/run_ab01_08",
+        "lam": 0.022773369074517,
+        "initial": "e541f247a780243aae5cfa317da6442bc5271134bb80a573e50ecce4c1049248",
+        "archive": {
+          "config.json": "cf528ce4f7b31f443b737b6098098c2b384615bc8f5907954980ce068cb8181a",
+          "scaler.json": "950c0e881f897879110f1afe6e11a982105a685648377b612e5c1c1fa9fe38a0",
+          "history.csv": "31eb38d6f76bceefcf5f51eeacf677b22720de243abd2b579cca5b458d04ac60",
+          "metrics.json": "aa5986686b46220ac6079cdcda0361ac69ed48179a2e08950b344eb5ceb5f117",
+          "best_freq.pt": "138ac9cfb5db4238e25166fcd9791461acebe07f7d8045cf6f4297dbd72150a6",
+          "best_freq.npz": "e05ee7dac0ca566bcb00aa9806df57ffc69166619e3f843449b9a5ed8fa7c9c8",
+          "best_param.pt": "c5cdb45c3daabe65b562bf4788b5e7beb82e9f978dc26e297578445f15940ca6",
+          "best_param.npz": "b4dceb22b2df9cc0a7747fa3cd827f345de144eeb2185d4973ee0b1b7b5fdf8f",
+          "last.pt": "5df5fd81a47b4fa6ee295aa0c909f17bac6acd4aa6957060da69fc56098c039c",
+          "last.npz": "35b519cc0a92a4067b1cf2915534654bae005776becd798c3a447e56f2823ced"
+        },
+        "new": "run_abc_scale01_08"
+      },
+      {
+        "id": 16,
+        "trial": "O2_F1",
+        "topology": "CTLE-IND",
+        "seed": 43,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O2_F1/CTLE-IND/run_ab01_16",
+        "lam": 0.01553163037101455,
+        "initial": "3864bee589bc60df8eb765356ea323927cd49776b83a40e95f4a9ca2ac48c5a7",
+        "archive": {
+          "config.json": "2d8b43132ef58f41023d28d19a050e265e43d63a1630ff6cb7f6ce37677b168c",
+          "scaler.json": "3662cc16a48361c4e5e61b000202216851090e6ab18a0813f39c1fe68fd3c422",
+          "history.csv": "00d75ddd581228f7b3ae404f715152072ea047dc8c51fddc3979d3810157443b",
+          "metrics.json": "af0647e64d6769a1783a5ed081b95eb2caeb25c87ef4ad67401fd3ccf71e42bc",
+          "best_freq.pt": "777928fc3a84ead72a7d4279d9c13a2087e95f2c1f3bc6715c87654c8e6843d7",
+          "best_freq.npz": "33538d846cbd4a74fb9e97fd4a364171154cbbe2f42c4bee323691caedc0fca3",
+          "best_param.pt": "95d315e932a145bacbbb6dc7f58bb41c0ee72b0fed137cbeeae14d6a2fb76ebd",
+          "best_param.npz": "6d64faac457d4fc684e4f9941b61157b4e703adb89703e1ad7ecc994159a85b9",
+          "last.pt": "29c1396a03aec416816658d0c6892ae1b849ca0b581796c6d45b71a58e121f3c",
+          "last.npz": "7762ebf0372b517c162e48d5845d911efd2f6c6608562d3a431982a050e17a15"
+        },
+        "new": "run_abc_scale01_16"
+      },
+      {
+        "id": 18,
+        "trial": "O3_F1",
+        "topology": "CTLE-IND",
+        "seed": 43,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O3_F1/CTLE-IND/run_ab01_18",
+        "lam": 0.01553163037101455,
+        "initial": "3864bee589bc60df8eb765356ea323927cd49776b83a40e95f4a9ca2ac48c5a7",
+        "archive": {
+          "config.json": "cf7ba9549914de643dd11fbf1349a5359edc5cd8b5ea45776fbb5481e71dde95",
+          "scaler.json": "3662cc16a48361c4e5e61b000202216851090e6ab18a0813f39c1fe68fd3c422",
+          "history.csv": "995e10cddce009a09172f2da2aa266417cb6e657d785dc4de58485aeb8bfb3e6",
+          "metrics.json": "e73f631115a08da1e64a90e5b0b1798da957a9720ed15e113f879687549abf3e",
+          "best_freq.pt": "595b6d2095a4342bf214a66bd75b4907f390aa5af018bfe22640508bc8d8d766",
+          "best_freq.npz": "e901cc02f7bd636071b44be55f30fab415e1d0571e7fd4aa98cc5edfd500e045",
+          "best_param.pt": "cd8a7be98cd9e0af87dec9b85d271549128048d0d1a19805cf433290732400f7",
+          "best_param.npz": "fa8451416b5fcd13ceed1df7bef78bcf738d2010d6e55708f9b7f12d469379ad",
+          "last.pt": "9a855286907bacf22d0dc6e1bfbd50a9e9d1ac9f47251e19dd6ecfa8f813fe07",
+          "last.npz": "66376f95297044cdb713cc4c868f9605f38087e979015e3ff9ab761981beebf1"
+        },
+        "new": "run_abc_scale01_18"
+      },
+      {
+        "id": 26,
+        "trial": "O2_F1",
+        "topology": "CTLE-RC",
+        "seed": 44,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O2_F1/CTLE-RC/run_ab01_26",
+        "lam": 0.026030223914314376,
+        "initial": "c8ba9efcde2c0e98f31b176378265667a057035df98974866b19cb2a03def4aa",
+        "archive": {
+          "config.json": "48310ce39281dd0ec86a2170deff2b9502760d73043469ce59ae1ec26bf45474",
+          "scaler.json": "5f92fe770614622dbda970851798fa6219d6d41b8d4e66e68f03272e24c9a780",
+          "history.csv": "3cea6d482f2f35773943da95e51d03c829db33619e041810e6a69430260184e2",
+          "metrics.json": "8abfeca79f092c0788bbc31ecc48d8c55fe5a111de14ed473df97590e969ba52",
+          "best_freq.pt": "d87a41a29cf0d1649d782413813fcdd07b1f9c2ae81000a8b7183d3e86c823bd",
+          "best_freq.npz": "6ccf6149756dd146afbdc418c4e0981b66c17fd98ad74e81e0cdfa7b5abbf507",
+          "best_param.pt": "f9c40581a3d887a67a944f0a5995e267e51885f400f051b5facbf850757a55ea",
+          "best_param.npz": "2077bb1bac120f83d53e32efab715dc369e600e509f69893e450f85fbf64a1cc",
+          "last.pt": "49072ca033edecf5ac209f50bbddeb3471906e83e780e38efc425a3849fdae89",
+          "last.npz": "c0a60af6ec85fc5f9d380649a476cfef8932b835cca9fb408f34cb5fdca6c537"
+        },
+        "new": "run_abc_scale01_26"
+      },
+      {
+        "id": 28,
+        "trial": "O3_F1",
+        "topology": "CTLE-RC",
+        "seed": 44,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O3_F1/CTLE-RC/run_ab01_28",
+        "lam": 0.026030223914314376,
+        "initial": "c8ba9efcde2c0e98f31b176378265667a057035df98974866b19cb2a03def4aa",
+        "archive": {
+          "config.json": "bae7b256f31745ac3b1b73eb6479084d0534dc04887198e8b7301ec73100c773",
+          "scaler.json": "5f92fe770614622dbda970851798fa6219d6d41b8d4e66e68f03272e24c9a780",
+          "history.csv": "abc3ad67486a5455f2bda01c097051d0cbae21e66cf9d3ff542026ae531e0ffc",
+          "metrics.json": "002c18d604e688642136398c74336b010d29c21576e5644a35a7adf0f84f116c",
+          "best_freq.pt": "b86be5c3b3fc9146207a41a54451ab459a50b1fa02d7f71ceec83d311d171d7c",
+          "best_freq.npz": "0fe7d9e6247685e4e6ce611d4590b5390c0381bd1ce82060fe29b04578c54590",
+          "best_param.pt": "52e587475bf449ebd369884141eb085854bf278fd68c94a3554ebcf4aa863d13",
+          "best_param.npz": "a3ed5fc6f17eac16877bf01a0fa91ef7dca4a3f8840dc4c822f20991dec8d378",
+          "last.pt": "08381d244d482033121f9bf125aec5df016a701ca427cabb8aa97985a0ae813c",
+          "last.npz": "9dd57110560ff43ea04847ddd41b4a1acbc54bc9fcf3e732fcf621d031093aef"
+        },
+        "new": "run_abc_scale01_28"
+      },
+      {
+        "id": 36,
+        "trial": "O2_F1",
+        "topology": "CTLE-Path",
+        "seed": 45,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O2_F1/CTLE-Path/run_ab01_36",
+        "lam": 0.038418148011157886,
+        "initial": "63b9477623584a08cc97138198c8a98b0c01d1391a44e4b7b67a4636390f7a56",
+        "archive": {
+          "config.json": "b16cf59f712338879835428bbe9c69c2e428e1b736519a65505ddd89d7ff78b4",
+          "scaler.json": "0ca3044405a7ab7ec2667a8e404523e9e0af188faadbdcb988309b1e3f22ed1a",
+          "history.csv": "12e74c99638028d14522c4658b45cf364199094f03191d788fa1a74a239c6afe",
+          "metrics.json": "ab02c56169d8bd3101e31cf5338da0f2900e7cb502d82e5e28e26677e68a20e4",
+          "best_freq.pt": "9a72d4d73de54c60e73d38926b0313ff6945afbe724f393b63aef59cf4ef7636",
+          "best_freq.npz": "e2b61653d975d352f2ed73dcf40667929c70df058b3bb1be91cf1951b00087c8",
+          "best_param.pt": "9bbaf42f656c23b2ddbaa205f0330e223e1c040309a7af4150a60a1dd4aa77b1",
+          "best_param.npz": "e2b61653d975d352f2ed73dcf40667929c70df058b3bb1be91cf1951b00087c8",
+          "last.pt": "38be16f835a5b2a36507c579a04752843aeef5e9321c7047270ea4c1a64ff592",
+          "last.npz": "98af1c15f3af32f99e10b35967a0345da04c3b15e20d127ef248b07364bb8e14"
+        },
+        "new": "run_abc_scale01_36"
+      },
+      {
+        "id": 38,
+        "trial": "O3_F1",
+        "topology": "CTLE-Path",
+        "seed": 45,
+        "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O3_F1/CTLE-Path/run_ab01_38",
+        "lam": 0.038418148011157886,
+        "initial": "63b9477623584a08cc97138198c8a98b0c01d1391a44e4b7b67a4636390f7a56",
+        "archive": {
+          "config.json": "49d0eb04712673559afd3fd48eed52dd9d8472b0c84372ec3676d3b510b9661b",
+          "scaler.json": "0ca3044405a7ab7ec2667a8e404523e9e0af188faadbdcb988309b1e3f22ed1a",
+          "history.csv": "01caa223f8e644fbbbf3ed790e9c30f4abe085e2a1e798d79c74a183325d9dff",
+          "metrics.json": "b47b91ad4c0dc8b18ab28d685401e80c3f01bbd30360265461483492cd729d1b",
+          "best_freq.pt": "0d4b3d4d07ef7e6f6f9ecae0eb75cab84081dcd6e053f8c05065169c63ebb03d",
+          "best_freq.npz": "2cf54314fe25cc10ae077f192f076a5d8c02c92ae8ea59ba8d45f4c0e9765539",
+          "best_param.pt": "59041025487ea81bda158524eece7fea63ed427665af13c8f1879877fedadb36",
+          "best_param.npz": "f86d1c5084fd93f218ce667ceef4a6310986fecd4c0d958984f94c22465b65e0",
+          "last.pt": "186ebd3a0f74a663f21c7a4f5620a1dcf948058d82147bd0d799662d982caf8d",
+          "last.npz": "e8c3e6e1c9b490a95dc4ff45817dd47c3e7bc9c9e4d4fca7f1a634c68aedec64"
+        },
+        "new": "run_abc_scale01_38"
+      }
+    ],
+    "identity": "a95be6875cc8654287925d024dc983c957399f689fec73fb9e928d0482f6cc21",
+    "selection": "AB500 first minimum; ABC950 secondary; fixed 300 epochs and step 37500"
+  },
+  "utc": "2026-12-20T16:03:30.078756+00:00",
+  "files": {
+    "groups.csv": "1f71165d3243b536fea569616cc16978d7a1ee8813ab7e909eea005b71c62dc1",
+    "preflight.json": "d71e0e32ef91f566a0db0050fb728c740d6c0748a446976bce5921e9d076b5b3",
+    "SD-CTLE_reference.npz": "7d29764b9f65c55a0be7e1487c95e3b57e4d51bbf2ace91a958e24dfc165881b",
+    "CTLE-IND_reference.npz": "5f9deb0cbe62e4f0bfb1f29596ee9d1095c6f906a4a0c4c64dfda48cbf59b832",
+    "CTLE-RC_reference.npz": "85e24d600d1ab51961990fe753581c52e988bce726d0ddd2185b2dbfb1e28885",
+    "CTLE-Path_reference.npz": "f67d4d79071c94121ef1a5129748b40b4a020101591cca258f09f2f91763c89c"
+  }
+}
