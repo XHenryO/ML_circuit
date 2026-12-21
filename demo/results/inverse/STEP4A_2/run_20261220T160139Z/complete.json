@@ -1,0 +1,10 @@
+{
+  "batches": 160,
+  "states": 960480,
+  "updates": 960000,
+  "seconds": 33738.176165800076,
+  "finished": "2026-12-21T01:24:07.723382+00:00",
+  "gpu_peak_mb": 104.11474609375,
+  "frozen": true,
+  "errors": []
+}
