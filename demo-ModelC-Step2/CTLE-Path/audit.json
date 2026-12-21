@@ -1,0 +1,61 @@
+{
+  "version": "ctle-2.5.1",
+  "topology": "CTLE-Path",
+  "inputs": [
+    "w_finger_m",
+    "l_m",
+    "ws_finger_m",
+    "ls_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "rmul_ohm",
+    "cmul_f",
+    "ibiass_a"
+  ],
+  "foreign_rows": 0,
+  "duplicate_design_groups": 0,
+  "split": {
+    "4A": {
+      "test": 100,
+      "train": 800,
+      "val": 100
+    },
+    "4B": {
+      "test": 400,
+      "train": 3200,
+      "val": 400
+    }
+  },
+  "hashes": {
+    "manifest.json": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+    "sample_index.csv": "99d32dc466647740ac2d6fe841bcf47ad9fe1f62c41e7f9e162a977abf84a818",
+    "splits.csv": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+    "data_splits.npz": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+    "CTLE-Path\\template.scs": "4800c14a636b937843681fcca6a0eae2046f6b29deeab3fdc71b759a6f6925e6",
+    "CTLE-Path\\netlist": "63e41d905d9d94ad74dc4c93007f2ac538756bd361deeba2bbc9b4754c429960",
+    "CTLE-Path\\graph.json": "140d4ffc057a1429514a69dc213c8350facb5a9fb4486c0113ef0571fe6fbc01",
+    "CTLE-Path\\values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "CTLE-Path\\design.json": "8dfbf167fdeec086a4b3fd9d6625f424adeae5014c4308cbaa49ebccfb605cd2",
+    "CTLE-Path\\dataset.csv": "de2bdfd252412104e40850ac2ea9b421dedd32bc3abeca19ed019857f824a4e5",
+    "CTLE-Path\\mos_op.csv": "bf0690c336adf4472e504a5fa749fad8ca88385951db2a59d231f311674571ea",
+    "CTLE-Path\\op_data.csv": "05e723794ff2934181a3cc1e0af178a20a903d048343e247f35bfc0b0fe9ca4f",
+    "CTLE-Path\\ac_response.npz": "2227c98ab307a42c673d531d0d8060b2319ac9a60175cfcfafb8865fdde5172c"
+  },
+  "source": [
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4a/data",
+      "sha256": "261b04b2094edfae4cd62f87eb25171eddd6b3b04d5667da2bb6c4f14530b148",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-Path/stage4b/data",
+      "sha256": "2de92fd250cd3eddb05a31638015421f67ca3fddf6da8cf381647027f70a4d78",
+      "rows": 4000,
+      "checkpoint": false
+    }
+  ],
+  "cache": "2bd57b7da056a259412b6b24225f4c3421921d9580acf5ccf42afdb9e51b53f5"
+}

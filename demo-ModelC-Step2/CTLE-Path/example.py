@@ -1,0 +1,6 @@
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from forward import forward_path
+x = [2.19e-06, 7.500000000000001e-08, 2e-06, 1.2600000000000002e-07, 535.287636610977, 72.35730847027556, 1.6094912428629936e-14, 0.0006141962444854444, 3288.182832825087, 4.4597441660117257e-13, 8.669063376016907e-05]
+print(forward_path(x, [1e5, 1.25e9, 1e10, 4e10, 1e11]))
