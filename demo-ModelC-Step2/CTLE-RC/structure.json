@@ -1,0 +1,872 @@
+{
+  "design": {
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "rlf_ohm",
+      "clf_f"
+    ],
+    "parameters": [
+      {
+        "field": "w_finger_m",
+        "netlist": "W",
+        "min": 3e-07,
+        "max": 2.7e-06,
+        "distribution": "uniform_grid",
+        "step": 1e-08,
+        "sampling_scale": "linear",
+        "unit": "m"
+      },
+      {
+        "field": "l_m",
+        "netlist": "L",
+        "min": 3e-08,
+        "max": 2.16e-07,
+        "distribution": "uniform_grid",
+        "step": 1e-09,
+        "sampling_scale": "linear",
+        "unit": "m"
+      },
+      {
+        "field": "rl_ohm",
+        "netlist": "RL",
+        "min": 100,
+        "max": 600,
+        "distribution": "log_uniform",
+        "sampling_scale": "log",
+        "unit": "ohm"
+      },
+      {
+        "field": "rs_ohm",
+        "netlist": "Rs",
+        "min": 50,
+        "max": 2000,
+        "distribution": "log_uniform",
+        "sampling_scale": "log",
+        "unit": "ohm"
+      },
+      {
+        "field": "cs_f",
+        "netlist": "CS",
+        "min": 1e-14,
+        "max": 6e-13,
+        "distribution": "log_uniform",
+        "sampling_scale": "log",
+        "unit": "F"
+      },
+      {
+        "field": "ibias_a",
+        "netlist": "ibias",
+        "min": 0.0001,
+        "max": 0.0015,
+        "distribution": "log_uniform",
+        "sampling_scale": "log",
+        "unit": "A"
+      },
+      {
+        "field": "rlf_ohm",
+        "netlist": "RLF",
+        "min": 250,
+        "max": 1000,
+        "distribution": "log_uniform",
+        "bounds_status": "stage4_candidate",
+        "sampling_scale": "log",
+        "unit": "ohm"
+      },
+      {
+        "field": "clf_f",
+        "netlist": "CLF",
+        "min": 1e-14,
+        "max": 8e-14,
+        "distribution": "log_uniform",
+        "bounds_status": "stage4_candidate",
+        "sampling_scale": "log",
+        "unit": "F"
+      }
+    ],
+    "fixed": {
+      "Vdd": 0.9,
+      "Vin": 0.5,
+      "Vdc": 0.5,
+      "CL": 4e-14
+    },
+    "mos": {
+      "number_of_fingers": 8,
+      "multiplicity": 1,
+      "mos_cell": "nmos_rf_ulvt_nw"
+    },
+    "conditions": {
+      "phase_plus_deg": 0,
+      "phase_minus_deg": 180,
+      "corner": "TT",
+      "temperature_c": 27,
+      "points_per_decade": 200
+    },
+    "ports": {
+      "in_p": "net3",
+      "in_n": "net4",
+      "out_p": "Vout+",
+      "out_n": "Vout-"
+    },
+    "devices": [
+      {
+        "name": "M2",
+        "d": "Vout+",
+        "g": "net3",
+        "s": "net1",
+        "b": "net1",
+        "role": "amplifier"
+      },
+      {
+        "name": "M3",
+        "d": "Vout-",
+        "g": "net4",
+        "s": "net2",
+        "b": "net2",
+        "role": "amplifier"
+      }
+    ],
+    "response_definition": "(out_p-out_n)/(in_p-in_n)",
+    "sampling": {
+      "4A": {
+        "seed": 4103,
+        "groups": {
+          "global_lhs": {
+            "count": 450,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 410301
+          },
+          "moderate_peaking": {
+            "count": 250,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                9e-08
+              ],
+              "rl_ohm": [
+                100.0,
+                300.0
+              ],
+              "rs_ohm": [
+                600.0,
+                1000.0
+              ],
+              "cs_f": [
+                5e-14,
+                3e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 410302
+          },
+          "high_frequency": {
+            "count": 100,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                160.0
+              ],
+              "rs_ohm": [
+                300.0,
+                1000.0
+              ],
+              "cs_f": [
+                2e-14,
+                1.1e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 410303
+          },
+          "dual_objective": {
+            "count": 50,
+            "bounds_si": {
+              "w_finger_m": [
+                1.2e-06,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                9e-08
+              ],
+              "rl_ohm": [
+                100.0,
+                300.0
+              ],
+              "rs_ohm": [
+                500.0,
+                1000.0
+              ],
+              "cs_f": [
+                2e-14,
+                4e-14
+              ],
+              "ibias_a": [
+                0.0006,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                4e-14
+              ]
+            },
+            "seed": 410304
+          },
+          "high_peaking": {
+            "count": 100,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                1000.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-13,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 410305
+          },
+          "low_rlf": {
+            "count": 20,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                125.0,
+                250.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 410306
+          },
+          "low_clf": {
+            "count": 20,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                2e-14
+              ]
+            },
+            "seed": 410307
+          },
+          "high_clf": {
+            "count": 10,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                8e-14,
+                1.2e-13
+              ]
+            },
+            "seed": 410308
+          }
+        },
+        "bounds_si": {
+          "w_finger_m": [
+            3e-07,
+            2.7e-06
+          ],
+          "l_m": [
+            3e-08,
+            2.16e-07
+          ],
+          "rl_ohm": [
+            100.0,
+            600.0
+          ],
+          "rs_ohm": [
+            50.0,
+            2000.0
+          ],
+          "cs_f": [
+            1e-14,
+            6e-13
+          ],
+          "ibias_a": [
+            0.0001,
+            0.0015
+          ],
+          "rlf_ohm": [
+            250.0,
+            1000.0
+          ],
+          "clf_f": [
+            1e-14,
+            8e-14
+          ]
+        }
+      },
+      "4B": {
+        "seed": 4203,
+        "groups": {
+          "global_lhs": {
+            "count": 2100,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 420301
+          },
+          "moderate_peaking": {
+            "count": 700,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                9e-08
+              ],
+              "rl_ohm": [
+                100.0,
+                300.0
+              ],
+              "rs_ohm": [
+                600.0,
+                1000.0
+              ],
+              "cs_f": [
+                5e-14,
+                3e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 420302
+          },
+          "high_frequency": {
+            "count": 300,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                160.0
+              ],
+              "rs_ohm": [
+                300.0,
+                1000.0
+              ],
+              "cs_f": [
+                2e-14,
+                1.1e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 420303
+          },
+          "dual_objective": {
+            "count": 300,
+            "bounds_si": {
+              "w_finger_m": [
+                1.2e-06,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                9e-08
+              ],
+              "rl_ohm": [
+                100.0,
+                300.0
+              ],
+              "rs_ohm": [
+                500.0,
+                1000.0
+              ],
+              "cs_f": [
+                2e-14,
+                4e-14
+              ],
+              "ibias_a": [
+                0.0006,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                4e-14
+              ]
+            },
+            "seed": 420304
+          },
+          "high_peaking": {
+            "count": 400,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                1000.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-13,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 420305
+          },
+          "low_rlf": {
+            "count": 80,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                125.0,
+                250.0
+              ],
+              "clf_f": [
+                1e-14,
+                8e-14
+              ]
+            },
+            "seed": 420306
+          },
+          "low_clf": {
+            "count": 60,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                1e-14,
+                2e-14
+              ]
+            },
+            "seed": 420307
+          },
+          "high_clf": {
+            "count": 60,
+            "bounds_si": {
+              "w_finger_m": [
+                3e-07,
+                2.7e-06
+              ],
+              "l_m": [
+                3e-08,
+                2.16e-07
+              ],
+              "rl_ohm": [
+                100.0,
+                600.0
+              ],
+              "rs_ohm": [
+                50.0,
+                2000.0
+              ],
+              "cs_f": [
+                1e-14,
+                6e-13
+              ],
+              "ibias_a": [
+                0.0001,
+                0.0015
+              ],
+              "rlf_ohm": [
+                250.0,
+                1000.0
+              ],
+              "clf_f": [
+                8e-14,
+                1.2e-13
+              ]
+            },
+            "seed": 420308
+          }
+        },
+        "bounds_si": {
+          "w_finger_m": [
+            3e-07,
+            2.7e-06
+          ],
+          "l_m": [
+            3e-08,
+            2.16e-07
+          ],
+          "rl_ohm": [
+            100.0,
+            600.0
+          ],
+          "rs_ohm": [
+            50.0,
+            2000.0
+          ],
+          "cs_f": [
+            1e-14,
+            6e-13
+          ],
+          "ibias_a": [
+            0.0001,
+            0.0015
+          ],
+          "rlf_ohm": [
+            250.0,
+            1000.0
+          ],
+          "clf_f": [
+            1e-14,
+            8e-14
+          ]
+        }
+      }
+    },
+    "source_template_sha256": "7f15b596acc2681f8f644d55a6361ffffa630f832880feae84e7ee5c06262411",
+    "template_sha256": "5c2271c7095962c2c9c6a346da8b0839d3608c9b259f184b2f5cbe71335a517e"
+  },
+  "bindings": {
+    "w_finger_m": [
+      "M2.w",
+      "M3.w"
+    ],
+    "l_m": [
+      "M2.l",
+      "M3.l"
+    ],
+    "rl_ohm": [
+      "RL2.r",
+      "RL1.r"
+    ],
+    "rs_ohm": [
+      "RS.r"
+    ],
+    "cs_f": [
+      "CS.c"
+    ],
+    "ibias_a": [
+      "I9.dc",
+      "I8.dc"
+    ],
+    "rlf_ohm": [
+      "RLF.r"
+    ],
+    "clf_f": [
+      "CLF.c"
+    ]
+  },
+  "netlist": [
+    "RLF (net1 net5) resistor r=rlf_ohm",
+    "RL2 (vdd! Vout-) resistor r=rl_ohm",
+    "RL1 (vdd! Vout+) resistor r=rl_ohm",
+    "RS (net1 net2) resistor r=rs_ohm",
+    "CLF (net5 net2) capacitor c=clf_f",
+    "CS (net1 net2) capacitor c=cs_f",
+    "CL2 (Vout- 0) capacitor c=CL",
+    "CL (Vout+ 0) capacitor c=CL",
+    "M2 (Vout+ net3 net1 net1) nmos w=w_finger_m l=l_m nf=8 m=1",
+    "M3 (Vout- net4 net2 net2) nmos w=w_finger_m l=l_m nf=8 m=1",
+    "I9 (net2 0) isource dc=ibias_a type=dc",
+    "I8 (net1 0) isource dc=ibias_a type=dc",
+    "V0 (vdd! 0) vsource dc=Vdd type=dc mag=0 phase=0",
+    "Vin+ (net3 0) vsource dc=Vin mag=Vdc type=dc phase=0",
+    "Vin- (net4 0) vsource dc=Vin mag=Vdc phase=180 type=dc"
+  ]
+}

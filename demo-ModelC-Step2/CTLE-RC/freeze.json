@@ -1,0 +1,23 @@
+{
+  "top": "RC",
+  "selected": "6",
+  "time": "2026-12-21T11:31:52.884070+08:00",
+  "hashes": {
+    "forward.py": "36c067625df46104fc04a98e1f1ffe4dad74b6d5181471d718bcdb308c19504d",
+    "fit.py": "819253dd3535c979bb2bd87300184cdc31d6c4c07829868784e07bb38e6ede40",
+    "data.py": "ac6e17cb20f1d5662475c085906b9269cc52d9e9bb6638941a64658fd6f70b0a",
+    "refit.py": "243fb697a0e99cb96e974fe4f6cdd79a83c6db438de36dd3983c86049230bdc0",
+    "protocol.json": "85363911540f2dae66b3b090ecfe7dffa8cb01610a16217879a33dc6a5055e9f",
+    "evaluate.py": "dbb3c18c4007853faeec16a2dfb589077dad2d6accfe7af30b87303b340a0952",
+    "score.py": "23df403f9cdb2ed04f86a439368dc983af626962f714ded79e50382c79527c0e",
+    "CTLE-RC/audit.json": "1106a8f21786508416d3004699ae982998ac97f5112cbff5418ee058f49688c5",
+    "CTLE-RC/coefficients.json": "07481cda7c51aee653bd781b71bf898371fc0326957017e9c38cda914934d370",
+    "CTLE-RC/selection.csv": "d4dfd00267a73cfaad1f1402c5cb73e70dee0086cac3ef981de424872835d4b7",
+    "CTLE-RC/candidates.json": "1ddea99bebf6b02e9656cd4366905af34b6e809feec0035bf31aac0b0df343b0",
+    "CTLE-RC/identity.csv": "0678bab013362e0150336bf0ed104c4d5b74bb596bce70c562db9d44daac5d86",
+    "CTLE-RC/oof.csv": "9442ecb5a7a3e45987ecde4fcf75f7f2e2efe1214574eaac902b7280896385ac",
+    "CTLE-RC/val.npz": "7b26ea24c15c6789c65577fe3f8cf0c99b748b4a3492855175841dde777fc83d",
+    "CTLE-RC/train.npz": "8405abfdce09d2b62a334345fd2a9401c95444b84a53ba3726a806efd284d9dd",
+    "CTLE-RC/pred_val.npz": "7bebd39f42ab274d482c9b966416b1d05012421e786737193911ff901be0c10e"
+  }
+}

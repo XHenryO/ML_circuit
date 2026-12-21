@@ -1,0 +1,58 @@
+{
+  "version": "ctle-2.5.1",
+  "topology": "CTLE-RC",
+  "inputs": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "rlf_ohm",
+    "clf_f"
+  ],
+  "foreign_rows": 0,
+  "duplicate_design_groups": 0,
+  "split": {
+    "4A": {
+      "test": 100,
+      "train": 800,
+      "val": 100
+    },
+    "4B": {
+      "test": 400,
+      "train": 3200,
+      "val": 400
+    }
+  },
+  "hashes": {
+    "manifest.json": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+    "sample_index.csv": "99d32dc466647740ac2d6fe841bcf47ad9fe1f62c41e7f9e162a977abf84a818",
+    "splits.csv": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+    "data_splits.npz": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+    "CTLE-RC\\template.scs": "5c2271c7095962c2c9c6a346da8b0839d3608c9b259f184b2f5cbe71335a517e",
+    "CTLE-RC\\netlist": "1aace75fa34b498a7e755213872cd37719eab76d1e0335357bb4159ff93aa916",
+    "CTLE-RC\\graph.json": "dafab8e098034936cace91a4fb961eff344d5274d712e512be8a76d57663e9b8",
+    "CTLE-RC\\values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "CTLE-RC\\design.json": "bc99c6c09850e1f10e2b57160b92a9c8ebbf2f9fa49f4bea881fb5edc4c933e4",
+    "CTLE-RC\\dataset.csv": "f40dd3b84f9e1aed3e7a134145e20aa6b5b58b51b4b27be70f17f75bba5cb3ba",
+    "CTLE-RC\\mos_op.csv": "216d16858272be15296a00be61f0786a5e3f294de473a477ddf069c162b2f5f0",
+    "CTLE-RC\\op_data.csv": "a10f197b52dc0080a6cf97ef9452cefcdbb5c072cdd56902b911b857c026c329",
+    "CTLE-RC\\ac_response.npz": "3773f7d133ac530ad7d356ab0fc9dc2d0fdec051bb7880fec647a825a6971503"
+  },
+  "source": [
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4a/data",
+      "sha256": "102d0d6f810045c22a61de28c15426a016994eb0a599a2d0d9878fb3b4124806",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-RC/stage4b/data",
+      "sha256": "00b737ac8a08f2035ca155120034574ba87967a825b85c5d8e44d61e527e9401",
+      "rows": 4000,
+      "checkpoint": false
+    }
+  ],
+  "cache": "8405abfdce09d2b62a334345fd2a9401c95444b84a53ba3726a806efd284d9dd"
+}
