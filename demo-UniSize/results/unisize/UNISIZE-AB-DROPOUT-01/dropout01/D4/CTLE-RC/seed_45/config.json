@@ -1,0 +1,37 @@
+{
+  "name": "D4_s45",
+  "variant": "D4",
+  "seed": 45,
+  "model": {
+    "input_dim": 200,
+    "hidden_dim": 256,
+    "blocks": 5,
+    "heads": 4,
+    "attention_mode": "grouped",
+    "tokens": 16,
+    "num_groups": 16,
+    "dropout": 0.5,
+    "fastkan": {
+      "num_grids": 8,
+      "grid_min": -2.0,
+      "grid_max": 2.0,
+      "bandwidth": null,
+      "use_base_update": true
+    }
+  },
+  "optimizer": "Adam",
+  "weight_decay": 0,
+  "run": "D4/CTLE-RC/seed_45",
+  "initial": "7dde987e025b2f506b1d5a88b4620b252e8440f34a7299ebb93528d6287e0df4",
+  "parameters": 1764680,
+  "model_bytes": 7058792,
+  "dropout": 0.5,
+  "origin": "NEW",
+  "source_variant": "D4",
+  "source_name": "D4_s45",
+  "plan": "c01a872aa45f371ec61f59c42b89efd24787894dad26ff9bc3331154fd78e394",
+  "dataset": "ctle-2.5.1",
+  "topology": "CTLE-RC",
+  "trial": "O2_F1",
+  "lam": 0.026030223914314376
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "D1_s44",
+    "rule": "best_freq",
+    "epoch": 131,
+    "weight_path": "results/unisize/UNISIZE-AB-DROPOUT-01/dropout01/D1/CTLE-RC/seed_44/best_freq.pt",
+    "weight_sha": "7b485ad620d12c99dcb115e77e5dbfa3789526daeab2694fb7d55ce67b78bcbd",
+    "state_hash": "d017839da18c0a590fc0cd41b5956828f6fa4b064bf75310d31ffdb0dd539087",
+    "status": "VERIFIED"
+  },
+  {
+    "name": "D1_s44",
+    "rule": "best_param",
+    "epoch": 51,
+    "weight_path": "results/unisize/UNISIZE-AB-DROPOUT-01/dropout01/D1/CTLE-RC/seed_44/best_param.pt",
+    "weight_sha": "12b17119b71e54abfa0d4b1046a0cefb5d9d069e3fb197ea34c3f7d4478ec33f",
+    "state_hash": "0ca47c42df3ddc8a5b0f8c72bca5e7f024ff7ef9c7fb3d9766b1e4edb1303775",
+    "status": "VERIFIED"
+  },
+  {
+    "name": "D1_s44",
+    "rule": "last",
+    "epoch": 300,
+    "weight_path": "results/unisize/UNISIZE-AB-DROPOUT-01/dropout01/D1/CTLE-RC/seed_44/last.pt",
+    "weight_sha": "52578e9a54d700493d187e3cb877722b4e41c78c235dff547bf74cf5d88e1206",
+    "state_hash": "6e644b74c2a41d28fbe0cc0daa350c44e0c98347842c4c30b88da884db1fc17a",
+    "status": "VERIFIED"
+  },
+  {
+    "name": "D1_s44",
+    "rule": "A",
+    "epoch": 63,
+    "weight_path": "results/unisize/UNISIZE-AB-DROPOUT-01/dropout01/D1/CTLE-RC/seed_44/front/063.pt",
+    "weight_sha": "33f14d5454da9ce22bff5d35c170124ec0877731071bc7c78a35b699669d228e",
+    "state_hash": "5360ef51f2cf88ffda8ef32513ffc4fd13b057b82ebfac104ed4535d484e40c3",
+    "status": "VERIFIED"
+  },
+  {
+    "name": "D1_s44",
+    "rule": "B",
+    "epoch": 99,
+    "weight_path": "results/unisize/UNISIZE-AB-DROPOUT-01/dropout01/D1/CTLE-RC/seed_44/front/099.pt",
+    "weight_sha": "268a7018695ef82683b3750263d32949cdcb784dfb82f1cde83a561d528b5fb7",
+    "state_hash": "cd515a4534e0db2bdc68494223b07baa707bce3aa09d343eb847117c4d7356ac",
+    "status": "VERIFIED"
+  },
+  {
+    "name": "D1_s44",
+    "rule": "C",
+    "epoch": 99,
+    "weight_path": "results/unisize/UNISIZE-AB-DROPOUT-01/dropout01/D1/CTLE-RC/seed_44/front/099.pt",
+    "weight_sha": "268a7018695ef82683b3750263d32949cdcb784dfb82f1cde83a561d528b5fb7",
+    "state_hash": "cd515a4534e0db2bdc68494223b07baa707bce3aa09d343eb847117c4d7356ac",
+    "status": "VERIFIED"
+  },
+  {
+    "name": "D1_s44",
+    "rule": "D",
+    "epoch": 63,
+    "weight_path": "results/unisize/UNISIZE-AB-DROPOUT-01/dropout01/D1/CTLE-RC/seed_44/front/063.pt",
+    "weight_sha": "33f14d5454da9ce22bff5d35c170124ec0877731071bc7c78a35b699669d228e",
+    "state_hash": "5360ef51f2cf88ffda8ef32513ffc4fd13b057b82ebfac104ed4535d484e40c3",
+    "status": "VERIFIED"
+  }
+]
