@@ -1,0 +1,12 @@
+source,bytes,sha256,destination,git,action,collision
+demo-ModelC/__pycache__/data.cpython-313.pyc,16436,b47283c66dd64f1b32ec07602c47b2fa9d55b7facc540c0d92b2d007fd7cf52e,,ignored,drop_pyc,True
+demo-ModelC/__pycache__/diagnose.cpython-313.pyc,3694,3ec92724176185ecd7834cc7de828572bd24d0bc40f6e8773650bbe25be8d0c5,,ignored,drop_pyc,False
+demo-ModelC/__pycache__/fit.cpython-313.pyc,12247,d9656e7ca92fbb8af075b5d43521c250608c1080e91ab17a2f979c817dff37c0,,ignored,drop_pyc,True
+demo-ModelC/__pycache__/forward.cpython-313.pyc,8973,3c3b27fef9a4f19253de1edfa441f2208b988fd14287f0294f793e6a0197ce69,,ignored,drop_pyc,True
+demo-ModelC/__pycache__/score.cpython-313.pyc,10480,1289ef55562a03ad0c371b5ebd2f75968ebaabc2067a85fc738e12f7af5cfa01,,ignored,drop_pyc,True
+demo-ModelC-Step2/__pycache__/data.cpython-313.pyc,23263,6ead055a4911d05c1f35e2ea16fc3342f81a4229e2bcda1e044faf8591a52aea,,ignored,drop_pyc,True
+demo-ModelC-Step2/__pycache__/fit.cpython-313.pyc,13652,d6227170f01a0f55b8ce7de49e42efe494aa2797b28fc025adad094d29155844,,ignored,drop_pyc,True
+demo-ModelC-Step2/__pycache__/forward.cpython-313.pyc,12783,86a80eb5da83cd0fd1a218a22988619e5c43c27a3338dee7f4749167ff7bdd59,,ignored,drop_pyc,True
+demo-ModelC-Step2/__pycache__/report.cpython-313.pyc,32026,49642f06ed65ae9dc2f453b3fcd7348aa74769c33c8e04034e042c2cda58a055,,ignored,drop_pyc,False
+demo-ModelC-Step2/__pycache__/score.cpython-313.pyc,17338,dc0fed90feb1b01668cb028c1b3f7c9f28d82497615509a0392704deb2e9763a,,ignored,drop_pyc,True
+demo-ModelC-Step2/__pycache__/theory.cpython-313.pyc,9128,efc565271da6376e00fb47f042c2f9e0c71263c61327e9a89f997a5f673a8d70,,ignored,drop_pyc,False

@@ -1,0 +1,44 @@
+{
+  "time": "2026-12-21T11:32:28.193122+08:00",
+  "topology": "CTLE-RC",
+  "n": 500,
+  "mos_rows": 1000,
+  "ac_points": 600500,
+  "op_pass": 366,
+  "max_magnitude_diff_db": 0.0,
+  "max_drop_error": 3.79386153848138e-06,
+  "nonfinite_required": 0,
+  "groups": {
+    "global_lhs": 255,
+    "moderate_peaking": 95,
+    "high_peaking": 50,
+    "high_frequency": 40,
+    "dual_objective": 35,
+    "low_rlf": 10,
+    "low_clf": 8,
+    "high_clf": 7
+  },
+  "exceptions": {
+    "w_finger_m": 0,
+    "l_m": 0,
+    "rl_ohm": 0,
+    "rs_ohm": 0,
+    "cs_f": 0,
+    "ibias_a": 0,
+    "rlf_ohm": 10,
+    "clf_f": 7
+  },
+  "missing": {
+    "dataset": {
+      "post_peak_3db_frequency_hz": 22,
+      "outside_global_bounds": 483
+    },
+    "circuit": {},
+    "M2": {
+      "region_label": 500
+    },
+    "M3": {
+      "region_label": 500
+    }
+  }
+}

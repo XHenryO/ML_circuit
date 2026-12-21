@@ -1,0 +1,13 @@
+{
+  "..\\demo\\dataset\\manifest.json": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+  "..\\demo\\dataset\\sample_index.csv": "99d32dc466647740ac2d6fe841bcf47ad9fe1f62c41e7f9e162a977abf84a818",
+  "..\\demo\\dataset\\splits.csv": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+  "..\\demo\\dataset\\data_splits.npz": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+  "..\\demo\\dataset\\SD-CTLE\\template.scs": "99383c1bae01f34955b2c784f2b96aef564ab4fe451000300afd3cf16f1a307c",
+  "..\\demo\\dataset\\SD-CTLE\\values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+  "..\\demo\\dataset\\SD-CTLE\\design.json": "068f458bb806231892f2c4f9625db72fae1169fae759b423471ca0244078e94d",
+  "..\\demo\\dataset\\SD-CTLE\\dataset.csv": "2a7c7532a699b7e829cbe105119fc0eff372c7238f234e9a9ea1a7f37baa9424",
+  "..\\demo\\dataset\\SD-CTLE\\mos_op.csv": "7cd0bab179e7b3343ac148337a592c5168d5607c150083b36794941b91299523",
+  "..\\demo\\dataset\\SD-CTLE\\op_data.csv": "92c84e7fac074d762fc39c82af2a68dd01692f4a06c35abe927875fd15b39ba4",
+  "..\\demo\\dataset\\SD-CTLE\\ac_response.npz": "48fa3b67f5ceb0aec713ffdab8c9f2559c2a85a20bef98522934fa92e13da517"
+}

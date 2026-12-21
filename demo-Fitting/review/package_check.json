@@ -1,0 +1,11 @@
+{
+  "archive": "FITTING-C3A-01.zip",
+  "sha256": "4bfdc0c91f7ddc9a8fb4f0755f81369cf7a88dbc5f41a46c4234af1ec1072e5b",
+  "bytes": 28440124,
+  "files": 172,
+  "csv_curve_parts": 36,
+  "ignored_relative_paths": [],
+  "torch_replay": "file hashes 171\nPASS: 40 targets, 1280 candidates, 2560 response curves, 32 conditions, 1120 summary rows, 20160 rate rows, max error 2.6645352591003757e-15 1.7763568394002505e-15\nPASS: 1280 Model C forward curves, max dB difference 0",
+  "zip_crc": "PASS",
+  "status": "PASS"
+}

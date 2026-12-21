@@ -1,0 +1,21 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "cuda": "12.8",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "torch": "2.11.0+cu128",
+    "PyYAML": "6.0.3",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.10.9",
+    "Markdown": "3.10.2",
+    "scipy": "1.17.1"
+  },
+  "dir": "D:\\git_ML_circuit\\demo-ModelC",
+  "git": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "threads": 5,
+  "precision": "float64"
+}

@@ -1,0 +1,57 @@
+B1: 0..1 group coordinates
+B2: design including RC approved extensions mapped to original coordinates
+core_band_weight: 0.5
+core_hz:
+- 10000000000
+- 40000000000
+device: cpu
+distance: RMS displacement in formal design.json linear/log coordinates to nearest
+  OP-pass Train point
+domain: Source Stage and sampling-group configured box intersected with same-group
+  OP-pass Train extrema
+experiment: FITTING-C3A-01
+full_band_weight: 0.5
+learning_rate: 0.01
+local_radius_applies_only: disabled, B0 historical reference only
+max_iterations: 2000
+n_starts: 3
+optimizer: Adam
+parameter_config_version: step4a-v1
+seed: 42
+selection: Best continuous iterate including step zero per start, then lowest quantized
+  Model C loss across starts, stable start-order tie break
+variants:
+  B1: B1_full_group
+  B2: B2_unified_topology
+budgets:
+- 200
+- 500
+- 1000
+- 2000
+checkpoints:
+- 0
+- 10
+- 25
+- 50
+- 100
+- 150
+- 200
+- 300
+- 400
+- 500
+- 750
+- 1000
+- 1250
+- 1500
+- 1750
+- 2000
+seed_bootstrap: 42
+bootstrap_draws: 10000
+flat_db: 0.001
+severe_screen: union of >=25% squared full RMSE share in Full over 16 conditions
+adam: torch.optim.Adam defaults lr=0.01, no reset
+status: PENDING_SPECTRE
+dtype: float64
+batch: per topology, independent Adam entries
+diagnostic_abs_grad_z: 1000
+diagnostic_db_below: -40

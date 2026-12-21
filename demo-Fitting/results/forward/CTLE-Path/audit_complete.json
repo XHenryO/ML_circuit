@@ -1,0 +1,30 @@
+{
+  "topology": "CTLE-Path",
+  "n": 5000,
+  "actual_train": 4000,
+  "op_matches": 20000,
+  "uid_unique": true,
+  "split_matches": true,
+  "index_flags": "matched",
+  "unique_ac_keys": true,
+  "unique_designs": true,
+  "missing_required": 0,
+  "foreign": 0,
+  "groups_checked": true,
+  "env": {
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "os": "Windows-10-10.0.19045-SP0",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "versions": {
+      "numpy": "2.5.4",
+      "torch": "2.11.0+cu128",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.10.0",
+      "pandas": "2.3.3",
+      "matplotlib": "3.10.9",
+      "markdown": "3.10.2",
+      "pyyaml": "6.0.3"
+    },
+    "git": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e"
+  }
+}

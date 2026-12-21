@@ -1,0 +1,242 @@
+{
+  "SD-CTLE": {
+    "cpufull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpugrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudafull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudagrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "devices_full": {
+      "absmax": 1.5654144647214707e-14,
+      "relmax": 2.030002424954082e-11
+    },
+    "devices_sub": {
+      "absmax": 1.554312234475219e-14,
+      "relmax": 2.030002424954082e-11
+    },
+    "devices_grad": {
+      "absmax": 0.09375,
+      "relmax": 5.9440894084487e-13
+    },
+    "archived": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "single": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "sub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "full_rmse": 0.04690789884536035,
+    "core_rmse": 0.062821321673459
+  },
+  "CTLE-IND": {
+    "cpufull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpugrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudafull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudagrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "devices_full": {
+      "absmax": 1.4210854715202004e-14,
+      "relmax": 1.0816975485017118e-10
+    },
+    "devices_sub": {
+      "absmax": 1.1546319456101628e-14,
+      "relmax": 5.846024112675777e-11
+    },
+    "devices_grad": {
+      "absmax": 0.1875,
+      "relmax": 2.5539839683140796e-13
+    },
+    "archived": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "single": {
+      "absmax": 3.552713678800501e-15,
+      "relmax": 2.142987178861783e-14
+    },
+    "sub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "full_rmse": 0.043463692358609494,
+    "core_rmse": 0.06762316181661611
+  },
+  "CTLE-RC": {
+    "cpufull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpugrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudafull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudagrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "devices_full": {
+      "absmax": 1.2434497875801753e-14,
+      "relmax": 1.832346624736177e-10
+    },
+    "devices_sub": {
+      "absmax": 1.2434497875801753e-14,
+      "relmax": 1.832346624736177e-10
+    },
+    "devices_grad": {
+      "absmax": 0.234375,
+      "relmax": 4.7996384228112756e-11
+    },
+    "archived": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "single": {
+      "absmax": 7.105427357601002e-15,
+      "relmax": 8.803366052650068e-14
+    },
+    "sub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "full_rmse": 0.03542549531474959,
+    "core_rmse": 0.048279662058916775
+  },
+  "CTLE-Path": {
+    "cpufull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpusingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cpugrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudafull": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudasingle": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "cudagrad": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "devices_full": {
+      "absmax": 2.4158453015843406e-13,
+      "relmax": 1.97586397369568e-10
+    },
+    "devices_sub": {
+      "absmax": 2.4158453015843406e-13,
+      "relmax": 1.2672882818113777e-11
+    },
+    "devices_grad": {
+      "absmax": 0.125,
+      "relmax": 2.3677084895409752e-11
+    },
+    "archived": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "single": {
+      "absmax": 5.329070518200751e-15,
+      "relmax": 4.702283152486518e-16
+    },
+    "sub": {
+      "absmax": 0.0,
+      "relmax": 0.0
+    },
+    "full_rmse": 0.06291898537360434,
+    "core_rmse": 0.05913842603458683
+  }
+}

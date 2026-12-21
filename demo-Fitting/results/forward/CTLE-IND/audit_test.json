@@ -1,0 +1,45 @@
+{
+  "time": "2026-12-21T11:32:15.422274+08:00",
+  "topology": "CTLE-IND",
+  "n": 500,
+  "mos_rows": 1000,
+  "ac_points": 600500,
+  "op_pass": 340,
+  "max_magnitude_diff_db": 0.0,
+  "max_drop_error": 8.242851807782614e-07,
+  "nonfinite_required": 0,
+  "groups": {
+    "global_lhs": 305,
+    "high_frequency_tradeoff": 68,
+    "high_frequency_transition": 48,
+    "high_frequency_extension": 42,
+    "midband_gain_tradeoff": 24,
+    "high_peaking": 13
+  },
+  "exceptions": {
+    "w_finger_m": 0,
+    "l_m": 0,
+    "rl_ohm": 0,
+    "rs_ohm": 0,
+    "cs_f": 0,
+    "ibias_a": 0,
+    "ind_h": 0
+  },
+  "missing": {
+    "dataset": {
+      "post_peak_3db_frequency_hz": 14,
+      "peak_minus_3db_lower_hz": 196,
+      "peak_minus_3db_upper_hz": 14,
+      "peak_minus_3db_width_hz": 208,
+      "peak_minus_3db_width_decades": 208,
+      "sampling_evidence_status": 100
+    },
+    "circuit": {},
+    "M2": {
+      "region_label": 500
+    },
+    "M3": {
+      "region_label": 500
+    }
+  }
+}
