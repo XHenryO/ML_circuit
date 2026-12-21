@@ -1,0 +1,33 @@
+{
+  "name": "R6_s46",
+  "variant": "R6",
+  "seed": 46,
+  "model": {
+    "input_dim": 200,
+    "hidden_dim": 128,
+    "blocks": 5,
+    "heads": 4,
+    "attention_mode": "grouped",
+    "tokens": 16,
+    "num_groups": 16,
+    "dropout": 0.1,
+    "fastkan": {
+      "num_grids": 8,
+      "grid_min": -2.0,
+      "grid_max": 2.0,
+      "bandwidth": null,
+      "use_base_update": true
+    }
+  },
+  "optimizer": "Adam",
+  "weight_decay": 0,
+  "run": "R6/CTLE-RC/seed_46",
+  "initial": "2d9c15c242b10c8682fbd16ddaa3fbbc4e764a3fd67e00b366cb0f353e31254c",
+  "parameters": 456104,
+  "model_bytes": 1824488,
+  "plan": "d32dbfecc562820e43ae0e51da132947b0113a6b6785603b8ca5891f74dc9f3f",
+  "dataset": "ctle-2.5.1",
+  "trial": "O2_F1",
+  "topology": "CTLE-RC",
+  "lam": 0.026030223914314376
+}

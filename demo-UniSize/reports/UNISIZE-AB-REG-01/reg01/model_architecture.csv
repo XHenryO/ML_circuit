@@ -1,0 +1,8 @@
+variant,parameters,model_bytes,output_dim,attention_dropout,input_dim,hidden_dim,blocks,heads,attention_mode,tokens,num_groups,dropout,fastkan
+R0,1764680,7058792,8,0,200,256,5,4,grouped,16,16,0.003,"{'num_grids': 8, 'grid_min': -2.0, 'grid_max': 2.0, 'bandwidth': None, 'use_base_update': True}"
+R1,1764680,7058792,8,0,200,256,5,4,grouped,16,16,0.1,"{'num_grids': 8, 'grid_min': -2.0, 'grid_max': 2.0, 'bandwidth': None, 'use_base_update': True}"
+R2,1764680,7058792,8,0,200,256,5,4,grouped,16,16,0.2,"{'num_grids': 8, 'grid_min': -2.0, 'grid_max': 2.0, 'bandwidth': None, 'use_base_update': True}"
+R3,1764680,7058792,8,0,200,256,5,4,grouped,16,16,0.003,"{'num_grids': 8, 'grid_min': -2.0, 'grid_max': 2.0, 'bandwidth': None, 'use_base_update': True}"
+R4,1764680,7058792,8,0,200,256,5,4,grouped,16,16,0.003,"{'num_grids': 8, 'grid_min': -2.0, 'grid_max': 2.0, 'bandwidth': None, 'use_base_update': True}"
+R5,456104,1824488,8,0,200,128,5,4,grouped,16,16,0.003,"{'num_grids': 8, 'grid_min': -2.0, 'grid_max': 2.0, 'bandwidth': None, 'use_base_update': True}"
+R6,456104,1824488,8,0,200,128,5,4,grouped,16,16,0.1,"{'num_grids': 8, 'grid_min': -2.0, 'grid_max': 2.0, 'bandwidth': None, 'use_base_update': True}"

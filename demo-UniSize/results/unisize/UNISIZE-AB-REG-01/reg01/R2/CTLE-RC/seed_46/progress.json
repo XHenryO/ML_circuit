@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "epoch": 300,
+  "steps": 37500,
+  "seconds": 128.2679464998655,
+  "utc": "2026-12-21T03:25:08.546709+00:00",
+  "peak_mib": 2181.98779296875,
+  "best_freq": 176,
+  "best_param": 52,
+  "hashes": {
+    "config.json": "43a4ac8c44e167380556f48f8f825e4f53fcc2fe6b7f712e659b8db8caba93ef",
+    "scaler.json": "5f92fe770614622dbda970851798fa6219d6d41b8d4e66e68f03272e24c9a780",
+    "history.csv": "4ecb33b58e118e0dec04a96593d98bbb3fc161df5db3adc1dacef49113eb9128",
+    "last.pt": "128078100d6b661f68cb03374a7a2eef098bad55de1c70477a7febbcc5c5a140",
+    "best_freq.pt": "8453421dbe941271339d1b7da9d8b41ba9dafecf0d4e045a816b9f46f4de187c",
+    "best_param.pt": "4326d616df3a4ecd90944b93be84b4c8140171505ecae81b4e564af84fa4eb62"
+  }
+}
