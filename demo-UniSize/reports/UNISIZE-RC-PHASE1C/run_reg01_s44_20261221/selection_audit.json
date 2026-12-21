@@ -1,0 +1,29 @@
+{
+  "run_id": "run_reg01_s44_20261221",
+  "selection_sha256": "5f5b3d88078e65f4925e76a2b00570f73296ad40eaf533fd9492972f8bea719c",
+  "validation_uid_sha256": "e9b32d7c8c17016e710a94e74a3bfda1e959a44a4265817ea3e68eb07242cd0e",
+  "validation_UIDs": 500,
+  "unique_selected": 40,
+  "unique_responses": 40,
+  "validation_only": true,
+  "stages": {
+    "4A": 8,
+    "4B": 32
+  },
+  "target_numeric_op": {
+    "False": 12,
+    "True": 28
+  },
+  "difficulty": {
+    "Regular": 32,
+    "Difficult": 8
+  },
+  "selection_inputs": [
+    "uid",
+    "stage",
+    "difficulty",
+    "numeric_op_pass"
+  ],
+  "replay_equal": true,
+  "used_model_predictions": false
+}

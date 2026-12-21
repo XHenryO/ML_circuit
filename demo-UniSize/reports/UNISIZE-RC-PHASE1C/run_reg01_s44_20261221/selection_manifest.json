@@ -1,0 +1,133 @@
+{
+  "run_id": "run_reg01_s44_20261221",
+  "experiment_id": "UNISIZE-RC-PHASE1C",
+  "seed": 20261221,
+  "split": "val",
+  "numpy": "2.5.4",
+  "rng": "numpy.random.Generator(PCG64(20261221)), one stream",
+  "method": "Within Regular then Difficult: round 4A and OP pass margins to nearest integer. Among floor/ceil cell counts matching both, minimize squared deviation from proportional counts, ties lexicographic. Strata in listed order, ascending full UID, choice(N,size=draw,replace=False) without replacement, skip empty cells. Sort chosen UIDs together ascending, target_index starts at 1. shared_row is zero-based. Weight=N/draw for population estimates only.",
+  "strata": [
+    {
+      "difficulty": "Regular",
+      "stage": "4A",
+      "numeric_op_pass": true,
+      "population": 74,
+      "draw": 5,
+      "probability": 0.06756756756756757,
+      "inverse_probability": 14.8
+    },
+    {
+      "difficulty": "Regular",
+      "stage": "4A",
+      "numeric_op_pass": false,
+      "population": 24,
+      "draw": 2,
+      "probability": 0.08333333333333333,
+      "inverse_probability": 12.0
+    },
+    {
+      "difficulty": "Regular",
+      "stage": "4B",
+      "numeric_op_pass": true,
+      "population": 282,
+      "draw": 19,
+      "probability": 0.0673758865248227,
+      "inverse_probability": 14.842105263157896
+    },
+    {
+      "difficulty": "Regular",
+      "stage": "4B",
+      "numeric_op_pass": false,
+      "population": 100,
+      "draw": 6,
+      "probability": 0.06,
+      "inverse_probability": 16.666666666666668
+    },
+    {
+      "difficulty": "Difficult",
+      "stage": "4A",
+      "numeric_op_pass": true,
+      "population": 0,
+      "draw": 0,
+      "probability": null,
+      "inverse_probability": null
+    },
+    {
+      "difficulty": "Difficult",
+      "stage": "4A",
+      "numeric_op_pass": false,
+      "population": 2,
+      "draw": 1,
+      "probability": 0.5,
+      "inverse_probability": 2.0
+    },
+    {
+      "difficulty": "Difficult",
+      "stage": "4B",
+      "numeric_op_pass": true,
+      "population": 10,
+      "draw": 4,
+      "probability": 0.4,
+      "inverse_probability": 2.5
+    },
+    {
+      "difficulty": "Difficult",
+      "stage": "4B",
+      "numeric_op_pass": false,
+      "population": 8,
+      "draw": 3,
+      "probability": 0.375,
+      "inverse_probability": 2.6666666666666665
+    }
+  ],
+  "source_files": {
+    "groups.csv": "c18caa81407787e4e4db8628e599b8512e1f10e76c3ac7eb95d4d3b061d01b38",
+    "shared.npz": "b6ff128b252810769810c121c9604b3c2a34d222ebc65d80dd9108a4411f787b",
+    "dataset_audit.json": "99d13e7bfaf26a81c217fa9478387eee0471ea6ad376e3359588b0a7f57eb336",
+    "plan.json": "d32dbfecc562820e43ae0e51da132947b0113a6b6785603b8ca5891f74dc9f3f"
+  },
+  "splits_sha256": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+  "selected_targets_sha256": "cf0487d07d63c6e7385ac8e8ab96d98fc67f5dadf2586a6ee2dc3bea817cdfcc",
+  "target_uids": [
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000081",
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000211",
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000501",
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000540",
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000795",
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000824",
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000880",
+    "CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000985",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000132",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000192",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000374",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000467",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000549",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000666",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000674",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000717",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000748",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000839",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001044",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001214",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001347",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001387",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001506",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001579",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001629",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001667",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001735",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001911",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002146",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002267",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002382",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002576",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002588",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002904",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002942",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003076",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003117",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003471",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003490",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003605"
+  ]
+}
