@@ -1,0 +1,167 @@
+{
+  "gnn_run": "run_20261220T160139Z",
+  "verified": {
+    "starts": {
+      "initial_loss": {
+        "tol": 0.0001,
+        "max": 1.993573195591125e-05,
+        "count": 0
+      },
+      "initial_db": {
+        "tol": 0.0001,
+        "max": 6.273623114338989e-06,
+        "count": 0
+      },
+      "grad0": {
+        "tol": 0.0001,
+        "max": 6.691999999475229e-05,
+        "count": 0
+      },
+      "step1": {
+        "tol": 1e-07,
+        "max": 1.1323186832612464e-10,
+        "count": 0
+      },
+      "best_loss": {
+        "tol": 0.0001,
+        "max": 8.044822219832604e-06,
+        "count": 0
+      },
+      "quantized_relative": {
+        "tol": 0.002,
+        "max": 0.015151515151515138,
+        "count": 1
+      },
+      "pred_db": {
+        "tol": 0.005,
+        "max": 0.02064045701783801,
+        "count": 1
+      },
+      "full": {
+        "tol": 0.005,
+        "max": 0.001625523556893882,
+        "count": 0
+      },
+      "core": {
+        "tol": 0.005,
+        "max": 0.002263302909177242,
+        "count": 0
+      }
+    },
+    "winners": {
+      "quantized_relative": {
+        "tol": 0.002,
+        "max": 0.015151515151515138,
+        "count": 1
+      },
+      "pred_db": {
+        "tol": 0.005,
+        "max": 0.02064045701783801,
+        "count": 1
+      },
+      "full": {
+        "tol": 0.005,
+        "max": 0.001625523556893882,
+        "count": 0
+      },
+      "core": {
+        "tol": 0.005,
+        "max": 0.002263302909177242,
+        "count": 0
+      }
+    },
+    "step_changes": 3,
+    "max_step_change": 22,
+    "winner_changes": 0,
+    "max_adam_error": 8.881784197001252e-16,
+    "max_loss_error": 1.1368683772161603e-13,
+    "checked_states": 960480,
+    "checked_updates": 960000,
+    "max_ibiass_gradient": 0.0,
+    "path_gradient_states": 240120,
+    "audited_starts": 1,
+    "meta": "bc53261f519014c6f2fc11ea094dd4b648a9deb548a44455e297be5ea4de6af7",
+    "all_prefix_minima_monotone": true,
+    "initial_bounds_exact": true,
+    "raw_wall_seconds": 33738.176165800076,
+    "interruption_batches": [
+      "34_0_B1"
+    ],
+    "uninterrupted_batches": 159,
+    "measured_clean_seconds": 548.1763753001578,
+    "optimizer_clean_seconds": 463.0394005952403,
+    "batches": 160,
+    "trajectories": 480,
+    "conditions": 16,
+    "candidates": 640,
+    "per_budget": 160,
+    "stage_records": 1920,
+    "model_frozen": true,
+    "status": "COMPLETE_WITH_REPRODUCTION_EXCEPTION",
+    "spectre_runs": 0,
+    "bootstrap_draws": 10000,
+    "signatures": {
+      "all_starts.csv": "11906a0e0249a6fa231ade4dcb9ea9046cb585f3736c88c0a605fe9e039fd477",
+      "B1_bounds.csv": "91a9c263097713569f908392b30ec54db9ead7361a0dc195dcc2e3b14f0ebd05",
+      "B2_bounds.csv": "a0b7cdeab4fe8a9e0a17a5d24bae6a9792e82a942724d264ae3f2346bca17cbe",
+      "batch_integrity.csv": "7b41fd11195ef2e7d34f2c25cc43475e6fad73519bf0bba597118d8ab55c5e2e",
+      "candidate_manifest.json": "d01a9719fbb1e17404f6e841f1a07ce2f2170f1a4273718595251d0e710e0919",
+      "candidate_parameters.csv": "d73d5babdf814721f54ac84c05a951e99bdd5b88af81c174427515cf17204e9a",
+      "candidate_results.csv": "aec294f176bccef815fe21667ba24c6a7b24bfbc24974d0d5191139841393509",
+      "complete.json": "6b763e00587829a079190184b17685b0496a1e9df5857a823bbb82f712fb3756",
+      "experiment_config.yaml": "dcefa6e51296ea8e2cf06d3a09c2ca89be464f0573add303753342c9f5efbb57",
+      "fixed_input_replay.csv": "cccd788fbce108125dc142056769d6af749ca14aa13b649e553a237f4b903072",
+      "initializations.csv": "c329459e5262ca071ab94e3a77b600fb1d129ed2193b06b64eb4a6d8e1536e4f",
+      "parameter_diagnostics.csv": "72ac22ab27c78f4fe97f5d8c904cd87e56601e6adf2ac909a14f212a5dba781e",
+      "predictions.npz": "f94bd9baf525584d443fc86ced191238480a9b541cb5039c5c259604dd68e888",
+      "prefix_replay.csv": "5279a7531082e74a45435c67297ad39df6145b4c6d1f1a0738801c2e23de7903",
+      "reproduction.json": "867f8b568701a777abe47a91501ea77db39eb6c222af8723e32dc4d118478e7f",
+      "reproduction_starts.csv": "8a0471509b3106c2b2ecf57519ab3a0cdcc8ea92c76f11e5a139aa297a3728f4",
+      "reproduction_winners.csv": "c9821c582f2ed92d5da2d125939ecb96ad3f27d0933998cace8441a274408cab",
+      "run_metadata.json": "bc53261f519014c6f2fc11ea094dd4b648a9deb548a44455e297be5ea4de6af7",
+      "smoke.json": "ce3c709cee81b5199399a29ac696764ca0f16045131a199bb788d7e6993c7ea9",
+      "snapshots.csv": "b14c65a78936865ba203dbdb66c4b93ed6329a8dc9f5487d6caba8ef85190544",
+      "support_reference.csv": "4d637e7f3787570c6468cb1e780ebeca545361a8cb5cde54cd413468f94a75a8",
+      "targets.csv": "5ceac0a9a7a7c0d8d3dd52ec294563d76eac3b0dbce81e2c28fbb110b31deaa5",
+      "targets.npz": "3ddb3b6da41f808eb0edaf6a93d1c79fb85ec511652ea1a0449aeda56d4afd4d"
+    }
+  },
+  "checkpoint": "a94700888289f2f940653f04fcef0778f1f6becb62a8d879f8bb9fc9a929cadc",
+  "epoch": 51,
+  "targets": 40,
+  "slots": 240,
+  "batches": 160,
+  "core_points": 20,
+  "source_sha256": {
+    "budget42\\analysis.py": "d8534f5f111417e94499ef86abf4e300b02f4ee8c73a4defaf413015a06504ef",
+    "budget42\\audit.py": "d00cd4b3a40a4b0922392eef99e853ab60c2a3a7ec5332d14baf0cb306d510ab",
+    "budget42\\metrics.py": "2d0760f2d73e819a8cf0f2ae8b4c627eba3146a9818a38520b45fb7cb7253825",
+    "budget42\\plots.py": "4a4dd25aea628ace267f25f380e6d985639cae51a1e08acfef90f6d7ae2fb8f6",
+    "budget42\\report.py": "b5609ea0054809b96c11f11df968453daea1301d5c70833fb029682e5a93180b",
+    "budget42\\run.py": "aa0aa10c8df2acde32f3449c2a1e1a1595a718161dbaace87e0e0de81086fda6",
+    "budget42\\verify.py": "c57942a9d44773cabe3f36e6ff510a480737a25869fc39763d4ff6aeb6c84d11",
+    "boundary41\\crosscheck.py": "b027a61721c2d8d8464abbc1cb537c5e391abf6f9b2c675714ab485c5ab5a731",
+    "boundary41\\execute.py": "8bdf3d5b134effbf9f9b741a4d4f7e8040c898dc74a00203ea399b90b8a5dc9d",
+    "boundary41\\extra.py": "da5cc60ba49225facb4f654ac8f368a974fcee1eec1dc170ddfb256d7bf27cb2",
+    "boundary41\\metrics.py": "c3f239747dac7684a829ae0a2a6a5ae78c332d650c54b432fe9ea5b5155340ea",
+    "boundary41\\plots.py": "369f7fa3d16f4d43f0995afa99fcce7e22845a43c605a05cb4f887807af9edf0",
+    "boundary41\\report.py": "77fe1dc75e3ee27558d1cf6ea3636733f4805c02697427caf1b6d41ed284c298",
+    "boundary41\\run.py": "f550fe5a7c01ef0716d83a4613fb44cf7adbc8cf005b347987180ac53bb5b8b1",
+    "boundary41\\stats.py": "52b32b52373e2102b8319bbdc6cbe32c6622fdc73ccfe790bf568eaa48f4f734",
+    "boundary41\\verify.py": "56e500b8209e395d36450155a61ab267bdd11b2010d8c31e73b48ac362db09dd",
+    "inverse\\evaluation.py": "449d9ac6b66f9b9a782e5ec2f06e019c2a170341722574ba008e7212fd677112",
+    "inverse\\export.py": "6b9319a5198fc59eef5d140d220ea3c95a4257fead91dbb55e024102f8c2ca05",
+    "inverse\\inputs.py": "b9b9c58339e68895fa21ac5be075f9366b96f2e683a382650feee14445416e41",
+    "inverse\\optimizer.py": "c8260f84a1211bbdedeb934e3f22ba41083ef688f7c83136a29baa0a67d4ab72",
+    "inverse\\physical_analysis.py": "21f15d52b7e55b63de9f96a18d697f609a2b4cbdaf1453fc92434ae2e645c9d1",
+    "inverse\\physical_figures.py": "efc61db6ce1a673e8ced694abb1526ebd0c2c4899e41212d23fe063f4fb123ec",
+    "inverse\\physical_sd.py": "0c00d8f9cdbd3fe9849eba9de0eac87a739185995f598e8972cfcf23e4000166",
+    "inverse\\physical_verify.py": "b96a21323c192474afafc2005fab48b6e0d906e48501e4066c3fabdefc678d22",
+    "inverse\\step4a.py": "0466835d7e8e5de2cc174379771f6bdbbc5045e5d9ec6bf6777d1c1cf580d1cc",
+    "inverse\\stratified_analysis.py": "00e52d483c8e9bc111306b3f23dcf06bbc4fb5e2bc49abc49e9d4b79e3a1650b",
+    "inverse\\stratified_figures.py": "8c26a95f566fd654b17bb11b344011caf32c3ac3c254c1d63ba3b451b2296cf8",
+    "inverse\\stratified_path.py": "d03f25c999e413e7470d3f6d7a41dda7c356e308636e33538e3362eb783e2e2c",
+    "inverse\\stratified_report.py": "c25a569527405a6d5d402f4c4b2f2795e446b0cef152ea624ca74b785b520684",
+    "inverse\\stratified_verify.py": "685e6c750bf487152f79b09a945a698ca3fa684c5bd774767061b0e24d8551f7"
+  }
+}

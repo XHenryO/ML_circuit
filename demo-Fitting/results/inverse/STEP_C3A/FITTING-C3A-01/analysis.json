@@ -1,0 +1,43 @@
+{
+  "focus": [
+    "ARC_4A_000024",
+    "IND_4A_000731",
+    "IND_4C_D_001279",
+    "IND_4C_D_001463",
+    "IND_4C_D_003195",
+    "MP_4A_000372",
+    "MP_4A_000767",
+    "MP_4B_001379",
+    "PATH_4C_D_001218",
+    "RC_4C_D_001651",
+    "SD_4B_001333",
+    "SD_4C_D_001446",
+    "SD_4C_D_002364",
+    "SD_4C_D_003151"
+  ],
+  "counts": {
+    "Regular": 32,
+    "Difficult": 8,
+    "Full": 40,
+    "B38": 38,
+    "C37": 37,
+    "JointClean": 37,
+    "AllClean": 32,
+    "RegularClean": 28,
+    "AnyMetricClean": 28,
+    "RegularAnyClean": 26,
+    "History_AllClean": 38,
+    "History_AnyMetricClean": 36,
+    "History_B38": 38,
+    "History_C37": 37,
+    "History_D_clean": 38,
+    "History_Difficult": 8,
+    "History_Full": 40,
+    "History_Regular": 32,
+    "History_RegularAnyClean": 31,
+    "History_RegularClean": 32,
+    "C_only_clean": 38,
+    "AB": 20,
+    "4C": 20
+  }
+}

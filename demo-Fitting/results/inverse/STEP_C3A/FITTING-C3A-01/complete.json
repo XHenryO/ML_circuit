@@ -1,0 +1,9 @@
+{
+  "finished": "2026-12-21T12:39:03.586229+00:00",
+  "batches": 160,
+  "trajectories": 480,
+  "updates": 960000,
+  "states": 960480,
+  "seconds": 24.630868900567293,
+  "frozen": true
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "experiment": "FITTING-C3A-01",
+  "states": 960480,
+  "updates": 960000,
+  "trajectories": 480,
+  "candidates": 640,
+  "batches": 160,
+  "all_states_autograd": true,
+  "max_errors": {
+    "loss": 1.4210854715202004e-13,
+    "adam": 4.440892098500626e-16,
+    "db": 2.4868995751603507e-14,
+    "grad": 6.808333194094351e-13,
+    "quantized": 5.329070518200751e-15
+  },
+  "historical": "original preserved, see history.json",
+  "frozen": true,
+  "spectre": 0,
+  "ocean": 0
+}
