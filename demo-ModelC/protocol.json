@@ -1,0 +1,16 @@
+{
+"experiment":"MODEL-C-SD-AB-01",
+"source":"ctle-2.5.1 SD-CTLE AB only",
+"split_seed":42,"inner_seed":4107,"folds":5,"inner_holdout":0,
+"models":["C0","C1","C2","C5","C6","C8"],
+"selection":"min Val mean curve full RMSE; within 0.001 dB of minimum prefer fewer coefficients, then smaller core mean, full P95 and name",
+"report":"C0, C1 and selected, original split, all valid AC",
+"fit":"float64 all 1201 dB MSE + 1e-5 sum((theta-OP_initial)^2); first initialization deterministic; 65 LM steps max, loss change <1e-10",
+"difficulty":"P90 Train 5-fold OOF C0 full, strictly greater; OOF train membership, full-train C0 val/test; common UIDs across models",
+"outlier":"full e > Q3+1.5 IQR OR e > median+3.5*1.4826 MAD; synchronous union within split. Report exact SSE share and mean drop, top 3/model",
+"bands":"native 0..1200 full, 0..600 low, 1000..1120 core, 1121..1200 high, rint(linspace(0,1200,200))",
+"thresholds":[0.1,0.25,0.5,1,2],
+"peak":"grid argmax, edge first or last, flat if points within 0.05 dB of maximum span >=0.30 decades, report both flags; edge priority in strata",
+"plots":"median, P95, worst final, max and min C0-final and C1-final improvement, top3 per model per split; residual median p05 p25 p75 p95",
+"nonfinite":"stop and report failed run, no removal"
+}

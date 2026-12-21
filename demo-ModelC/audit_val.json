@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-21T10:21:50.709608+08:00",
+  "n": 500,
+  "ac_points": 600500,
+  "max_magnitude_diff_db": 0.0,
+  "op_pass": 381,
+  "mos_rows": 1000,
+  "nonfinite_required": 0,
+  "optional_missing": {
+    "dataset": {
+      "post_peak_3db_frequency_hz": 31,
+      "batch_assignment_seed": 100,
+      "exploratory_group": 100
+    },
+    "M2": {
+      "region_label": 500
+    },
+    "M3": {
+      "region_label": 500
+    },
+    "circuit": {}
+  }
+}

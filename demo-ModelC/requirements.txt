@@ -1,0 +1,8 @@
+numpy==2.5.4
+pandas==2.3.3
+torch==2.11.0+cu128
+PyYAML==6.0.3
+scikit-learn==1.10.0
+matplotlib==3.10.9
+Markdown==3.10.2
+scipy==1.17.1

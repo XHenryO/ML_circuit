@@ -1,0 +1,15 @@
+{
+  "phase_error_deg": 0.0,
+  "unique_designs": 5000,
+  "unique_complex_response_keys": 5000,
+  "matched_index_flags": 5000,
+  "match_plan": true,
+  "point_counts": [
+    1201,
+    121,
+    601,
+    80,
+    200
+  ],
+  "cross_split_duplicate_groups": 0
+}
