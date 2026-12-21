@@ -1,0 +1,23 @@
+{
+  "status": "PENDING_SPECTRE",
+  "manifest_sha256": "d9d5a1248a27432a36249f040316db298945dcbbd21b77cf37dad59a802e7319",
+  "logical": 200,
+  "physical": 177,
+  "fields_checked": 1600,
+  "physical_decks": 177,
+  "ocn_files": 177,
+  "model_forward_1201_vs_200": "PASS",
+  "shell_offline_status_help": "PASS",
+  "syntax_py36": "PASS",
+  "synthetic_replay": "PASS",
+  "synthetic_psf_guard_copy": "PASS",
+  "spectre_launches": 0,
+  "ocean_launches": 0,
+  "untested": [
+    "Linux flock",
+    "PDK",
+    "Cadence runtime",
+    "real PSF recovery",
+    "live evaluation"
+  ]
+}
