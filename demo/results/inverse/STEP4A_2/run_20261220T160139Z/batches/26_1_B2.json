@@ -1,0 +1,20 @@
+{
+  "stamp": "bc53261f519014c6f2fc11ea094dd4b648a9deb548a44455e297be5ea4de6af7",
+  "sha256": "9f2d9359b13f82698e6728467a0f51888d3f3e52757b204a160dde12042c5d19",
+  "seconds": 3.5121856001205742,
+  "checks": [
+    2.4154109412588554e-07,
+    5.123452348598789e-06,
+    6.06384043511099e-06
+  ],
+  "target_uid": "CTLE-RC|4C|stage4/CTLE-RC/stage4c/data|RC_4C_D_002701",
+  "init_uid": [
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003698",
+    "CTLE-RC|4C|stage4/CTLE-RC/stage4c/data|RC_4C_D_002923",
+    "CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003138"
+  ],
+  "topology": "CTLE-RC",
+  "method": "NN_GNN",
+  "boundary": "B2",
+  "updates": 6000
+}
