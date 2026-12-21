@@ -1,0 +1,17 @@
+{
+"experiment":"MODEL-C-THREE-AB-01",
+"source":"ctle-2.5.1 original AB splits only, each independently",
+"split_seed":42,"folds":5,"seed":4107,"holdout":0,
+"primary":"C0 C1 C3 C4 C5 C6 and Path C7 (C2 internal only), deterministic initialization, min validation full mean; within 0.001 dB use fewer coefficients then core mean then p95",
+"formal":"C0 C1 and selected. No development changes after freeze",
+"fit":"OP ridge 0.0001 then LM equal native dB MSE+1e-5 sum squared coefficient drift. Path continuation at amplitude .04 and .005 then exact dB. No robust weighting",
+"difficulty":"C0 train OOF full P90, strictly greater; train OOF membership and val/test frozen C0",
+"outliers":"per split and band, >Q3+1.5IQR or >median+3.5*1.4826MAD. Each model drop own worst; drop selected flagged; union over formal models. Same mask for other bands as reference band. Report both full and core reference masks.",
+"thresholds":[0.05,0.1,0.25,0.5,1,2],
+"peak":"grid argmax, edge first or last, else flat when within .05 dB spans >=60 steps",
+"severe":"top 3 full and core final, worst full/core for each baseline, largest 100k error, most attenuated 100k, median, p95, max improvement and regression",
+"regions":"IND fLC and zeta; RC branch break frequency, capacitance ratio and nominal pole-zero gap; Path true first point below -30 dB, near 0dB +-1 dB, model cancellation ratio <0.1; all drop >.5 V, parameters and sampling groups. Report only after prediction",
+"band_indices":"inclusive 0..1200,1000..1120,0..600,1121..1200 and round(linspace(0,1200,200))",
+"timing":"warm 3, median 12 invocations, sync CUDA, 1 and 64 designs, 1201 points, gradient of sum (includes forward)",
+"nonfinite":"abort and disclose, no row removal"
+}
