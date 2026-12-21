@@ -1,0 +1,87 @@
+{
+  "time": "2026-12-21T11:24:20.279906+08:00",
+  "topology": "CTLE-IND",
+  "n": 4000,
+  "mos_rows": 8000,
+  "ac_points": 4804000,
+  "op_pass": 2713,
+  "max_magnitude_diff_db": 0.0,
+  "max_drop_error": 3.385139959899419e-06,
+  "nonfinite_required": 0,
+  "groups": {
+    "global_lhs": 2440,
+    "high_frequency_tradeoff": 544,
+    "high_frequency_transition": 380,
+    "high_frequency_extension": 340,
+    "midband_gain_tradeoff": 192,
+    "high_peaking": 104
+  },
+  "exceptions": {
+    "w_finger_m": 0,
+    "l_m": 0,
+    "rl_ohm": 0,
+    "rs_ohm": 0,
+    "cs_f": 0,
+    "ibias_a": 0,
+    "ind_h": 0
+  },
+  "missing": {
+    "dataset": {
+      "post_peak_3db_frequency_hz": 129,
+      "peak_minus_3db_lower_hz": 1489,
+      "peak_minus_3db_upper_hz": 129,
+      "peak_minus_3db_width_hz": 1593,
+      "peak_minus_3db_width_decades": 1593,
+      "sampling_evidence_status": 800
+    },
+    "circuit": {},
+    "M2": {
+      "region_label": 4000
+    },
+    "M3": {
+      "region_label": 4000
+    }
+  },
+  "main": {
+    "gm_s": [
+      0.0010796117847831149,
+      0.004447454329569342,
+      0.016503131261192225,
+      2.4816054082325845e-07,
+      0
+    ],
+    "gds_s": [
+      7.864009996428942e-06,
+      8.60120649217823e-05,
+      0.011787866258074486,
+      6.1912570214638e-09,
+      0
+    ],
+    "cgs_f": [
+      -5.704646835541869e-14,
+      -1.369346091451099e-14,
+      -1.032438365311608e-15,
+      1.4878968893640079e-19,
+      4000
+    ],
+    "cgd_f": [
+      -2.1562175829933432e-14,
+      -2.0825743575919013e-15,
+      -3.9201850497681625e-16,
+      5.363379477575224e-21,
+      4000
+    ],
+    "cdb_f": [
+      -2.440085257380711e-15,
+      -4.541777363710197e-16,
+      -1.7125344197449653e-17,
+      5.3091655732370515e-21,
+      4000
+    ],
+    "id_over_ideal": [
+      0.9999950784473999,
+      1.000025570842264,
+      1.0019992728043856
+    ]
+  }
+}

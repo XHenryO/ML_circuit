@@ -1,0 +1,57 @@
+{
+  "version": "ctle-2.5.1",
+  "topology": "CTLE-IND",
+  "inputs": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "foreign_rows": 0,
+  "duplicate_design_groups": 0,
+  "split": {
+    "4A": {
+      "test": 100,
+      "train": 800,
+      "val": 100
+    },
+    "4B": {
+      "test": 400,
+      "train": 3200,
+      "val": 400
+    }
+  },
+  "hashes": {
+    "manifest.json": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+    "sample_index.csv": "99d32dc466647740ac2d6fe841bcf47ad9fe1f62c41e7f9e162a977abf84a818",
+    "splits.csv": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+    "data_splits.npz": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+    "CTLE-IND\\template.scs": "665c2bb9950b902d6f8958895e22ebf97fdcfb30023c0c74656ce1f665132b91",
+    "CTLE-IND\\netlist": "75800962db27b3751fd18b8728ee1475393f2bf51bfcfcb456bd66a1ca20a458",
+    "CTLE-IND\\graph.json": "e6f41a245f28adb11f6a14d5ecac2b096b02d753865dd6820928fd0359705c69",
+    "CTLE-IND\\values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "CTLE-IND\\design.json": "78c3a494fb4f5d8b20868b8a48c0f6ce72216c5d78695d9c9f050233832c659f",
+    "CTLE-IND\\dataset.csv": "bc2178f473ca1c5cbb3ad75884ab97c95a4262f458f627635f4f1adb81c70bca",
+    "CTLE-IND\\mos_op.csv": "ad4bf50533781a28891dba02b713d6eb0e4f68f2d3260aa19b8353115feb8910",
+    "CTLE-IND\\op_data.csv": "3fa90daf00c6b7a0e742edf32fa66860ad8c16495f3df6785d24e6c74ad2bf4e",
+    "CTLE-IND\\ac_response.npz": "247304a6f2ecba886cab8d692970eb22963a9c34966db36347c9b3c27db06b1e"
+  },
+  "source": [
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4a/data",
+      "sha256": "8879af00706d612413b955ee41c5c29e281569e7a92f57681d4602e22395664b",
+      "rows": 1000,
+      "checkpoint": false
+    },
+    {
+      "path": "dataset/setup/stage4/CTLE-IND/stage4b/data",
+      "sha256": "d8a09830d11adc6c3c2227c924117eb9a3924a519a4ce07aab6276ea5e859c9a",
+      "rows": 4000,
+      "checkpoint": false
+    }
+  ],
+  "cache": "bb75963af94abfadd900b8a15cd54f003728ab2df4ca7265cbf143c955d08c06"
+}
