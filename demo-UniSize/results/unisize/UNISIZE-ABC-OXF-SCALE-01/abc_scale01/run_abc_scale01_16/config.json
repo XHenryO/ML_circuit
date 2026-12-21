@@ -1,0 +1,23 @@
+{
+  "id": 16,
+  "trial": "O2_F1",
+  "topology": "CTLE-IND",
+  "seed": 43,
+  "run": "results/unisize/UNISIZE-AB-OXF-01/ab01/O2_F1/CTLE-IND/run_ab01_16",
+  "lam": 0.01553163037101455,
+  "initial": "3864bee589bc60df8eb765356ea323927cd49776b83a40e95f4a9ca2ac48c5a7",
+  "archive": {
+    "config.json": "2d8b43132ef58f41023d28d19a050e265e43d63a1630ff6cb7f6ce37677b168c",
+    "scaler.json": "3662cc16a48361c4e5e61b000202216851090e6ab18a0813f39c1fe68fd3c422",
+    "history.csv": "00d75ddd581228f7b3ae404f715152072ea047dc8c51fddc3979d3810157443b",
+    "metrics.json": "af0647e64d6769a1783a5ed081b95eb2caeb25c87ef4ad67401fd3ccf71e42bc",
+    "best_freq.pt": "777928fc3a84ead72a7d4279d9c13a2087e95f2c1f3bc6715c87654c8e6843d7",
+    "best_freq.npz": "33538d846cbd4a74fb9e97fd4a364171154cbbe2f42c4bee323691caedc0fca3",
+    "best_param.pt": "95d315e932a145bacbbb6dc7f58bb41c0ee72b0fed137cbeeae14d6a2fb76ebd",
+    "best_param.npz": "6d64faac457d4fc684e4f9941b61157b4e703adb89703e1ad7ecc994159a85b9",
+    "last.pt": "29c1396a03aec416816658d0c6892ae1b849ca0b581796c6d45b71a58e121f3c",
+    "last.npz": "7762ebf0372b517c162e48d5845d911efd2f6c6608562d3a431982a050e17a15"
+  },
+  "new": "run_abc_scale01_16",
+  "plan": "81dded86d6c6417614027f3d261f7f247750f189cb1d9ecc1cfdcdc45df68a6f"
+}
