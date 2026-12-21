@@ -1,0 +1,20 @@
+{
+  "stamp": "bc53261f519014c6f2fc11ea094dd4b648a9deb548a44455e297be5ea4de6af7",
+  "sha256": "257345776cfdcdd5afe8e5bc160bac5f28476f7389710b15a9f3cc4f6896402f",
+  "seconds": 4.674559999722987,
+  "checks": [
+    7.660860529057345e-06,
+    4.705217332201528e-06,
+    2.1675159501910457e-05
+  ],
+  "target_uid": "CTLE-Path|4C|stage4/CTLE-Path/stage4c/data|PATH_4C_D_003293",
+  "init_uid": [
+    "CTLE-Path|4C|stage4/CTLE-Path/stage4c/data|PATH_4C_D_000408",
+    "CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_001588",
+    "CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000910"
+  ],
+  "topology": "CTLE-Path",
+  "method": "Random_GNN",
+  "boundary": "B1",
+  "updates": 6000
+}
