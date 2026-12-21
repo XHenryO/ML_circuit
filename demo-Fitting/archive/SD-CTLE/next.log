@@ -1,0 +1,10 @@
+D:\git_ML_circuit\demo\.venv\Lib\site-packages\sklearn\model_selection\_split.py:800: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+  warnings.warn(
+inner0 C4 48 delta<1e-10 24 0.0152158 1.55
+C4 0 {'mean': 0.10478, 'median': 0.08014, 'p95': 0.26667, 'worst': 1.06975, 'pooled': 0.13277, 'core': 0.16609, 'low': 0.0044, 'hi': 0.09216}
+inner71 C4 48 delta<1e-10 36 0.0152156 1.1
+C4 71 {'mean': 0.10477, 'median': 0.08007, 'p95': 0.26674, 'worst': 1.06987, 'pooled': 0.13277, 'core': 0.16608, 'low': 0.0044, 'hi': 0.09215}
+inner0 C5 48 delta<1e-10 22 0.0055034 0.91
+C5 0 {'mean': 0.06098, 'median': 0.05153, 'p95': 0.12683, 'worst': 0.74161, 'pooled': 0.07784, 'core': 0.07985, 'low': -0.0015, 'hi': 0.15459}
+inner71 C5 48 delta<1e-10 24 0.0055036 0.77
+C5 71 {'mean': 0.06098, 'median': 0.05152, 'p95': 0.12683, 'worst': 0.74169, 'pooled': 0.07784, 'core': 0.07985, 'low': -0.0015, 'hi': 0.15458}

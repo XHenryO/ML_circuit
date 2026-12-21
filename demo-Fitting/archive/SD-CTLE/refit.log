@@ -1,0 +1,13 @@
+D:\git_ML_circuit\demo\.venv\Lib\site-packages\sklearn\model_selection\_split.py:800: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+  warnings.warn(
+fold0 C0 8 delta<1e-10 4 0.5460121 1.18
+fold1 C0 8 delta<1e-10 4 0.5572156 0.15
+fold2 C0 8 delta<1e-10 3 0.5629495 0.12
+fold3 C0 8 delta<1e-10 4 0.5170308 0.15
+fold4 C0 8 delta<1e-10 4 0.5220835 0.15
+full C0 8 delta<1e-10 3 0.5417163 0.15
+full C1 23 delta<1e-10 42 0.0627859 1.59
+full C2 45 delta<1e-10 45 0.0232649 1.8
+full C5 48 delta<1e-10 21 0.0054902 1.08
+full C6 51 delta<1e-10 11 0.0048992 0.6
+full C8 68 delta<1e-10 19 0.0035208 1.0

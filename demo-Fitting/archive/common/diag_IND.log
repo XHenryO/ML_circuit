@@ -1,0 +1,1 @@
+IND [('none', np.float64(0.0439)), ('gds', np.float64(0.2455)), ('gs', np.float64(0.4732)), ('gd', np.float64(0.3527)), ('db', np.float64(0.1874)), ('ground', np.float64(0.0482)), ('transfer', np.float64(0.5385)), ('out', np.float64(0.0807)), ('pole', np.float64(0.0597)), ('headroom', np.float64(0.0516)), ('edge', np.float64(0.1118)), ('dispersion', np.float64(0.1342))]

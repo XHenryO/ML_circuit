@@ -1,0 +1,17 @@
+{
+  "batch": "08_0_B2",
+  "stamp": "92f86911efc0d3c8efec0115da14a0ac818cd05160ee426629cf711070ff5bb8",
+  "sha256": "1e401b0e66bd8ec040f4c94530da46f210abaffe95d7a81e147991dc9ea25cba",
+  "target_uid": "SD-CTLE|4C|stage4/SD-CTLE/stage4c/data|SD_4C_D_001446",
+  "topology": "SD-CTLE",
+  "init_uid": [
+    "SD-CTLE|4C|stage4/SD-CTLE/stage4c/data|SD_4C_D_002329",
+    "SD-CTLE|4C|stage4/SD-CTLE/stage4c/data|SD_4C_D_004021",
+    "SD-CTLE|4C|stage4/SD-CTLE/stage4c/data|SD_4C_D_002944"
+  ],
+  "updates": 6000,
+  "states": 6003,
+  "grad_max": 308.7151894221732,
+  "min_db": -16.71234779778029,
+  "seconds": 0.11358385749626905
+}

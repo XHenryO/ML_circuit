@@ -1,0 +1,18 @@
+D:\git_ML_circuit\demo\.venv\Lib\site-packages\sklearn\model_selection\_split.py:800: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+  warnings.warn(
+inner0 C0 8 delta<1e-10 4 0.5460121 0.98
+C0 0 {'mean': 0.56356, 'median': 0.47433, 'p95': 1.28895, 'worst': 8.52205, 'pooled': 0.72569, 'core': 0.72709, 'low': 0.03751, 'hi': -1.8412}
+inner71 C0 8 delta<1e-10 4 0.5460121 0.14
+C0 71 {'mean': 0.56356, 'median': 0.47433, 'p95': 1.28895, 'worst': 8.52205, 'pooled': 0.72569, 'core': 0.72709, 'low': 0.03751, 'hi': -1.8412}
+inner0 C1 23 delta<1e-10 47 0.0636835 1.44
+C1 0 {'mean': 0.20641, 'median': 0.18078, 'p95': 0.3799, 'worst': 1.6952, 'pooled': 0.24789, 'core': 0.2323, 'low': 0.08969, 'hi': -0.08371}
+inner71 C1 23 iteration_limit 64 0.0636827 1.9
+C1 71 {'mean': 0.20644, 'median': 0.18082, 'p95': 0.37991, 'worst': 1.69479, 'pooled': 0.2479, 'core': 0.23231, 'low': 0.08971, 'hi': -0.08379}
+inner0 C2 45 delta<1e-10 37 0.0228944 1.13
+C2 0 {'mean': 0.11892, 'median': 0.08558, 'p95': 0.31366, 'worst': 1.17552, 'pooled': 0.16008, 'core': 0.19896, 'low': 0.02329, 'hi': -0.02993}
+inner71 C2 45 delta<1e-10 37 0.0228944 1.37
+C2 71 {'mean': 0.11892, 'median': 0.08559, 'p95': 0.31366, 'worst': 1.17553, 'pooled': 0.16008, 'core': 0.19896, 'low': 0.02329, 'hi': -0.02992}
+inner0 C3 47 iteration_limit 64 0.0229431 2.18
+C3 0 {'mean': 0.11813, 'median': 0.08421, 'p95': 0.31607, 'worst': 1.16097, 'pooled': 0.15997, 'core': 0.19743, 'low': 0.02245, 'hi': -0.02491}
+inner71 C3 47 iteration_limit 64 0.0229877 2.38
+C3 71 {'mean': 0.11804, 'median': 0.08382, 'p95': 0.31619, 'worst': 1.16165, 'pooled': 0.15994, 'core': 0.19711, 'low': 0.02236, 'hi': -0.02486}

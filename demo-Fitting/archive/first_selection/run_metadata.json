@@ -1,0 +1,134 @@
+{
+  "run_id": "FITTING-C3A-01",
+  "start": "2026-12-21T12:33:59.643971+00:00",
+  "inputs": {
+    "results/inverse/STEP_C3A/FITTING-C3A-01/model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/experiment_config.yaml": "2d4dd0ade7d5525c7f41ebe5e9853b65b84d784b4a9e26ffe29c972a56375bca",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/history.json": "540a046c1c2119c4dcd4acf69f4b4367e7ea44aa51e34ede75ec7b96149a82d5",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/frequency.csv": "ce1e6dd31d5bdfecc12f9a7a1018011ca3374fb9fa99860ce0f92ae563de6270",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/initializations.csv": "c329459e5262ca071ab94e3a77b600fb1d129ed2193b06b64eb4a6d8e1536e4f",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/targets.csv": "5ceac0a9a7a7c0d8d3dd52ec294563d76eac3b0dbce81e2c28fbb110b31deaa5",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/targets.npz": "3ddb3b6da41f808eb0edaf6a93d1c79fb85ec511652ea1a0449aeda56d4afd4d",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/B1_bounds.csv": "91a9c263097713569f908392b30ec54db9ead7361a0dc195dcc2e3b14f0ebd05",
+    "results/inverse/STEP_C3A/FITTING-C3A-01/B2_bounds.csv": "a0b7cdeab4fe8a9e0a17a5d24bae6a9792e82a942724d264ae3f2346bca17cbe",
+    "models/sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+    "models/three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+    "models/__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+    "models/SD-CTLE/coefficients.json": "880920daabcd31b3ee8ca95032056f0c8df1c21a7adeff1ae2084ec90cda5d50",
+    "models/CTLE-IND/coefficients.json": "7c1e941c37f379857e7c0a63a71ad32c94d51d0dc070c79a8194cf8a7f0bc13d",
+    "models/CTLE-RC/coefficients.json": "07481cda7c51aee653bd781b71bf898371fc0326957017e9c38cda914934d370",
+    "models/CTLE-Path/coefficients.json": "7152d73e3d7ed7fc16609c37738b77ef0cf9231984af32775c76bd050429cb07",
+    "inverse/step_c3a/run.py": "c4d6dacd727994d4f59f6949fe320f2002ddd62c5cb573cc156810b593e5a850",
+    "inverse/step_c3a/base.py": "cdf47645ecd374de9df559b0f24adebcafbd37ebddcf1be43185fb950e1f4f5a"
+  },
+  "torch": "2.11.0+cu128",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "smoke": {
+    "SD-CTLE": {
+      "fd_scaled_max": 1.410286158720895e-08,
+      "fd_by_field": [
+        7.212307037959424e-09,
+        1.410286158720895e-08,
+        2.4660697454821916e-09,
+        2.5580646811619753e-09,
+        1.122402499073031e-09,
+        4.004345854902169e-09
+      ],
+      "grad_peak": [
+        63.785008904621115,
+        31.28890375540226,
+        283.78859304059046,
+        308.7151894221732,
+        273.64914410627756,
+        196.88236516840456
+      ],
+      "batch_single_max": 2.842170943040401e-14,
+      "starts": 120,
+      "frozen": true
+    },
+    "CTLE-IND": {
+      "fd_scaled_max": 2.377071067022787e-08,
+      "fd_by_field": [
+        6.19951255046683e-09,
+        5.394498288252391e-09,
+        2.377071067022787e-08,
+        9.75606872834403e-10,
+        2.1897295048044402e-08,
+        7.682183086882991e-10,
+        5.928683194301697e-09
+      ],
+      "grad_peak": [
+        170.5413750052995,
+        798.0538563249627,
+        263.567851763519,
+        179.94056031526142,
+        98.50900517509136,
+        606.3815069001035,
+        173.48125846213503
+      ],
+      "batch_single_max": 1.4210854715202004e-13,
+      "starts": 120,
+      "frozen": true
+    },
+    "CTLE-RC": {
+      "fd_scaled_max": 3.236389667209614e-08,
+      "fd_by_field": [
+        4.581256589244322e-09,
+        3.236389667209614e-08,
+        1.534016785028347e-09,
+        1.5460185657754195e-09,
+        8.295380937717312e-09,
+        4.085013327603804e-09,
+        3.111187041326957e-08,
+        1.118871437166824e-08
+      ],
+      "grad_peak": [
+        296.0500759604213,
+        115.4409465819552,
+        327.3088348235026,
+        311.83637509838195,
+        134.56263753637748,
+        395.58305999873056,
+        9.910954638275562,
+        21.634695898159336
+      ],
+      "batch_single_max": 1.6697754290362354e-13,
+      "starts": 120,
+      "frozen": true
+    },
+    "CTLE-Path": {
+      "fd_scaled_max": 6.553342857262834e-08,
+      "fd_by_field": [
+        3.134702226790008e-09,
+        6.827986843920104e-09,
+        1.032064089278319e-08,
+        1.7405613284005028e-08,
+        2.4486843768786244e-09,
+        8.374884010689372e-10,
+        6.553342857262834e-08,
+        1.051279738377647e-09,
+        2.1438797959127953e-08,
+        2.150738784983952e-08,
+        5.60647002034475e-09
+      ],
+      "grad_peak": [
+        130.77235490987778,
+        60.385580885002376,
+        42.59589330664459,
+        30.227825559049357,
+        304.48796189630826,
+        168.1817335508785,
+        68.01468843722215,
+        300.3839480265521,
+        3.2893915123771693,
+        4.2510432757305,
+        46.41136935687491
+      ],
+      "batch_single_max": 5.684341886080802e-14,
+      "starts": 120,
+      "frozen": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+D:\git_ML_circuit\demo\.venv\Lib\site-packages\sklearn\model_selection\_split.py:800: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=5.
+  warnings.warn(
+Path fold0 0 16 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 21 1.48 [0.86957 1.23784 0.35394 1.68839 2.62626 0.95676]
+Path fold1 0 16 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 22 1.3 [0.87334 1.23508 0.32857 1.60942 8.22568 0.99641]
+Path fold2 0 16 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 20 1.16 [0.91371 1.27211 0.39271 1.71593 6.13369 1.04809]
+Path fold3 0 16 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 23 1.31 [0.87804 1.23112 0.3534  1.71294 3.64985 0.96952]
+Path fold4 0 16 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 19 1.12 [ 0.88624  1.27223  0.34971  1.60948 15.37619  1.16156]
+Path full 0 16 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 18 1.18 [ 0.88053  1.25073  0.34718  1.66282 14.82048  1.01845]
+Path full 1 46 ['limit', 'limit', 'limit'] 93 7.7 [0.16901 0.2229  0.12708 0.34938 3.1138  0.21209]
+Path full 3 97 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 37 3.49 [0.07579 0.07912 0.07173 0.17729 0.98571 0.09746]
+Path full 4 131 ['limit', 'limit', 'delta<1e-10'] 59 6.2 [0.06224 0.06475 0.05877 0.1426  0.61216 0.0784 ]
+Path full 5 155 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 31 3.25 [0.05263 0.05749 0.0466  0.11329 0.49177 0.06571]
+Path full 6 168 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 31 3.44 [0.04982 0.05149 0.04514 0.1088  0.47806 0.06245]
+Path full 7 145 ['delta<1e-10', 'delta<1e-10', 'delta<1e-10'] 46 4.84 [0.05381 0.05633 0.04794 0.11476 0.92173 0.06929]

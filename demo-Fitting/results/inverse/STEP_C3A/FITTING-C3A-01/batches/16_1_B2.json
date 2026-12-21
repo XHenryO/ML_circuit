@@ -1,0 +1,17 @@
+{
+  "batch": "16_1_B2",
+  "stamp": "92f86911efc0d3c8efec0115da14a0ac818cd05160ee426629cf711070ff5bb8",
+  "sha256": "4153ba7b88ecf45031c595cb3ac1c3d0ca42829f44aef57d20c43a9de283ea5a",
+  "target_uid": "CTLE-IND|4C|stage4/CTLE-IND/stage4c/data|IND_4C_D_001463",
+  "topology": "CTLE-IND",
+  "init_uid": [
+    "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000363",
+    "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002830",
+    "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002833"
+  ],
+  "updates": 6000,
+  "states": 6003,
+  "grad_max": 5.479855164908926,
+  "min_db": -17.107605943167044,
+  "seconds": 0.14312072250759228
+}
