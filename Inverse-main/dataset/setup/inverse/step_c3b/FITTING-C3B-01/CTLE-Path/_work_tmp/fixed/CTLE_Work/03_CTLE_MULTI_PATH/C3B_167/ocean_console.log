@@ -1,0 +1,60 @@
+*WARNING* file /home/minlei/CDS.log File is already locked by some other process.
+*WARNING* file /home/minlei/CDS.log.1 File is already locked by some other process.
+COPYRIGHT (C) 1992-2023  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+          (C) 1992-2023  UNIX SYSTEMS Laboratories INC.,
+                         Reproduced with permission.
+
+This Cadence Design Systems program and online documentation are
+proprietary/confidential information and may be disclosed/used only
+as authorized in a license agreement controlling such use and disclosure.
+
+          RESTRICTED RIGHTS NOTICE (SHORT FORM)
+Use/reproduction/disclosure is subject to restriction
+set forth at FAR 1252.227-19 or its equivalent.
+Loading geView.cxt 
+Loading menuBuilder.cxt 
+Loading schView.cxt 
+Loading selectSv.cxt 
+Loading wireEdit.cxt 
+Loading pte2.cxt 
+Loading xlUI.cxt 
+Loading auCore.cxt 
+Loading vhdl.cxt 
+Loading seismic.cxt 
+Loading ci.cxt 
+Loading ams.cxt 
+Loading adexlDM.cxt 
+Loading cpf.cxt 
+Loading cli.cxt 
+Loading lp.cxt 
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+Successfully checked out 'Virtuoso_MixedSignalOpt_Layout' license.
+Loading dal.cxt 
+Loading awv.cxt 
+Loading oasis.cxt 
+Loading vdsil.cxt 
+Loading analog.cxt 
+Loading asimenv.cxt 
+Loading spectrei.cxt 
+Loading socket.cxt 
+Loading par.cxt 
+Loading alvs.cxt 
+Loading caa.cxt 
+Loading amps.cxt 
+Loading adexlCore.cxt 
+No internal errors were found.
+*WARNING* Process was terminated with SIGSEGV signal
+Local time (crash) Monday 21 December 2026, 10:04:12 AM
+
+=============================================================================
+Virtuoso (R) has encountered a fatal internal application error
+and will now exit. A crash report file for this error can be found at:
+/tmp/crashReport_122126_100416_IC6.1.8-64b.500.34_minlei_minlei.log
+
+Cadence is actively investigating methods of reducing crashes in its tools.
+To aid this process, we recommend that you collate your crash reports and
+periodically provide your Cadence representative with this information.
+
+Please note that for Cadence to develop a solution for this particular issue,
+you may be asked to also provide a reproducible testcase and/or a replay log.
+=============================================================================
