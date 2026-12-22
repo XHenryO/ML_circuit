@@ -1,0 +1,26 @@
+Dense arrays exact (337, 1201) (40, 1201) complex128
+All source fingerprints rechecked
+report.md 27550 22a7d981a5af9c96b0cc998989d007b792e01a67b8bf2dba85f6a13c2f6727ba 323
+per_candidate.csv 900569 00d96d61648539f60ee678240ccaa320dfca914646d78aac895b00056aee12c7 360
+curves_200.csv 4309847 494edf22eaa1b9e8942a3a0854e01d1ced0acab8b37abf30afa7f752f210656a 1080
+integrity.csv 922095 6c681b5487ea34c071625300ade602e6696f78b2b95978601b6c67f2f1f7e1bf 2461
+verify.py 8838 171840dcb49b14af320241d3d6e9a0f0b3a7a77723266a4419bfb0cae1b9dc78 135
+C-A plan=40 AC=40 OP=40
+C-B plan=40 AC=40 OP=40
+C-C plan=40 AC=40 OP=34
+C-D plan=40 AC=40 OP=39
+C-E plan=40 AC=40 OP=39
+GNN-A plan=40 AC=40 OP=37
+GNN-B plan=40 AC=40 OP=36
+GNN-C plan=40 AC=40 OP=35
+GNN-D plan=40 AC=40 OP=33
+groups 675 matched at 8 decimals
+rates 4050 matched at 8 decimals
+pairs 1350 matched at 8 decimals
+AD_cluster all n 160 means 0.055191 0.376202 delta -0.321011 W/T/L 156 0 4 CI [-0.471588 -0.206288]
+AD_cluster both_OP n 138 means 0.057428 0.379481 delta -0.322054 W/T/L 134 0 4 CI [-0.495375 -0.191   ]
+C-D/C-E all n 40 means 0.049075 0.052093 delta -0.003018 W/T/L 26 0 14 CI [-0.010533  0.004106]
+PASS candidates=360 curves=1080 targets=40 tasks=337 physical_OP=310 integrity=2461
+metrics 6480 max_abs_diff 4.440892098500626e-16 power_mW 0.0 tol 1e-10 report_diff 4.988638991454408e-06 display_tol=5.01e-6
+
+ISOLATED PASS C:\Users\XHenry\AppData\Local\Temp\C3B_audit_5da9pk8e

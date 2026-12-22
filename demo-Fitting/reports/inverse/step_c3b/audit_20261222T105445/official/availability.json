@@ -1,0 +1,27 @@
+{
+  "status": "READY",
+  "progress": {
+    "SD-CTLE": {
+      "committed": 40,
+      "planned": 40,
+      "published": true
+    },
+    "CTLE-IND": {
+      "committed": 44,
+      "planned": 44,
+      "published": true
+    },
+    "CTLE-RC": {
+      "committed": 48,
+      "planned": 48,
+      "published": true
+    },
+    "CTLE-Path": {
+      "committed": 45,
+      "planned": 45,
+      "published": true
+    }
+  },
+  "missing_simulation_uids": [],
+  "published_designs": 177
+}
