@@ -1,3 +1,6 @@
 *.py text eol=lf
 models/mlp_classifier.py -text
 configs/dataset_4abc.lock.json -text
+reports/UNISIZE-AB-DROPOUT-01/dropout01_review.zip filter=lfs diff=lfs merge=lfs -text
+reports/UNISIZE-AB-OXF-01/ab01_review.zip filter=lfs diff=lfs merge=lfs -text
+reports/UNISIZE-ABC-OXF-SCALE-01/abc_scale01_review.zip filter=lfs diff=lfs merge=lfs -text
