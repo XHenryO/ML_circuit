@@ -1,0 +1,17 @@
+{
+  "topology": "CTLE-RC",
+  "smoke": false,
+  "epoch": 300,
+  "complete": true,
+  "best_epoch": 24,
+  "best_val_mse": 0.42616096559323763,
+  "train_n": 7600,
+  "val": {
+    "mse": 0.4261609615431748,
+    "rmse": 0.6528100501242109,
+    "mae": 0.45542234928700376,
+    "r2": 0.5777895767639823,
+    "r2_defined": 8,
+    "n": 950
+  }
+}

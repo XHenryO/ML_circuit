@@ -1,0 +1,22 @@
+{
+  "epoch": 300,
+  "steps": 71400,
+  "seconds": 297.21488970005885,
+  "status": "COMPLETE",
+  "utc": "2026-12-21T01:39:02.976880+00:00",
+  "files": {
+    "config.json": "c172edee1f768cff2fcff347b8c44c7d0c7eb7999c411c4628a597226dfe25a0",
+    "scaler.json": "3662cc16a48361c4e5e61b000202216851090e6ab18a0813f39c1fe68fd3c422",
+    "history.csv": "59f0eeb3bb745134920ce0e50c7643412ccb363b18e5064e521331c7faf18f78",
+    "best_freq_ab500.pt": "78caa2683b3b824a3e0b26e9b7e50a69d81e9810b5c32663ce7b3ce66b0c0e43",
+    "best_freq_abc950.pt": "50092a09a7c761a32fe23a4f40e08c78db42c9c72999744b25a96d24224579e8",
+    "best_param_ab500.pt": "6889d00fc6b94b0fa3b6ac46950190db6b71124616178fdc992ca5c14b93cde0",
+    "best_param_abc950.pt": "ee0364f777c77debaaca791a40b9d4fcf9309276f5f9a53df31333b1b44f14de",
+    "step37500.pt": "b4d4ce7695bc0c1444c2a958d3345d4aa86b41bfd828337774fa01f80e470cf6",
+    "last.pt": "33b8a13dda88f2b72f5e6f7a80d40534b469a3838d25693c81fe320740739050"
+  },
+  "best_freq_ab500": 46,
+  "best_freq_abc950": 46,
+  "best_param_ab500": 45,
+  "best_param_abc950": 57
+}

@@ -1,0 +1,11 @@
+{
+ "task":"UNISIZE-AB-DROPOUT-01","study":"dropout01","topology":"CTLE-RC","trial":"O2_F1",
+ "reg_plan":"d32dbfecc562820e43ae0e51da132947b0113a6b6785603b8ca5891f74dc9f3f",
+ "seeds":[44,45,46],"lambda":0.026030223914314376,
+ "historical":{"R0":"R0","R1":"R1","D0":"R2"},
+ "rates":{"R0":0.003,"R1":0.1,"D0":0.2,"D1":0.25,"D2":0.30,"D3":0.40,"D4":0.50},
+ "primary":"mean of per-seed minima of validation mean candidate full-band RMSE",
+ "bootstrap":{"n":2000,"seed":440146,"unit":"validation UID with the three seeds together"},
+ "pareto":{"A":["z_mse",1.05],"B":["z_mse",1.10],"C":["candidate_mean",1.05],"D":["candidate_mean",1.10]},
+ "convergence":"flag for review when best epoch >=250 and last 50 OLS slope <0 and last 10 mean < first 10 of last 50"
+}

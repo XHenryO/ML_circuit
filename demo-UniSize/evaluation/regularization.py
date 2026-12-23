@@ -5,7 +5,7 @@ from collections import defaultdict
 
 import numpy as np
 import pandas as pd
-from evaluation.data_scale_analysis import WEAK, csv, relpath
+from evaluation.data_scale_analysis import WEAK, csv
 from evaluation.metrics import errors, normalized
 from evaluation.plots import plt
 from step3_reg import (BOOT_SEED, CLASSES, DEST, MATRIX, REGISTRY, REPEATS, ROOT, RUNS,
@@ -118,6 +118,7 @@ def study_tables(device):
         macro["change_" + field + "_pct"] = (macro[field]/macro[field].iloc[0]-1)*100
     for field in ("training_seconds", "wall_seconds", "last_updates", "best_updates", "n"):
         macro[field] = topo.groupby("trial", sort=False)[field].sum().values
+    macro.rename(columns={"best_epoch": "mean_best_epoch", "delta_best_epoch": "delta_mean_best_epoch"}, inplace=True)
     macro["dropout"] = [MATRIX[k][0] for k in TRIALS]
     macro["weight_decay"] = [MATRIX[k][1] for k in TRIALS]
     for frame in (topo, macro, tables["groups"]):
@@ -169,8 +170,10 @@ def figures(tables, histories, decisions):
         labels = [f"{k}\n{v:g}" for k, v in values[field].items()]
         for ax, metrics, ylabel in zip(axes[i], [("rmse",), ("rebound_pct", "late_rebound_pct"),
                  ("best_gap", "last_gap")], ["Best validation RMSE", "Validation rebound (%)", "Eval MSE gap"], strict=True):
+            legend = {"rebound_pct": "Final epoch", "late_rebound_pct": "Last 20 mean",
+                      "best_gap": "Best checkpoint", "last_gap": "Last checkpoint"}
             for j, metric in enumerate(metrics):
-                ax.plot(labels, values[metric], "o-", color=COLORS[j+1], label=metric)
+                ax.plot(labels, values[metric], "o-", color=COLORS[j+1], label=legend.get(metric, metric))
             ax.axhline(values[metrics[0]].iloc[0], color=COLORS[0], ls=":", lw=1)
             ax.set(ylabel=ylabel, xlabel="Residual dropout" if i == 0 else "Adam weight decay")
             ax.grid(axis="y", alpha=.2)
@@ -220,6 +223,9 @@ def table(header, rows):
 def report(tables, decisions, index):
     macro = tables["summary"].set_index("trial")
     topo = tables["topology"].set_index(["trial", "topology"])
+    params = tables["parameters"].query("trial == 'D4' and weak").set_index("parameter_name")
+    products = tables["products"].set_index(["trial", "topology"])
+    contribution = tables["contribution"].set_index(["trial", "topology", "group"])
     arms = [decisions[k]["best_new"] for k in ARMS]
     selected = ["B0", *arms]
     new = index.drop("B0", level="trial")
@@ -254,6 +260,8 @@ def report(tables, decisions, index):
             f"{reason}本组建议 **{recommendation}**，Dropout={decision['dropout']:g}，"
             f"weight_decay={decision['weight_decay']:g}。")
     lines += [
+        "预先约定按平均 RMSE 排序。若排名第一的新增配置相对 B0 的配对区间覆盖零，或仅缓解反弹，则保留 B0。"
+        "本轮 Dropout 组的最低误差低于衰减组的最低误差。两者均通过各自与 B0 的对照评价，未对两组赢家作独立显著性检验。",
         "## 统一配置的验证表现",
         "每拓扑 7,600 条训练、950 条验证，保留 Numeric OP Fail。固定 200 点标准化幅度为唯一输入。"
         "按完整验证 MSE 的最早最低轮选权重。每拓扑先对所有 UID 和输出求标准化 RMSE，再等权平均四个 RMSE。"
@@ -279,6 +287,11 @@ def report(tables, decisions, index):
              for k,v in macro.iterrows()]),
         "判断按观测点估计给出。若最佳验证 RMSE 上升且最佳固定权重的训练误差也升高，标为欠拟合风险。"
         "验证反弹或 Gap 缩小可能来自训练拟合变弱，选型仍以最佳验证 RMSE 为主。",
+        f"D4 的末轮验证 MSE 为 {macro.loc['D4','last_val_mse']:.5f}，与 B0 的 {macro.loc['B0','last_val_mse']:.5f} 接近。"
+        "反弹增大主要与更低的最佳验证误差有关。末轮 Gap 缩小的同时，训练 MSE 约为 B0 的四倍，后期仍存在过拟合。"
+        "D2 同时降低最佳验证误差和两种反弹，适合在同等重视反弹时作为备选。"
+        "W2 的平均 RMSE、MAE 均升高，R² 下降。SD-CTLE 在 W2 下最佳 Train 和 Val MSE 同时上升，"
+        "Gap 却缩小，存在局部欠拟合风险。CTLE-IND 同配置的训练误差降低、验证误差升高，退化原因可能因拓扑而异。",
         "![正则化强度与最佳验证误差、反弹、固定权重差距](figures/strength.png)",
         "## 四拓扑差异",
         "单元格依次给出标准化 RMSE、最佳轮次与末轮反弹。各拓扑以相同真值、单位及训练集参数尺度比较。",
@@ -291,6 +304,8 @@ def report(tables, decisions, index):
         lines.append(f"**{t}**　与 B0 的 RMSE 差值中，{delta}。本拓扑最低点出现在 {v.rmse.idxmin()}。")
     lines += [
         "各拓扑最低点用于定位差异。最终候选保持同一配置覆盖四个拓扑。",
+        "D4 分拓扑的配对区间只有 Path 整体位于零以下。其余三种拓扑虽然点估计均降低，区间仍包含零。"
+        "W3 的四个分拓扑区间都包含零。当前建议将 D4 的四个 best.pt 保留为下一轮验证候选。",
         "![各组代表模型的 300 轮及前 80 轮曲线](figures/curves.png)",
         "## 参数误差与时间常数",
         "以下使用逐 UID 的原始 SI 输出，未裁剪、未量化。弱参数误差份额为该组标准化残差平方和占本拓扑总残差平方和的比例。"
@@ -300,10 +315,18 @@ def report(tables, decisions, index):
               f"{b.delta_contribution:+.5f}"] for (k,t),g in tables["contribution"].groupby(["trial","topology"],sort=False)
               for a,b in [tuple(g.itertuples())] if k in selected]),
         "![五个弱参数相对 B0 的变化](figures/weak_parameters.png)",
+        "D4 对 Path 的收益集中在其余八个参数。三个弱参数对标准化总 MSE 的合计变化贡献为 "
+        f"{contribution.loc[('D4','CTLE-Path','weak'),'delta_contribution']:+.5f}，"
+        f"其中 ws_finger_m 的 R² 变化 {params.loc['ws_finger_m','delta_r2']:+.4f}，"
+        f"ls_m 的 R² 仍为负，rmul_ohm 的 R² 变化 {params.loc['rmul_ohm','delta_r2']:+.4f}。"
+        f"RC 的 clf_f 有改善，rlf_ohm 的 R² 降到约 {params.loc['rlf_ohm','r2']:.3f}。这些参数仍有明显恢复误差。",
         table(["配置","拓扑","逐样本乘积（秒）","R²","ΔR²","相对误差中位数"],
             [[r.trial,r.topology,r.product,f"{r.r2:.4f}",f"{r.delta_r2:+.4f}",f"{r.median_re:.2%}"]
              for r in tables["products"].itertuples() if r.trial in selected]),
-        "每个乘积来自同一条 UID 的两个预测值，相对误差分母为该 UID 的真实乘积。该诊断只衡量组合参数恢复。"
+        "每个乘积来自同一条 UID 的两个预测值，相对误差分母为该 UID 的真实乘积。"
+        f"Path 在 D4 下的乘积 R² 达 {products.loc[('D4','CTLE-Path'),'r2']:.4f}，"
+        f"但相对误差中位数由 {products.loc[('B0','CTLE-Path'),'median_re']:.2%} 升至 {products.loc[('D4','CTLE-Path'),'median_re']:.2%}。"
+        f"RC 的乘积指标虽有改善，相对误差中位数仍达 {products.loc[('D4','CTLE-RC'),'median_re']:.2%}。该诊断只衡量组合参数恢复。"
         "频响符合率与实际电路成功率需要单独验证。",
         "[32 个参数的 R²、SI 误差与变化](parameters.csv) · [分组误差贡献](contribution.csv) · [全部乘积诊断](products.csv)",
         "## 固定验证子组",
@@ -315,6 +338,9 @@ def report(tables, decisions, index):
         [t,g,int(r.n),f"{r.rmse:.5f}",*[f"{groups.loc[(k,t,g),'delta_rmse']:+.5f}" for k in arms]]
         for (t,g),r in groups.loc["B0"].iterrows()]))
     lines += [
+        "D4 在四种拓扑的核心窗均降低 RMSE。Numeric OP Pass 子组中，IND 和 RC 的变化分别为 "
+        f"{groups.loc[('D4','CTLE-IND','OP pass'),'delta_rmse']:+.5f} 和 {groups.loc[('D4','CTLE-RC','OP pass'),'delta_rmse']:+.5f}。"
+        "在新增 4C 验证样本中，SD 和 IND 的误差也略有上升。若后续优先要求 OP 通过，应对这些子组单独复核。",
         "[全部配置的分组指标](groups.csv)",
         "## 复核与恢复",
         "从 demo-UniSize 执行下列命令。第一条执行训练前核验，第二条按冻结顺序运行或恢复，最后一条重载所有权重并重算表、图和报告。",

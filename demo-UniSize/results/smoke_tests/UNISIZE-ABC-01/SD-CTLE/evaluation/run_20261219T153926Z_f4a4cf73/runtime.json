@@ -1,0 +1,15 @@
+{
+  "python": "3.13.13",
+  "device": "cpu",
+  "cuda": "12.8",
+  "hardware": "AMD64",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "PyYAML": "6.0.3",
+    "joblib": "1.6.0",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.10.9"
+  }
+}

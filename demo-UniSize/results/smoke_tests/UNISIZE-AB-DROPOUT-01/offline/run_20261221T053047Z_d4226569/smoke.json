@@ -1,0 +1,62 @@
+{
+  "tests": {
+    "D1": {
+      "freq_grad": 2682.11181640625,
+      "dropout_exact": true,
+      "resume_exact": true,
+      "proxy_frozen": true,
+      "adamw_fp32_first_factor": 1.0,
+      "block_rates": [
+        0.2515411376953125,
+        0.24991989135742188,
+        0.24927902221679688,
+        0.2497100830078125,
+        0.25018310546875
+      ]
+    },
+    "D2": {
+      "freq_grad": 2773.536376953125,
+      "dropout_exact": true,
+      "resume_exact": true,
+      "proxy_frozen": true,
+      "adamw_fp32_first_factor": 1.0,
+      "block_rates": [
+        0.30202484130859375,
+        0.3003196716308594,
+        0.2998390197753906,
+        0.2993812561035156,
+        0.29972076416015625
+      ]
+    },
+    "D3": {
+      "freq_grad": 2482.078857421875,
+      "dropout_exact": true,
+      "resume_exact": true,
+      "proxy_frozen": true,
+      "adamw_fp32_first_factor": 1.0,
+      "block_rates": [
+        0.4015617370605469,
+        0.4005279541015625,
+        0.40001678466796875,
+        0.3990516662597656,
+        0.39925384521484375
+      ]
+    },
+    "D4": {
+      "freq_grad": 2106.0166015625,
+      "dropout_exact": true,
+      "resume_exact": true,
+      "proxy_frozen": true,
+      "adamw_fp32_first_factor": 1.0,
+      "block_rates": [
+        0.5013542175292969,
+        0.5005760192871094,
+        0.4996337890625,
+        0.4987640380859375,
+        0.4995079040527344
+      ]
+    }
+  },
+  "folder": "D:\\git_ML_circuit\\demo-UniSize\\results\\smoke_tests\\UNISIZE-AB-DROPOUT-01\\run_20261221T045641Z_0c0ed324",
+  "replayed_historical": 27
+}

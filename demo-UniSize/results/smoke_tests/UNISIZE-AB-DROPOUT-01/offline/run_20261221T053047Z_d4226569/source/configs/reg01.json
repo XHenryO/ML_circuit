@@ -1,0 +1,20 @@
+{
+  "task":"UNISIZE-AB-REG-01", "study":"reg01","topology":"CTLE-RC","trial":"O2_F1",
+  "seeds":[44,45,46], "lambda":0.026030223914314376,
+  "ab_plan":"aa0f198b2ddbc7a4beab28cd6fb228e9a33f57f583e76ff167dfc6fc76cfa8cd",
+  "gnn":"9e1faf12a251d4328984ead38be54a5b4b1bf989e8efdcc7f4b5f35c13ced615",
+  "fields":["hidden_dim","dropout","optimizer","weight_decay"],
+  "variants":{
+    "R0":[256,0.003,"Adam",0],
+    "R1":[256,0.1,"Adam",0],
+    "R2":[256,0.2,"Adam",0],
+    "R3":[256,0.003,"AdamW",0.0001],
+    "R4":[256,0.003,"AdamW",0.001],
+    "R5":[128,0.003,"Adam",0],
+    "R6":[128,0.1,"Adam",0]
+  },
+  "bootstrap":{"draws":2000,"seed":440146,"unit":"shared validation UID across seeds"},
+  "primary":"mean seed-specific minimum validation candidate full-band sample RMSE (dB)",
+  "outlier":"IQR 1.5 or scaled MAD 3.5 upper fence, union within same seed and checkpoint",
+  "ties":"earliest"
+}

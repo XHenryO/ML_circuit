@@ -1,0 +1,19 @@
+{
+  "python": "3.13.13",
+  "device": "cuda",
+  "cuda": "12.8",
+  "hardware": "NVIDIA GeForce RTX 5070 Ti",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "PyYAML": "6.0.3",
+    "joblib": "1.6.0",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.10.9"
+  },
+  "seed": 42,
+  "epochs": 4,
+  "training_source": "5fd69f547aeac48c0cb3075d9530c645c5cd6c845cc9c8160b06598a2eb937ca",
+  "resume_sha": null
+}

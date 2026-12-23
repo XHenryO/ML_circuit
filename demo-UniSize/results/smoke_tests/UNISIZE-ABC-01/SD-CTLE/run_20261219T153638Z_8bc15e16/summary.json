@@ -1,0 +1,17 @@
+{
+  "topology": "SD-CTLE",
+  "smoke": true,
+  "epoch": 4,
+  "complete": true,
+  "best_epoch": 4,
+  "best_val_mse": 0.6248964965343475,
+  "train_n": 128,
+  "val": {
+    "mse": 0.6248964345221152,
+    "rmse": 0.7905039117690154,
+    "mae": 0.5967289808971165,
+    "r2": 0.22670148202944077,
+    "r2_defined": 6,
+    "n": 64
+  }
+}

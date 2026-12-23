@@ -1,0 +1,184 @@
+{
+  "status": "PASS",
+  "tests": {
+    "cpu": "TESTED",
+    "cuda": "TESTED",
+    "data": "TESTED",
+    "MLP": "TESTED",
+    "checkpoints": "TESTED",
+    "routing": "TESTED",
+    "validation": "TESTED",
+    "formal_training": "NOT_RUN",
+    "simulation": "NOT_RUN"
+  },
+  "runtime": {
+    "python": "3.13.13",
+    "device": "cuda",
+    "cuda": "12.8",
+    "hardware": "NVIDIA GeForce RTX 5070 Ti",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "PyYAML": "6.0.3",
+      "joblib": "1.6.0",
+      "scikit-learn": "1.10.0",
+      "matplotlib": "3.10.9"
+    }
+  },
+  "config": {
+    "experiment": "UNISIZE-ABC-01",
+    "dataset_root": "../demo/dataset_4abc",
+    "dataset_version": "ctle-4abc-development-1",
+    "mlp_run": "../demo/results/mlp/MLP-ABC-01/run_20261219T043918Z_a7a52e65",
+    "model": {
+      "input_dim": 200,
+      "hidden_dim": 256,
+      "blocks": 5,
+      "heads": 4,
+      "attention_mode": "grouped",
+      "tokens": 16,
+      "num_groups": 16,
+      "dropout": 0.003,
+      "fastkan": {
+        "num_grids": 8,
+        "grid_min": -2.0,
+        "grid_max": 2.0,
+        "bandwidth": null,
+        "use_base_update": true
+      }
+    },
+    "training": {
+      "seed": 42,
+      "device": "auto",
+      "epochs": 300,
+      "batch_size": 32,
+      "optimizer": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0,
+      "scheduler": "CosineAnnealingLR",
+      "eta_min": 1e-06,
+      "loss": "MSE"
+    },
+    "smoke": {
+      "epochs": 4,
+      "train": 128,
+      "val": 64
+    }
+  },
+  "path": "results/smoke_tests/acceptance/run_20261219T153255Z_69f3ceb0",
+  "checkpoints": {
+    "resume_delta": 0.0,
+    "optimizer_scheduler_close": true,
+    "negative": {
+      "wrong_topology": "checkpoint topology, dataset, scaler, schema, configuration or model source mismatch",
+      "wrong_version": "checkpoint topology, dataset, scaler, schema, configuration or model source mismatch",
+      "wrong_config": "checkpoint topology, dataset, scaler, schema, configuration or model source mismatch",
+      "smoke_as_formal": "smoke/formal mismatch: explicitly use --smoke-test for smoke runs",
+      "last_as_best": "expected validation best.pt",
+      "wrong_input_scaler": "SHA-256 mismatch: D:\\git_ML_circuit\\demo\\dataset\\performance_scaler_mlp.pkl",
+      "wrong_dataset": "dataset, experiment or formal MLP release mismatch",
+      "wrong_output_scaler": "run configuration, parameter schema, scaler or samples mismatch"
+    },
+    "partial": "run_20261219T153305Z_a54dc4d1",
+    "resumed": "run_20261219T153306Z_f882a9f5",
+    "continuous": "run_20261219T153307Z_1ac6b4d5"
+  },
+  "routing": {
+    "known": [
+      "SD-CTLE",
+      "CTLE-IND",
+      "CTLE-RC",
+      "CTLE-Path"
+    ],
+    "top_k": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "order": [
+      "CTLE-RC",
+      "SD-CTLE",
+      "CTLE-IND",
+      "CTLE-Path"
+    ],
+    "negative": [
+      "expected physical magnitude_db, Hz, normalized=false",
+      "expected physical magnitude_db, Hz, normalized=false",
+      "expected 200 finite dB points on the frozen frequency axis",
+      "CTLE-RC: missing explicit best.pt in registry: None"
+    ],
+    "export": "results/smoke_tests/predictions/run_20261219T153318Z_299bddb5"
+  },
+  "smoke": {
+    "SD-CTLE": {
+      "topology": "SD-CTLE",
+      "smoke": true,
+      "epoch": 4,
+      "complete": true,
+      "best_epoch": 4,
+      "best_val_mse": 0.6248964965343475,
+      "train_n": 128,
+      "val": {
+        "mse": 0.6248964345221152,
+        "rmse": 0.7905039117690154,
+        "mae": 0.5967289808971165,
+        "r2": 0.22670148202944077,
+        "r2_defined": 6,
+        "n": 64
+      }
+    },
+    "CTLE-IND": {
+      "topology": "CTLE-IND",
+      "smoke": true,
+      "epoch": 4,
+      "complete": true,
+      "best_epoch": 4,
+      "best_val_mse": 0.7575344741344452,
+      "train_n": 128,
+      "val": {
+        "mse": 0.7575344440127171,
+        "rmse": 0.8703645466198155,
+        "mae": 0.675023983079172,
+        "r2": 0.25873588639247747,
+        "r2_defined": 7,
+        "n": 64
+      }
+    },
+    "CTLE-RC": {
+      "topology": "CTLE-RC",
+      "smoke": true,
+      "epoch": 4,
+      "complete": true,
+      "best_epoch": 4,
+      "best_val_mse": 0.8205374479293823,
+      "train_n": 128,
+      "val": {
+        "mse": 0.8205374773428398,
+        "rmse": 0.905835237415083,
+        "mae": 0.7460531373919135,
+        "r2": 0.13230969790395944,
+        "r2_defined": 8,
+        "n": 64
+      }
+    },
+    "CTLE-Path": {
+      "topology": "CTLE-Path",
+      "smoke": true,
+      "epoch": 4,
+      "complete": true,
+      "best_epoch": 4,
+      "best_val_mse": 0.9202458262443542,
+      "train_n": 128,
+      "val": {
+        "mse": 0.9202457709328019,
+        "rmse": 0.9592944130624351,
+        "mae": 0.7905365513623889,
+        "r2": 0.07817070691392171,
+        "r2_defined": 11,
+        "n": 64
+      }
+    }
+  }
+}

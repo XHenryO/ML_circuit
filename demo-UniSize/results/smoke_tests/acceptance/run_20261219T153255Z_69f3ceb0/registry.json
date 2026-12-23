@@ -1,0 +1,6 @@
+{
+  "SD-CTLE": "results/smoke_tests/UNISIZE-ABC-01/SD-CTLE/run_20261219T153306Z_f882a9f5/best.pt",
+  "CTLE-IND": "results/smoke_tests/UNISIZE-ABC-01/CTLE-IND/run_20261219T153309Z_dc1569e3/best.pt",
+  "CTLE-RC": "results/smoke_tests/UNISIZE-ABC-01/CTLE-RC/run_20261219T153311Z_8d5aa2c7/best.pt",
+  "CTLE-Path": "results/smoke_tests/UNISIZE-ABC-01/CTLE-Path/run_20261219T153312Z_dab3e097/best.pt"
+}

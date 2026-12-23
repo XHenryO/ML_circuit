@@ -1,0 +1,8 @@
+smoke,topology,rank,classification_probability,parameter_name,netlist,unit,raw_prediction_si,processed_prediction_si,out_of_range_flag,checkpoint_sha
+True,CTLE-IND,1,,w_finger_m,W,m,1.412723345792497e-06,1.412723345792497e-06,False,5bb5edc15aa7a13b46e8fc2d5f52e87d2aa58e7c5d4b23d87a1c782fcec9a45f
+True,CTLE-IND,1,,l_m,L,m,6.966635595534506e-08,6.966635595534506e-08,False,5bb5edc15aa7a13b46e8fc2d5f52e87d2aa58e7c5d4b23d87a1c782fcec9a45f
+True,CTLE-IND,1,,rl_ohm,RL,ohm,242.5406200358688,242.5406200358688,False,5bb5edc15aa7a13b46e8fc2d5f52e87d2aa58e7c5d4b23d87a1c782fcec9a45f
+True,CTLE-IND,1,,rs_ohm,Rs,ohm,467.6886531156515,467.6886531156515,False,5bb5edc15aa7a13b46e8fc2d5f52e87d2aa58e7c5d4b23d87a1c782fcec9a45f
+True,CTLE-IND,1,,cs_f,CS,F,1.0739808577972116e-13,1.0739808577972116e-13,False,5bb5edc15aa7a13b46e8fc2d5f52e87d2aa58e7c5d4b23d87a1c782fcec9a45f
+True,CTLE-IND,1,,ibias_a,ibias,A,0.0003722943782151889,0.0003722943782151889,False,5bb5edc15aa7a13b46e8fc2d5f52e87d2aa58e7c5d4b23d87a1c782fcec9a45f
+True,CTLE-IND,1,,ind_h,IND,H,1.2491969513560272e-09,1.2491969513560272e-09,False,5bb5edc15aa7a13b46e8fc2d5f52e87d2aa58e7c5d4b23d87a1c782fcec9a45f
