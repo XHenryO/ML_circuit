@@ -1,0 +1,31 @@
+{
+  "task": "UNISIZE-AB-FREQSOURCE-01",
+  "topology": "CTLE-RC",
+  "sources": [
+    "none",
+    "gnn01",
+    "gnnabc",
+    "modelc"
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "base": "REG-01/R2",
+  "lambda": 0.026030223914314376,
+  "dropout": 0.2,
+  "hidden_dim": 256,
+  "batch": 32,
+  "epochs": 300,
+  "optimizer": "Adam",
+  "weight_decay": 0,
+  "lr": 0.0001,
+  "eta_min": 0.000001,
+  "abc_sha": "a94700888289f2f940653f04fcef0778f1f6becb62a8d879f8bb9fc9a929cadc",
+  "primary": [
+    "final",
+    "best_freq_gnn01"
+  ],
+  "bootstrap": 2000
+}

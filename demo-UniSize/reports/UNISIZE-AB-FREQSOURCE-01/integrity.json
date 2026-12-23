@@ -1,0 +1,86 @@
+{
+  "missing_required": [],
+  "migrated": [
+    {
+      "path": "D:\\git_ML_circuit\\demo-Fitting\\models\\forward_rc.py",
+      "alternative": "models/__init__.py forward_rc -> predict_response -> three.evaluate",
+      "impact": "none, archived C6 predictions reproduced"
+    }
+  ],
+  "config_resolution": "ABC device auto resolved to cuda in archived config",
+  "overlap": {
+    "gnn01": {
+      "train_rc": 4000,
+      "train_ab_shared": 4000,
+      "val_in_train": 0,
+      "val_in_val": 500,
+      "by_stage": {
+        "4B": 3200,
+        "4A": 800
+      }
+    },
+    "gnnabc": {
+      "train_rc": 7600,
+      "train_ab_shared": 4000,
+      "val_in_train": 0,
+      "val_in_val": 500,
+      "by_stage": {
+        "4C": 3600,
+        "4B": 3200,
+        "4A": 800
+      }
+    },
+    "modelc": {
+      "train_rc": 4000,
+      "train_ab_shared": 4000,
+      "val_in_train": 0,
+      "val_in_val": 500,
+      "by_stage": {
+        "4B": 3200,
+        "4A": 800
+      }
+    }
+  },
+  "replay": {
+    "gnn01": {
+      "max_db_difference": 1.5097795075469378e-05,
+      "mean_rmse": 0.3046819742157649
+    },
+    "gnnabc": {
+      "max_db_difference": 6.726423215752675e-06,
+      "mean_rmse": 0.2567794431263212
+    },
+    "modelc": {
+      "max_db_difference": 1.2434497875801753e-14,
+      "mean_rmse": 0.036869379592122685
+    }
+  },
+  "files": {
+    "demo-UniSize/configs/freqsource01.json": "06c65842c7a91bf2f4c26d716aaa836250aac1c4511b12af7d47faba65afd61e",
+    "demo-UniSize/reports/UNISIZE-RC-PHASE1C/run_reg01_s44_20261221/selected_targets.csv": "cf0487d07d63c6e7385ac8e8ab96d98fc67f5dadf2586a6ee2dc3bea817cdfcc",
+    "demo-Fitting/results/forward/CTLE-RC/freeze.json": "bcd6a05975fd8ee1000f0951d5f986b57f54bbdfdff2813c809866d02840a0d2",
+    "demo-Fitting/results/forward/CTLE-RC/identity.csv": "0678bab013362e0150336bf0ed104c4d5b74bb596bce70c562db9d44daac5d86",
+    "demo-Fitting/results/forward/CTLE-RC/project200_val.npz": "e9425a8c4ae8d39c0880596af6477a670f1f639bc510fb3009ee5f1762239c8a",
+    "demo-Fitting/models/model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e",
+    "demo-Fitting/models/CTLE-RC/coefficients.json": "07481cda7c51aee653bd781b71bf898371fc0326957017e9c38cda914934d370",
+    "demo-Fitting/models/__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+    "demo-Fitting/models/three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+    "demo-UniSize/reports/UNISIZE-AB-REG-01/reg01/plan.json": "d32dbfecc562820e43ae0e51da132947b0113a6b6785603b8ca5891f74dc9f3f",
+    "demo-UniSize/reports/UNISIZE-AB-REG-01/reg01/training_config.json": "a4f86b8fde6122992b30c27695119f5ffe1d849db2288b3bf7da15dab542b16a",
+    "demo-UniSize/reports/UNISIZE-AB-REG-01/reg01/histories/R2_s44.csv": "c91cbebbb82bcddc5afbc6ecaf3aca5ff1751c7e7b2d8220518bceac0608ef3b",
+    "demo-UniSize/reports/UNISIZE-AB-REG-01/reg01/histories/R2_s45.csv": "520370abbdcdabac52e35eaceedbc7e3ca0b4d47ff3f6bee38531c04ab85de1a",
+    "demo-UniSize/reports/UNISIZE-AB-REG-01/reg01/histories/R2_s46.csv": "4ecb33b58e118e0dec04a96593d98bbb3fc161df5db3adc1dacef49113eb9128",
+    "demo/results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/best.pt": "a94700888289f2f940653f04fcef0778f1f6becb62a8d879f8bb9fc9a929cadc",
+    "demo/results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/scaler.pkl": "7763b6aaf839e36661fc41be1467b5e51548db765bad23d135b60f0360e02d1e",
+    "demo/results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/samples.csv": "00abf64d7a8015025205041cdd9ce8aebccd37e23ba9a6e2fd0c00d4ac9cd638",
+    "demo/results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/config.yaml": "f908f5739ca2befa5f47543d53e1d3cd4f09d48dce1426b9668d29fc840dec05",
+    "demo/results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/identity.json": "e601c021cb7eb3ed79aadb0d69628c1003d4b94bb0853c61627b5f6c470b7634",
+    "demo/results/gnn/GNN-ABC-01/run_20261219T044024Z_abb38f93/validation/responses.npz": "71674c718d3d2a37a190bd12424ee7b312e0ffbd324a9c684ad9e437e75ebc8e",
+    "demo/results/gnn/GNN-01/run_20261215T032617Z_ab72488b/best.pt": "9e1faf12a251d4328984ead38be54a5b4b1bf989e8efdcc7f4b5f35c13ced615",
+    "demo/results/gnn/GNN-01/run_20261215T032617Z_ab72488b/scaler.pkl": "909079a18b4ab0d5f05fc352b9871b772ded4eb0f76b1c5c7d19c82044ef2eb5",
+    "demo/results/gnn/GNN-01/run_20261215T032617Z_ab72488b/samples.csv": "4e4a3744ea2d0b172c43fd9438ffaf0fd7869c6798ac532241ea6d27ee81bc9a",
+    "demo/results/gnn/GNN-01/run_20261215T032617Z_ab72488b/config.yaml": "3da8665cfb83a3f2098f2a1d4313ffe68d48943680c06423acc1736b9c5dfdc4",
+    "demo/results/gnn/GNN-01/run_20261215T032617Z_ab72488b/identity.json": "29a1b4618008d12d6925f5509d4d6c55ff99be880a3fc9a51c7b5e12b159a55e",
+    "demo/results/gnn/GNN-01/run_20261215T032617Z_ab72488b/validation/responses.npz": "235e0ac7dcbe73ffae49cd7ad68bd29355346885cd8477138c47e994ea655ff8"
+  }
+}

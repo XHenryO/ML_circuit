@@ -1,0 +1,19 @@
+figure,data
+01_param,histories/*.csv
+02_freq,histories/*.csv
+03_full,histories/*.csv
+04_core,histories/*.csv
+05_matrix,tables/cross.csv
+05b_matrix,tables/cross.csv
+05c_matrix,tables/cross.csv
+06_parameters,tables/per_uid.csv.gz
+07_agreement,tables/per_uid.csv.gz
+08_tail,tables/per_uid.csv.gz
+09_success,tables/success.csv
+10_groups,tables/cross.csv
+11_seeds,tables/cross.csv
+12_limits,histories/*.csv
+13_gradients,gradients.csv
+14_spectrum,tables/frequency.csv.gz
+15a_cases,cases.csv + axis.csv + curves.csv + decoder.csv + curves/*.bin.gz
+15b_cases,cases.csv + axis.csv + curves.csv + decoder.csv + curves/*.bin.gz

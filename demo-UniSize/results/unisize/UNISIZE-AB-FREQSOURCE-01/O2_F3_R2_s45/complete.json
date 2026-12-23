@@ -1,0 +1,22 @@
+{
+  "best": {
+    "best_param": 42,
+    "best_freq_gnn01": 70,
+    "best_freq_gnnabc": 67,
+    "best_freq_modelc": 240
+  },
+  "weights": {
+    "best_param": "267c440ca401e92688fa373720e91d4db35180af57494572fc5efe9ab0957d09",
+    "best_freq_gnn01": "83bf320c63ad3fc1eac5fbc83baaae76070c4dea7033e4c573c464b58e65c919",
+    "best_freq_gnnabc": "d38ec24695182522f33157129d54f1280075eeff9249ac3053f938c213f3fdc0",
+    "best_freq_modelc": "52e6220823c64fc3e030cf7711e5622b9e5d28ff304f97c87bb53f99a747e0d6",
+    "final": "8349e87dec2a76cf553547aacb50af50800a284dbb27318a38ec4eee80fece94"
+  },
+  "history": "53b102e30368935bcc2e85a04ff7dc258fffe70b461755bda33251861d173c1e",
+  "states": [
+    "22bac3c258425c5ab07864be1dd8d544b7b14d1f3805ad2e6314d6a2e09fddea",
+    "1341a0589211532acf98aff30d65df5f9959ea731caf1915c98b89da65ca0bc7",
+    "c9f509d52c917db87fc414affdde43e99f472ac3e38c42224026e849727d0654"
+  ],
+  "plan": "88eb552b2a7d7df6549ee36607f7fe994e88628e2a2a9528f525f8febf57f205"
+}

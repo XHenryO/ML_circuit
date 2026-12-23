@@ -1,0 +1,40 @@
+{
+  "plan": "88eb552b2a7d7df6549ee36607f7fe994e88628e2a2a9528f525f8febf57f205",
+  "tests": {
+    "O2_F0_R2_s44": {
+      "resume": true,
+      "r2_batch_epoch": false,
+      "first_total": 0.9032714207574299
+    },
+    "O2_F1_R2_s44": {
+      "resume": true,
+      "r2_batch_epoch": true,
+      "first_total": 1.1649590352571952
+    },
+    "O2_F1_R2_s45": {
+      "resume": true,
+      "r2_batch_epoch": true,
+      "first_total": 1.1037461001757463
+    },
+    "O2_F1_R2_s46": {
+      "resume": true,
+      "r2_batch_epoch": true,
+      "first_total": 1.1195784410608762
+    },
+    "O2_F2_R2_s44": {
+      "resume": true,
+      "r2_batch_epoch": false,
+      "first_total": 1.1618189484249264
+    },
+    "O2_F3_R2_s44": {
+      "resume": true,
+      "r2_batch_epoch": false,
+      "first_total": 1.1689093799299635
+    }
+  },
+  "frozen": [
+    "22bac3c258425c5ab07864be1dd8d544b7b14d1f3805ad2e6314d6a2e09fddea",
+    "1341a0589211532acf98aff30d65df5f9959ea731caf1915c98b89da65ca0bc7",
+    "c9f509d52c917db87fc414affdde43e99f472ac3e38c42224026e849727d0654"
+  ]
+}

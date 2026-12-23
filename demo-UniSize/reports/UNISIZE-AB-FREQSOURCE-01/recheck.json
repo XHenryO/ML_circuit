@@ -1,0 +1,13 @@
+{
+  "count": 60,
+  "train": 4000,
+  "val": 500,
+  "exact": true,
+  "states": [
+    "22bac3c258425c5ab07864be1dd8d544b7b14d1f3805ad2e6314d6a2e09fddea",
+    "1341a0589211532acf98aff30d65df5f9959ea731caf1915c98b89da65ca0bc7",
+    "c9f509d52c917db87fc414affdde43e99f472ac3e38c42224026e849727d0654"
+  ],
+  "checks": "d72c7e27d8b8bb761782c0df5159be869fe634d7bb828481faa2a80bf9dc4fa9",
+  "reference": "d6c26f4f30d2952b79b4bab82b93cb79f606b0bed5b30ae1a5158f6438116c63"
+}

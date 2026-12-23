@@ -1,0 +1,9 @@
+{
+  "epoch": 300,
+  "best": {
+    "best_param": 41,
+    "best_freq_gnn01": 85,
+    "best_freq_gnnabc": 112,
+    "best_freq_modelc": 219
+  }
+}

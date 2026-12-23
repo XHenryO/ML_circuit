@@ -1,0 +1,70 @@
+{
+  "weights": [
+    {
+      "seed": 44,
+      "old": "best_freq",
+      "new": "best_freq_gnn01",
+      "equal": true,
+      "tensor_sha256": "67bcfd5439f97211d32e6d653a8565df05b682b25e91f235c43d77dbde533583"
+    },
+    {
+      "seed": 44,
+      "old": "best_param",
+      "new": "best_param",
+      "equal": true,
+      "tensor_sha256": "3dca91facd164f9dd33b9ac3cae30a2668c4eb9df46d8c4f15a690069e3efbf0"
+    },
+    {
+      "seed": 44,
+      "old": "last",
+      "new": "final",
+      "equal": true,
+      "tensor_sha256": "0a77806680eadbc9e346f38c1b7bd3263303150b99199c4f526426c7d9a5433b"
+    },
+    {
+      "seed": 45,
+      "old": "best_freq",
+      "new": "best_freq_gnn01",
+      "equal": true,
+      "tensor_sha256": "5406adb2330d93fb2255ccbab99e9223ec7537b5aa107f2ef2f10758d0b39c05"
+    },
+    {
+      "seed": 45,
+      "old": "best_param",
+      "new": "best_param",
+      "equal": true,
+      "tensor_sha256": "d199b8496f60ff71272a88eb64d88f31e2931c04c23955bda1e4ea2346805132"
+    },
+    {
+      "seed": 45,
+      "old": "last",
+      "new": "final",
+      "equal": true,
+      "tensor_sha256": "6dd50738a5c4b818d8ec35dfb04fa404e3cc68d002bf9c28f6ad49278b998adf"
+    },
+    {
+      "seed": 46,
+      "old": "best_freq",
+      "new": "best_freq_gnn01",
+      "equal": true,
+      "tensor_sha256": "d7c9b228cfa31e8d96df96fcf10b6fa18ac9551fa4e7b5b45e879bc8e99f2a56"
+    },
+    {
+      "seed": 46,
+      "old": "best_param",
+      "new": "best_param",
+      "equal": true,
+      "tensor_sha256": "94a91864b40e2376741cdce0cfc9a4c1e44a39f5563f67a5d68c0d82f786a51c"
+    },
+    {
+      "seed": 46,
+      "old": "last",
+      "new": "final",
+      "equal": true,
+      "tensor_sha256": "763dad5d81b304835db783b9ce087426e94043456425ed370aeb195bdb626f7f"
+    }
+  ],
+  "S2": 40,
+  "manifest_sha256": "f5972a6d0bbc0e1575e9828c968e727ca5eade9fad1e3834592be804d0f74cb1",
+  "exact_si": true
+}
