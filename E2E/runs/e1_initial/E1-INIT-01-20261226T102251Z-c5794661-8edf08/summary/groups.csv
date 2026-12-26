@@ -1,0 +1,13 @@
+﻿group,method,pattern,bits,bit_errors,ber
+Full,bypass,iid,6000000,352476,0.058746
+Full,ls_fir,iid,6000000,2937,0.0004895
+Full,trainable_fir,iid,6000000,2954,0.0004923333333333333
+Full,zf_limited,iid,6000000,79976,0.013329333333333334
+Regular,bypass,iid,3600000,24740,0.006872222222222222
+Regular,ls_fir,iid,3600000,0,0.0
+Regular,trainable_fir,iid,3600000,0,0.0
+Regular,zf_limited,iid,3600000,195,5.4166666666666664e-05
+Difficult,bypass,iid,2400000,327736,0.13655666666666666
+Difficult,ls_fir,iid,2400000,2937,0.00122375
+Difficult,trainable_fir,iid,2400000,2954,0.0012308333333333333
+Difficult,zf_limited,iid,2400000,79781,0.03324208333333333

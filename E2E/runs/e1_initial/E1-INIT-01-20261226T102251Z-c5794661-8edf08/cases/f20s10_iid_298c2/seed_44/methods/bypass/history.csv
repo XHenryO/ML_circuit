@@ -1,0 +1,2 @@
+﻿epoch,stage,train_mse,val_mse,grad_norm,lr,taps
+0,fixed,4.634458306759636,4.5717851297674486,,,[1.0]

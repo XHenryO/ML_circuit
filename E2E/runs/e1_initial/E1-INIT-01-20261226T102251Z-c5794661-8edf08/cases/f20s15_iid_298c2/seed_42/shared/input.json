@@ -1,0 +1,19 @@
+{
+  "experiment_id": "E1-INIT-01",
+  "run_id": "E1-INIT-01-20261226T102251Z-c5794661-8edf08",
+  "case_id": "f20s15_iid_298c2",
+  "seed": 42,
+  "fc_ghz": 20,
+  "snr_ref_db": 15,
+  "pattern": "iid",
+  "dataset_id": "d38ba9061c0e0b1b48444",
+  "split": "test",
+  "model_version": "fir-v1",
+  "version": "1.0",
+  "recipe": "data/e1_initial/d38ba9061c0e0b1b48444/manifest.json",
+  "valid_ui": [
+    64,
+    100064
+  ],
+  "input_sha": "0738a6ee12789ed41a6ba2c9d90d6577cbf0bf1e837207320f3ceadf7340555a"
+}

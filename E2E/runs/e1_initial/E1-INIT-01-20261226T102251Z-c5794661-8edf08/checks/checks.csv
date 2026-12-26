@@ -1,0 +1,339 @@
+﻿test,condition,theory,simulation,difference,samples,threshold,status,evidence
+T0,reference mapping,0,0,0.0,4,0,PASS,checks/checks.csv
+T0,reference identity bits,0,0,0.0,8192,0,PASS,checks/checks.csv
+T0,reference prbs13q IEEE prefix,0,0,0.0,46,0,PASS,checks/checks.csv
+T0,reference prbs31q IEEE prefix,0,0,0.0,50,0,PASS,checks/checks.csv
+T0,reference 8191 UI period,0,0,0.0,8191,0,PASS,checks/checks.csv
+T1,reference known delay 16 samples,0,0,0.0,4080,0,PASS,checks/checks.csv
+T1,reference known delay 21 samples,0,0,0.0,4080,0,PASS,checks/checks.csv
+T2,reference gain=2.0 bias=0.0,0,0,0.0,4080,0,PASS,checks/checks.csv
+T2,reference gain=-1.7 bias=0.0,0,0,0.0,4080,0,PASS,checks/checks.csv
+T2,reference gain=1.0 bias=1.3,0,0,0.0,4080,0,PASS,checks/checks.csv
+T7,reference central difference,0,1.7138273022965222e-09,1.7138273022965222e-09,7,1e-07,PASS,checks/checks.csv
+T3,reference ber sigma=1,0.11966631780151489,0.119288,-0.00037831780151488525,250000,0.001717124244091463,PASS,checks/awgn.csv
+T3,reference ser sigma=1,0.2379828808971856,0.237264,-0.0007188808971856087,250000,0.0034032503821947416,PASS,checks/awgn.csv
+T3,reference ber sigma=0.75,0.06842425041204649,0.068534,0.00010974958795351153,250000,0.0013761908986843208,PASS,checks/awgn.csv
+T3,reference ser sigma=0.75,0.1368168295888018,0.137024,0.00020717041119819313,250000,0.0027509869812221,PASS,checks/awgn.csv
+T3,reference ber sigma=0.5,0.017062599454428222,0.016772,-0.00029059945442822324,250000,0.0007202102997288384,PASS,checks/awgn.csv
+T3,reference ser sigma=0.5,0.0341251979222688,0.033544,-0.0005811979222688016,250000,0.0014404205994576768,PASS,checks/awgn.csv
+T3,reference ber sigma=0.4,0.004657248994348054,0.00468875,3.1501005651946544e-05,400000,0.00030478821692634864,PASS,checks/awgn.csv
+T3,reference ser sigma=0.4,0.009314497988664199,0.0093775,6.300201133580159e-05,400000,0.0006095764338526973,PASS,checks/awgn.csv
+T3,reference ber sigma=0.3,0.0003217952498976279,0.0003335,1.1704750102372056e-05,1000000,5.163548305403088e-05,PASS,checks/awgn.csv
+T3,reference ser sigma=0.3,0.0006435904997952558,0.000667,2.3409500204744113e-05,1000000,0.00010327096610806176,PASS,checks/awgn.csv
+T3,reference ber sigma=0.25,2.3753431374839896e-05,2.15e-05,-2.253431374839895e-06,3000000,7.571716259230513e-06,PASS,checks/awgn.csv
+T3,reference ser sigma=0.25,4.750686274967979e-05,4.3e-05,-4.50686274967979e-06,3000000,1.5143432518461026e-05,PASS,checks/awgn.csv
+T4,reference analog dB at 0,0,0.0,0.0,1,0.03,PASS,checks/channel.csv
+T4,reference ZOH dB at 0,0.0,1.5429239464852578e-14,1.5429239464852578e-14,1,0.15,PASS,checks/channel.csv
+T4,reference analog dB at 20000000000.0,-3.0103,-3.0102999566398125,4.3360187440555364e-08,1,0.03,PASS,checks/channel.csv
+T4,reference ZOH dB at 20000000000.0,-3.0102999566398125,-3.0386416660651347,-0.028341709425322215,1,0.15,PASS,checks/channel.csv
+T4,reference analog dB at 28000000000.0,-6.85,-6.849889063430929,0.00011093656907057436,1,0.03,PASS,checks/channel.csv
+T4,reference ZOH dB at 28000000000.0,-6.849889063430929,-6.90589405406241,-0.05600499063148057,1,0.15,PASS,checks/channel.csv
+T4,reference DC delay ps incl half grid,12.370025380535257,12.370122141109501,9.676057424456985e-05,1,0.2,PASS,checks/channel.csv
+T4,reference step,0.0,2.6645352591003757e-15,2.6645352591003757e-15,256,1e-10,PASS,checks/transient.csv
+T4,reference pulse,0.0,2.706168622523819e-16,2.706168622523819e-16,256,1e-10,PASS,checks/transient.csv
+T4,reference IIR block vs padded FFT,0,4.3298697960381105e-15,4.3298697960381105e-15,2083,1e-10,PASS,checks/checks.csv
+T4,reference FIR block vs padded FFT,0,3.552713678800501e-15,3.552713678800501e-15,2083,1e-10,PASS,checks/checks.csv
+T5,reference continuous identity,0,4.0029660424867215e-16,4.0029660424867215e-16,1201,1e-10,PASS,checks/channel.csv
+T4,reference clean ZOH vs 32 sps=4,0,3.799223446918977e-14,3.799223446918977e-14,2048,1e-10,PASS,checks/sps.csv
+T5,reference product sps=4,0,1.779071620283717e-15,1.779071620283717e-15,2048,1e-10,PASS,checks/sps.csv
+T5,reference waveform FFT sps=4,0,6.661338147750939e-15,6.661338147750939e-15,2048,1e-10,PASS,checks/sps.csv
+T4,reference clean ZOH vs 32 sps=8,0,3.8804697619830445e-14,3.8804697619830445e-14,2048,1e-10,PASS,checks/sps.csv
+T5,reference product sps=8,0,3.3306824304994754e-15,3.3306824304994754e-15,2048,1e-10,PASS,checks/sps.csv
+T5,reference waveform FFT sps=8,0,1.5210055437364645e-14,1.5210055437364645e-14,2048,1e-10,PASS,checks/sps.csv
+T4,reference clean ZOH vs 32 sps=16,0,4.62482733498239e-14,4.62482733498239e-14,2048,1e-10,PASS,checks/sps.csv
+T5,reference product sps=16,0,1.1546405024437463e-14,1.1546405024437463e-14,2048,1e-10,PASS,checks/sps.csv
+T5,reference waveform FFT sps=16,0,4.75175454539567e-14,4.75175454539567e-14,2048,1e-10,PASS,checks/sps.csv
+T4,reference clean ZOH vs 32 sps=32,0,0.0,0.0,2048,1e-10,PASS,checks/sps.csv
+T5,reference product sps=32,0,4.352074591538749e-14,4.352074591538749e-14,2048,1e-10,PASS,checks/sps.csv
+T5,reference waveform FFT sps=32,0,9.836575998178887e-14,9.836575998178887e-14,2048,1e-10,PASS,checks/sps.csv
+T5,reference href_nrmse decreasing,1,1,0.0,4,0,PASS,checks/sps.csv
+T5,reference frequency_rms decreasing,1,1,0.0,4,0,PASS,checks/sps.csv
+T5,reference finest relative waveform RMSE,0,0.0687112773024816,0.0687112773024816,2048,0.09,PASS,checks/sps.csv
+T7,f10s20_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/bypass/design.json
+T7,f10s20_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f10s20_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f10s20_iid_298c2/42/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f10s20_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/42/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/42 J_last - J_LS,0.11416879136679114,0.1141687913668076,1.6459056340067946e-14,100000,0.0011416879136679115,PASS,cases/f10s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/42 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f10s20_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f10s20_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f10s20_iid_298c2/seed_42/shared/input.json
+T7,f10s20_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f10s20_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f10s20_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f10s20_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f10s20_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/bypass/design.json
+T7,f10s20_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f10s20_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f10s20_iid_298c2/43/ls_fir window,0,2.220446049250313e-15,2.220446049250313e-15,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f10s20_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/43/trainable_fir window,0,2.220446049250313e-15,2.220446049250313e-15,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/43 J_last - J_LS,0.11526378168381418,0.11526378168465197,8.377881721699509e-13,100000,0.0011526378168381418,PASS,cases/f10s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/43 chunk,0,3.774758283725532e-15,3.774758283725532e-15,801024,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f10s20_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f10s20_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f10s20_iid_298c2/seed_43/shared/input.json
+T7,f10s20_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f10s20_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f10s20_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f10s20_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f10s20_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/bypass/design.json
+T7,f10s20_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f10s20_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f10s20_iid_298c2/44/ls_fir window,0,2.220446049250313e-15,2.220446049250313e-15,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f10s20_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/44/trainable_fir window,0,2.220446049250313e-15,2.220446049250313e-15,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/44 J_last - J_LS,0.11379702879854871,0.11379702880533964,6.790928930300311e-12,100000,0.001137970287985487,PASS,cases/f10s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f10s20_iid_298c2/44 chunk,0,3.1086244689504383e-15,3.1086244689504383e-15,801024,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f10s20_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f10s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f10s20_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f10s20_iid_298c2/seed_44/shared/input.json
+T7,f10s20_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f10s20_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f10s20_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f10s20_iid_298c2/seed_44/methods/trainable_fir/isi.csv
+T7,f15s20_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/bypass/design.json
+T7,f15s20_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f15s20_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f15s20_iid_298c2/42/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f15s20_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/42/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/42 J_last - J_LS,0.02980670643962017,0.02980670643967316,5.29923327441395e-14,100000,0.0002980670643962017,PASS,cases/f15s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/42 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f15s20_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f15s20_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f15s20_iid_298c2/seed_42/shared/input.json
+T7,f15s20_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f15s20_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f15s20_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f15s20_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f15s20_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/bypass/design.json
+T7,f15s20_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f15s20_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f15s20_iid_298c2/43/ls_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f15s20_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/43/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/43 J_last - J_LS,0.02999006163565037,0.029990061639311148,3.660776543013e-12,100000,0.00029990061635650373,PASS,cases/f15s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/43 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f15s20_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f15s20_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f15s20_iid_298c2/seed_43/shared/input.json
+T7,f15s20_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f15s20_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f15s20_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f15s20_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f15s20_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/bypass/design.json
+T7,f15s20_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f15s20_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f15s20_iid_298c2/44/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f15s20_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/44/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/44 J_last - J_LS,0.029645957115569863,0.02964595711563319,6.332781521400932e-14,100000,0.00029645957115569864,PASS,cases/f15s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f15s20_iid_298c2/44 chunk,0,3.1086244689504383e-15,3.1086244689504383e-15,801024,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f15s20_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f15s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f15s20_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f15s20_iid_298c2/seed_44/shared/input.json
+T7,f15s20_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f15s20_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f15s20_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f15s20_iid_298c2/seed_44/methods/trainable_fir/isi.csv
+T7,f25s20_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/bypass/design.json
+T7,f25s20_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f25s20_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f25s20_iid_298c2/42/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f25s20_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/42/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/42 J_last - J_LS,0.010412770100563186,0.010412770100669318,1.0613211698373703e-13,100000,0.00010412770100563187,PASS,cases/f25s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/42 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f25s20_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f25s20_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f25s20_iid_298c2/seed_42/shared/input.json
+T7,f25s20_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f25s20_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f25s20_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f25s20_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f25s20_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/bypass/design.json
+T7,f25s20_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f25s20_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f25s20_iid_298c2/43/ls_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f25s20_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/43/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/43 J_last - J_LS,0.01041593396737683,0.010415934109413563,1.4203673306956155e-10,100000,0.00010415933967376831,PASS,cases/f25s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/43 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f25s20_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f25s20_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f25s20_iid_298c2/seed_43/shared/input.json
+T7,f25s20_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f25s20_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f25s20_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f25s20_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f25s20_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/bypass/design.json
+T7,f25s20_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f25s20_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f25s20_iid_298c2/44/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f25s20_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/44/trainable_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/44 J_last - J_LS,0.010367301288431323,0.010367301387138986,9.870766357056304e-11,100000,0.00010367301288431323,PASS,cases/f25s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f25s20_iid_298c2/44 chunk,0,2.220446049250313e-15,2.220446049250313e-15,801024,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f25s20_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f25s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f25s20_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f25s20_iid_298c2/seed_44/shared/input.json
+T7,f25s20_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f25s20_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f25s20_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f25s20_iid_298c2/seed_44/methods/trainable_fir/isi.csv
+T7,f30s20_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/bypass/design.json
+T7,f30s20_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f30s20_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f30s20_iid_298c2/42/ls_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f30s20_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/42/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/42 J_last - J_LS,0.008798680896916275,0.008798680897043068,1.267926735826208e-13,100000,8.798680896916276e-05,PASS,cases/f30s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/42 chunk,0,2.220446049250313e-15,2.220446049250313e-15,801024,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f30s20_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f30s20_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f30s20_iid_298c2/seed_42/shared/input.json
+T7,f30s20_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f30s20_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f30s20_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f30s20_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f30s20_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/bypass/design.json
+T7,f30s20_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f30s20_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f30s20_iid_298c2/43/ls_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f30s20_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/43/trainable_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/43 J_last - J_LS,0.008794504994087342,0.008794504994107223,1.9881665758170186e-14,100000,8.794504994087342e-05,PASS,cases/f30s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/43 chunk,0,2.220446049250313e-15,2.220446049250313e-15,801024,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f30s20_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f30s20_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f30s20_iid_298c2/seed_43/shared/input.json
+T7,f30s20_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f30s20_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f30s20_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f30s20_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f30s20_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/bypass/design.json
+T7,f30s20_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f30s20_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f30s20_iid_298c2/44/ls_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f30s20_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/44/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/44 J_last - J_LS,0.008771200396550403,0.008771200408742017,1.2191614037759813e-11,100000,8.771200396550404e-05,PASS,cases/f30s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f30s20_iid_298c2/44 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f30s20_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f30s20_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f30s20_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f30s20_iid_298c2/seed_44/shared/input.json
+T7,f30s20_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f30s20_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f30s20_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f30s20_iid_298c2/seed_44/methods/trainable_fir/isi.csv
+T7,f20s10_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/bypass/design.json
+T7,f20s10_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f20s10_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s10_iid_298c2/42/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s10_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/42/trainable_fir window,0,2.220446049250313e-15,2.220446049250313e-15,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/42 J_last - J_LS,0.14143121446207127,0.14143121446207246,1.1934897514720433e-15,100000,0.0014143121446207128,PASS,cases/f20s10_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/42 chunk,0,3.552713678800501e-15,3.552713678800501e-15,801024,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f20s10_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f20s10_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s10_iid_298c2/seed_42/shared/input.json
+T7,f20s10_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s10_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f20s10_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s10_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f20s10_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/bypass/design.json
+T7,f20s10_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f20s10_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s10_iid_298c2/43/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s10_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/43/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/43 J_last - J_LS,0.14169663558335394,0.14169663558338635,3.241851231905457e-14,100000,0.0014169663558335395,PASS,cases/f20s10_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/43 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f20s10_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f20s10_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s10_iid_298c2/seed_43/shared/input.json
+T7,f20s10_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s10_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f20s10_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s10_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f20s10_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/bypass/design.json
+T7,f20s10_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f20s10_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s10_iid_298c2/44/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s10_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/44/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/44 J_last - J_LS,0.14049179901117526,0.14049179901121045,3.519406988061746e-14,100000,0.0014049179901117527,PASS,cases/f20s10_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s10_iid_298c2/44 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f20s10_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s10_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f20s10_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s10_iid_298c2/seed_44/shared/input.json
+T7,f20s10_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s10_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f20s10_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s10_iid_298c2/seed_44/methods/trainable_fir/isi.csv
+T7,f20s15_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/bypass/design.json
+T7,f20s15_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f20s15_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s15_iid_298c2/42/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s15_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/42/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/42 J_last - J_LS,0.04599667215942906,0.04599667215945435,2.528532938583794e-14,100000,0.00045996672159429063,PASS,cases/f20s15_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/42 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f20s15_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f20s15_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s15_iid_298c2/seed_42/shared/input.json
+T7,f20s15_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s15_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f20s15_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s15_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f20s15_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/bypass/design.json
+T7,f20s15_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f20s15_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s15_iid_298c2/43/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s15_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/43/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/43 J_last - J_LS,0.046090340102619955,0.04609034010264311,2.315508895733842e-14,100000,0.0004609034010261996,PASS,cases/f20s15_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/43 chunk,0,3.552713678800501e-15,3.552713678800501e-15,801024,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f20s15_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f20s15_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s15_iid_298c2/seed_43/shared/input.json
+T7,f20s15_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s15_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f20s15_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s15_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f20s15_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/bypass/design.json
+T7,f20s15_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f20s15_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s15_iid_298c2/44/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s15_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/44/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/44 J_last - J_LS,0.0457164612116779,0.045716461213801324,2.1234264346858822e-12,100000,0.000457164612116779,PASS,cases/f20s15_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s15_iid_298c2/44 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f20s15_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s15_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f20s15_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s15_iid_298c2/seed_44/shared/input.json
+T7,f20s15_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s15_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f20s15_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s15_iid_298c2/seed_44/methods/trainable_fir/isi.csv
+T7,f20s25_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/bypass/design.json
+T7,f20s25_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f20s25_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s25_iid_298c2/42/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s25_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/42/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/42 J_last - J_LS,0.004653872753539459,0.0046538729526805715,1.9914111245439292e-10,100000,4.6538727535394594e-05,PASS,cases/f20s25_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/42 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f20s25_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f20s25_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s25_iid_298c2/seed_42/shared/input.json
+T7,f20s25_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s25_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f20s25_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s25_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f20s25_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/bypass/design.json
+T7,f20s25_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f20s25_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s25_iid_298c2/43/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s25_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/43/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/43 J_last - J_LS,0.004664375535557648,0.00466437587694046,3.413828117762585e-10,100000,4.664375535557648e-05,PASS,cases/f20s25_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/43 chunk,0,2.220446049250313e-15,2.220446049250313e-15,801024,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f20s25_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f20s25_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s25_iid_298c2/seed_43/shared/input.json
+T7,f20s25_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s25_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f20s25_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s25_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f20s25_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/bypass/design.json
+T7,f20s25_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f20s25_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s25_iid_298c2/44/ls_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s25_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/44/trainable_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/44 J_last - J_LS,0.004629219032006898,0.00462921908871344,5.67065413722978e-11,100000,4.6292190320068987e-05,PASS,cases/f20s25_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s25_iid_298c2/44 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f20s25_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s25_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f20s25_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s25_iid_298c2/seed_44/shared/input.json
+T7,f20s25_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s25_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f20s25_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s25_iid_298c2/seed_44/methods/trainable_fir/isi.csv
+T7,f20s30_iid_298c2/42/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/bypass/design.json
+T7,f20s30_iid_298c2/42/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/zf_limited/design.json
+T7,f20s30_iid_298c2/42/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s30_iid_298c2/42/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/ls_fir/design.json
+T7,f20s30_iid_298c2/42/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/42/trainable_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/42 J_last - J_LS,0.0014730345945281945,0.0014730346125675488,1.803935429853243e-11,100000,1.4730345945281945e-05,PASS,cases/f20s30_iid_298c2/seed_42/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/42 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/trainable_fir/design.json
+T2,f20s30_iid_298c2/42 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_42/methods/trainable_fir/design.json
+T6,f20s30_iid_298c2/42 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s30_iid_298c2/seed_42/shared/input.json
+T7,f20s30_iid_298c2/42/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s30_iid_298c2/seed_42/methods/ls_fir/isi.csv
+T7,f20s30_iid_298c2/42/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s30_iid_298c2/seed_42/methods/trainable_fir/isi.csv
+T7,f20s30_iid_298c2/43/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/bypass/design.json
+T7,f20s30_iid_298c2/43/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/zf_limited/design.json
+T7,f20s30_iid_298c2/43/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s30_iid_298c2/43/ls_fir window,0,1.7763568394002505e-15,1.7763568394002505e-15,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/ls_fir/design.json
+T7,f20s30_iid_298c2/43/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/43/trainable_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/43 J_last - J_LS,0.0014764275751703237,0.0014764391850065248,1.1609836201133608e-08,100000,1.4764275751703236e-05,PASS,cases/f20s30_iid_298c2/seed_43/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/43 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/trainable_fir/design.json
+T2,f20s30_iid_298c2/43 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_43/methods/trainable_fir/design.json
+T6,f20s30_iid_298c2/43 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s30_iid_298c2/seed_43/shared/input.json
+T7,f20s30_iid_298c2/43/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s30_iid_298c2/seed_43/methods/ls_fir/isi.csv
+T7,f20s30_iid_298c2/43/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s30_iid_298c2/seed_43/methods/trainable_fir/isi.csv
+T7,f20s30_iid_298c2/44/bypass reload,0,0.0,0.0,1,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/bypass/design.json
+T7,f20s30_iid_298c2/44/zf_limited reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/zf_limited/design.json
+T7,f20s30_iid_298c2/44/ls_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s30_iid_298c2/44/ls_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/ls_fir/design.json
+T7,f20s30_iid_298c2/44/trainable_fir reload,0,0.0,0.0,65,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/44/trainable_fir window,0,1.3322676295501878e-15,1.3322676295501878e-15,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/44 J_last - J_LS,0.0014655553719316373,0.0014655553960936313,2.4161994020138744e-11,100000,1.4655553719316373e-05,PASS,cases/f20s30_iid_298c2/seed_44/methods/trainable_fir/design.json
+T7,f20s30_iid_298c2/44 chunk,0,2.6645352591003757e-15,2.6645352591003757e-15,801024,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/trainable_fir/design.json
+T2,f20s30_iid_298c2/44 relabel,0,0.0,0.0,100000,1e-10,PASS,cases/f20s30_iid_298c2/seed_44/methods/trainable_fir/design.json
+T6,f20s30_iid_298c2/44 paired finite 4,4,4,0.0,200000,0,PASS,cases/f20s30_iid_298c2/seed_44/shared/input.json
+T7,f20s30_iid_298c2/44/ls_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s30_iid_298c2/seed_44/methods/ls_fir/isi.csv
+T7,f20s30_iid_298c2/44/trainable_fir main ISI cursor,1,1,0.0,49,0,PASS,cases/f20s30_iid_298c2/seed_44/methods/trainable_fir/isi.csv
