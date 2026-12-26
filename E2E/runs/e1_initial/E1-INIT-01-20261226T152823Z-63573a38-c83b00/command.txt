@@ -1,0 +1,1 @@
+python e1.py eval E1-INIT-01-20261226T102153Z-63573a38-158dec --case f20s20_iid_298c2 --seed 42 --method trainable_fir --target dd3cc10ff44eb9d753ed2

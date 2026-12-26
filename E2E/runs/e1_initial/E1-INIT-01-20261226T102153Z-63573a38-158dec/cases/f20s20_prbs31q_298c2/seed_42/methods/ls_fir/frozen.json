@@ -1,0 +1,20 @@
+{
+  "experiment_id": "E1-INIT-01",
+  "run_id": "E1-INIT-01-20261226T102153Z-63573a38-158dec",
+  "case_id": "f20s20_iid_298c2",
+  "seed": 42,
+  "fc_ghz": 20,
+  "snr_ref_db": 20,
+  "pattern": "iid",
+  "dataset_id": "d463e3e58e142df39df3f",
+  "split": "test",
+  "model_version": "fir-v1",
+  "version": "1.0",
+  "method": "ls_fir",
+  "model_id": "m5dd648bb61be19d4a52e",
+  "training_dataset_id": "d463e3e58e142df39df3f",
+  "best_epoch": 0,
+  "weights": "runs/e1_initial/E1-INIT-01-20261226T102153Z-63573a38-158dec/cases/f20s20_iid_298c2/seed_42/methods/ls_fir/best_val.pt",
+  "sha256": "fc3883712a8c14b5b6edbef205a1ec2bcf7ad21dff1a0788b5190624a2282d27",
+  "calibration_sha": "e8cab5e28d5fe780b9665b9d99631be641550c3e46d6a0788140dd5bf65d4e90"
+}

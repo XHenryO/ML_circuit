@@ -1,0 +1,9 @@
+﻿test,condition,theory,simulation,difference,samples,threshold,status,evidence
+T6,f10s20_iid_298c2/44 paired finite 1,1,1,0.0,200000,0,PASS,cases/f10s20_iid_298c2/seed_44/shared/input.json
+T0,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks/checks.csv
+T1,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks/checks.csv
+T2,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks/checks.csv
+T3,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks/checks.csv
+T4,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks/checks.csv
+T5,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks/checks.csv
+T7,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks/checks.csv

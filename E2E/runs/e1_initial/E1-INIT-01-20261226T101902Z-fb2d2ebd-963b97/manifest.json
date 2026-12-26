@@ -1,0 +1,317 @@
+{
+  "run_id": "E1-INIT-01-20261226T101902Z-fb2d2ebd-963b97",
+  "experiment_id": "E1-INIT-01",
+  "status": "completed",
+  "start": "20261226T101902Z",
+  "parent_run_id": "E1-INIT-01-20261226T101848Z-fb2d2ebd-c0ea8a",
+  "mode": "eval",
+  "profile": "smoke",
+  "version": "1.0",
+  "config_sha": "fb2d2ebd95198ea2a4129da66517b057d690b8b0864c48a5c8e6202653a7e562",
+  "cases": [
+    {
+      "experiment_id": "E1-INIT-01",
+      "run_id": "E1-INIT-01-20261226T101902Z-fb2d2ebd-963b97",
+      "case_id": "f20s20_iid_298c2",
+      "seed": 42,
+      "fc_ghz": 20,
+      "snr_ref_db": 20,
+      "pattern": "iid",
+      "dataset_id": "d708b8afcec22aeab489d",
+      "split": "test",
+      "model_version": "fir-v1",
+      "version": "1.0",
+      "recipe": "data/e1_initial/d708b8afcec22aeab489d/manifest.json",
+      "valid_ui": [
+        64,
+        4160
+      ],
+      "input_sha": "9144815a70aa4c263813f8d38a9bc0a54d79d6583d83fa0cda5106ff8eb0cfcf",
+      "source_run_id": "E1-INIT-01-20261226T101848Z-fb2d2ebd-c0ea8a",
+      "source_case": "f20s20_iid_298c2",
+      "source_seed": 42,
+      "methods": [
+        "trainable_fir"
+      ]
+    }
+  ],
+  "models": [],
+  "datasets": {
+    "d708b8afcec22aeab489d": "adca56f7980e6624e5beb85b1ccc8328a487808a5855b1ddb7ca86589e8f0509"
+  },
+  "inputs": "python e1.py eval E1-INIT-01-20261226T101848Z-fb2d2ebd-c0ea8a --case f20s20_iid_298c2 --seed 42 --method trainable_fir",
+  "files": [
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/eyes.png",
+      "bytes": 234609,
+      "sha256": "360fdda9c3da37a60e8728d52bec3db9d4aadc78b1463fdbb52db7501e6dfed4"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/Analog.csv",
+      "bytes": 154908,
+      "sha256": "e5e4a74b3f956c097b802111c5a0c2cff52cc7aacaf886e0b100cc12efc34d11"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/calibration.json",
+      "bytes": 230,
+      "sha256": "ddcfb9d7aff13231f7678fcbf07d3b51608f0aa228cc9fdc56c786917a4a32fb"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/Channel.csv",
+      "bytes": 155052,
+      "sha256": "63c6e12a87a35c08112ad1c09c9c92c23cf5b6afc85f99583d80e3b2ebbf75d5"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/design.json",
+      "bytes": 297,
+      "sha256": "55bb2f444b61fd2cd26e3370c6a99ab0065d7f71040a83a5156eb1f532092894"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/Equalizer.csv",
+      "bytes": 154656,
+      "sha256": "79e0158e982113a630344f1f1ceeaf797b3c34f04ff66c4a88aed5620c0fed1e"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/eyes.csv",
+      "bytes": 208303,
+      "sha256": "e07d59b4885161d52e83ddf8b2b145efeaf3a0b7ead4a0ac0696a307d0ed34c8"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/frozen.json",
+      "bytes": 774,
+      "sha256": "6ac88688079696043ff54aa35bc7f0bdb4af38a54f4526d127c11ef244d330fb"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/isi.csv",
+      "bytes": 945,
+      "sha256": "4cd9c282dc6db2031c40d2e2472af3fc2bca06d7f3ab58fb13f0989af3e6fc8d"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/metrics.json",
+      "bytes": 2492,
+      "sha256": "36a9452c785e13a390133be3d59575aa52ab036bc2fb22ac155e632355656a11"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/Overall.csv",
+      "bytes": 154713,
+      "sha256": "08d169eee1e6f9dd95cb399d418c231a803499c6f7bc7ba4ac2faa5a1267bd64"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/taps.csv",
+      "bytes": 1625,
+      "sha256": "e8802ce032b69eab9d954979687e245f50ef4600fdc31c9c9477ed4aa8a2ee8d"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/methods/trainable_fir/wave.csv",
+      "bytes": 39284,
+      "sha256": "5032ce4790f25885154ee65158b41bae84db7eed10f7796c743eee45e69456ed"
+    },
+    {
+      "path": "cases/f20s20_iid_298c2/seed_42/shared/input.json",
+      "bytes": 639,
+      "sha256": "2f319e2d5f4633596ac548c74740540a5884d63343dfb0cdb40129ca2b552933"
+    },
+    {
+      "path": "checks/checks.csv",
+      "bytes": 646,
+      "sha256": "75acb1aad32f0567ddcbc38b6f9dc4c3e29e78e0da587020edc7a87c1bf39c03"
+    },
+    {
+      "path": "command.txt",
+      "bytes": 120,
+      "sha256": "1f3fa3906a7d13a986e4d1935cbf00db2ac1e8d69be24afe196dcf0903f58e4c"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 368,
+      "sha256": "2e11339b9b8992451797aa0ae850d6b063fc281e2014cc3676c72c6bbbc974ae"
+    },
+    {
+      "path": "logs/run.txt",
+      "bytes": 41,
+      "sha256": "df23f6b8eb62e22c3b4ebafa3456f0f80b9e594f6af757371718bca40d0cb442"
+    },
+    {
+      "path": "report/eyes.png",
+      "bytes": 234609,
+      "sha256": "360fdda9c3da37a60e8728d52bec3db9d4aadc78b1463fdbb52db7501e6dfed4"
+    },
+    {
+      "path": "report/SUMMARY.md",
+      "bytes": 2924,
+      "sha256": "9a3e0ddb235e5975f3cbef46710c4eeb96847c064471fc2772c0a218ba4ae362"
+    },
+    {
+      "path": "resolved_config.json",
+      "bytes": 1859,
+      "sha256": "faf22896c34ba5a3d95cd7cf4aeb08f0e1c3b2eb267970a1a59f82d7a5514e31"
+    },
+    {
+      "path": "source/configs/e1_initial/reference.json",
+      "bytes": 1816,
+      "sha256": "c5720ca5810b0df06f00a05b2310def334fae03d176e24d1e8303b0dc4273f35"
+    },
+    {
+      "path": "source/configs/e1_initial/smoke.json",
+      "bytes": 1746,
+      "sha256": "f9852511c40f08cf72dda02980195f680ff3ef8fc5121948557ed57ac08cd1d9"
+    },
+    {
+      "path": "source/configs/e1_initial/sweep.json",
+      "bytes": 1972,
+      "sha256": "e9b453a73a641ad91456698dc8c0f14005ce622b4a4c648ff8123900b923def3"
+    },
+    {
+      "path": "source/e1.py",
+      "bytes": 510,
+      "sha256": "623b3fa4900abb56cfb152bd88470c323b5a6a98bf558bd930278d1267fa72c5"
+    },
+    {
+      "path": "source/pytest.ini",
+      "bytes": 71,
+      "sha256": "1c5ee6d1722558541043ffb23edf3d6fb638dc6bb702345ba6d21eefd95cfdb5"
+    },
+    {
+      "path": "source/requirements.txt",
+      "bytes": 78,
+      "sha256": "5dfe28a5617477a74854c8f153dec98e9cb952582922bbee6d43b480a26de83c"
+    },
+    {
+      "path": "source/src/e2e/__init__.py",
+      "bytes": 33,
+      "sha256": "b46cd5f6606b0a7b7c4a05f995507981146eadaa86a2e2549164d23a9b471e63"
+    },
+    {
+      "path": "source/src/e2e/channel.py",
+      "bytes": 1882,
+      "sha256": "a9e7e332cae6b5543507e4e20d2d10608b4241978b067bb494959f7e2539ab53"
+    },
+    {
+      "path": "source/src/e2e/checks.py",
+      "bytes": 9049,
+      "sha256": "c83454976de2990cd3a3a53e272f6db4fdbb202285f49feffc0ca2d7b8cef8d0"
+    },
+    {
+      "path": "source/src/e2e/cli.py",
+      "bytes": 10352,
+      "sha256": "67bfcc6246dcc0a633ee64a98b20866b4d4b98c25454130126d6cf9c9eeb495f"
+    },
+    {
+      "path": "source/src/e2e/equalizers.py",
+      "bytes": 3806,
+      "sha256": "3284b99de46ec14fb0bd0c6ab08dd33abb7026098ee89d82dec3ffa332e0706f"
+    },
+    {
+      "path": "source/src/e2e/experiment.py",
+      "bytes": 9482,
+      "sha256": "a4e9a50501a4866a5bcc5acc5e8e68f516522d0e1f592120714774cf02cca0c1"
+    },
+    {
+      "path": "source/src/e2e/metrics.py",
+      "bytes": 5438,
+      "sha256": "432b57108c7ac3c20d7e77b3e473e45faa119e64e4830b9a82add9dc84341c85"
+    },
+    {
+      "path": "source/src/e2e/plots.py",
+      "bytes": 6738,
+      "sha256": "3a8457bb6335c93c2f6bf896498dfda03dd7ac0ff720939ad7812e7a790b6ddc"
+    },
+    {
+      "path": "source/src/e2e/receiver.py",
+      "bytes": 2311,
+      "sha256": "4c11b2ec3aff44014dd9b488308c51d7cf485129da476afef49d150aa717f243"
+    },
+    {
+      "path": "source/src/e2e/report.py",
+      "bytes": 13125,
+      "sha256": "8ca387bf85e8d7d565652b546a63fecac8b6d2a9ea916a7ebdc291e92a706a85"
+    },
+    {
+      "path": "source/src/e2e/signals.py",
+      "bytes": 3486,
+      "sha256": "cc5ed2b44b5c4101a2692f8f0df9833935dcf724644288a66a739b193f6fe6b4"
+    },
+    {
+      "path": "source/src/e2e/store.py",
+      "bytes": 6482,
+      "sha256": "0b5243142cd9ee0e6dc6d3ba14df7cfc68a3339a69be87f684b5966ce4a418b6"
+    },
+    {
+      "path": "source/tests/conftest.py",
+      "bytes": 276,
+      "sha256": "f7102d342cf39a3aeb4a90e2661271c02391932028257c83c0ce11fb9ff04e4a"
+    },
+    {
+      "path": "source/tests/test_link.py",
+      "bytes": 2743,
+      "sha256": "adce44a969b89398c55fc9958de48f875adf80854d2550c3d8e815dbfa429480"
+    },
+    {
+      "path": "source/tests/test_storage.py",
+      "bytes": 2584,
+      "sha256": "9ef974f79657df9f0ca01ad8cc38e517c159c578389ef39b444b44461d0c508e"
+    },
+    {
+      "path": "summary/groups.csv",
+      "bytes": 118,
+      "sha256": "c77ff9942dfaca1bc24826e306b6a6404adddcde4b1a2ca646dbe3f546358ee2"
+    },
+    {
+      "path": "summary/history.csv",
+      "bytes": 16,
+      "sha256": "94722cadf72c328e679c1ac98920caa8e3872eba9d30c18290eac67ee287a6e1"
+    },
+    {
+      "path": "summary/iid.csv",
+      "bytes": 1862,
+      "sha256": "1651c4f7aab18654b9a597a01d48fdf066f45ff34c85a964f9e48cb943bd7dea"
+    },
+    {
+      "path": "summary/metrics.csv",
+      "bytes": 1862,
+      "sha256": "1651c4f7aab18654b9a597a01d48fdf066f45ff34c85a964f9e48cb943bd7dea"
+    },
+    {
+      "path": "summary/outliers.csv",
+      "bytes": 1490,
+      "sha256": "cc31f84b0a4c40d2815c4dfe8b49c9e2eb132936f1702de0bcd8d52005913933"
+    },
+    {
+      "path": "summary/pooled.csv",
+      "bytes": 288,
+      "sha256": "4b1fefadbcdcbecefc8437c28a874b26f68dd6b8644ef342945db0d5b218bfe0"
+    },
+    {
+      "path": "summary/responses.csv",
+      "bytes": 352936,
+      "sha256": "747d5584179dd0543604e3b427b48b3c43c26f68d71e58e1181e8e637a15a825"
+    },
+    {
+      "path": "summary/taps.csv",
+      "bytes": 11807,
+      "sha256": "2a9a63eee3ae19efedb52d04e4f754d1a258586569cb7aa9ed045d528268ef3c"
+    }
+  ],
+  "head": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "source_sha": "5cb3126acd05812bf1858b626665196e67173624181b197b625e9fdb691d71e0",
+  "environment": {
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "device": "cpu",
+    "cuda": null,
+    "packages": {
+      "torch": "2.11.0",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9"
+    }
+  },
+  "derived": {
+    "fs_hz": 448000000000,
+    "ui_s": 1.7857142857142857e-11,
+    "bits_s": 112000000000,
+    "taps": 65
+  },
+  "end": "20261226T101902Z"
+}
