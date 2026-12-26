@@ -1,0 +1,11 @@
+[
+  "tests/test_link.py::test_channel",
+  "tests/test_link.py::test_checks",
+  "tests/test_link.py::test_gray_boundaries",
+  "tests/test_link.py::test_learning_and_label_independence",
+  "tests/test_link.py::test_prbs[prbs13q]",
+  "tests/test_link.py::test_prbs[prbs31q]",
+  "tests/test_storage.py::test_dataset_guard",
+  "tests/test_storage.py::test_failed_is_recorded",
+  "tests/test_storage.py::test_repeat_replay_and_corruption"
+]

@@ -1,0 +1,2 @@
+﻿experiment_id,dataset_id,generator,seed,fc_ghz,snr_ref_db,pattern
+E1-INIT-01,d708b8afcec22aeab489d,nrz-v1,42,20,20,iid
