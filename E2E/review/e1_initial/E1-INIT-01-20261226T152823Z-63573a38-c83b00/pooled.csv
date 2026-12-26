@@ -1,0 +1,2 @@
+﻿fc_ghz,snr_ref_db,pattern,method,seeds,bit_errors,bits,ber,seed_ber,ser,mse,isi,noise_db,eh,ew,source
+20.0,20.0,prbs13q,trainable_fir,42,0,16382,0.0,0.0,0.0,0.014918498503831413,3.086623663657159e-06,-5.299718324067428,1.4199700748183384,0.375,E1-INIT-01-20261226T152823Z-63573a38-c83b00

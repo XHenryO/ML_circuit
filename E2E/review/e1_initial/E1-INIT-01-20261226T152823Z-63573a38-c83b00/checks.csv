@@ -1,0 +1,9 @@
+﻿test,condition,theory,simulation,difference,samples,threshold,status,evidence
+T6,f20s20_prbs13q_298c2/42 paired finite 1,1,1,0.0,16382,0,PASS,metrics.csv
+T0,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks.csv
+T1,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks.csv
+T2,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks.csv
+T3,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks.csv
+T4,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks.csv
+T5,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks.csv
+T7,frozen evaluation only,0,0,0.0,0,0,NOT_RUN,checks.csv

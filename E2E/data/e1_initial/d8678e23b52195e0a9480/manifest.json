@@ -1,0 +1,60 @@
+{
+  "dataset_id": "d8678e23b52195e0a9480",
+  "experiment_id": "E1-INIT-01",
+  "generator": "nrz-v1",
+  "rs_hz": 56000000000,
+  "fs_hz": 448000000000,
+  "pulse": "nrz",
+  "sps": 8,
+  "guard": 64,
+  "seed": 43,
+  "fc_ghz": 20,
+  "snr_ref_db": 20,
+  "p_ref": 5,
+  "pattern": "prbs31q",
+  "rng": "PCG64",
+  "partitions": {
+    "test": {
+      "bits_seed": 10404978280434971203,
+      "noise_seed": 11857371145986364166,
+      "bits_shape": [
+        100128,
+        2
+      ],
+      "wave_shape": [
+        801024
+      ],
+      "valid_ui": [
+        64,
+        100064
+      ],
+      "bits_sha": "79b615aa9eb513f69a5c37a43b6305b06c742046aa72583116262e6d6c3d50ed",
+      "noise_sha": "97df54e8beca6673b03f71ad163a2bbee475df96577c2cae42f643bb71f92d65",
+      "rx_sha": "be0b3888458ca3add69ba8057dddb4315fa7f9ed44910c060e8fc2cd95be47eb",
+      "sample": [
+        -1.364691666715715,
+        -1.8771670661600601,
+        -2.3977130270541327,
+        -2.56568312060011,
+        -2.584647741280899,
+        -2.7499611266422175,
+        -3.046092959880032,
+        -3.396080651493434
+      ]
+    }
+  },
+  "units": "bits, normalized amplitude, zero-based half-open UI",
+  "dtype": "uint8 / float64",
+  "prbs": {
+    "state": "1111111111111111111111111111111",
+    "powers": [
+      28,
+      31
+    ],
+    "invert": true,
+    "polynomial": "1 + sum(x**powers)",
+    "shift": "S0 to higher",
+    "output": "new S0 xor invert, first bit MSB",
+    "offset_ui": 20000
+  }
+}

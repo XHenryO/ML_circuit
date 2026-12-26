@@ -1,0 +1,3 @@
+﻿group,method,pattern,bits,bit_errors,ber
+Full,trainable_fir,iid,200000,58924,0.29462
+Difficult,trainable_fir,iid,200000,58924,0.29462

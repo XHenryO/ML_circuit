@@ -1,0 +1,104 @@
+{
+  "dataset_id": "d7ed291ae0ffa895b27bb",
+  "experiment_id": "E1-INIT-01",
+  "generator": "nrz-v1",
+  "rs_hz": 56000000000,
+  "fs_hz": 448000000000,
+  "pulse": "nrz",
+  "sps": 8,
+  "guard": 64,
+  "seed": 44,
+  "fc_ghz": 25,
+  "snr_ref_db": 20,
+  "p_ref": 5,
+  "pattern": "iid",
+  "rng": "PCG64",
+  "partitions": {
+    "train": {
+      "bits_seed": 12320591046431867496,
+      "noise_seed": 8570850762957590887,
+      "bits_shape": [
+        100128,
+        2
+      ],
+      "wave_shape": [
+        801024
+      ],
+      "valid_ui": [
+        64,
+        100064
+      ],
+      "bits_sha": "68e7f6eaff80bd98282094ddbeafb793c83a68cbc6ad197a0d38ae85d3ffb6a6",
+      "noise_sha": "397a51a6ee9d3b83d4467e6831fdced8c3f1f28e0a870c8871f0f90294931adc",
+      "rx_sha": "6017e2b716e24f141de4b0e2497ad9b5c32e7197d98561571c4d73bcbd053bd4",
+      "sample": [
+        -2.8785495092490394,
+        -3.105611483384011,
+        -2.7285522422699398,
+        -3.1990200993512574,
+        -3.0210792812697496,
+        -2.557122434873539,
+        -3.079874407390069,
+        -3.228691568095327
+      ]
+    },
+    "val": {
+      "bits_seed": 5535208849979735448,
+      "noise_seed": 1073402865943337588,
+      "bits_shape": [
+        20128,
+        2
+      ],
+      "wave_shape": [
+        161024
+      ],
+      "valid_ui": [
+        64,
+        20064
+      ],
+      "bits_sha": "1e6a4239009a3c5617dcf5c72697e507482ad20e9b37ba3e62a7ef647859e48d",
+      "noise_sha": "a9a5ffc1a286800f398ab058db02605f69c1355784b01532cf2aeb4f4452d9e9",
+      "rx_sha": "7159577e3f23d4406d6174a221ef9adff1a628b71aaad9581916ae355045ca5a",
+      "sample": [
+        0.6627857544468201,
+        0.695131358582436,
+        0.5303191458973161,
+        0.10442307029107101,
+        -0.037087137358314315,
+        -0.007932562652574138,
+        0.1081740029908424,
+        -0.41101180145237276
+      ]
+    },
+    "test": {
+      "bits_seed": 18170329466320929299,
+      "noise_seed": 4619513157442221226,
+      "bits_shape": [
+        100128,
+        2
+      ],
+      "wave_shape": [
+        801024
+      ],
+      "valid_ui": [
+        64,
+        100064
+      ],
+      "bits_sha": "fb9adfee5a5bad8d98d158eacbec6779728152795a9a95a35be0cec770edaa40",
+      "noise_sha": "267aab60de26725d52eea248f50ef7362af54a01d222e2b59ff7bec71bf56e29",
+      "rx_sha": "7244a0cc2f6fbb148becea513a9be90f64ce3896a1dc55baa32bc9a52521c98a",
+      "sample": [
+        0.7649405688057558,
+        0.7487169100286653,
+        1.5125378663930917,
+        1.7384916740327032,
+        2.194790177037589,
+        2.27573458650616,
+        2.9432102612688493,
+        2.967578182500899
+      ]
+    }
+  },
+  "units": "bits, normalized amplitude, zero-based half-open UI",
+  "dtype": "uint8 / float64"
+}
