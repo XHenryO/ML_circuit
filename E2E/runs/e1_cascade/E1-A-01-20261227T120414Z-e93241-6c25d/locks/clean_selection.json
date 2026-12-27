@@ -1,0 +1,434 @@
+[
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M1",
+    "task": "wave",
+    "selected": 128,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:wave 8:wave 16:wave 32:wave 64:wave"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M1",
+    "task": "decision",
+    "selected": 0,
+    "calibration": "UNMET",
+    "cal_reason": "4:mid+sample+d_isi|sample+d_isi 8:mid+sample|sample+d_isi 16:mid+sample|sample 32:mid+sample|sample 64:mid 128:mid"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M1",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M2",
+    "task": "wave",
+    "selected": 8,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:wave"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M2",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:mid+sample+d_isi|sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M2",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew|d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M3",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M3",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M3",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M4",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M4",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "Full",
+    "method": "M4",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M1",
+    "task": "wave",
+    "selected": 128,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:wave 8:wave 16:wave 32:wave 64:wave"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M1",
+    "task": "decision",
+    "selected": 0,
+    "calibration": "UNMET",
+    "cal_reason": "4:mid+sample+d_isi|sample+d_isi 8:mid+sample|sample+d_isi 16:mid+sample|sample 32:mid+sample|sample 64:mid 128:mid"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M1",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M2",
+    "task": "wave",
+    "selected": 8,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:wave"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M2",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:mid+sample+d_isi|sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M2",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew|d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M3",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M3",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M3",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M4",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M4",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "Regular",
+    "method": "M4",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M1",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M1",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M1",
+    "task": "eye",
+    "selected": 16,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M2",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M2",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M2",
+    "task": "eye",
+    "selected": 16,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M3",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M3",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M3",
+    "task": "eye",
+    "selected": 16,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M4",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M4",
+    "task": "decision",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi 16:sample 32:sample"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_Bypass",
+    "method": "M4",
+    "task": "eye",
+    "selected": 16,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M1",
+    "task": "wave",
+    "selected": 128,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:wave 8:wave 16:wave 32:wave 64:wave"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M1",
+    "task": "decision",
+    "selected": 0,
+    "calibration": "UNMET",
+    "cal_reason": "4:mid+sample+d_isi 8:mid+sample 16:mid+sample 32:mid+sample 64:mid 128:mid"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M1",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M2",
+    "task": "wave",
+    "selected": 8,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:wave"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M2",
+    "task": "decision",
+    "selected": 16,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:mid+sample+d_isi 8:sample+d_isi"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M2",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M3",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M3",
+    "task": "decision",
+    "selected": 16,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M3",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M4",
+    "task": "wave",
+    "selected": 4,
+    "calibration": "CANDIDATE",
+    "cal_reason": ""
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M4",
+    "task": "decision",
+    "selected": 16,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:sample+d_isi 8:sample+d_isi"
+  },
+  {
+    "mode": "clean",
+    "scope": "f20_EQ_M",
+    "method": "M4",
+    "task": "eye",
+    "selected": 64,
+    "calibration": "CANDIDATE",
+    "cal_reason": "4:d_eh+d_ew 8:d_eh+d_ew 16:d_eh+d_ew 32:d_eh"
+  }
+]

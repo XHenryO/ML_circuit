@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\runner.py", line 124, in run
+    batch['responses'],batch['eq_models'] = frequency(c,p,batch['checks'])
+                                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\diagnostics.py", line 122, in frequency
+    baseh = systems['M3'].frequency(f)
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\physics.py", line 148, in frequency
+    return discrete_ac(self.joint,f,self.s)
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\physics.py", line 96, in discrete_ac
+    return np.linalg.solve(mat,rhs[:,:,None])[:,:,0]@p[:,6]+d
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\XHenry\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\linalg\_linalg.py", line 451, in solve
+    r = gufunc(a, b, signature=signature)
+  File "C:\Users\XHenry\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\linalg\_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix

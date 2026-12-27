@@ -1,0 +1,1 @@
+D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1a.py smoke --parent E1-A-01-20261227T115525Z-39f8c9-c0608

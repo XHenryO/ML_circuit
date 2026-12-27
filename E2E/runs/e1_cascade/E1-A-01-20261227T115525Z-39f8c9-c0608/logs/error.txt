@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\runner.py", line 107, in run
+    baseline = legacy(c)
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\inputs.py", line 29, in legacy
+    raise ValueError(failures)
+ValueError: ['checks.csv']

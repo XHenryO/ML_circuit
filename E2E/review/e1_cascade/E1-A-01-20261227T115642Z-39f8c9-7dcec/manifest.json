@@ -1,0 +1,223 @@
+{
+  "run_id": "E1-A-01-20261227T115642Z-39f8c9-7dcec",
+  "experiment_id": "E1-A-01",
+  "stage": "e1_cascade",
+  "status": "completed",
+  "profile": "smoke",
+  "parent_run_id": "E1-A-01-20261227T115609Z-39f8c9-c993c",
+  "start": "20261227T115642Z",
+  "config_sha": "39f8c913d9218eccc73250d047a869356c478616bccb31e98f019251517ebb04",
+  "version": "1.0",
+  "generator": "iid-ct-v1",
+  "algorithm": "cascade-v1",
+  "data": {
+    "d7f0a3efade4e4583": "ecadd7bb9c91b29fc52ea213d16cc9e2b34d447a028ecd07d1815e4d83521bee",
+    "dd52480288b39c5a0": "6670ec4640164ede7ebbd3412386a69e305c966c527916f0590684d1245150de"
+  },
+  "planes": [
+    "UI left edge",
+    "channel out = noise in",
+    "CTLE out before timing",
+    "receiver after affine"
+  ],
+  "units": "Hz, UI, ps, normalized amplitude",
+  "environment": {
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "numba": "0.65.1",
+      "psutil": "7.2.2",
+      "matplotlib": "3.10.9",
+      "pytest": "9.2.0"
+    },
+    "cpu_count": 24,
+    "available_bytes": 5340172288,
+    "free_bytes": 26014121984,
+    "threads": 1,
+    "device": "CPU"
+  },
+  "head": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "branch": "main",
+  "source_sha": "0ae1a85f70d4bafe3798a08810a34256608b967a4e274049ca8fcc9fbbd4b32f",
+  "workspace_sha": "f22f92e1bcb1cc5796f0d14544128bb9e8fbb538bfea26e0f128ce51b1eb87d7",
+  "old": {
+    "id": "E1-INIT-01-20261226T102153Z-63573a38-158dec",
+    "manifest_sha": "801fcbf930718a795fa9ad3a0af7906945f3d9eb62c2abd17ac43fb1a71805bf",
+    "files_sha": "32dede110d1527b91139a48e70b312b11bbe04bc76bdacde7a0c084c0518924e",
+    "source_sha": "6d52b2921cbd6b90a94dcbfd91dccb7c4cd5566d9c2883da6ecb28c4ea31f690",
+    "artifacts": 692,
+    "review_items": 18,
+    "n": 2048,
+    "guard": 64,
+    "top": 32,
+    "seed": 98765,
+    "stream": [
+      "b5ac90a103f351cf903235f766387b0d20b1d3aa4347415c1f9d1206cc8c509e",
+      "74b99ff6089e3b80ee3ea3efe939ee76c407336ba7d48384766ee2326e355f85",
+      "2186b88631cc54df0c46a8547497422b5b3ba00cd53e5d514517cc85e06980f1"
+    ],
+    "valid": [
+      64,
+      2112
+    ],
+    "split": "third",
+    "sps_sha": "0faf249ac0b1a1e4648550e7f284beed1ed5a98b35ea37849a660061335bc603"
+  },
+  "cases": [
+    "c20_Bypass_42",
+    "c20_EQ_M_42",
+    "n20_EQ_M_42"
+  ],
+  "audit": {
+    "waves": 168,
+    "outliers": 336,
+    "metrics": 504,
+    "groups": 280,
+    "convergence": 60,
+    "verified": true
+  },
+  "checks": {
+    "PASS": 204,
+    "FAIL": 0
+  },
+  "peak_working_set_bytes": 416862208,
+  "end": "20261227T115656Z",
+  "seconds": 14.202690300066024,
+  "files": [
+    {
+      "path": "boundaries.csv",
+      "bytes": 101331,
+      "sha256": "465ed39715b64c0d995b5798a33fe0efebbfd77a19d06691aed85da6e668d6d8"
+    },
+    {
+      "path": "checks.csv",
+      "bytes": 20952,
+      "sha256": "0f84369656413c83f7d9a08e00efab307693bc19c7f6096ead21347cbb114f42"
+    },
+    {
+      "path": "convergence.csv",
+      "bytes": 4845,
+      "sha256": "d0466dfb39dce2301df0d27f630928dc9c26a77a1db6d70bbbfe1dab5fbfe17d"
+    },
+    {
+      "path": "convergence.png",
+      "bytes": 144552,
+      "sha256": "fff265f9c4f8e2eb5fea19164f60079b3f73f8138b8d30acae1ec239367ca513"
+    },
+    {
+      "path": "cost_rank.png",
+      "bytes": 143660,
+      "sha256": "c4f86b2cfef537b5d2f3ec5dd6194656aea5b2bbce113294f9a77dd50f1bc734"
+    },
+    {
+      "path": "costs.csv",
+      "bytes": 6005,
+      "sha256": "e1cf2e92de7d2f5fbe9bfa12510510e32501d18b86c083aa190e554fb11677f1"
+    },
+    {
+      "path": "design.md",
+      "bytes": 5299,
+      "sha256": "7ee700aeb25dfc16a3ab869978723c3c3c408b0732db8c116659264331f3a689"
+    },
+    {
+      "path": "eq_models.csv",
+      "bytes": 217,
+      "sha256": "1f7285a0402cb406e3bd4edc89d0913d92ff330c1cc8c5731e7e241e57be58d0"
+    },
+    {
+      "path": "frequency.png",
+      "bytes": 110656,
+      "sha256": "4fd61d92f2795e2b76a83f864602bc3ce27ed7c9055be7bf20e1d0d4bb82879c"
+    },
+    {
+      "path": "groups.csv",
+      "bytes": 158375,
+      "sha256": "e9d73b017bb5f87029e55b61d0f6fd028903fa32419ebbba4343fcdccb7c750d"
+    },
+    {
+      "path": "inputs.json",
+      "bytes": 1979,
+      "sha256": "f85bbd8da00d7df271c0b52aeffc32d8cea9b9c206d5d012d3614557860aeb0e"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 781249,
+      "sha256": "438ce3e3ee8e3e1b7c734d2d814644c48ceb1083b9b304f1ba099bfe520ce355"
+    },
+    {
+      "path": "naive_fft.csv",
+      "bytes": 5922,
+      "sha256": "81ef6131a2eb25f53454841a8c5e318cca5e3661410c4e5f0c9ac8f7c4efcbbf"
+    },
+    {
+      "path": "noise.csv",
+      "bytes": 1374,
+      "sha256": "0f5e88811d164a67d70cfd8d9adec51a33dde679925ec3e86017dc04f2ba385f"
+    },
+    {
+      "path": "outliers.csv",
+      "bytes": 105307,
+      "sha256": "075d0771da97539161c7ce2264b5b0e9b133d46fe2f26d93cc750547fce2e474"
+    },
+    {
+      "path": "paths.png",
+      "bytes": 84686,
+      "sha256": "6912fc5eb0f85afd2d9a0957792f7d2a896e1790ca4ff47d78006a3adb6098cf"
+    },
+    {
+      "path": "ranking.csv",
+      "bytes": 24277,
+      "sha256": "fb6b2650eb320ee30dfe82be5cbf1f9d7fb9deb5e62b8ea0278dd97cac158ef6"
+    },
+    {
+      "path": "reference.csv",
+      "bytes": 125638,
+      "sha256": "e9b258e0152b91d1b35b1006ae4a2d224bdadb97b465680d4998332385e6f732"
+    },
+    {
+      "path": "resolved_config.json",
+      "bytes": 2340,
+      "sha256": "fc4b146b5657a148dfbb61bda0dddd62811a870182e046f223260b215a7517e2"
+    },
+    {
+      "path": "responses.csv",
+      "bytes": 5433121,
+      "sha256": "9b0342b4afba19dd22115d878dea0c81568220a3dfbceb9068a5d4a11b4be711"
+    },
+    {
+      "path": "stress.csv",
+      "bytes": 39762,
+      "sha256": "b1e9c87d3e06d8a52bd784e4b5900100e00183ea735455e7d6452c9b26a50950"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 5065,
+      "sha256": "9bdd1d6e08843ef7455aad025b34d6ea62482cb01a5cde2067db011d88a5fd42"
+    },
+    {
+      "path": "t5_replay.csv",
+      "bytes": 8274,
+      "sha256": "cd73d470b39996b59c545404b1af7cf02e68a304a9b54c72a7f6f04c5ab69a73"
+    },
+    {
+      "path": "time.png",
+      "bytes": 240746,
+      "sha256": "5022aeabb1fbe44179fc374f1ff2ca197b08eef58e38f4455e1c3dc7a8a0777c"
+    },
+    {
+      "path": "traces.csv",
+      "bytes": 351761,
+      "sha256": "3dcc50ca5b2240e9e98088c10f559d50468023e2df37540ddb49489fc41e6317"
+    },
+    {
+      "path": "waves.csv",
+      "bytes": 69135,
+      "sha256": "086cd86cdf16047d095ee21f72548104821ea98de1e54239e3da3be34917e0d9"
+    }
+  ],
+  "run_manifest_sha": "6aaffdf8945b446fcd851f84775be91719cc2bd30913b462d1b50fae1963f387",
+  "command": "python e1a.py smoke --parent E1-A-01-20261227T115609Z-39f8c9-c993c"
+}

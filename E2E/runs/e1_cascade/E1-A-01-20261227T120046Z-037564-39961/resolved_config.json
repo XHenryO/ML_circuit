@@ -1,0 +1,144 @@
+{
+  "experiment_id": "E1-A-01",
+  "stage": "e1_cascade",
+  "version": "1.0",
+  "generator": "iid-ct-v1",
+  "algorithm": "cascade-v1",
+  "profile": "formal",
+  "legacy": "E1-INIT-01-20261226T102153Z-63573a38-158dec",
+  "rs_hz": 56000000000,
+  "rb_bps": 112000000000,
+  "precision": "float64/complex128",
+  "threads": 1,
+  "methods": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "sps": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "support": 256,
+  "fine": [
+    512,
+    1024
+  ],
+  "channels": [
+    10,
+    20,
+    40
+  ],
+  "eq": {
+    "Bypass": [],
+    "EQ_L": [
+      18,
+      28,
+      45
+    ],
+    "EQ_M": [
+      10,
+      30,
+      55
+    ],
+    "EQ_H": [
+      6,
+      36,
+      70
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "length": {
+    "cal": 4096,
+    "test": 16384
+  },
+  "guard": 80,
+  "kernel_ui": 64,
+  "noise": {
+    "pairs": [
+      [
+        20,
+        "EQ_M"
+      ],
+      [
+        10,
+        "EQ_H"
+      ]
+    ],
+    "period_ui": 32768,
+    "band_hz": 56000000000,
+    "snr_db": 20,
+    "power": 5
+  },
+  "selection": {
+    "wave": "all NRMSE",
+    "decision": "mid NRMSE, shared sample NRMSE, shared ISI",
+    "eye": "shared EHmin, legacy EWmin",
+    "stability": "all seeds / all finer incl 256 / calibration only, test confirm",
+    "group": "Regular: fc 20/40 and Bypass/L/M; Difficult: fc 10 or EQ_H; Full: all ordinary",
+    "rank": "paired seed and pooled, shared timing, reference interval plus budgets"
+  },
+  "limits": {
+    "impl": 1e-08,
+    "anchor": 1e-08,
+    "nrmse": 0.01,
+    "eh": 0.02,
+    "ew": 0.02,
+    "isi": 0.001,
+    "reference_fraction": 0.2,
+    "near_zero": 1e-11,
+    "phase_floor": 1e-08,
+    "delay_ui": 0.002,
+    "rank_mse": 0.001,
+    "rank_ber_count": 10,
+    "ber_min": 30
+  },
+  "rx": {
+    "max_ui": 9,
+    "q": 0.01,
+    "min_level": 100,
+    "thresholds": [
+      -2,
+      0,
+      2
+    ],
+    "isi_radius": 24,
+    "isi_extended": 48,
+    "shift_max_ui": 0.5,
+    "shift_cal_samples": 8192
+  },
+  "outliers": {
+    "block": 1024,
+    "min_blocks": 8,
+    "sample_share": 0.01,
+    "block_factor": 4,
+    "mad_z": 6
+  },
+  "cost": {
+    "fc": 20,
+    "eq": "EQ_M",
+    "seed": 42,
+    "warmup": 1,
+    "repeats": 3
+  },
+  "frequency": {
+    "low": 100000,
+    "high": 100000000000,
+    "points": 1201,
+    "extra": [
+      0,
+      20000000000,
+      28000000000,
+      40000000000
+    ]
+  }
+}

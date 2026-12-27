@@ -1,0 +1,50 @@
+{
+  "generator": "iid-ct-v1",
+  "experiment_id": "E1-A-01",
+  "seed": 43,
+  "split": "cal",
+  "stream": [
+    43,
+    1,
+    501
+  ],
+  "shape": [
+    4256
+  ],
+  "units": "UI / normalized amplitude",
+  "source_hz": 56000000000,
+  "target_hz": [
+    224000000000,
+    448000000000,
+    896000000000,
+    1792000000000,
+    3584000000000,
+    7168000000000,
+    14336000000000,
+    28672000000000,
+    57344000000000,
+    229376000000000,
+    458752000000000
+  ],
+  "valid": [
+    80,
+    4176
+  ],
+  "symbol_sha": "489489d796f25cb2a55f560b9ad91949d66260c7be722df48a90edd490f35ddf",
+  "bits_sha": "a67ba4b8f437dbe2f823ce3550eee7cba790424ede74e1290f21fd95389d0f21",
+  "dtype": "float64",
+  "sample": [
+    -1.0,
+    -3.0,
+    -1.0,
+    1.0,
+    -1.0,
+    -1.0,
+    3.0,
+    1.0
+  ],
+  "time_zero": "x[0] left edge",
+  "rng": "PCG64",
+  "guard": 80,
+  "dataset_id": "d77aaa9958d9de277"
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "generator": "iid-ct-v1",
+    "experiment_id": "E1-A-01",
+    "seed": 42,
+    "split": "cal",
+    "stream": [
+      42,
+      1,
+      501
+    ],
+    "shape": [
+      4256
+    ],
+    "units": "UI / normalized amplitude",
+    "source_hz": 56000000000,
+    "target_hz": [
+      224000000000,
+      448000000000,
+      896000000000,
+      1792000000000,
+      3584000000000,
+      7168000000000,
+      14336000000000,
+      28672000000000,
+      57344000000000
+    ],
+    "valid": [
+      80,
+      4176
+    ],
+    "symbol_sha": "a716790d1e181000858fb0aa96410ce5bdba8db567c9f4fb6ed9f2c16e5efb3a",
+    "bits_sha": "f401e2b2ec157bfa6373fbcb3fcf2ad82f529df5b51906589aee0041917afce4",
+    "dtype": "float64",
+    "sample": [
+      1.0,
+      -3.0,
+      -1.0,
+      -1.0,
+      1.0,
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "time_zero": "x[0] left edge",
+    "rng": "PCG64",
+    "guard": 80,
+    "dataset_id": "d1b097158e27af96e"
+  },
+  {
+    "generator": "iid-ct-v1",
+    "experiment_id": "E1-A-01",
+    "seed": 42,
+    "split": "test",
+    "stream": [
+      42,
+      2,
+      501
+    ],
+    "shape": [
+      16544
+    ],
+    "units": "UI / normalized amplitude",
+    "source_hz": 56000000000,
+    "target_hz": [
+      224000000000,
+      448000000000,
+      896000000000,
+      1792000000000,
+      3584000000000,
+      7168000000000,
+      14336000000000,
+      28672000000000,
+      57344000000000
+    ],
+    "valid": [
+      80,
+      16464
+    ],
+    "symbol_sha": "3f46f2ba028518bbc32bd16c4e35f7684e94c4b5eb2c19d5bd848b02fb2c0362",
+    "bits_sha": "c48c2b08f91dd72526e157185de19b964104a36811cbf28032ba733c18ef1832",
+    "dtype": "float64",
+    "sample": [
+      1.0,
+      1.0,
+      -3.0,
+      1.0,
+      -1.0,
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "time_zero": "x[0] left edge",
+    "rng": "PCG64",
+    "guard": 80,
+    "dataset_id": "d469f60b35979b49a"
+  },
+  {
+    "generator": "iid-ct-v1",
+    "experiment_id": "E1-A-01",
+    "seed": 43,
+    "split": "cal",
+    "stream": [
+      43,
+      1,
+      501
+    ],
+    "shape": [
+      4256
+    ],
+    "units": "UI / normalized amplitude",
+    "source_hz": 56000000000,
+    "target_hz": [
+      224000000000,
+      448000000000,
+      896000000000,
+      1792000000000,
+      3584000000000,
+      7168000000000,
+      14336000000000,
+      28672000000000,
+      57344000000000
+    ],
+    "valid": [
+      80,
+      4176
+    ],
+    "symbol_sha": "489489d796f25cb2a55f560b9ad91949d66260c7be722df48a90edd490f35ddf",
+    "bits_sha": "a67ba4b8f437dbe2f823ce3550eee7cba790424ede74e1290f21fd95389d0f21",
+    "dtype": "float64",
+    "sample": [
+      -1.0,
+      -3.0,
+      -1.0,
+      1.0,
+      -1.0,
+      -1.0,
+      3.0,
+      1.0
+    ],
+    "time_zero": "x[0] left edge",
+    "rng": "PCG64",
+    "guard": 80,
+    "dataset_id": "dd1c1e3e13f5ff6ef"
+  },
+  {
+    "generator": "iid-ct-v1",
+    "experiment_id": "E1-A-01",
+    "seed": 43,
+    "split": "test",
+    "stream": [
+      43,
+      2,
+      501
+    ],
+    "shape": [
+      16544
+    ],
+    "units": "UI / normalized amplitude",
+    "source_hz": 56000000000,
+    "target_hz": [
+      224000000000,
+      448000000000,
+      896000000000,
+      1792000000000,
+      3584000000000,
+      7168000000000,
+      14336000000000,
+      28672000000000,
+      57344000000000
+    ],
+    "valid": [
+      80,
+      16464
+    ],
+    "symbol_sha": "a49f5f908f0225997baab3986d2cbd7726de45b12906cf3780e430ca0ee3da79",
+    "bits_sha": "1bd5c117ee4c99be5111efdc440036d80a022727abe9d0c3f8a21aaaff81dd66",
+    "dtype": "float64",
+    "sample": [
+      -3.0,
+      1.0,
+      -3.0,
+      3.0,
+      -3.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "time_zero": "x[0] left edge",
+    "rng": "PCG64",
+    "guard": 80,
+    "dataset_id": "de12b375227744c3e"
+  },
+  {
+    "generator": "iid-ct-v1",
+    "experiment_id": "E1-A-01",
+    "seed": 44,
+    "split": "cal",
+    "stream": [
+      44,
+      1,
+      501
+    ],
+    "shape": [
+      4256
+    ],
+    "units": "UI / normalized amplitude",
+    "source_hz": 56000000000,
+    "target_hz": [
+      224000000000,
+      448000000000,
+      896000000000,
+      1792000000000,
+      3584000000000,
+      7168000000000,
+      14336000000000,
+      28672000000000,
+      57344000000000
+    ],
+    "valid": [
+      80,
+      4176
+    ],
+    "symbol_sha": "832c3f134eff0604ad99e925457503ec7849c4c70cebc8c049bdef35f490fee3",
+    "bits_sha": "dce344939134e1f72bf3c4628c6ad2407eab136ef7bc432d8beb37ae7c0d4b08",
+    "dtype": "float64",
+    "sample": [
+      3.0,
+      -1.0,
+      -3.0,
+      3.0,
+      -3.0,
+      3.0,
+      1.0,
+      1.0
+    ],
+    "time_zero": "x[0] left edge",
+    "rng": "PCG64",
+    "guard": 80,
+    "dataset_id": "d40ee1099fef77241"
+  },
+  {
+    "generator": "iid-ct-v1",
+    "experiment_id": "E1-A-01",
+    "seed": 44,
+    "split": "test",
+    "stream": [
+      44,
+      2,
+      501
+    ],
+    "shape": [
+      16544
+    ],
+    "units": "UI / normalized amplitude",
+    "source_hz": 56000000000,
+    "target_hz": [
+      224000000000,
+      448000000000,
+      896000000000,
+      1792000000000,
+      3584000000000,
+      7168000000000,
+      14336000000000,
+      28672000000000,
+      57344000000000
+    ],
+    "valid": [
+      80,
+      16464
+    ],
+    "symbol_sha": "794bd3961c890fc14dd83c1acf4c028d4f69440279a06172e8fc6aba6ccbd3e7",
+    "bits_sha": "6442269fed9ff42c1fe1268707a20edbcde39f9b470ba2a4d3648a122279d407",
+    "dtype": "float64",
+    "sample": [
+      3.0,
+      1.0,
+      -3.0,
+      -1.0,
+      1.0,
+      1.0,
+      -3.0,
+      3.0
+    ],
+    "time_zero": "x[0] left edge",
+    "rng": "PCG64",
+    "guard": 80,
+    "dataset_id": "d2a0f3ff80ce2133a"
+  }
+]

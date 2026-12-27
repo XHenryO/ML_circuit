@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\runner.py", line 141, in run
+    locks[ident] = execute(c,case,split,*recipe,cur,locks.get(ident,{}))
+                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\matrix.py", line 134, in execute
+    value,pred,square = rx.measure(cal)
+                        ~~~~~~~~~~^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\cascade\receive.py", line 167, in measure
+    raise ValueError('tiny main cursor')
+ValueError: tiny main cursor

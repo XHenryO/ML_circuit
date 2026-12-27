@@ -1,0 +1,253 @@
+{
+  "run_id": "E1-A-01-20261227T115609Z-39f8c9-c993c",
+  "experiment_id": "E1-A-01",
+  "stage": "e1_cascade",
+  "status": "failed",
+  "profile": "smoke",
+  "parent_run_id": "E1-A-01-20261227T115525Z-39f8c9-c0608",
+  "start": "20261227T115609Z",
+  "config_sha": "39f8c913d9218eccc73250d047a869356c478616bccb31e98f019251517ebb04",
+  "version": "1.0",
+  "generator": "iid-ct-v1",
+  "algorithm": "cascade-v1",
+  "data": {
+    "d7f0a3efade4e4583": "ecadd7bb9c91b29fc52ea213d16cc9e2b34d447a028ecd07d1815e4d83521bee",
+    "dd52480288b39c5a0": "6670ec4640164ede7ebbd3412386a69e305c966c527916f0590684d1245150de"
+  },
+  "command": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1a.py smoke --parent E1-A-01-20261227T115525Z-39f8c9-c0608",
+  "planes": [
+    "UI left edge",
+    "channel out = noise in",
+    "CTLE out before timing",
+    "receiver after affine"
+  ],
+  "units": "Hz, UI, ps, normalized amplitude",
+  "environment": {
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "numba": "0.65.1",
+      "psutil": "7.2.2",
+      "matplotlib": "3.10.9",
+      "pytest": "9.2.0"
+    },
+    "cpu_count": 24,
+    "available_bytes": 5454757888,
+    "free_bytes": 25979002880,
+    "threads": 1,
+    "device": "CPU"
+  },
+  "head": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "branch": "main",
+  "source_sha": "1a5e5eb1332373d7d44f54e31f78f12c1dfea6c6c9db5b311fb36723c86d6dcd",
+  "workspace_sha": "f22f92e1bcb1cc5796f0d14544128bb9e8fbb538bfea26e0f128ce51b1eb87d7",
+  "old": {
+    "id": "E1-INIT-01-20261226T102153Z-63573a38-158dec",
+    "manifest_sha": "801fcbf930718a795fa9ad3a0af7906945f3d9eb62c2abd17ac43fb1a71805bf",
+    "files_sha": "32dede110d1527b91139a48e70b312b11bbe04bc76bdacde7a0c084c0518924e",
+    "source_sha": "6d52b2921cbd6b90a94dcbfd91dccb7c4cd5566d9c2883da6ecb28c4ea31f690",
+    "artifacts": 692,
+    "review_items": 18,
+    "n": 2048,
+    "guard": 64,
+    "top": 32,
+    "seed": 98765,
+    "stream": [
+      "b5ac90a103f351cf903235f766387b0d20b1d3aa4347415c1f9d1206cc8c509e",
+      "74b99ff6089e3b80ee3ea3efe939ee76c407336ba7d48384766ee2326e355f85",
+      "2186b88631cc54df0c46a8547497422b5b3ba00cd53e5d514517cc85e06980f1"
+    ],
+    "valid": [
+      64,
+      2112
+    ],
+    "split": "third",
+    "sps_sha": "0faf249ac0b1a1e4648550e7f284beed1ed5a98b35ea37849a660061335bc603"
+  },
+  "cases": [
+    "c20_Bypass_42",
+    "c20_EQ_M_42",
+    "n20_EQ_M_42"
+  ],
+  "end": "20261227T115610Z",
+  "files": [
+    {
+      "path": "command.txt",
+      "bytes": 106,
+      "sha256": "e81ff8c496ae6ee8103a0e84e3ae6870618583f1fa135d38d305c733fc02cd4e"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 506,
+      "sha256": "ae9fd0e83c4e3eda5ad13f8ab6044d80b8de8ab803d618584281ca1ca087b31c"
+    },
+    {
+      "path": "git.txt",
+      "bytes": 13343,
+      "sha256": "f22f92e1bcb1cc5796f0d14544128bb9e8fbb538bfea26e0f128ce51b1eb87d7"
+    },
+    {
+      "path": "logs/error.txt",
+      "bytes": 1119,
+      "sha256": "1bbbdb9c033fb7e1632847490f03272edc989e878cac4afa02dd2d3cdeaf9707"
+    },
+    {
+      "path": "logs/progress.txt",
+      "bytes": 131,
+      "sha256": "2cd127b7df2ede434223cac95e3ca2bde72eae31aec73ae33e7838746d756ae9"
+    },
+    {
+      "path": "report/design.md",
+      "bytes": 5299,
+      "sha256": "7ee700aeb25dfc16a3ab869978723c3c3c408b0732db8c116659264331f3a689"
+    },
+    {
+      "path": "report/inputs.json",
+      "bytes": 1979,
+      "sha256": "f85bbd8da00d7df271c0b52aeffc32d8cea9b9c206d5d012d3614557860aeb0e"
+    },
+    {
+      "path": "report/resolved_config.json",
+      "bytes": 2340,
+      "sha256": "fc4b146b5657a148dfbb61bda0dddd62811a870182e046f223260b215a7517e2"
+    },
+    {
+      "path": "report/t5_replay.csv",
+      "bytes": 8274,
+      "sha256": "cd73d470b39996b59c545404b1af7cf02e68a304a9b54c72a7f6f04c5ab69a73"
+    },
+    {
+      "path": "resolved_config.json",
+      "bytes": 2340,
+      "sha256": "fc4b146b5657a148dfbb61bda0dddd62811a870182e046f223260b215a7517e2"
+    },
+    {
+      "path": "response/f20_Bypass/analog_0_ch.csv",
+      "bytes": 233146,
+      "sha256": "1d60c4e91b574a0d9381be97742adbe83ff3f215be90ce4873c9623454778176"
+    },
+    {
+      "path": "response/f20_Bypass/analog_0_eq.csv",
+      "bytes": 96963,
+      "sha256": "4d95cbcf26ee556ccf0250a9bd4c878815384ea69ca3e4d438157c50d6cd0312"
+    },
+    {
+      "path": "response/f20_Bypass/analog_0_total.csv",
+      "bytes": 236761,
+      "sha256": "b9adf4f58a3573b04c836bcb05bbb8d43672092ee2996e0afd9acf8d00dcdfdb"
+    },
+    {
+      "path": "source/configs/e1_cascade/formal.json",
+      "bytes": 2392,
+      "sha256": "6f0b6e8a853722c80b1700d6792d137c10572cd49adb288843d70b46960b1400"
+    },
+    {
+      "path": "source/configs/e1_cascade/smoke.json",
+      "bytes": 2214,
+      "sha256": "92321dc60a6ae6045274c7720fb28743b1fc69f4639344cc12cc53013ab1ccfc"
+    },
+    {
+      "path": "source/docs/e1_cascade/design.md",
+      "bytes": 5299,
+      "sha256": "7ee700aeb25dfc16a3ab869978723c3c3c408b0732db8c116659264331f3a689"
+    },
+    {
+      "path": "source/docs/e1_cascade/requirements.txt",
+      "bytes": 74,
+      "sha256": "eba45a13890981703f7d3c152b9d4b03414abaf0e659216d18ad2d649d498ba9"
+    },
+    {
+      "path": "source/e1a.py",
+      "bytes": 508,
+      "sha256": "f30be7bc5417732c3d35f744ef53e303228fc7718166ae4cdf584ac4029ffb77"
+    },
+    {
+      "path": "source/src/e2e/__init__.py",
+      "bytes": 33,
+      "sha256": "b46cd5f6606b0a7b7c4a05f995507981146eadaa86a2e2549164d23a9b471e63"
+    },
+    {
+      "path": "source/src/e2e/cascade/__init__.py",
+      "bytes": 55,
+      "sha256": "4a92c89e7e4a1f96379e87a0b960ec7ccd6d6f1d7fa012a7b87660514372fc96"
+    },
+    {
+      "path": "source/src/e2e/cascade/analysis.py",
+      "bytes": 6900,
+      "sha256": "69b62480197e31a415e4eeee6d9dab194a494879c016313e510add1ab2610bd1"
+    },
+    {
+      "path": "source/src/e2e/cascade/audit.py",
+      "bytes": 6988,
+      "sha256": "f3b9b0ad3b953941faacd34ad727a30e01d4b7caf8e1c5f3dc5a40dc7ec8faea"
+    },
+    {
+      "path": "source/src/e2e/cascade/costs.py",
+      "bytes": 2429,
+      "sha256": "bf916d51ea0eb31852bad03016df3c361497919a560ab1a36eab3eef964eee1a"
+    },
+    {
+      "path": "source/src/e2e/cascade/diagnostics.py",
+      "bytes": 8871,
+      "sha256": "588e55afaa3e50550b243fb924e6ffd158a3a7ba44c10321b3f05c7350b4d247"
+    },
+    {
+      "path": "source/src/e2e/cascade/inputs.py",
+      "bytes": 5246,
+      "sha256": "0b69bd14a24032f30c185320ba2d3f27577d36cab4c1b884840e3577a99bd4a2"
+    },
+    {
+      "path": "source/src/e2e/cascade/matrix.py",
+      "bytes": 8114,
+      "sha256": "314da12d6910b7ff8f40f4211bae74bc8fc949f3782a2289d0d410c9df20fe1f"
+    },
+    {
+      "path": "source/src/e2e/cascade/physics.py",
+      "bytes": 6443,
+      "sha256": "2b3ae0888e445355aa813e9502809096304089d908c7e4a9935bf9efb160ba0c"
+    },
+    {
+      "path": "source/src/e2e/cascade/receive.py",
+      "bytes": 7134,
+      "sha256": "ca74ed3abe175338b48395ac808830eeb6fd736dc37bea7605867ebead9df8b6"
+    },
+    {
+      "path": "source/src/e2e/cascade/report.py",
+      "bytes": 12789,
+      "sha256": "7b45adc3b7183f23f81a0269bb439d67f2f9d0783809060b21b49b14c5250937"
+    },
+    {
+      "path": "source/src/e2e/cascade/runner.py",
+      "bytes": 10662,
+      "sha256": "e5ab9353beba083d9f5bbbd0206fcddb1760f9294d4df2fc9672f70bd83aec91"
+    },
+    {
+      "path": "source/src/e2e/channel.py",
+      "bytes": 1882,
+      "sha256": "a9e7e332cae6b5543507e4e20d2d10608b4241978b067bb494959f7e2539ab53"
+    },
+    {
+      "path": "source/src/e2e/receiver.py",
+      "bytes": 2311,
+      "sha256": "4c11b2ec3aff44014dd9b488308c51d7cf485129da476afef49d150aa717f243"
+    },
+    {
+      "path": "source/src/e2e/signals.py",
+      "bytes": 3486,
+      "sha256": "cc5ed2b44b5c4101a2692f8f0df9833935dcf724644288a66a739b193f6fe6b4"
+    },
+    {
+      "path": "source/src/e2e/store.py",
+      "bytes": 6482,
+      "sha256": "0b5243142cd9ee0e6dc6d3ba14df7cfc68a3339a69be87f684b5966ce4a418b6"
+    },
+    {
+      "path": "source/tests/test_cascade.py",
+      "bytes": 2458,
+      "sha256": "8a5f817a986d946b078f0ebe0ffaf5f6b6adcad29c1d8fd917607d7d7557775c"
+    }
+  ]
+}
