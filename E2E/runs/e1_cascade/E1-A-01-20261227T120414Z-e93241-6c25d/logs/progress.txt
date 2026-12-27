@@ -1,0 +1,13 @@
+0.0s E1-A-01-20261227T120414Z-e93241-6c25d
+0.5s input identity confirmed, replaying legacy stream
+1.7s frequency characterization
+4.0s cal c20_Bypass_42 84 records
+4.2s cal c20_EQ_M_42 84 records
+4.2s clean receiver and SPS choices frozen
+4.4s test c20_Bypass_42 84 records
+4.7s test c20_EQ_M_42 84 records
+5.4s cal n20_EQ_M_42 84 records
+5.4s noise receiver and SPS choices frozen
+5.9s test n20_EQ_M_42 84 records
+6.0s data and residual checks complete, paired ranking and benchmark
+14.6s tables audited and report generated
