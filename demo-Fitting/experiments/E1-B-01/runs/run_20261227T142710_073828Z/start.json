@@ -1,0 +1,21 @@
+{
+  "run_id": "run_20261227T142710_073828Z",
+  "start": "2026-12-27T14:27:10.078348+00:00",
+  "seed": 42,
+  "commit": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "source": {
+    "run.py": "6534ad991717462c3fdfb8adb6af84300b7a5bd231859c3ef1c6a324791fc03b",
+    "src/inputs.py": "bbc9d80246c6b0f8eba922a30d5d6e40f0b468cc31621e0ec9bb4ebe3a97764c",
+    "src/measure.py": "349c046d2d28ea7a4ba3a0ad02e53c2760b74a5dbf508b51f4b0241e10a74a50",
+    "src/response.py": "3c7473af4b6fb188f15103a42ded1e4df0fc279de131e91b2ec77eab3f513dce",
+    "src/stability.py": "078945b1e7de659e268a339d7226b663522c337901f5bc225f4996334d20b4fd",
+    "tests/checks.py": "ea5395709aa0917f676423eba23600455098305630e1a2e41ca7065d7108c549",
+    "configs/experiment_config.yaml": "7d5b5813f3d2191fcddfff95bd1bc0bb2482ca6b834fa9e478d0d200abe3449a"
+  }
+}

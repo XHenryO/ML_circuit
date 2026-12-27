@@ -1,0 +1,36 @@
+{
+  "topology": "SD-CTLE",
+  "internal": {
+    "mae": 1.2614398442019621e-15,
+    "rmse": 1.7106065215995765e-15,
+    "p95": 3.552713678800501e-15,
+    "p99": 3.6637359812630166e-15,
+    "max_abs": 1.0658141036401503e-14,
+    "bad_points": 0,
+    "bad_samples": 0
+  },
+  "reference": {
+    "db_mae": 5.618458659251531e-16,
+    "db_rmse": 1.0715603826836057e-15,
+    "db_p95": 1.7763568394002505e-15,
+    "db_p99": 3.552713678800501e-15,
+    "db_max_abs": 7.105427357601002e-15,
+    "db_bad_points": 0,
+    "db_bad_samples": 0,
+    "phase_mae": 0.0,
+    "phase_rmse": 0.0,
+    "phase_p95": 0.0,
+    "phase_p99": 0.0,
+    "phase_max_abs": 0.0,
+    "phase_bad_points": 0,
+    "phase_bad_samples": 0,
+    "min_deg": -179.99999881027497,
+    "max_deg": 179.999999829028,
+    "direct_max": 0.0,
+    "wrap_jumps": 3086,
+    "outside_principal": 0,
+    "min_ref": 0.05846192115369665,
+    "min_pred": 0.06007329505718204
+  },
+  "seconds": 10.325110299978405
+}

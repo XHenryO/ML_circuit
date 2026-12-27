@@ -1,0 +1,33 @@
+experiment: E1-B-01
+seed: 42
+batch: 128
+device: cpu
+dtype: float64/complex128
+basis_hz: 1.0e+10
+internal_tol_db: 1.0e-8
+ref_tolerance: 1.0e-9
+low_masks_db: [-40,-30,-50]
+near_zero_linear: 1.0e-8
+unwrap_step_deg: 90
+bands_ghz:
+  full: [0.0001,100]
+  low: [0.0001,1]
+  mid: [1,10]
+  core: [10,40]
+  high: [40,100]
+  link: [1,60]
+target_hz: 2.8e+10
+target_policy: nearest measured frequency, no interpolation
+grouping: frozen per_uid.difficult (C0 fivefold OOF train P90, C0 errors for held out sets)
+outliers: upper IQR 1.5 or positive robust z > 3.5, squared share 10/25/50 percent
+small_mag_db: 0.1
+large_phase_deg: 5
+small_phase_deg: 2
+large_delay_ps: 10
+near_axis_damping: 1.0e-4
+high_pole_hz: 1.0e+12
+near_pair_rel: 0.001
+residual_tol: 1.0e-8
+cancellation_ratio: 0.1
+top_k: 10
+correction: none

@@ -1,0 +1,36 @@
+{
+  "topology": "CTLE-RC",
+  "internal": {
+    "mae": 1.1462953165313896e-15,
+    "rmse": 1.6598593202261665e-15,
+    "p95": 3.552713678800501e-15,
+    "p99": 4.440892098500626e-15,
+    "max_abs": 1.0658141036401503e-14,
+    "bad_points": 0,
+    "bad_samples": 0
+  },
+  "reference": {
+    "db_mae": 5.599571031614661e-16,
+    "db_rmse": 1.0699385314591336e-15,
+    "db_p95": 1.7763568394002505e-15,
+    "db_p99": 3.552713678800501e-15,
+    "db_max_abs": 7.105427357601002e-15,
+    "db_bad_points": 0,
+    "db_bad_samples": 0,
+    "phase_mae": 0.0,
+    "phase_rmse": 0.0,
+    "phase_p95": 0.0,
+    "phase_p99": 0.0,
+    "phase_max_abs": 0.0,
+    "phase_bad_points": 0,
+    "phase_bad_samples": 0,
+    "min_deg": -179.9999997420357,
+    "max_deg": 179.99999831834052,
+    "direct_max": 0.0,
+    "wrap_jumps": 3528,
+    "outside_principal": 0,
+    "min_ref": 0.05734517788311615,
+    "min_pred": 0.05805067187616708
+  },
+  "seconds": 10.252410399727523
+}
