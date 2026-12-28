@@ -1,0 +1,122 @@
+{
+  "scale_20261228T041701_858009Z_SD-CTLE_G4_P2": {
+    "model_id": "scale_20261228T041701_858009Z_SD-CTLE_G4_P2",
+    "version": "V3",
+    "topology": "SD-CTLE",
+    "group": "G4",
+    "protocol": "P2",
+    "run_id": "scale_20261228T041701_858009Z",
+    "epoch": 3,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a"
+    ],
+    "file": "SD-CTLE/coefficients.json",
+    "hashes": {
+      "engine/sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "engine/three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "engine/__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "engine/model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e",
+      "fixed.py": "27b27a74406921a06e9fc78816c811c7cba4bd4dfdf5e3989aa2b2376395eec6",
+      "api_v3.py": "36919f141295ecafb92c4479a42bb0338083e1e15f2513e4cf77c2a0f9d723a8",
+      "SD-CTLE/coefficients.json": "5c1a1d4ca59d82bd23dd528cde6fa91102763163ffa0cf19533da0254ec05a93"
+    },
+    "theta_sha": "22a17859eff7035a58c65f4400a8ae843b37778c40aa8cb8361a4c80f60f179f"
+  },
+  "scale_20261228T041701_858009Z_CTLE-IND_G4_P2": {
+    "model_id": "scale_20261228T041701_858009Z_CTLE-IND_G4_P2",
+    "version": "V3",
+    "topology": "CTLE-IND",
+    "group": "G4",
+    "protocol": "P2",
+    "run_id": "scale_20261228T041701_858009Z",
+    "epoch": 3,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "ind_h"
+    ],
+    "file": "CTLE-IND/coefficients.json",
+    "hashes": {
+      "engine/sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "engine/three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "engine/__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "engine/model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e",
+      "fixed.py": "27b27a74406921a06e9fc78816c811c7cba4bd4dfdf5e3989aa2b2376395eec6",
+      "api_v3.py": "36919f141295ecafb92c4479a42bb0338083e1e15f2513e4cf77c2a0f9d723a8",
+      "CTLE-IND/coefficients.json": "00dea09b5df03107842152643d3b2e3e4c3bed6701145c98c42c52d31caf7a14"
+    },
+    "theta_sha": "d6a97aabeade2859f8f97090ec2fe7570b82499d1632577092175198540b9b48"
+  },
+  "scale_20261228T041701_858009Z_CTLE-RC_G4_P2": {
+    "model_id": "scale_20261228T041701_858009Z_CTLE-RC_G4_P2",
+    "version": "V3",
+    "topology": "CTLE-RC",
+    "group": "G4",
+    "protocol": "P2",
+    "run_id": "scale_20261228T041701_858009Z",
+    "epoch": 5,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "rlf_ohm",
+      "clf_f"
+    ],
+    "file": "CTLE-RC/coefficients.json",
+    "hashes": {
+      "engine/sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "engine/three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "engine/__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "engine/model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e",
+      "fixed.py": "27b27a74406921a06e9fc78816c811c7cba4bd4dfdf5e3989aa2b2376395eec6",
+      "api_v3.py": "36919f141295ecafb92c4479a42bb0338083e1e15f2513e4cf77c2a0f9d723a8",
+      "CTLE-RC/coefficients.json": "66ec98e54d20f9776fa38ba99309a3233e085d99bfdb6ee73361a9821bca3007"
+    },
+    "theta_sha": "a1925668230dfecfd81dc099953ad4e8373e35d0c8cb7a90c35ff6e092dd26c8"
+  },
+  "scale_20261228T041701_858009Z_CTLE-Path_G4_P2": {
+    "model_id": "scale_20261228T041701_858009Z_CTLE-Path_G4_P2",
+    "version": "V3",
+    "topology": "CTLE-Path",
+    "group": "G4",
+    "protocol": "P2",
+    "run_id": "scale_20261228T041701_858009Z",
+    "epoch": 3,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "ws_finger_m",
+      "ls_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "rmul_ohm",
+      "cmul_f",
+      "ibiass_a"
+    ],
+    "file": "CTLE-Path/coefficients.json",
+    "hashes": {
+      "engine/sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "engine/three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "engine/__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "engine/model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e",
+      "fixed.py": "27b27a74406921a06e9fc78816c811c7cba4bd4dfdf5e3989aa2b2376395eec6",
+      "api_v3.py": "36919f141295ecafb92c4479a42bb0338083e1e15f2513e4cf77c2a0f9d723a8",
+      "CTLE-Path/coefficients.json": "26302ca5ba6d77f634002554fd11bd29219381130bb8471652f756c5c16b3707"
+    },
+    "theta_sha": "bcf7f6bd24de91168a69ce081f6124c6b871d7d75c06695030080be97c5cf826"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-28T04:22:11.412980+00:00",
+  "fixed": {
+    "source": {
+      "src/audit2.py": "484ccb69627c0229a4f35cd6279ddbce4626e853ac84597f314f49346db699b7",
+      "src/baseline2.py": "3d788da6ac000e2a7082f0e17eb528a0b3df3bcfbe32bc4e7831a3f5b362aaf3",
+      "src/common2.py": "62a7592f3dff003e35f930534f366c9ec72f7a06231b19bb06ea4ed481c680a6",
+      "src/train2.py": "8e6d5e58dd85c06b882955599a2d43b604e43e60fc147ff12bc5c2f2a8633d5a",
+      "configs/plan.json": "c11a382e0661f906d9a7c05c329629f0ccbae9f80197fdeade2bcd16c56e1d09",
+      "run.py": "6e2062ce9f1ced41667517f720f26864dfc54a2363d06e2479090980d5adaee8"
+    },
+    "manifest": "9bbd236d67d04d551a808c746040af4dcf391d522cc2ea508b36f4956b5bc128",
+    "regression": "757707591c2a5f351aaa51ce959f2c1511d0698a3b802447e58ef4282bdf17cc",
+    "prior": {
+      "SD-CTLE": "72b2ad6a2eccf03d7e30dbb128d0d7675f93e0755ab393940a0f0ff5b78c5b9a",
+      "CTLE-IND": "49a96f825d863e8398466ce87db3622de84ee05096a213123a6dd8581e1aee6a",
+      "CTLE-RC": "77c958a2d32389b50ebaec3e78534555eddc7faed65c6680521f6f2a769eeafd",
+      "CTLE-Path": "ab5106b697420161343bcd223fcee8cc872d256828ebd444a834c54911b5675a"
+    }
+  }
+}

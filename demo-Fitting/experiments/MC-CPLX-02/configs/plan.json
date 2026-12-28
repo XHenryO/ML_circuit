@@ -1,0 +1,19 @@
+{
+"experiment":"MC-CPLX-02","abc":"ctle-4abc-development-1","v2":"mc_20261227T160758_297245Z",
+"loss":"A4","alpha":0,"beta":1,"ridge":1e-5,"mag_scale":0.1,"complex_scale":0.01,"epsilon":1e-30,
+"seeds":[42,43,44],"sampling":"PCG64 largest remainder quotas by stage and sampling_group; fixed permutation per stratum; G5 common OP ridge prior from intersection of S4000 labels only. No AC prefit.",
+"solver":"MC-CPLX-01/src/lm.py deterministic FP64 full batch LM, chunk=1000, no change to stopping",
+"P1":"AB val","P2":"ABC val","guard":[1.05,1.10,1.20],"primary":1.10,
+"selection":"post-update legal checkpoints, mean validation mag <= guard * G0 on same scope, ascending OP Pass link %, Pass phase, full complex p95 p99 worst, epoch. If no eligible checkpoint, mark unqualified and report unconstrained diagnostic only.",
+"nominee":"G4 P2 only. Recommend next comparison if eligible and lower validation OP-pass link than G1. Test diagnostic only; retain G1 for any scope risk.",
+"bootstrap":10000,"seed_bootstrap":271828,"pairing":"within topology and set same UID; repeat aggregated over seed per UID, also individual paired analyses",
+"metrics":["mag_rmse","phase_rmse","complex_pct","delay_rmse","link_complex_pct","link_delay_rmse","high_complex_pct","core_complex_pct"],
+"thresholds":{"mag_rmse":[0.02,0.05,0.1,0.2,0.5,1],"phase_rmse":[0.2,0.5,1,2,5],"complex_pct":[0.5,1,2,3,5],"delay_rmse":[0.1,0.5,1,10,100]},
+"severity":"increase >50% and >0.05 dB,1 degree,1 percentage point or 1 ps, new extreme = not V2 upper outlier and above same-scope V2 max",
+"outliers":"Q3+1.5IQR or positive MAD z >3.5; variant exclusions descriptive only",
+"bands_ghz":{"low":[0.0001,1],"mid":[1,10],"core":[10,40],"high":[40,100],"link":[1,60]},
+"near":"nearest Hz and linear interpolation of complex components and numerical delays in Hz",
+"boundaries":"nearest relative group boundary <1%; drop >0.5 V; LF below -30dB; peak >=40 GHz; cancellation measured from V1 as historical",
+"stability":"tau>0, strictly proper, normalized root residual and second-scale check, relative pole-zero gap<0.001, damping<0.0001, fast>1THz",
+"derivatives":"nonuniform gradient edge=2 and model analytic reference check. Raw, no phase or gain correction"
+}

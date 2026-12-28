@@ -1,0 +1,13 @@
+2026-12-28T04:17:01.858393+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'audit'] stage audit
+2026-12-28T04:17:34.588330+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'baseline', 'scale_20261228T041701_858009Z'] stage baseline
+2026-12-28T04:22:11.373099+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'fit', 'scale_20261228T041701_858009Z'] stage fit
+2026-12-28T04:25:50.339735+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'score', 'scale_20261228T041701_858009Z'] stage score
+2026-12-28T04:27:39.759359+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'stats', 'scale_20261228T041701_858009Z'] stage stats
+2026-12-28T04:28:50.129462+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'stats', 'scale_20261228T041701_858009Z'] stage stats
+2026-12-28T04:30:03.261513+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'models', 'scale_20261228T041701_858009Z'] stage models
+2026-12-28T04:32:27.777224+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'plots', 'scale_20261228T041701_858009Z'] stage plots
+2026-12-28T04:34:32.559721+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'plots', 'scale_20261228T041701_858009Z'] stage plots
+2026-12-28T04:37:08.208738+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'plots', 'scale_20261228T041701_858009Z', '--cases'] stage plots
+2026-12-28T04:42:33.921785+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'report', 'scale_20261228T041701_858009Z'] stage report
+2026-12-28T04:44:06.899270+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'verify', 'scale_20261228T041701_858009Z'] stage verify
+2026-12-28T04:44:25.148550+00:00 D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'verify', 'scale_20261228T041701_858009Z'] stage verify
