@@ -1,0 +1,69 @@
+{
+  "experiment": "E1-B-04A",
+  "version": 1,
+  "topology": "CTLE-IND",
+  "prior": "E1B03-20261228T073544582710Z-6eb72",
+  "prior_sha": "81a0807a6a1c1ae3981cf1027afd3c879ee043c85cb5883cd955ee8debdca323",
+  "manifest_sha": "d9d5a1248a27432a36249f040316db298945dcbbd21b77cf37dad59a802e7319",
+  "driver_sha": "f29c734274b42d6519244237e6b27a66a698b30f2b1a9022bc9058d7cf5a4716",
+  "model": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+  "coef": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+  "sps": 8,
+  "rate": 56000000000,
+  "fc": 20,
+  "guard": 80,
+  "period": [
+    5120,
+    18432
+  ],
+  "valid": [
+    4096,
+    16384
+  ],
+  "thresholds": [
+    -2,
+    0,
+    2
+  ],
+  "seeds": {
+    "cal": 40401,
+    "grad": 40402,
+    "test": [
+      40411,
+      40412,
+      40413
+    ],
+    "random": 40420
+  },
+  "fd": [
+    0.0001,
+    0.00001,
+    0.000001
+  ],
+  "fd_main": 0.00001,
+  "abs_fd": 1e-8,
+  "rel_fd": 0.0001,
+  "alpha": 0.01,
+  "norm_limits": [
+    0.7,
+    1.3
+  ],
+  "min_cosine": 0.7,
+  "max_ratio": 1.35,
+  "max_relative": 0.06,
+  "delta_abs": 0.000001,
+  "delta_rel": 0.001,
+  "power_flag": 0.05,
+  "baseline": {
+    "complex": 0.001,
+    "mag_db": 0.01,
+    "phase_deg": 0.1,
+    "power_rel": 0.005,
+    "mse_abs": 0.00001,
+    "mse_rel": 0.01
+  },
+  "preferred": [
+    "IND_4B_001841",
+    "IND_4B_001374"
+  ]
+}

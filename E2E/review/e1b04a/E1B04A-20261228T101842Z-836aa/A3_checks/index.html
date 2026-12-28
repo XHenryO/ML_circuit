@@ -1,0 +1,175 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E1-B-04A | Spectre AC 独立复核</title><style>
+body{font:16px/1.8 'Microsoft YaHei',sans-serif;color:#183245;max-width:1060px;margin:4vh auto 10vh;padding:0 4%}h1{font-size:2em}h2{font-size:1.25em;margin-top:2em;color:#006965;border-top:1px solid #b4d1d1;padding-top:.8em}
+a{color:#006768}img{max-width:100%} td,th{padding:7px 11px;border-bottom:1px solid #cfdddf;white-space:nowrap} th{background:#18374b;color:#fff;font-size:14px}table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;font-size:15px}tr:nth-child(even){background:#f2f8f7}li{margin:.6em 0}strong{color:#006965}pre{overflow:auto;background:#edf4f6;padding:.8em}code{overflow-wrap:anywhere}.scroll{overflow:auto}p{overflow-wrap:anywhere}@media print{table{font-size:11px}body{font-size:12px}tr,li,img{break-inside:avoid}h2{break-after:avoid}}
+</style><body><h1>E1-B-04A　真实 AC 复核与接收机诊断</h1>
+<p>运行 <code>E1B04A-20261228T101842Z-836aa</code>　｜　CTLE-IND　｜　56 GBd Gray PAM4　｜　20 GHz 低通　｜　8 SPS</p>
+<p><a href="../A3/final_report.html">打开完整 A3 报告</a>　·　<a href="../A3/gradient_transfer.csv">查看逐方向对照</a>　·　<a href="../A3/power_op_summary.csv">查看功耗和工作点</a>　·　<a href="../protocol.md">返回事前协议</a></p>
+<h2>先检查数据和异常</h2>
+<ul>
+<li>24 个仿真 UID 对应 24 份新网表、24 次 Spectre 启动与 24 次提取。未重试，六个 BASE 也都查到了本轮原始 PSF 和运行记录。全部 11 个回传文件按原始字节复制，复核了脚本、网表、PSF 与导出文件摘要。</li>
+<li>六个 BASE 的 1201 点复数响应与历史结果逐点相同，两种接收方式的 MSE 差均为 0，Numeric OP 一致，功耗相对差最大 4.49×10⁻¹³ 以内。后续比较均以本次重跑的 BASE 为准。</li>
+<li>逐方向检查 IQR、MAD、平方贡献和留一影响。F 的异常集中在 005，它在 NEG、POS、RAND 三组中的变化预测平方误差占比分别为 80.2%、81.1%、91.7%。其 RAND 的 M2 和 M3 工作区原始编码从 3 改为 2，两管的 Vgs−Vth 从约 −1.72 mV 变为 +1.00 mV。该现象值得复查，尚不能断言是误差的原因。</li>
+<li>R 的主要异常是 005_NEG、005_RAND、006_POS。005 的 BASE、NEG、RAND 在 AC 参考与 V2 之间出现 1/8 UI 的重校准时刻差。F 全部 18 项的变化 MAE 为 0.001150，移除标记起点并集仅作敏感性检查时为 0.000587。R 相应为 0.001764 与 0.000455。下文均保留六个起点。</li>
+<li>所有 24 份 Spectre 日志都显示 0 个错误和 8 条警告。其中 4 条 SFE-1131 涉及 PDK 的 scalefactor 重复设置，另外 4 条 SPECTRE-8059 和 SPECTRE-8282 涉及 I8:p、I9:p 的 save 请求。OCEAN 从 dcOpInfo 独立读取两个偏置电流，原始 dc.tsv 的值均与冻结参数一致。VDD 功耗由 V0 电流和供电电压复算，24 组均与结果表一致。以上检查支持同一仿真环境内的配对比较。PDK 缩放选项的工艺正确性仍需在原环境确认。</li>
+<li>Numeric OP 24/24 通过，48 个 MOS 的 Vds−Vdsat 最小值 92.96 mV。工作区语义、SOA、体端与版图可靠性仍待确认，release_verified 均为 false。</li>
+</ul>
+<h2>单步负梯度能否改善通信性能</h2>
+<p><strong>六个起点在固定接收机 F 下都满足 NEG &lt; BASE &lt; POS，且 NEG 均优于 RAND。</strong> 每个起点的三个测试种子分别检查也都得到 NEG 改善。数据来自新仿真的 Spectre 小信号复频响与 P3 通信重建。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>编号</th>
+<th>原电路</th>
+<th style="text-align: right;">BASE</th>
+<th style="text-align: right;">NEG</th>
+<th style="text-align: right;">POS</th>
+<th style="text-align: right;">RAND</th>
+<th style="text-align: right;">NEG 降幅</th>
+<th style="text-align: right;">NEG 功耗变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>IND_4A_000177</td>
+<td style="text-align: right;">0.246287</td>
+<td style="text-align: right;">0.227054</td>
+<td style="text-align: right;">0.269084</td>
+<td style="text-align: right;">0.249639</td>
+<td style="text-align: right;">7.81%</td>
+<td style="text-align: right;">−0.005%</td>
+</tr>
+<tr>
+<td>002</td>
+<td>IND_4B_000626</td>
+<td style="text-align: right;">0.367835</td>
+<td style="text-align: right;">0.354682</td>
+<td style="text-align: right;">0.382571</td>
+<td style="text-align: right;">0.371194</td>
+<td style="text-align: right;">3.58%</td>
+<td style="text-align: right;">+0.261%</td>
+</tr>
+<tr>
+<td>003</td>
+<td>IND_4B_001841</td>
+<td style="text-align: right;">0.014829</td>
+<td style="text-align: right;">0.013325</td>
+<td style="text-align: right;">0.018389</td>
+<td style="text-align: right;">0.014805</td>
+<td style="text-align: right;">10.15%</td>
+<td style="text-align: right;">−0.021%</td>
+</tr>
+<tr>
+<td>004</td>
+<td>IND_4B_001374</td>
+<td style="text-align: right;">0.015921</td>
+<td style="text-align: right;">0.012507</td>
+<td style="text-align: right;">0.020717</td>
+<td style="text-align: right;">0.017120</td>
+<td style="text-align: right;">21.44%</td>
+<td style="text-align: right;">+1.076%</td>
+</tr>
+<tr>
+<td>005</td>
+<td>IND_4A_000243</td>
+<td style="text-align: right;">0.608415</td>
+<td style="text-align: right;">0.582402</td>
+<td style="text-align: right;">0.635942</td>
+<td style="text-align: right;">0.614944</td>
+<td style="text-align: right;">4.28%</td>
+<td style="text-align: right;">−0.170%</td>
+</tr>
+<tr>
+<td>006</td>
+<td>IND_4B_002360</td>
+<td style="text-align: right;">0.051378</td>
+<td style="text-align: right;">0.039713</td>
+<td style="text-align: right;">0.066728</td>
+<td style="text-align: right;">0.053673</td>
+<td style="text-align: right;">22.70%</td>
+<td style="text-align: right;">+0.724%</td>
+</tr>
+</tbody>
+</table></div>
+<p>六起点平均 MSE 由 0.217444 降至 0.204947，总体均值下降 5.75%。逐起点先计算百分比再平均，结果为 11.66%。RAND 仅在 003 达到改善门限，降幅 0.165%。三组 NEG 功耗略升，三组略降，均未超过 5% 的预警阈值。</p>
+<p>六组 NEG 的最小归一化眼高均增加，ISI 均下降。001 和 006 的眼宽增加 0.125 UI，其他四组不变。002 与 005 的最小眼高仍为负，平均观测 BER 分别约为 4.26% 和 10.12%。003、004、006 的 BASE 与 NEG 在这批无额外噪声的有限序列上均未观测到误码，无法推断硬件 BER 为零。</p>
+<h2>梯度的方向与幅度</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>接收方式</th>
+<th style="text-align: right;">NEG 改善</th>
+<th style="text-align: right;">POS 恶化</th>
+<th style="text-align: right;">RAND 改善</th>
+<th style="text-align: right;">NEG 优于 RAND</th>
+<th style="text-align: right;">NEG 优于 POS</th>
+<th style="text-align: right;">V2 完整前向方向一致</th>
+<th style="text-align: right;">ΔMSE 相关系数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F 固定</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">1/6</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">18/18</td>
+<td style="text-align: right;">0.9958</td>
+</tr>
+<tr>
+<td>R 重校准</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">4/6</td>
+<td style="text-align: right;">1/6</td>
+<td style="text-align: right;">6/6</td>
+<td style="text-align: right;">5/6</td>
+<td style="text-align: right;">17/18</td>
+<td style="text-align: right;">0.9791</td>
+</tr>
+</tbody>
+</table></div>
+<p>F 的一阶预测 g·Δz 对 17/18，唯一误判是 004_RAND。一阶估计为 −0.000209，V2 完整前向为 +0.001707，AC 参考为 +0.001199。有限步长下，应保留量化后的完整前向检查。F 的 Regular 变化 MAE 为 0.000539，Difficult 为 0.002372。</p>
+<p>只有 001、003 的实际正负位移严格对称。沿实际 POS 单位向量、使用相同梯度序列 40402，V2 自动微分与 AC 中心差分依次为 2.22944 对 2.09513、0.265913 对 0.251965。V2 比 AC 高 6.41% 和 5.54%。其余四组仅评价实际步长的方向与损失变化。两组局部方向导数不能代替完整七维梯度的实测验证。</p>
+<p><img alt="黑色虚线为理想一致关系，左侧比较 V2 与 AC 的 MSE 变化，右侧展示功耗变化。" src="../A3/figures/transfer.png" /></p>
+<h2>为什么两个 POS 在重校准后反而改善</h2>
+<p>以下补充诊断固定 F 的采样时刻，仅用校准流 40401 重估增益与偏置，随后与完整 R 对照。全部判决仍使用独立测试流，无候选更换。此列仅用于解释差异，不参与正式 F/R 成功率。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>候选</th>
+<th style="text-align: right;">F 的 POS</th>
+<th style="text-align: right;">只重估增益与偏置</th>
+<th style="text-align: right;">完整 R 的 POS</th>
+<th style="text-align: right;">R 的 BASE</th>
+<th>采样时刻变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>003_POS</td>
+<td style="text-align: right;">0.018389</td>
+<td style="text-align: right;">0.018353</td>
+<td style="text-align: right;">0.011855</td>
+<td style="text-align: right;">0.014829</td>
+<td>1.250 → 1.125 UI</td>
+</tr>
+<tr>
+<td>006_POS</td>
+<td style="text-align: right;">0.066728</td>
+<td style="text-align: right;">0.066136</td>
+<td style="text-align: right;">0.049113</td>
+<td style="text-align: right;">0.051374</td>
+<td>1.750 → 1.875 UI</td>
+</tr>
+</tbody>
+</table></div>
+<p>只重估增益和偏置时，两个 POS 均仍比相应 BASE 差。允许采样时刻移动一个格点后，两者都优于 BASE。003 的 POS 还优于 R 下的 NEG。006 是 R 中唯一的完整前向方向误判，V2 和 AC 都选择了 1.875 UI，V2 预测 ΔMSE 为 +0.007245，AC 参考为 −0.002261。该误判不能简单归因于两条路径选了不同的采样点。</p>
+<h2>独立复核</h2>
+<p><a href="check_return.py">复核脚本</a> 直接读取 OCEAN 的 ac.tsv、dc.tsv 和日志。用端口复数值重建差分传递函数，再按符号率折叠正频谐波并加共轭项，独立计算指定时刻的判决。只读取冻结清单中的 F 设定，R 用校准流对允许的相位和延迟独立做最小二乘。全程不调用仿真器，也不拟合 AC 参考。</p>
+<p>28,824 个复数点与导出结果完全相同。144 条按电路、模式和测试种子记录的 MSE 最大绝对复算差为 3.95×10⁻¹⁵ 以内，误码计数逐条一致。详见 <a href="raw_checks.csv">原始记录核对</a>、<a href="mse_recheck.csv">独立 MSE 核对</a> 和 <a href="receiver_diagnostics.csv">接收机诊断</a>。</p>
+<p>复算需要本地共享目录原始文件以及 Python、NumPy、pandas 和 SciPy。可从 E2E 目录运行以下命令。</p>
+<pre><code class="language-powershell">&amp; .\.venv\Scripts\python.exe -B .\review\e1b04a\E1B04A-20261228T101842Z-836aa\A3_checks\check_return.py
+</code></pre>
+<p>本轮独立样本数为 6。结果支持这些起点在 20 GHz 低通信道、TT、27°C 下的单步方向有效性。没有验证多轮收敛、其他工艺角、大信号瞬态或硬件性能。</p></body></html>

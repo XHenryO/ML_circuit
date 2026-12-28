@@ -1,0 +1,8 @@
+20261228T101843.648521Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py prepare
+20261228T101855.150176Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py predict --run E1B04A-20261228T101842Z-836aa
+20261228T102133.824655Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py export-spectre --run E1B04A-20261228T101842Z-836aa
+20261228T103858.783854Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py verify-offline --run E1B04A-20261228T101842Z-836aa
+20261228T103932.662938Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py verify-offline --run E1B04A-20261228T101842Z-836aa
+20261228T104008.729057Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py report --run E1B04A-20261228T101842Z-836aa
+20261228T111915.858385Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py import-spectre --run E1B04A-20261228T101842Z-836aa
+20261228T111924.071712Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04a.py evaluate --run E1B04A-20261228T101842Z-836aa

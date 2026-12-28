@@ -1,0 +1,53 @@
+bash -n offline_e1b04a.sh PASS
+bash -n recover_e1b04a_psf.sh PASS
+bash -n resume_e1b04a.sh PASS
+bash -n run_ctle_ind_e1b04a.sh PASS
+bash -n status_e1b04a.sh PASS
+python -B -m pytest -v --tb=short --show-capture=no tests/test_e1b04a.py tests/test_physical.py tests/test_cascade.py tests/test_link.py::test_prbs tests/test_link.py::test_gray_boundaries tests/test_link.py::test_channel tests/test_storage.py::test_dataset_guard tests/test_storage.py::test_failed_is_recorded tests/test_e1b03.py::test_fractional_ties --deselect=tests/test_cascade.py::test_guard_and_tail --deselect=tests/test_cascade.py::test_zero_cursor_retained
+============================= test session starts =============================
+platform win32 -- Python 3.13.13, pytest-9.2.0, pluggy-1.7.0 -- D:\git_ML_circuit\E2E\.venv\Scripts\python.exe
+cachedir: .cache\pytest
+rootdir: D:\git_ML_circuit\E2E
+configfile: pytest.ini
+collecting ... collected 40 items / 2 deselected / 38 selected
+
+tests/test_e1b04a.py::test_identity PASSED                               [  2%]
+tests/test_e1b04a.py::test_domain PASSED                                 [  5%]
+tests/test_e1b04a.py::test_signals PASSED                                [  7%]
+tests/test_e1b04a.py::test_gradient PASSED                               [ 10%]
+tests/test_e1b04a.py::test_plan_and_receiver PASSED                      [ 13%]
+tests/test_e1b04a.py::test_recovery_and_ingest PASSED                    [ 15%]
+tests/test_physical.py::test_state[1] PASSED                             [ 18%]
+tests/test_physical.py::test_state[3] PASSED                             [ 21%]
+tests/test_physical.py::test_state[5] PASSED                             [ 23%]
+tests/test_physical.py::test_state[6] PASSED                             [ 26%]
+tests/test_physical.py::test_state[9] PASSED                             [ 28%]
+tests/test_physical.py::test_old[eq0] PASSED                             [ 31%]
+tests/test_physical.py::test_old[eq1] PASSED                             [ 34%]
+tests/test_physical.py::test_old[R] PASSED                               [ 36%]
+tests/test_physical.py::test_period PASSED                               [ 39%]
+tests/test_physical.py::test_pin PASSED                                  [ 42%]
+tests/test_physical.py::test_frequency_and_receive PASSED                [ 44%]
+tests/test_physical.py::test_ties PASSED                                 [ 47%]
+tests/test_physical.py::test_fast_receiver PASSED                        [ 50%]
+tests/test_cascade.py::test_joint[R] PASSED                              [ 52%]
+tests/test_cascade.py::test_joint[eq1] PASSED                            [ 55%]
+tests/test_cascade.py::test_joint[eq2] PASSED                            [ 57%]
+tests/test_cascade.py::test_joint[eq3] PASSED                            [ 60%]
+tests/test_cascade.py::test_passthrough_delay_and_no_wrap PASSED         [ 63%]
+tests/test_cascade.py::test_foh_direct_and_block PASSED                  [ 65%]
+tests/test_cascade.py::test_inputs PASSED                                [ 68%]
+tests/test_cascade.py::test_delay PASSED                                 [ 71%]
+tests/test_cascade.py::test_dc_and_frequency[R] PASSED                   [ 73%]
+tests/test_cascade.py::test_dc_and_frequency[eq1] PASSED                 [ 76%]
+tests/test_cascade.py::test_dc_and_frequency[eq2] PASSED                 [ 78%]
+tests/test_cascade.py::test_artifact_failure_and_wrong_run PASSED        [ 81%]
+tests/test_link.py::test_prbs[prbs13q] PASSED                            [ 84%]
+tests/test_link.py::test_prbs[prbs31q] PASSED                            [ 86%]
+tests/test_link.py::test_gray_boundaries PASSED                          [ 89%]
+tests/test_link.py::test_channel PASSED                                  [ 92%]
+tests/test_storage.py::test_dataset_guard PASSED                         [ 94%]
+tests/test_storage.py::test_failed_is_recorded PASSED                    [ 97%]
+tests/test_e1b03.py::test_fractional_ties PASSED                         [100%]
+
+====================== 38 passed, 2 deselected in 12.69s ======================

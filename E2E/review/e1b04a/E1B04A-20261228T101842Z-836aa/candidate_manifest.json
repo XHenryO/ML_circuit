@@ -1,0 +1,1992 @@
+{
+  "experiment": "E1-B-04A",
+  "run_id": "E1B04A-20261228T101842Z-836aa",
+  "topology": "CTLE-IND",
+  "config": {
+    "experiment": "E1-B-04A",
+    "version": 1,
+    "topology": "CTLE-IND",
+    "prior": "E1B03-20261228T073544582710Z-6eb72",
+    "prior_sha": "81a0807a6a1c1ae3981cf1027afd3c879ee043c85cb5883cd955ee8debdca323",
+    "manifest_sha": "d9d5a1248a27432a36249f040316db298945dcbbd21b77cf37dad59a802e7319",
+    "driver_sha": "f29c734274b42d6519244237e6b27a66a698b30f2b1a9022bc9058d7cf5a4716",
+    "model": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+    "coef": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+    "sps": 8,
+    "rate": 56000000000,
+    "fc": 20,
+    "guard": 80,
+    "period": [
+      5120,
+      18432
+    ],
+    "valid": [
+      4096,
+      16384
+    ],
+    "thresholds": [
+      -2,
+      0,
+      2
+    ],
+    "seeds": {
+      "cal": 40401,
+      "grad": 40402,
+      "test": [
+        40411,
+        40412,
+        40413
+      ],
+      "random": 40420
+    },
+    "fd": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "fd_main": 1e-05,
+    "abs_fd": 1e-08,
+    "rel_fd": 0.0001,
+    "alpha": 0.01,
+    "norm_limits": [
+      0.7,
+      1.3
+    ],
+    "min_cosine": 0.7,
+    "max_ratio": 1.35,
+    "max_relative": 0.06,
+    "delta_abs": 1e-06,
+    "delta_rel": 0.001,
+    "power_flag": 0.05,
+    "baseline": {
+      "complex": 0.001,
+      "mag_db": 0.01,
+      "phase_deg": 0.1,
+      "power_rel": 0.005,
+      "mse_abs": 1e-05,
+      "mse_rel": 0.01
+    },
+    "preferred": [
+      "IND_4B_001841",
+      "IND_4B_001374"
+    ]
+  },
+  "production": {
+    "scripts": {
+      "ctle_ind_stage4b.py": "6f2de4cf5d8d3ba070f24bfb24f94588b4b4d28185ddeb4cd52ce2ad619c5e6a",
+      "ctle_ind_stage4c.ocn": "7858b5650778c22bf75fd6ee9debf4dc3154adad420978b8603a2fa9aaea0ddb",
+      "ctle_ind_stage4c.py": "8b8d3b2891fe8de0aba4c191711ef3b1fa36457e56aba599bfb03308b372973f",
+      "ctle_ind_stage4c_v01.json": "f2ba7249d62d7ef36141bfcacfb5601ba79456da21b4c27368a785bdfb82cc2c",
+      "stage4c_batch_support.py": "767aff345067f9538bd8c8db9aefa3b81026c567f4fde9196cda5eb6386f4fe3",
+      "stage4c_frozen_inputs.py": "724cfa39e9d75d2374ac55348036834857e01cea3c467ab8f5ae16fa77538a82"
+    },
+    "reference": {
+      "config.json": "97954ce1e1686df8a382d3dbfa5a6b5818a9ebd17df17c684331e0bf4ec914a8",
+      "mapping.il": "b5b48426492cc7762b60d84a993a769330c9c055d80745b1562e07ab166df84e",
+      "template.scs": "93231ae9074704066ae565b6fec200a2c61418b67e03fafbf6b95676cfdd098f",
+      "topology.json": "ef93ae924a3389a2ec7f82b58264b2699c4c4354ea40884260e144dc01b04b33"
+    },
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "ind_h"
+    ],
+    "symbols": [
+      "W",
+      "L",
+      "RL",
+      "Rs",
+      "CS",
+      "ibias",
+      "IND"
+    ],
+    "circuit_sha256": "85af3ae93a5cd6514aa23484ed946f2a727effc68feceb0e6ef796b5b2b18857"
+  },
+  "streams": {
+    "40401": "c5614cf7fe0247689040d1e38e923c1dd08937b5605c071477108d498766681b",
+    "40402": "43ba32590e885d2206d8ece22caad770e392f4e5c9a23d452318f04dec03526d",
+    "40411": "2bd2dbd8cac32f0eda230211a0f4f39c89982a4e04dab80ef56e158aca980f61",
+    "40412": "c0044cf105083e51eabece9ead84f17814076a1f2a9f613baecf6ce27cab0add",
+    "40413": "27bd1bcdfba9e736e25b2e60f44bcaf75382f1fefcb16f4d7966022dda0f86f3"
+  },
+  "candidates": [
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000177",
+      "candidate_uid": "E1B04A_001_BASE",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_001_BASE",
+      "version": "BASE",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.04e-06,
+        "l_m": 8.199999999999999e-08,
+        "rl_ohm": 168.420248534251,
+        "rs_ohm": 848.7514344324911,
+        "cs_f": 1.7565835610744614e-14,
+        "ibias_a": 0.00011134714466838067,
+        "ind_h": 1.2270914412428872e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0,
+      "fixed": [
+        12,
+        -4.342022851235957,
+        -0.00951503752170127
+      ],
+      "gradient": [
+        0.09910010758546302,
+        0.009657063836048417,
+        -0.8482009627343795,
+        0.6035910711858747,
+        0.5096804553806368,
+        0.003881981407671758,
+        1.9044319391814073
+      ],
+      "slot": 1,
+      "base_sample": "IND_4A_000177",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_001_BASE",
+      "candidate_ids": "E1B04A_001_BASE",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000177",
+      "candidate_uid": "E1B04A_001_NEG",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_001_NEG",
+      "version": "NEG",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.04e-06,
+        "l_m": 8.199999999999999e-08,
+        "rl_ohm": 169.75662248370435,
+        "rs_ohm": 841.9022483222793,
+        "cs_f": 1.742991546403901e-14,
+        "ibias_a": 0.00011134189961519013,
+        "ind_h": 1.1971948323574311e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -0.022272231471083204,
+      "fixed": [
+        12,
+        -4.342022851235957,
+        -0.00951503752170127
+      ],
+      "gradient": [
+        0.09910010758546302,
+        0.009657063836048417,
+        -0.8482009627343795,
+        0.6035910711858747,
+        0.5096804553806368,
+        0.003881981407671758,
+        1.9044319391814073
+      ],
+      "slot": 1,
+      "base_sample": "IND_4A_000177",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_001_NEG",
+      "candidate_ids": "E1B04A_001_NEG",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000177",
+      "candidate_uid": "E1B04A_001_POS",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_001_POS",
+      "version": "POS",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.04e-06,
+        "l_m": 8.199999999999999e-08,
+        "rl_ohm": 167.09439491270382,
+        "rs_ohm": 855.6563412044138,
+        "cs_f": 1.7702815675745207e-14,
+        "ibias_a": 0.00011135238996865325,
+        "ind_h": 1.2577346347265153e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.022272231471083252,
+      "fixed": [
+        12,
+        -4.342022851235957,
+        -0.00951503752170127
+      ],
+      "gradient": [
+        0.09910010758546302,
+        0.009657063836048417,
+        -0.8482009627343795,
+        0.6035910711858747,
+        0.5096804553806368,
+        0.003881981407671758,
+        1.9044319391814073
+      ],
+      "slot": 1,
+      "base_sample": "IND_4A_000177",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_001_POS",
+      "candidate_ids": "E1B04A_001_POS",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000177",
+      "candidate_uid": "E1B04A_001_RAND",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_001_RAND",
+      "version": "RAND",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.0500000000000001e-06,
+        "l_m": 8.1e-08,
+        "rl_ohm": 166.74408858657222,
+        "rs_ohm": 848.70795503642,
+        "cs_f": 1.7670348034879724e-14,
+        "ibias_a": 0.00010997182139622528,
+        "ind_h": 1.2247481326057878e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0040527873635398184,
+      "fixed": [
+        12,
+        -4.342022851235957,
+        -0.00951503752170127
+      ],
+      "gradient": [
+        0.09910010758546302,
+        0.009657063836048417,
+        -0.8482009627343795,
+        0.6035910711858747,
+        0.5096804553806368,
+        0.003881981407671758,
+        1.9044319391814073
+      ],
+      "slot": 1,
+      "base_sample": "IND_4A_000177",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_001_RAND",
+      "candidate_ids": "E1B04A_001_RAND",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000626",
+      "candidate_uid": "E1B04A_002_BASE",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_002_BASE",
+      "version": "BASE",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.76e-06,
+        "l_m": 9.499999999999999e-08,
+        "rl_ohm": 224.81135922365576,
+        "rs_ohm": 386.53445802265077,
+        "cs_f": 7.860731954764638e-14,
+        "ibias_a": 0.0005531422125794698,
+        "ind_h": 1.1162639289450328e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0,
+      "fixed": [
+        12,
+        -1.2550910197287317,
+        -0.009060304452006784
+      ],
+      "gradient": [
+        0.21891443492354232,
+        0.12005778662681121,
+        0.410409334802625,
+        0.7269072362284708,
+        0.8467156756003291,
+        -0.13586435718345646,
+        0.7051293035513699
+      ],
+      "slot": 2,
+      "base_sample": "IND_4B_000626",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_002_BASE",
+      "candidate_ids": "E1B04A_002_BASE",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000626",
+      "candidate_uid": "E1B04A_002_NEG",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_002_NEG",
+      "version": "NEG",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.7500000000000002e-06,
+        "l_m": 9.499999999999999e-08,
+        "rl_ohm": 223.45601030233735,
+        "rs_ohm": 380.6160444084474,
+        "cs_f": 7.701953970210012e-14,
+        "ibias_a": 0.0005545861442490956,
+        "ind_h": 1.1002595574590655e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -0.014238981152114024,
+      "fixed": [
+        12,
+        -1.2550910197287317,
+        -0.009060304452006784
+      ],
+      "gradient": [
+        0.21891443492354232,
+        0.12005778662681121,
+        0.410409334802625,
+        0.7269072362284708,
+        0.8467156756003291,
+        -0.13586435718345646,
+        0.7051293035513699
+      ],
+      "slot": 2,
+      "base_sample": "IND_4B_000626",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_002_NEG",
+      "candidate_ids": "E1B04A_002_NEG",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000626",
+      "candidate_uid": "E1B04A_002_POS",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_002_POS",
+      "version": "POS",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.77e-06,
+        "l_m": 9.499999999999999e-08,
+        "rl_ohm": 226.17492887126394,
+        "rs_ohm": 392.5449003892499,
+        "cs_f": 8.022783192895786e-14,
+        "ibias_a": 0.0005517020403594591,
+        "ind_h": 1.1325010999599147e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.014235764666408185,
+      "fixed": [
+        12,
+        -1.2550910197287317,
+        -0.009060304452006784
+      ],
+      "gradient": [
+        0.21891443492354232,
+        0.12005778662681121,
+        0.410409334802625,
+        0.7269072362284708,
+        0.8467156756003291,
+        -0.13586435718345646,
+        0.7051293035513699
+      ],
+      "slot": 2,
+      "base_sample": "IND_4B_000626",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_002_POS",
+      "candidate_ids": "E1B04A_002_POS",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000626",
+      "candidate_uid": "E1B04A_002_RAND",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_002_RAND",
+      "version": "RAND",
+      "initial_category": "Ordinary",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.76e-06,
+        "l_m": 9.499999999999999e-08,
+        "rl_ohm": 221.28681419788234,
+        "rs_ohm": 390.45916898305506,
+        "cs_f": 8.009715211967569e-14,
+        "ibias_a": 0.000554088555639732,
+        "ind_h": 1.1160401013371586e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.003871962158477871,
+      "fixed": [
+        12,
+        -1.2550910197287317,
+        -0.009060304452006784
+      ],
+      "gradient": [
+        0.21891443492354232,
+        0.12005778662681121,
+        0.410409334802625,
+        0.7269072362284708,
+        0.8467156756003291,
+        -0.13586435718345646,
+        0.7051293035513699
+      ],
+      "slot": 2,
+      "base_sample": "IND_4B_000626",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_002_RAND",
+      "candidate_ids": "E1B04A_002_RAND",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001841",
+      "candidate_uid": "E1B04A_003_BASE",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_003_BASE",
+      "version": "BASE",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 3.2e-07,
+        "l_m": 6.000000000000001e-08,
+        "rl_ohm": 77.08670712572072,
+        "rs_ohm": 121.66196449767176,
+        "cs_f": 2.388252098183945e-14,
+        "ibias_a": 0.0004216160457764598,
+        "ind_h": 3.568061203733382e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0,
+      "fixed": [
+        10,
+        -5.325790386876439,
+        -0.0014442897573466937
+      ],
+      "gradient": [
+        -0.014148570836952434,
+        -0.013500324546047998,
+        -0.20085881412023063,
+        0.024001631346545496,
+        0.015821090314462025,
+        0.00203548548707444,
+        0.17185721202808277
+      ],
+      "slot": 3,
+      "base_sample": "IND_4B_001841",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_003_BASE",
+      "candidate_ids": "E1B04A_003_BASE",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001841",
+      "candidate_uid": "E1B04A_003_NEG",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_003_NEG",
+      "version": "NEG",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 3.2e-07,
+        "l_m": 6.000000000000001e-08,
+        "rl_ohm": 78.30376814813704,
+        "rs_ohm": 121.33432039200915,
+        "cs_f": 2.3834370629102653e-14,
+        "ibias_a": 0.00042152889200484527,
+        "ind_h": 3.502203916822169e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -0.0026519673728678376,
+      "fixed": [
+        10,
+        -5.325790386876439,
+        -0.0014442897573466937
+      ],
+      "gradient": [
+        -0.014148570836952434,
+        -0.013500324546047998,
+        -0.20085881412023063,
+        0.024001631346545496,
+        0.015821090314462025,
+        0.00203548548707444,
+        0.17185721202808277
+      ],
+      "slot": 3,
+      "base_sample": "IND_4B_001841",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_003_NEG",
+      "candidate_ids": "E1B04A_003_NEG",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001841",
+      "candidate_uid": "E1B04A_003_POS",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_003_POS",
+      "version": "POS",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 3.2e-07,
+        "l_m": 6.000000000000001e-08,
+        "rl_ohm": 75.88856265824572,
+        "rs_ohm": 121.99049335432346,
+        "cs_f": 2.393076860823641e-14,
+        "ibias_a": 0.0004217032175676693,
+        "ind_h": 3.6351569057518576e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0026519673728678276,
+      "fixed": [
+        10,
+        -5.325790386876439,
+        -0.0014442897573466937
+      ],
+      "gradient": [
+        -0.014148570836952434,
+        -0.013500324546047998,
+        -0.20085881412023063,
+        0.024001631346545496,
+        0.015821090314462025,
+        0.00203548548707444,
+        0.17185721202808277
+      ],
+      "slot": 3,
+      "base_sample": "IND_4B_001841",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_003_POS",
+      "candidate_ids": "E1B04A_003_POS",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001841",
+      "candidate_uid": "E1B04A_003_RAND",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_003_RAND",
+      "version": "RAND",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 3.2e-07,
+        "l_m": 5.9e-08,
+        "rl_ohm": 77.11738888087977,
+        "rs_ohm": 122.59459247150816,
+        "cs_f": 2.4369087330975777e-14,
+        "ibias_a": 0.0004196629601334987,
+        "ind_h": 3.551284629032794e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -5.2213440664756526e-05,
+      "fixed": [
+        10,
+        -5.325790386876439,
+        -0.0014442897573466937
+      ],
+      "gradient": [
+        -0.014148570836952434,
+        -0.013500324546047998,
+        -0.20085881412023063,
+        0.024001631346545496,
+        0.015821090314462025,
+        0.00203548548707444,
+        0.17185721202808277
+      ],
+      "slot": 3,
+      "base_sample": "IND_4B_001841",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_003_RAND",
+      "candidate_ids": "E1B04A_003_RAND",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374",
+      "candidate_uid": "E1B04A_004_BASE",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_004_BASE",
+      "version": "BASE",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.3e-06,
+        "l_m": 1.1500000000000001e-07,
+        "rl_ohm": 81.6196396090431,
+        "rs_ohm": 108.40391986317871,
+        "cs_f": 7.498238022661804e-14,
+        "ibias_a": 0.00015049146044514097,
+        "ind_h": 3.1804343706212013e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0,
+      "fixed": [
+        12,
+        -4.438443339378447,
+        -0.0028392576876815
+      ],
+      "gradient": [
+        0.13903267692622837,
+        0.17157563523491695,
+        0.20415305742687564,
+        -0.00297344074923032,
+        -0.027493923043765734,
+        -0.14856807612165393,
+        -0.16743096547258665
+      ],
+      "slot": 4,
+      "base_sample": "IND_4B_001374",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_004_BASE",
+      "candidate_ids": "E1B04A_004_BASE",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374",
+      "candidate_uid": "E1B04A_004_NEG",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_004_NEG",
+      "version": "NEG",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.28e-06,
+        "l_m": 1.1400000000000001e-07,
+        "rl_ohm": 80.70310264396768,
+        "rs_ohm": 108.42960970024372,
+        "cs_f": 7.516913455160647e-14,
+        "ibias_a": 0.0001521107435232069,
+        "ind_h": 3.2216419364183e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -0.003773635142068123,
+      "fixed": [
+        12,
+        -4.438443339378447,
+        -0.0028392576876815
+      ],
+      "gradient": [
+        0.13903267692622837,
+        0.17157563523491695,
+        0.20415305742687564,
+        -0.00297344074923032,
+        -0.027493923043765734,
+        -0.14856807612165393,
+        -0.16743096547258665
+      ],
+      "slot": 4,
+      "base_sample": "IND_4B_001374",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_004_NEG",
+      "candidate_ids": "E1B04A_004_NEG",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374",
+      "candidate_uid": "E1B04A_004_POS",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_004_POS",
+      "version": "POS",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.3200000000000002e-06,
+        "l_m": 1.16e-07,
+        "rl_ohm": 82.54658559162627,
+        "rs_ohm": 108.37823611271435,
+        "cs_f": 7.479608988432817e-14,
+        "ibias_a": 0.00014888941531901833,
+        "ind_h": 3.139753884962875e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.003762278139607129,
+      "fixed": [
+        12,
+        -4.438443339378447,
+        -0.0028392576876815
+      ],
+      "gradient": [
+        0.13903267692622837,
+        0.17157563523491695,
+        0.20415305742687564,
+        -0.00297344074923032,
+        -0.027493923043765734,
+        -0.14856807612165393,
+        -0.16743096547258665
+      ],
+      "slot": 4,
+      "base_sample": "IND_4B_001374",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_004_POS",
+      "candidate_ids": "E1B04A_004_POS",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374",
+      "candidate_uid": "E1B04A_004_RAND",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_004_RAND",
+      "version": "RAND",
+      "initial_category": "Excellent",
+      "difficulty": "Regular",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.3200000000000002e-06,
+        "l_m": 1.1400000000000001e-07,
+        "rl_ohm": 82.55267038024616,
+        "rs_ohm": 107.13892177936867,
+        "cs_f": 7.534192195637145e-14,
+        "ibias_a": 0.00015198911364150533,
+        "ind_h": 3.210422389455355e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -0.00020921010072826542,
+      "fixed": [
+        12,
+        -4.438443339378447,
+        -0.0028392576876815
+      ],
+      "gradient": [
+        0.13903267692622837,
+        0.17157563523491695,
+        0.20415305742687564,
+        -0.00297344074923032,
+        -0.027493923043765734,
+        -0.14856807612165393,
+        -0.16743096547258665
+      ],
+      "slot": 4,
+      "base_sample": "IND_4B_001374",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_004_RAND",
+      "candidate_ids": "E1B04A_004_RAND",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243",
+      "candidate_uid": "E1B04A_005_BASE",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_005_BASE",
+      "version": "BASE",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.4000000000000003e-06,
+        "l_m": 3.6e-08,
+        "rl_ohm": 390.5836044859907,
+        "rs_ohm": 431.1945665738103,
+        "cs_f": 2.544645958554069e-14,
+        "ibias_a": 0.0014570272932466842,
+        "ind_h": 1.575685728556942e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0,
+      "fixed": [
+        13,
+        -1.3632963130038929,
+        0.01718338149119876
+      ],
+      "gradient": [
+        0.3655227747138912,
+        -0.08592818496620915,
+        2.162472217054205,
+        -1.3441371232291193,
+        -1.595568557006998,
+        0.1920417569494743,
+        -0.3490015949191152
+      ],
+      "slot": 5,
+      "base_sample": "IND_4A_000243",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_005_BASE",
+      "candidate_ids": "E1B04A_005_BASE",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243",
+      "candidate_uid": "E1B04A_005_NEG",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_005_NEG",
+      "version": "NEG",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.39e-06,
+        "l_m": 3.6e-08,
+        "rl_ohm": 384.8752334014813,
+        "rs_ohm": 436.9169882963329,
+        "cs_f": 2.5902635884877635e-14,
+        "ibias_a": 0.0014545484765474926,
+        "ind_h": 1.5808984213830408e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -0.030775578297952213,
+      "fixed": [
+        13,
+        -1.3632963130038929,
+        0.01718338149119876
+      ],
+      "gradient": [
+        0.3655227747138912,
+        -0.08592818496620915,
+        2.162472217054205,
+        -1.3441371232291193,
+        -1.595568557006998,
+        0.1920417569494743,
+        -0.3490015949191152
+      ],
+      "slot": 5,
+      "base_sample": "IND_4A_000243",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_005_NEG",
+      "candidate_ids": "E1B04A_005_NEG",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243",
+      "candidate_uid": "E1B04A_005_POS",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_005_POS",
+      "version": "POS",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.4100000000000002e-06,
+        "l_m": 3.6e-08,
+        "rl_ohm": 396.3766406713184,
+        "rs_ohm": 425.5470929793019,
+        "cs_f": 2.499831709469342e-14,
+        "ibias_a": 0.0014595103343030059,
+        "ind_h": 1.5704902235312305e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.03077269013774438,
+      "fixed": [
+        13,
+        -1.3632963130038929,
+        0.01718338149119876
+      ],
+      "gradient": [
+        0.3655227747138912,
+        -0.08592818496620915,
+        2.162472217054205,
+        -1.3441371232291193,
+        -1.595568557006998,
+        0.1920417569494743,
+        -0.3490015949191152
+      ],
+      "slot": 5,
+      "base_sample": "IND_4A_000243",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_005_POS",
+      "candidate_ids": "E1B04A_005_POS",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243",
+      "candidate_uid": "E1B04A_005_RAND",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_005_RAND",
+      "version": "RAND",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.4000000000000003e-06,
+        "l_m": 3.6e-08,
+        "rl_ohm": 394.31103761538526,
+        "rs_ohm": 433.32516080133973,
+        "cs_f": 2.5512836769261227e-14,
+        "ibias_a": 0.0014793299876692206,
+        "ind_h": 1.5543823031580561e-09
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.00916449006907172,
+      "fixed": [
+        13,
+        -1.3632963130038929,
+        0.01718338149119876
+      ],
+      "gradient": [
+        0.3655227747138912,
+        -0.08592818496620915,
+        2.162472217054205,
+        -1.3441371232291193,
+        -1.595568557006998,
+        0.1920417569494743,
+        -0.3490015949191152
+      ],
+      "slot": 5,
+      "base_sample": "IND_4A_000243",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_005_RAND",
+      "candidate_ids": "E1B04A_005_RAND",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002360",
+      "candidate_uid": "E1B04A_006_BASE",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_006_BASE",
+      "version": "BASE",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2e-06,
+        "l_m": 1.78e-07,
+        "rl_ohm": 104.64732734089901,
+        "rs_ohm": 182.30829731106874,
+        "cs_f": 1.8183001219619328e-14,
+        "ibias_a": 0.00013449057863972231,
+        "ind_h": 3.2540727900751964e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0,
+      "fixed": [
+        14,
+        -4.796559780078473,
+        -0.0010300875607079235
+      ],
+      "gradient": [
+        0.4150017344685299,
+        0.5570584858644916,
+        0.7272299015339235,
+        0.06633588527301913,
+        -0.06735377983714541,
+        -0.3005094142458913,
+        -0.4045661420842282
+      ],
+      "slot": 6,
+      "base_sample": "IND_4B_002360",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_006_BASE",
+      "candidate_ids": "E1B04A_006_BASE",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002360",
+      "candidate_uid": "E1B04A_006_NEG",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_006_NEG",
+      "version": "NEG",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 1.98e-06,
+        "l_m": 1.7600000000000001e-07,
+        "rl_ohm": 103.25480698472316,
+        "rs_ohm": 181.9876435018179,
+        "cs_f": 1.8219938147242206e-14,
+        "ibias_a": 0.0001354636252927832,
+        "ind_h": 3.2879558365955296e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": -0.012100830851972498,
+      "fixed": [
+        14,
+        -4.796559780078473,
+        -0.0010300875607079235
+      ],
+      "gradient": [
+        0.4150017344685299,
+        0.5570584858644916,
+        0.7272299015339235,
+        0.06633588527301913,
+        -0.06735377983714541,
+        -0.3005094142458913,
+        -0.4045661420842282
+      ],
+      "slot": 6,
+      "base_sample": "IND_4B_002360",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_006_NEG",
+      "candidate_ids": "E1B04A_006_NEG",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002360",
+      "candidate_uid": "E1B04A_006_POS",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_006_POS",
+      "version": "POS",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.02e-06,
+        "l_m": 1.8000000000000002e-07,
+        "rl_ohm": 106.05862757763434,
+        "rs_ohm": 182.6295160974983,
+        "cs_f": 1.8146139173514227e-14,
+        "ibias_a": 0.00013352452146289158,
+        "ind_h": 3.220538915167426e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.012046315039079847,
+      "fixed": [
+        14,
+        -4.796559780078473,
+        -0.0010300875607079235
+      ],
+      "gradient": [
+        0.4150017344685299,
+        0.5570584858644916,
+        0.7272299015339235,
+        0.06633588527301913,
+        -0.06735377983714541,
+        -0.3005094142458913,
+        -0.4045661420842282
+      ],
+      "slot": 6,
+      "base_sample": "IND_4B_002360",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_006_POS",
+      "candidate_ids": "E1B04A_006_POS",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    },
+    {
+      "run_id": "E1B04A-20261228T101842Z-836aa",
+      "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002360",
+      "candidate_uid": "E1B04A_006_RAND",
+      "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_006_RAND",
+      "version": "RAND",
+      "initial_category": "Difficult_or_Boundary",
+      "difficulty": "Difficult",
+      "topology": "CTLE-IND",
+      "parameters_si": {
+        "w_finger_m": 2.03e-06,
+        "l_m": 1.7600000000000001e-07,
+        "rl_ohm": 105.40061504468946,
+        "rs_ohm": 181.87399837881497,
+        "cs_f": 1.8232908259063602e-14,
+        "ibias_a": 0.00013620055019891323,
+        "ind_h": 3.2448663909029355e-10
+      },
+      "parameter_order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "min_si": {
+        "w_finger_m": 3e-07,
+        "l_m": 3e-08,
+        "rl_ohm": 75.0,
+        "rs_ohm": 50.0,
+        "cs_f": 1e-14,
+        "ibias_a": 0.0001,
+        "ind_h": 2e-10
+      },
+      "max_si": {
+        "w_finger_m": 2.7e-06,
+        "l_m": 2.16e-07,
+        "rl_ohm": 600.0,
+        "rs_ohm": 1000.0,
+        "cs_f": 3e-13,
+        "ibias_a": 0.0015,
+        "ind_h": 3.6e-09
+      },
+      "first_order": 0.0010193874922657079,
+      "fixed": [
+        14,
+        -4.796559780078473,
+        -0.0010300875607079235
+      ],
+      "gradient": [
+        0.4150017344685299,
+        0.5570584858644916,
+        0.7272299015339235,
+        0.06633588527301913,
+        -0.06735377983714541,
+        -0.3005094142458913,
+        -0.4045661420842282
+      ],
+      "slot": 6,
+      "base_sample": "IND_4B_002360",
+      "spectre_directory": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_006_RAND",
+      "candidate_ids": "E1B04A_006_RAND",
+      "context_sha256": "93be29a00c6c60335af85cdd9db0154f4b5966b610b1322f4a94a88e77ae9e7e",
+      "coefficient_sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3"
+    }
+  ],
+  "candidate_to_simulation": {
+    "E1B04A_001_BASE": "E1B04A-20261228T101842Z-836aa_E1B04A_001_BASE",
+    "E1B04A_001_NEG": "E1B04A-20261228T101842Z-836aa_E1B04A_001_NEG",
+    "E1B04A_001_POS": "E1B04A-20261228T101842Z-836aa_E1B04A_001_POS",
+    "E1B04A_001_RAND": "E1B04A-20261228T101842Z-836aa_E1B04A_001_RAND",
+    "E1B04A_002_BASE": "E1B04A-20261228T101842Z-836aa_E1B04A_002_BASE",
+    "E1B04A_002_NEG": "E1B04A-20261228T101842Z-836aa_E1B04A_002_NEG",
+    "E1B04A_002_POS": "E1B04A-20261228T101842Z-836aa_E1B04A_002_POS",
+    "E1B04A_002_RAND": "E1B04A-20261228T101842Z-836aa_E1B04A_002_RAND",
+    "E1B04A_003_BASE": "E1B04A-20261228T101842Z-836aa_E1B04A_003_BASE",
+    "E1B04A_003_NEG": "E1B04A-20261228T101842Z-836aa_E1B04A_003_NEG",
+    "E1B04A_003_POS": "E1B04A-20261228T101842Z-836aa_E1B04A_003_POS",
+    "E1B04A_003_RAND": "E1B04A-20261228T101842Z-836aa_E1B04A_003_RAND",
+    "E1B04A_004_BASE": "E1B04A-20261228T101842Z-836aa_E1B04A_004_BASE",
+    "E1B04A_004_NEG": "E1B04A-20261228T101842Z-836aa_E1B04A_004_NEG",
+    "E1B04A_004_POS": "E1B04A-20261228T101842Z-836aa_E1B04A_004_POS",
+    "E1B04A_004_RAND": "E1B04A-20261228T101842Z-836aa_E1B04A_004_RAND",
+    "E1B04A_005_BASE": "E1B04A-20261228T101842Z-836aa_E1B04A_005_BASE",
+    "E1B04A_005_NEG": "E1B04A-20261228T101842Z-836aa_E1B04A_005_NEG",
+    "E1B04A_005_POS": "E1B04A-20261228T101842Z-836aa_E1B04A_005_POS",
+    "E1B04A_005_RAND": "E1B04A-20261228T101842Z-836aa_E1B04A_005_RAND",
+    "E1B04A_006_BASE": "E1B04A-20261228T101842Z-836aa_E1B04A_006_BASE",
+    "E1B04A_006_NEG": "E1B04A-20261228T101842Z-836aa_E1B04A_006_NEG",
+    "E1B04A_006_POS": "E1B04A-20261228T101842Z-836aa_E1B04A_006_POS",
+    "E1B04A_006_RAND": "E1B04A-20261228T101842Z-836aa_E1B04A_006_RAND"
+  },
+  "hashes": {
+    "selection/checksums.sha256": "fb6e9e6d7eb4df4e6e93e7240cc7430fd6b141f7cd92d274ab94dd195b8abd2a",
+    "selection/distribution.csv": "eb111e9a0650a6a39d37b02951b6128a9b4cc89b504f97df3db89b4636b6f157",
+    "selection/geometry.json": "ec4b52cbe5c8ffadd3114e835bf87919e81b3936e5224332e761e7615ffc0c5b",
+    "selection/initial_candidates.csv": "39b6f390346236536d2e019241fab04b9d2529626eec3a03a56d65d29b9a901e",
+    "selection/reserves.csv": "f34c087e93044ce51230d7939599f40cfac9fab9e052df0a5c8e8b3cf7de9f3c",
+    "selection/selection_pool.csv": "b53ccaab0d3c9a8e8e297c2815b726ee8eb95d445d15c3ac12f28c365fab5863",
+    "selection/selection_report.md": "2b41278f68ed9fcb45feb5a7ea90b80788ef2f08d02e709f678a89c2a618d0ee",
+    "gradients/checksums.sha256": "29d9f9c2e9f35559aa68e0056e734583f7af8ff506ed794bcabd5297a1fccd12",
+    "gradients/gradient_validation.csv": "4807466514a960001a86e93ce34f19bb964e2016e0bd8466afc2acf6802382ea",
+    "gradients/gradient_values.csv": "7658e212719c648f3677490a776b1f376a118e9ae0ccfcb1e5553806e221f70f",
+    "gradients/grid_check.json": "1647c8b5d013e256e4a5cb88b47cd4b19541e1df245d1821fc0b9d48dfacea47",
+    "candidates/candidate_parameters.csv": "53c358112bdbba2fbb353f28423da99d3ba7ad89d88cc52e26e54a8572f91b90",
+    "candidates/checksums.sha256": "b7c422f2a6330befa04a7f1743fb6d2e71a9c3c9beab1eca9c67a4b525739eb6",
+    "candidates/perturbation_details.csv": "81c792b1c2bf6616d2c79e214b57e31f47a9bf0ca862c07f1cd663a85c6d5b55",
+    "candidates/plan.json": "ecf049f3af3982fe7634668343fe8a72f8020169567b1863ba8176157641a786",
+    "predictions/eye_samples.csv": "db7d3bb031653742fc6583f68dd717efa2e86519ae858195bcf59b0d47c3a094",
+    "predictions/prediction_frequency.csv": "302b0d0e704e66be4e4b45c4159606e7c31eade147809a644c0f193235c929d2",
+    "predictions/prediction_frequency.npz": "1e9a713acff06de9215b17fd9b1320cf9a5d752ff5e708d0168d66a7ba781c81",
+    "predictions/prediction_metrics.csv": "16e3be6ffaf7e8d4c171b9c1fc6b6c1bf5bcd07931f9a395df26a62e88f8e961",
+    "predictions/prediction_summary.csv": "9202d6c6760721cad753b0b7094b23165d572ed00b7fecdeb4c10d25e95f4298",
+    "predictions/receiver_settings.csv": "2d44b4c3aae49a7d64521090cd161a1eae4fe6aa3ead428e52cd34c0abdc742d",
+    "predictions/test_waveforms.npz": "77f2c94a120f1376b41c3cf6ac9862c73966916aaff4c836120f167b16298689"
+  }
+}

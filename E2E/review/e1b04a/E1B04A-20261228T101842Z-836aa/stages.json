@@ -1,0 +1,76 @@
+[
+  {
+    "stage": "export-spectre",
+    "signatures": {
+      "e1b04a.py": "7135c1ca125dcaaf700f8aa5102eca841ec44c0658c847312629c7caba6d43b0",
+      "src/e2e/e1b04a/manage.py": "84066c0ae6c4f65c58c8f1b87b214a65a623644740536b02eb31067fb73587ad",
+      "src/e2e/e1b04a/common.py": "82369cfad67951f2e758ac293c028905be29bb2e103c16105b0e9dff3d9c1fd6",
+      "src/e2e/e1b04a/spectre_export.py": "3ae31940a031a116941086008528de37a4e4ecdecfa429398a31e6b9907b1689",
+      "src/e2e/e1b04a/cadence_body.txt": "649eb642f0d9b5d58cfa33b335afff1a40c1afcb799ae7fdeb137bfb558111b0"
+    },
+    "start": "20261228T102133.824655Z",
+    "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b04a.py export-spectre --run E1B04A-20261228T101842Z-836aa",
+    "digests": {
+      "spectre_export": "048c2b8e2429e897aa62b840dfa93a960e8501d3f70d05d578e9614454edf31b"
+    },
+    "end": "20261228T102133.905641Z",
+    "status": "complete"
+  },
+  {
+    "stage": "predict",
+    "signatures": {
+      "e1b04a.py": "7135c1ca125dcaaf700f8aa5102eca841ec44c0658c847312629c7caba6d43b0",
+      "src/e2e/e1b04a/manage.py": "84066c0ae6c4f65c58c8f1b87b214a65a623644740536b02eb31067fb73587ad",
+      "src/e2e/e1b04a/common.py": "82369cfad67951f2e758ac293c028905be29bb2e103c16105b0e9dff3d9c1fd6",
+      "src/e2e/e1b04a/predict.py": "38625c679875133bad62f8b01bc2bbaa81ee6d0769d80e7988d28e9cf8b10495"
+    },
+    "start": "20261228T101855.150176Z",
+    "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b04a.py predict --run E1B04A-20261228T101842Z-836aa",
+    "digests": {
+      "predictions": "b317422f0bf0e86db7b47a61dbeaa3684353063af26599cca495a129944c3f17"
+    },
+    "end": "20261228T101859.565029Z",
+    "status": "complete"
+  },
+  {
+    "stage": "prepare",
+    "signatures": {
+      "e1b04a.py": "7135c1ca125dcaaf700f8aa5102eca841ec44c0658c847312629c7caba6d43b0",
+      "src/e2e/e1b04a/manage.py": "84066c0ae6c4f65c58c8f1b87b214a65a623644740536b02eb31067fb73587ad",
+      "src/e2e/e1b04a/common.py": "82369cfad67951f2e758ac293c028905be29bb2e103c16105b0e9dff3d9c1fd6",
+      "src/e2e/e1b04a/audit.py": "edb3dfb25668f658ed9910f944aa032cc7696b03ae8d57e1d69f5db1640ba854",
+      "src/e2e/e1b04a/model.py": "53c8a9b7aef3bc8a4f52e883caf039779bf1d42ed761417fbee80db8468e43ea",
+      "src/e2e/e1b04a/selection.py": "a95c5780f963d93f830d34934ffb18381d541d6b5ba03e223b52c57156637184"
+    },
+    "start": "20261228T101843.648521Z",
+    "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b04a.py prepare",
+    "digests": {
+      "manifest": "1215a430f42c69a2e24808d29d7cf8bf7c813a14e662dc16746b9a21c3ad0661",
+      "selection": "fb6e9e6d7eb4df4e6e93e7240cc7430fd6b141f7cd92d274ab94dd195b8abd2a",
+      "gradients": "29d9f9c2e9f35559aa68e0056e734583f7af8ff506ed794bcabd5297a1fccd12",
+      "candidates": "b7c422f2a6330befa04a7f1743fb6d2e71a9c3c9beab1eca9c67a4b525739eb6"
+    },
+    "end": "20261228T101845.562103Z",
+    "status": "complete"
+  },
+  {
+    "stage": "verify-offline",
+    "signatures": {
+      "e1b04a.py": "7135c1ca125dcaaf700f8aa5102eca841ec44c0658c847312629c7caba6d43b0",
+      "src/e2e/e1b04a/manage.py": "84066c0ae6c4f65c58c8f1b87b214a65a623644740536b02eb31067fb73587ad",
+      "src/e2e/e1b04a/common.py": "82369cfad67951f2e758ac293c028905be29bb2e103c16105b0e9dff3d9c1fd6",
+      "src/e2e/e1b04a/spectre_import.py": "94e652abf6f56d407a42c15c3433e21d0785da19c7169cda9ff016bdac400270",
+      "src/e2e/e1b04a/offline.py": "09f270493f736fa4947d83b436d8a9c20ccec5d68a148a1ce514b246ed1f35bb",
+      "src/e2e/e1b04a/evaluate.py": "e55394e0bc14470e3289a51f251128d941102bc84cf9193073b9f5c69e61cf01",
+      "src/e2e/e1b04a/report.py": "af6cfd0b01d39aebf9bd775cc2a9aee811dd7ca9b83024ce7fcfd1244977ec8e",
+      "tests/test_e1b04a.py": "ad6051f3757707064aa53d5ee1231163928b00b1ecd1557117725107bc7f0c74"
+    },
+    "start": "20261228T103932.662938Z",
+    "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b04a.py verify-offline --run E1B04A-20261228T101842Z-836aa",
+    "digests": {
+      "validation": "b17e809c55d5c6d920d7c7428a79ddebbe007e31c7f886322b4dd5ee2bfa56b4"
+    },
+    "end": "20261228T103946.929295Z",
+    "status": "complete"
+  }
+]

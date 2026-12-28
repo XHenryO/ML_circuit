@@ -1,0 +1,139 @@
+# E1-B-04A-specific identity and recovery. Standalone functions for Linux Python >=3.6.
+def candidates(manifest,top):
+    require(sha(manifest)==DIGEST,'Changed E1-B-04A manifest')
+    doc=read_json(manifest)
+    prod=doc['production']
+    rows=doc['candidates']
+    require(doc['experiment']=='E1-B-04A' and doc['run_id']==RUN and top==doc['topology']=='CTLE-IND'
+            and len(rows)==24 and prod['order']==['w_finger_m','l_m','rl_ohm','rs_ohm','cs_f','ibias_a','ind_h'],'identity')
+    ctx=hashlib.sha256(json.dumps(prod,sort_keys=True).encode()).hexdigest()
+    keys=set()
+    anchors={}
+    for j,c in enumerate(rows):
+        slot=j//4+1
+        kind=['BASE','NEG','POS','RAND'][j%4]
+        cid='E1B04A_%03d_%s'%(slot,kind)
+        sid=RUN+'_'+cid
+        anchor=c['anchor_uid']
+        require(anchor.startswith(('CTLE-IND|4A|','CTLE-IND|4B|')) and c['topology']==top and
+                c['candidate_uid']==c['candidate_ids']==cid and c['simulation_uid']==doc['candidate_to_simulation'][cid]==sid and
+                c['slot']==slot and c['version']==kind and c['run_id']==RUN and c['context_sha256']==ctx and
+                c['coefficient_sha256']==doc['config']['coef'] and c['parameter_order']==prod['order'],'wrong UID '+cid)
+        require(anchors.setdefault(slot,anchor)==anchor,'anchor switch')
+        keys.add(tuple(float(c['parameters_si'][k]).hex() for k in prod['order']))
+    require(len(keys)==24 and len(set(anchors.values()))==6 and len(doc['candidate_to_simulation'])==24,'duplicate designs')
+    return rows,prod,rows
+
+def extract_local(d,loc,point,lock):
+    """Copy verified PSF to local disk. No Spectre in this function."""
+    sources=['input.scs','parameters.json','execution.json','spectre.log','console.log']
+    expected=hash_files(loc,sources)
+    psf=psf_signature(loc)
+    require(psf==read_json(loc/'psf_sha256.json'),'PSF identity')
+    audit=Path(tempfile.mkdtemp(prefix='extraction_',dir=str(loc)))
+    work=Path(tempfile.mkdtemp(prefix='e1b04a-',dir='/tmp'))
+    save(audit/'origin.json',dict(source=expected,psf=psf,local=str(work)))
+    try:
+        for k in sources:shutil.copyfile(str(loc/k),str(work/k))
+        (work/'psf').mkdir()
+        for k in PSF:shutil.copyfile(str(loc/'psf'/k),str(work/'psf'/k))
+        shutil.copyfile(str(d.reference/'mapping.il'),str(work/'mapping.il'))
+        require(hash_files(work,sources)==expected and psf_signature(work)==psf and
+                sha(work/'mapping.il')==d.spec['reference_sha256']['mapping.il'],'PSF staging')
+        local=copy.copy(d)
+        local.reference=work
+        extract(local,work,lock)
+        check_extraction(work)
+        require((work/'extracted.txt').read_text().strip()=='pass','OCEAN extraction marker')
+        check=collect(d,work,point,1)
+        require(check['technical_reason'] in (None,'MODEL_RANGE'),'OCEAN/AC/OP '+str(check['technical_reason']))
+        require(hash_files(loc,sources)==expected and psf_signature(loc)==psf,'source changed')
+        for k in ['dc.tsv','ac.tsv','extraction.log','extracted.txt']:
+            atomic(loc/k,(work/k).read_bytes())
+        atomic(loc/'fixed.ocn',ocean_script(d,[loc]).encode('utf8'))
+        atomic(loc/'ocean_done.json',(work/'ocean_done.json').read_bytes())
+        check_extraction(loc)
+    finally:
+        for k in ['fixed.ocn','ocean_console.log','extraction.log','extracted.txt','ocean_done.json']:
+            if (work/k).is_file():shutil.copyfile(str(work/k),str(audit/k))
+    # Success only. Keep failed local extraction work and every original PSF.
+    if work.parent==Path('/tmp') and work.name.startswith('e1b04a-') and not work.is_symlink():
+        shutil.rmtree(str(work))
+
+def recoverable(path):
+    if (path/'record.json').exists():return False
+    if (path/'execution.json').exists():
+        return read_json(path/'execution.json')['status']=='completed' and (path/'psf').is_dir()
+    log=path/'spectre.log'
+    return (path/'psf').is_dir() and log.exists() and bool(re.search(
+        r'Spectre\s+(?:completes|completed)\s+with\s+0\s+errors?\b',log.read_text(errors='replace'),re.I))
+
+def process(d,rows,lock,rescue=False):
+    attempts={'fixed':{},'retry':{}}
+    pending=[]
+    for i,c in enumerate(rows,1):
+        cid=c['simulation_uid']
+        for batch in ('fixed','retry'):
+            path=d.raw(batch,cid)
+            if rescue and not recoverable(path):continue
+            print('[%02d/24]'%i,cid,batch,flush=True)
+            try:
+                quiet(d.out,wait=120)
+                rec=execute(d,batch,c,lock,rescue)
+                attempts[batch][cid]=rec
+                if not rec['technical_reason']:
+                    print('verified AC, numeric OP',rec['validation']['numeric_op_pass'],flush=True)
+                    break
+                print('technical failure',rec['technical_reason'],flush=True)
+            except (ValueError,RuntimeError,OSError,KeyError,IndexError,TypeError) as exc:
+                failure=dict(simulation_uid=cid,batch=batch,reason=str(exc),time=time.time(),
+                             state='EXTRACTION_OR_PSF' if (path/'psf').exists() else 'TECHNICAL')
+                save(d.out/('incident_'+str(time.time())+'.json'),failure)
+                pending.append(cid)
+                print('PENDING',failure,flush=True)
+                if base.active(d.out/'_ocean.json'):raise
+                break
+    require(not pending,'Pending validation or extraction. Resume same run: '+str(pending))
+    return attempts
+
+def rescue_only(d,rows):
+    import fcntl
+    out=d.out
+    require(out.is_dir() and out.resolve()==out and not any(p.is_symlink() for p in out.rglob('*')),'unsafe output')
+    with (out/'.lock').open('r+') as lock:
+        fcntl.flock(lock.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
+        quiet(out)
+        require(read_json(out/'identity.json')==identity_for(d),'changed run')
+        if (out/'data').exists():return status(d,rows)
+        save(out/'_owner.json',base.process_id(os.getpid()))
+        process(d,rows,lock,True)
+        print('PSF recovery finished. Use resume_e1b04a.sh to continue and publish.')
+
+def finish(driver,rows):
+    out=driver.out
+    summary=verify_data(driver,rows,out/'data')
+    if (out/'summary.json').exists():
+        require(read_json(out/'summary.json')==summary,'summary conflict')
+    else:save(out/'summary.json',summary)
+    status(driver,rows)
+    print('Copy back this complete directory:',out/'data')
+
+def main():
+    p=argparse.ArgumentParser(allow_abbrev=False)
+    p.add_argument('mode',choices=['offline','status','run','resume','recover'])
+    mode=p.parse_args().mode
+    offline=mode in ('offline','status')
+    if not offline:require(sys.platform.startswith('linux'),'Linux only')
+    d,rows=prepare('ctle_ind',DEFAULT,offline)
+    if mode=='offline':
+        print('Offline deck checks passed',RUN,len(rows))
+        return
+    if mode=='status':return status(d,rows)
+    if mode=='recover':return rescue_only(d,rows)
+    if mode=='resume':require((d.out/'identity.json').is_file(),'No run to resume')
+    run(d,rows,DEFAULT)
+
+if __name__=='__main__':
+    try:main()
+    except (ValueError,RuntimeError,KeyError,OSError,ImportError) as e:
+        sys.exit('E1-B-04A stopped: '+str(e))
