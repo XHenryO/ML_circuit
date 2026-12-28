@@ -1,0 +1,4 @@
+interface:
+  display_name: "CTLE Spectre 仿真"
+  short_description: "通过 Windows 共享目录检查、提交和回收 Linux 上的 CTLE-IND 仿真"
+  default_prompt: "请使用 $ctle-spectre 检查本机服务，仅在我要求真实仿真时按指定参数和次数运行。"
