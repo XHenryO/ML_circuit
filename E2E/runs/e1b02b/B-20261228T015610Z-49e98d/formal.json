@@ -1,0 +1,75 @@
+{
+  "version": "e1b02-1.0",
+  "model_version": "Model C V1 / Magnitude-supervised frozen baseline",
+  "source": "demo-Fitting/experiments/E1-B-01/runs/run_20261227T142710_073828Z",
+  "measurement_sha256": "1b56acb5998388158b84e4917da8eacf3489781a913cc176a887e5ceb7efdf72",
+  "generator": "iid-periodic-501-v1",
+  "channel": "E1-A-01 Butterworth2",
+  "adapter": "V1-ascending-full_d-1",
+  "receiver": "affine-E1A01-periodic-v1",
+  "metrics": "q01-99-grid-v1",
+  "rate": 56000000000,
+  "bits_per_ui": 2,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "channels": [
+    10,
+    20,
+    40
+  ],
+  "sps": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "length": [
+    4096,
+    16384
+  ],
+  "guard": 80,
+  "period": [
+    5120,
+    18432
+  ],
+  "noise": false,
+  "isi": [
+    24,
+    48,
+    256,
+    4096
+  ],
+  "tail": [
+    32,
+    64,
+    80,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768
+  ],
+  "taper": [
+    80,
+    100
+  ],
+  "dtype": "float64/complex128",
+  "limit": 1e-8,
+  "gradient": {
+    "absolute": 1e-8,
+    "scaled": 0.0001
+  },
+  "near_zero": 1e-11,
+  "delay_ui": 0.002,
+  "eh": 0.02,
+  "ew": 0.02,
+  "isi_abs": 0.001,
+  "decision": 0.01
+}
