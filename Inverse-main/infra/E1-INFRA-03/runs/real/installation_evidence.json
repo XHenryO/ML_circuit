@@ -1,0 +1,19 @@
+{
+  "source": "User-supplied Linux terminal output, selected lines and action confirmations",
+  "installation": [
+    "deploy.py: OK",
+    "../configs/release.json: OK",
+    "Platform NAME=\"CentOS Linux\" systemd 219 Python 3.6.8",
+    "USER_SYSTEMD_UNAVAILABLE: using local supervisor and XDG login autostart",
+    "MODE=login RELEASE=2.0.0-be0183482b9a STATE=IDLE LINGER=no",
+    "CTLE_INSTALL_OK"
+  ],
+  "status": "MODE=login ACTIVE=True STATE=IDLE LINGER=no",
+  "terminal_close_confirmation": "已关闭原安装终端，仍保持登录",
+  "manual_restart": {
+    "status": "MODE=login ACTIVE=True STATE=IDLE LINGER=no",
+    "user_seconds": 0.054,
+    "sys_seconds": 0.144,
+    "real_seconds": null
+  }
+}

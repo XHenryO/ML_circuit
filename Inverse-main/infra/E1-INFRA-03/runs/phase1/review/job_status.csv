@@ -1,0 +1,4 @@
+experiment_id,candidate_id,status,job_id,run_id
+E1_INFRA_03_A,E1B04A_001_BASE,NOT_RUN,,
+E1_INFRA_03_A,E1B04A_005_POS,NOT_RUN,,
+E1_INFRA_03_B,E1B04A_003_NEG,NOT_RUN,,

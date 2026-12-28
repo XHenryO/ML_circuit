@@ -1,0 +1,4 @@
+accepted_count,available_to_submit,cancelled_count,completed_count,created_at,experiment_id,failed_count,max_simulations,remaining_budget,run_id,running_count,started_count,status,submitted_count,topology,unresolved_count
+0,1,0,1,2026-12-28T14:14:15.807142Z,E1_INFRA_03_A,0,2,1,7e004b9059a746fdb32133706a8ddf37,0,1,OPEN,1,CTLE-IND,0
+0,0,0,2,2026-12-28T14:14:15.807142Z,E1_INFRA_03_A,0,2,0,7e004b9059a746fdb32133706a8ddf37,0,2,EXHAUSTED,2,CTLE-IND,0
+0,0,0,1,2026-12-28T14:14:29.841235Z,E1_INFRA_03_B,0,1,0,f668dd8c152f423296895d75eb1e880a,0,1,EXHAUSTED,1,CTLE-IND,0

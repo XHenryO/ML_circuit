@@ -1,0 +1,61 @@
+test_01_novel_and_raw (__main__.Cases.test_01_novel_and_raw) ... ok
+test_02_continuous_24 (__main__.Cases.test_02_continuous_24) ... ERROR
+test_03_two_experiments (__main__.Cases.test_03_two_experiments) ... ok
+test_04_budget_and_service_cap (__main__.Cases.test_04_budget_and_service_cap) ... ok
+test_05_idle_after_close (__main__.Cases.test_05_idle_after_close) ... ok
+test_06_duplicate (__main__.Cases.test_06_duplicate) ... ok
+test_07_illegal_parameter (__main__.Cases.test_07_illegal_parameter) ... ok
+test_08_outside_limits (__main__.Cases.test_08_outside_limits) ... ok
+test_09_topology_and_budget_validation (__main__.Cases.test_09_topology_and_budget_validation) ... ok
+test_10_paths_and_unknown_keys (__main__.Cases.test_10_paths_and_unknown_keys) ... ok
+test_11_missing_result_recovery (__main__.Cases.test_11_missing_result_recovery) ... ok
+test_12_corrupt_csv (__main__.Cases.test_12_corrupt_csv) ... ok
+test_13_missing_mos_field (__main__.Cases.test_13_missing_mos_field) ... ok
+test_14_nonfinite (__main__.Cases.test_14_nonfinite) ... ok
+test_15_client_restart (__main__.Cases.test_15_client_restart) ... ok
+test_16_worker_restart_completed (__main__.Cases.test_16_worker_restart_completed) ... ok
+test_17_stale_heartbeat (__main__.Cases.test_17_stale_heartbeat) ... ok
+test_18_mount_wait_and_restore (__main__.Cases.test_18_mount_wait_and_restore) ... ok
+test_19_disk_protection (__main__.Cases.test_19_disk_protection) ... ok
+test_20_cleanup_dry_run (__main__.Cases.test_20_cleanup_dry_run) ... ok
+test_21_linux_syntax_and_hashes (__main__.Cases.test_21_linux_syntax_and_hashes) ... FAIL
+test_22_compatible_export (__main__.Cases.test_22_compatible_export) ... ok
+test_23_interrupted_reservation (__main__.Cases.test_23_interrupted_reservation) ... ok
+test_24_live_heartbeat_timeout_and_cancel (__main__.Cases.test_24_live_heartbeat_timeout_and_cancel) ... ok
+test_25_tool_fault_isolation (__main__.Cases.test_25_tool_fault_isolation) ... ok
+test_26_template_tamper (__main__.Cases.test_26_template_tamper) ... ok
+test_27_stale_instance_request (__main__.Cases.test_27_stale_instance_request) ... ok
+
+======================================================================
+ERROR: test_02_continuous_24 (__main__.Cases.test_02_continuous_24)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\Inverse-main\infra\E1-INFRA-03\tests\offline.py", line 147, in test_02_continuous_24
+    data=self.c.simulate_batch("A",[e["params"] for e in PLAN],[e["candidate_uid"] for e in PLAN])
+  File "D:\git_ML_circuit\Inverse-main\infra\E1-INFRA-03\client\spectre_client.py", line 197, in simulate_batch
+    return [self.simulate(experiment_id,p,candidate_id=k,**options) for k,p in zip(ids,values)]
+            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\Inverse-main\infra\E1-INFRA-03\client\spectre_client.py", line 190, in simulate
+    self.wait(j,timeout)
+    ~~~~~~~~~^^^^^^^^^^^
+  File "D:\git_ML_circuit\Inverse-main\infra\E1-INFRA-03\client\spectre_client.py", line 166, in wait
+    row=self.get_job(job_id,min(self.timeout,max(.01,deadline-time.monotonic())))
+  File "D:\git_ML_circuit\Inverse-main\infra\E1-INFRA-03\client\spectre_client.py", line 156, in get_job
+    row=self._rpc("job",dict(job_id=j),timeout)
+  File "D:\git_ML_circuit\Inverse-main\infra\E1-INFRA-03\client\spectre_client.py", line 101, in _rpc
+    raise ServiceError("INSTANCE_CHANGED",a.get("job_id"))
+spectre_client.ServiceError: INSTANCE_CHANGED job=8e546d18d2964ee1bf3febc2700e29ac
+
+======================================================================
+FAIL: test_21_linux_syntax_and_hashes (__main__.Cases.test_21_linux_syntax_and_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\Inverse-main\infra\E1-INFRA-03\tests\offline.py", line 285, in test_21_linux_syntax_and_hashes
+    self.assertNotIn(b"\r",p.read_bytes())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: b'\r' unexpectedly found in b'#!/usr/bin/env bash\nset -euo pipefail\nunset LD_LIBRARY_PATH LD_PRELOAD PYTHONPATH PYTHONHOME\numask 077\ncd -P -- "$HOME/.local/share/ctle-spectre/current"\nexec /usr/bin/python3 -I -B "$PWD/manage.py" "$@"\r\n'
+
+----------------------------------------------------------------------
+Ran 27 tests in 9.716s
+
+FAILED (failures=1, errors=1)

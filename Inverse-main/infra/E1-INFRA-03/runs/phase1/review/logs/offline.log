@@ -1,0 +1,32 @@
+test_01_novel_and_raw (__main__.Cases.test_01_novel_and_raw) ... ok
+test_02_continuous_24 (__main__.Cases.test_02_continuous_24) ... ok
+test_03_two_experiments (__main__.Cases.test_03_two_experiments) ... ok
+test_04_budget_and_service_cap (__main__.Cases.test_04_budget_and_service_cap) ... ok
+test_05_idle_after_close (__main__.Cases.test_05_idle_after_close) ... ok
+test_06_duplicate (__main__.Cases.test_06_duplicate) ... ok
+test_07_illegal_parameter (__main__.Cases.test_07_illegal_parameter) ... ok
+test_08_outside_limits (__main__.Cases.test_08_outside_limits) ... ok
+test_09_topology_and_budget_validation (__main__.Cases.test_09_topology_and_budget_validation) ... ok
+test_10_paths_and_unknown_keys (__main__.Cases.test_10_paths_and_unknown_keys) ... ok
+test_11_missing_result_recovery (__main__.Cases.test_11_missing_result_recovery) ... ok
+test_12_corrupt_csv (__main__.Cases.test_12_corrupt_csv) ... ok
+test_13_missing_mos_field (__main__.Cases.test_13_missing_mos_field) ... ok
+test_14_nonfinite (__main__.Cases.test_14_nonfinite) ... ok
+test_15_client_restart (__main__.Cases.test_15_client_restart) ... ok
+test_16_worker_restart_completed (__main__.Cases.test_16_worker_restart_completed) ... ok
+test_17_stale_heartbeat (__main__.Cases.test_17_stale_heartbeat) ... ok
+test_18_mount_wait_and_restore (__main__.Cases.test_18_mount_wait_and_restore) ... ok
+test_19_disk_protection (__main__.Cases.test_19_disk_protection) ... ok
+test_20_cleanup_dry_run (__main__.Cases.test_20_cleanup_dry_run) ... ok
+test_21_linux_syntax_and_hashes (__main__.Cases.test_21_linux_syntax_and_hashes) ... ok
+test_22_compatible_export (__main__.Cases.test_22_compatible_export) ... ok
+test_23_interrupted_reservation (__main__.Cases.test_23_interrupted_reservation) ... ok
+test_24_live_heartbeat_timeout_and_cancel (__main__.Cases.test_24_live_heartbeat_timeout_and_cancel) ... ok
+test_25_tool_fault_isolation (__main__.Cases.test_25_tool_fault_isolation) ... ok
+test_26_template_tamper (__main__.Cases.test_26_template_tamper) ... ok
+test_27_stale_instance_request (__main__.Cases.test_27_stale_instance_request) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 10.814s
+
+OK

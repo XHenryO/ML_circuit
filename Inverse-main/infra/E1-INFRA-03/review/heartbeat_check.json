@@ -1,0 +1,56 @@
+{
+  "source": "actual Windows/LINUX HGFS",
+  "state": "PASS",
+  "configured_s": 2,
+  "range_seq": [
+    83,
+    119
+  ],
+  "observed_count": 37,
+  "busy_counts": {
+    "ff81f65ca561491fadfab72d53237350": 3,
+    "4690d8577add4fcda11a0da8f0598100": 3,
+    "fd01da28aa1f4fd48cc2aa0c0f78f80b": 3
+  },
+  "periodic_interval_s": {
+    "n": 28,
+    "mean": 2.1435738126435484,
+    "p95": 2.2144904924032742,
+    "minimum": 2.0983082920429297,
+    "maximum": 2.2225960179930553
+  },
+  "worker_idle_cpu_percent": {
+    "n": 21,
+    "mean": 0.734967431916466,
+    "p95": 0.9790919202291438,
+    "minimum": 0.6437398245588576,
+    "maximum": 0.9911846055333651
+  },
+  "peak_worker_rss_kib": 16328,
+  "read_changed_snapshot_s": {
+    "n": 37,
+    "mean": 0.00033958374547797283,
+    "p95": 0.0005251798778772353,
+    "minimum": 0.00011779973283410072,
+    "maximum": 0.0005504000000655651
+  },
+  "health_wait_s": {
+    "n": 11,
+    "mean": 1.4107896363870664,
+    "p95": 1.8630685003008693,
+    "minimum": 0.7073368998244405,
+    "maximum": 1.914696500170976
+  },
+  "get_job_rpc_s": {
+    "n": 12,
+    "mean": 0.28755051669819903,
+    "p95": 0.3049276599427685,
+    "minimum": 0.20377380028367043,
+    "maximum": 0.3050501998513937
+  },
+  "min_free_mib": {
+    "local": 89171,
+    "tmp": 89171,
+    "share": 15822
+  }
+}

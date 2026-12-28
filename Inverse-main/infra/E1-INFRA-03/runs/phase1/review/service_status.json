@@ -1,0 +1,14 @@
+{
+  "scope": "PHASE_1",
+  "live_check": "NOT_RUN",
+  "heartbeat": null,
+  "backend": null,
+  "worker_instance_id": null,
+  "environment_source": "user_terminal",
+  "os": "CentOS Linux 7",
+  "user_systemd_result": "unknown",
+  "systemd": 219,
+  "linux_python": "3.6.8",
+  "linger": "no",
+  "actual_mode": null
+}

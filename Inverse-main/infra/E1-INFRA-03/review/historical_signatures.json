@@ -1,0 +1,71 @@
+[
+  {
+    "candidate_id": "E1B04A_001_BASE",
+    "source_sample_id": "E1B04A-20261228T101842Z-836aa_E1B04A_001_BASE",
+    "difficulty": "Regular",
+    "params": {
+      "w_finger_m": 1.04e-06,
+      "l_m": 8.199999999999999e-08,
+      "rl_ohm": 168.420248534251,
+      "rs_ohm": 848.7514344324911,
+      "cs_f": 1.7565835610744614e-14,
+      "ibias_a": 0.00011134714466838067,
+      "ind_h": 1.2270914412428872e-09
+    },
+    "input_scs": "1bb6339286298663cfdb3047ad247a07be5e86715f3837fbc3c495abee4b270e",
+    "raw_ac": "80b5bb47d900362dd43ee0d86e8e9f7392e0a9536145571d85a4ef4c20c8c5b5",
+    "raw_dc": "65067a2f8f91ff76d7e657043e71fb22e6db94c726f8b4a4304ada0bae167973",
+    "complex_f64le": "97fdfc15ba9cf08a6cae196128ff06af425edbc1f4d68324cf14449ab44f4bbb",
+    "old_warning_codes": {
+      "SFE-1131": 4,
+      "SPECTRE-8059": 2,
+      "SPECTRE-8282": 2
+    }
+  },
+  {
+    "candidate_id": "E1B04A_005_POS",
+    "source_sample_id": "E1B04A-20261228T101842Z-836aa_E1B04A_005_POS",
+    "difficulty": "Difficult",
+    "params": {
+      "w_finger_m": 2.4100000000000002e-06,
+      "l_m": 3.6e-08,
+      "rl_ohm": 396.3766406713184,
+      "rs_ohm": 425.5470929793019,
+      "cs_f": 2.499831709469342e-14,
+      "ibias_a": 0.0014595103343030059,
+      "ind_h": 1.5704902235312305e-09
+    },
+    "input_scs": "4f0de56ee9ff6c0eecd1f23016db5a72c587ca3dafe4440689fcf6de3ca63d19",
+    "raw_ac": "b457c3214bf6126b2c71f920c440d7312f73183a22f14083c6ed8fc110a85294",
+    "raw_dc": "1dc1b41ce276a5962448bbb2cebbee7973e855ac5796a4652f5be8d395ed0f15",
+    "complex_f64le": "bcb45136579284e9f3817492db76a9eaa0857c3cf807410a49d901c9ef13ed65",
+    "old_warning_codes": {
+      "SFE-1131": 4,
+      "SPECTRE-8059": 2,
+      "SPECTRE-8282": 2
+    }
+  },
+  {
+    "candidate_id": "E1B04A_003_NEG",
+    "source_sample_id": "E1B04A-20261228T101842Z-836aa_E1B04A_003_NEG",
+    "difficulty": "Regular",
+    "params": {
+      "w_finger_m": 3.2e-07,
+      "l_m": 6.000000000000001e-08,
+      "rl_ohm": 78.30376814813704,
+      "rs_ohm": 121.33432039200915,
+      "cs_f": 2.3834370629102653e-14,
+      "ibias_a": 0.00042152889200484527,
+      "ind_h": 3.502203916822169e-10
+    },
+    "input_scs": "c6711817b3cb9a5385278c64ac645483b1c383f6cf39745c66b59ebf30d8800d",
+    "raw_ac": "aa390a06b0ec2c59ad4afe2daf6c34b9f71d70779048264d26aeef41a8fadda1",
+    "raw_dc": "70fc6bb1930206e47374c8ca80649466ff4ccb862224af58e6dd500ad527dd46",
+    "complex_f64le": "029a2ad926b4e4d15043cb1182cb52c73843d172b1bb83957c47b51ba061943f",
+    "old_warning_codes": {
+      "SFE-1131": 4,
+      "SPECTRE-8059": 2,
+      "SPECTRE-8282": 2
+    }
+  }
+]

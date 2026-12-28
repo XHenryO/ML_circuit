@@ -1,0 +1,13 @@
+{
+  "mode": "login",
+  "installation": "PASS",
+  "user_systemd": "unavailable",
+  "linger": "no",
+  "release": "2.0.0-be0183482b9a",
+  "desktop_autostart_after_vm_reboot": "NOT_VERIFIED",
+  "unattended_before_login": "NOT_SUPPORTED_IN_LOGIN_MODE",
+  "boot_worker": null,
+  "service_restart": "PASS",
+  "terminal_closed_same_instance": "PASS",
+  "basis": "Linux output supplied by user and Windows sequence/instance and ledger verification"
+}

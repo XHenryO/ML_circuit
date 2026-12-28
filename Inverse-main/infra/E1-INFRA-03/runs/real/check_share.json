@@ -1,0 +1,289 @@
+{
+  "label": "share",
+  "observed_at": "2026-12-28T14:17:24.587909+00:00",
+  "health": {
+    "allocated": 3,
+    "code_sha256": "be0183482b9a8d2d9109e1c72d2b1abbebb157302120abb423219d06dadfa9fc",
+    "current_experiment": null,
+    "current_job": null,
+    "disk_warning": true,
+    "environment": {
+      "backend": "spectre",
+      "license_checked": false,
+      "ocean": true,
+      "pdk_readable": true,
+      "ready": true,
+      "spectre": true,
+      "templates_verified": true
+    },
+    "experiments": 2,
+    "interval_s": 2,
+    "job_elapsed_s": 0,
+    "last_failure": null,
+    "last_success": "2026-12-28T14:14:35.363288Z",
+    "limits": {
+      "lifetime_experiments": 2,
+      "lifetime_simulations": 3,
+      "max_per_experiment": 2
+    },
+    "local_free_mib": 89172,
+    "max_rss_kib": 15268,
+    "protocol_version": 2,
+    "queue_length": 0,
+    "reason": null,
+    "remaining_budget": null,
+    "sequence": 22,
+    "service_id": "9eac9a83dab44b1e95744d9db158df14",
+    "share_free_mib": 15827,
+    "started": 3,
+    "started_at": "2026-12-28T14:16:25.200271Z",
+    "state": "IDLE",
+    "tmp_free_mib": 89172,
+    "unresolved": 0,
+    "uptime_s": 59.754903079010546,
+    "version": "2.0.0",
+    "worker_cpu_percent": 0.8159494879185925,
+    "worker_instance_id": "ac8666beba3b46d6938fcb66d9c9a543",
+    "online": true,
+    "query_s": 1.3110722000710666
+  },
+  "instance_changed_from_jobs": true,
+  "experiments": {
+    "E1_INFRA_03_A": {
+      "accepted_count": 0,
+      "available_to_submit": 0,
+      "cancelled_count": 0,
+      "completed_count": 2,
+      "created_at": "2026-12-28T14:14:15.807142Z",
+      "experiment_id": "E1_INFRA_03_A",
+      "failed_count": 0,
+      "max_simulations": 2,
+      "remaining_budget": 0,
+      "run_id": "7e004b9059a746fdb32133706a8ddf37",
+      "running_count": 0,
+      "started_count": 2,
+      "status": "EXHAUSTED",
+      "submitted_count": 2,
+      "topology": "CTLE-IND",
+      "unresolved_count": 0
+    },
+    "E1_INFRA_03_B": {
+      "accepted_count": 0,
+      "available_to_submit": 0,
+      "cancelled_count": 0,
+      "completed_count": 1,
+      "created_at": "2026-12-28T14:14:29.841235Z",
+      "experiment_id": "E1_INFRA_03_B",
+      "failed_count": 0,
+      "max_simulations": 1,
+      "remaining_budget": 0,
+      "run_id": "f668dd8c152f423296895d75eb1e880a",
+      "running_count": 0,
+      "started_count": 1,
+      "status": "EXHAUSTED",
+      "submitted_count": 1,
+      "topology": "CTLE-IND",
+      "unresolved_count": 0
+    }
+  },
+  "jobs": {
+    "ff81f65ca561491fadfab72d53237350": {
+      "candidate_id": "E1B04A_001_BASE",
+      "experiment_id": "E1_INFRA_03_A",
+      "run_id": "7e004b9059a746fdb32133706a8ddf37",
+      "original_worker": "aa74c503c3cf4df9a36a65f8a7eb045e",
+      "status": "SUCCEEDED",
+      "events": [
+        {
+          "stamp": "2026-12-28T14:14:16.359058Z",
+          "state": "PENDING"
+        },
+        {
+          "stamp": "2026-12-28T14:14:16.359165Z",
+          "state": "ACCEPTED"
+        },
+        {
+          "stamp": "2026-12-28T14:14:16.364350Z",
+          "state": "RUNNING"
+        },
+        {
+          "stamp": "2026-12-28T14:14:21.562838Z",
+          "state": "SUCCEEDED"
+        }
+      ],
+      "points": 1201,
+      "acknowledged": true,
+      "sha256": {
+        "ac.tsv": "80b5bb47d900362dd43ee0d86e8e9f7392e0a9536145571d85a4ef4c20c8c5b5",
+        "dc.tsv": "65067a2f8f91ff76d7e657043e71fb22e6db94c726f8b4a4304ada0bae167973",
+        "response.csv": "fe34ed8b9872705dd74083782a15640e26b918febfa6aa95a83ecbda3a43e722"
+      },
+      "original_receipt_match": true
+    },
+    "4690d8577add4fcda11a0da8f0598100": {
+      "candidate_id": "E1B04A_005_POS",
+      "experiment_id": "E1_INFRA_03_A",
+      "run_id": "7e004b9059a746fdb32133706a8ddf37",
+      "original_worker": "aa74c503c3cf4df9a36a65f8a7eb045e",
+      "status": "SUCCEEDED",
+      "events": [
+        {
+          "stamp": "2026-12-28T14:14:22.695124Z",
+          "state": "PENDING"
+        },
+        {
+          "stamp": "2026-12-28T14:14:22.695193Z",
+          "state": "ACCEPTED"
+        },
+        {
+          "stamp": "2026-12-28T14:14:22.699560Z",
+          "state": "RUNNING"
+        },
+        {
+          "stamp": "2026-12-28T14:14:27.367127Z",
+          "state": "SUCCEEDED"
+        }
+      ],
+      "points": 1201,
+      "acknowledged": true,
+      "sha256": {
+        "ac.tsv": "b457c3214bf6126b2c71f920c440d7312f73183a22f14083c6ed8fc110a85294",
+        "dc.tsv": "1dc1b41ce276a5962448bbb2cebbee7973e855ac5796a4652f5be8d395ed0f15",
+        "response.csv": "5a364feb4eb362270400a430e6522c6e17cf69da6ed4c8ddd691b4979a43b32d"
+      },
+      "original_receipt_match": true
+    },
+    "fd01da28aa1f4fd48cc2aa0c0f78f80b": {
+      "candidate_id": "E1B04A_003_NEG",
+      "experiment_id": "E1_INFRA_03_B",
+      "run_id": "f668dd8c152f423296895d75eb1e880a",
+      "original_worker": "aa74c503c3cf4df9a36a65f8a7eb045e",
+      "status": "SUCCEEDED",
+      "events": [
+        {
+          "stamp": "2026-12-28T14:14:30.394589Z",
+          "state": "PENDING"
+        },
+        {
+          "stamp": "2026-12-28T14:14:30.394657Z",
+          "state": "ACCEPTED"
+        },
+        {
+          "stamp": "2026-12-28T14:14:30.403872Z",
+          "state": "RUNNING"
+        },
+        {
+          "stamp": "2026-12-28T14:14:35.363576Z",
+          "state": "SUCCEEDED"
+        }
+      ],
+      "points": 1201,
+      "acknowledged": true,
+      "sha256": {
+        "ac.tsv": "aa390a06b0ec2c59ad4afe2daf6c34b9f71d70779048264d26aeef41a8fadda1",
+        "dc.tsv": "70fc6bb1930206e47374c8ca80649466ff4ccb862224af58e6dd500ad527dd46",
+        "response.csv": "584d3be45cd0418ce0d2c7abdbd525ea909b5849833ab8fd71f9f402192f256d"
+      },
+      "original_receipt_match": true
+    }
+  },
+  "rpc_s": [
+    {
+      "op": "probe",
+      "seconds": 0.20328030036762357
+    },
+    {
+      "op": "get_experiment",
+      "seconds": 0.30293660005554557
+    },
+    {
+      "op": "list_jobs",
+      "seconds": 0.30434260005131364
+    },
+    {
+      "op": "get_job",
+      "seconds": 0.30429059965536
+    },
+    {
+      "op": "get_job",
+      "seconds": 0.2040364001877606
+    },
+    {
+      "op": "get_experiment",
+      "seconds": 0.3033378003165126
+    },
+    {
+      "op": "list_jobs",
+      "seconds": 0.30461980029940605
+    },
+    {
+      "op": "get_job",
+      "seconds": 0.20377380028367043
+    },
+    {
+      "op": "cleanup_status",
+      "seconds": 0.3036314002238214
+    }
+  ],
+  "operator": "Windows read only",
+  "probe": {
+    "backend": "spectre",
+    "license_checked": false,
+    "ocean": true,
+    "pdk_readable": true,
+    "ready": true,
+    "reason": null,
+    "service_id": "9eac9a83dab44b1e95744d9db158df14",
+    "spectre": true,
+    "templates_verified": true
+  },
+  "cleanup": [],
+  "after": {
+    "allocated": 3,
+    "code_sha256": "be0183482b9a8d2d9109e1c72d2b1abbebb157302120abb423219d06dadfa9fc",
+    "current_experiment": null,
+    "current_job": null,
+    "disk_warning": true,
+    "environment": {
+      "backend": "spectre",
+      "license_checked": false,
+      "ocean": true,
+      "pdk_readable": true,
+      "ready": true,
+      "spectre": true,
+      "templates_verified": true
+    },
+    "experiments": 2,
+    "interval_s": 2,
+    "job_elapsed_s": 0,
+    "last_failure": null,
+    "last_success": "2026-12-28T14:14:35.363288Z",
+    "limits": {
+      "lifetime_experiments": 2,
+      "lifetime_simulations": 3,
+      "max_per_experiment": 2
+    },
+    "local_free_mib": 89172,
+    "max_rss_kib": 15536,
+    "protocol_version": 2,
+    "queue_length": 0,
+    "reason": null,
+    "remaining_budget": null,
+    "sequence": 24,
+    "service_id": "9eac9a83dab44b1e95744d9db158df14",
+    "share_free_mib": 15827,
+    "started": 3,
+    "started_at": "2026-12-28T14:16:25.200271Z",
+    "state": "IDLE",
+    "tmp_free_mib": 89172,
+    "unresolved": 0,
+    "uptime_s": 64.10597824299475,
+    "version": "2.0.0",
+    "worker_cpu_percent": 0.7397609965141445,
+    "worker_instance_id": "ac8666beba3b46d6938fcb66d9c9a543",
+    "online": true,
+    "query_s": 1.914696500170976
+  },
+  "status": "PASS",
+  "wall_s": 5.676247700117528
+}

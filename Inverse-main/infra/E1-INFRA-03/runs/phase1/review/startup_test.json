@@ -1,0 +1,9 @@
+{
+  "linux_installation": "NOT_RUN",
+  "user_manager": "NOT_RUN",
+  "desktop_login": "NOT_RUN",
+  "terminal_closed": "NOT_RUN",
+  "vm_boot": "NOT_RUN",
+  "bash_syntax": "PASS",
+  "windows_python_368": "PASS"
+}

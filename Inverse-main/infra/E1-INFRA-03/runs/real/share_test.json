@@ -1,0 +1,242 @@
+{
+  "method": "HGFS service marker temporarily absent; filesystem remained mounted",
+  "started_utc": "2026-12-28T14:17:02.8628232Z",
+  "restored_s": 12.1006545,
+  "matched_sha256": "260E504D0E4537BD090898603611939369B76639CDFFDF97FD5548B995769D0A",
+  "observations": [
+    {
+      "s": 0.0044135,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 1.0236481,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 2.0321901,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 3.0349015,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 4.0439526,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 5.049118,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 6.0649981,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 7.0711969,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 8.0732968,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 9.0871608,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 10.0900651,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 11.0965139,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 12.0984486,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": false
+    },
+    {
+      "s": 12.7138562,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 13.3361067,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 13.9395598,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 14.5563048,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 15.1609657,
+      "seq": 18,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 15.7767351,
+      "seq": 19,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 16.3841867,
+      "seq": 19,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 16.995089,
+      "seq": 19,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 17.5973826,
+      "seq": 20,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 18.2112503,
+      "seq": 20,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 18.8243936,
+      "seq": 20,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 19.4369786,
+      "seq": 20,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    },
+    {
+      "s": 20.0490575,
+      "seq": 21,
+      "instance": "ac8666beba3b46d6938fcb66d9c9a543",
+      "state": "IDLE",
+      "started": 3,
+      "mount_directory": true,
+      "marker_present": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[Unit]
+Description=CTLE Spectre serial user worker
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/ctle-spectre
+ExecStart=/bin/bash %h/.local/share/ctle-spectre/current/control.sh worker
+Restart=on-failure
+RestartSec=15s
+StartLimitInterval=300
+StartLimitBurst=4
+KillMode=mixed
+TimeoutStopSec=1600s
+UMask=0077
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,28 @@
+{
+  "client_reopen": "PASS",
+  "close_terminal": "PASS",
+  "idle_restart": "PASS",
+  "mode": "login",
+  "original_instance": "aa74c503c3cf4df9a36a65f8a7eb045e",
+  "restart_instance": "ac8666beba3b46d6938fcb66d9c9a543",
+  "observed_offline_to_idle_s": 0.36215149983763695,
+  "observer_poll_s": 0.12,
+  "restart_shell_real_s": null,
+  "service_id": "9eac9a83dab44b1e95744d9db158df14",
+  "starts_before_restart": 3,
+  "starts_after_restart": 3,
+  "job_replays": 0,
+  "exhausted_budgets_preserved": true,
+  "all_three_preexisting_results_unchanged": true,
+  "share_marker_recovery": "PASS",
+  "marker_removed_s": 12.1006545,
+  "marker_restored_to_new_heartbeat_s": 3.6760806000000006,
+  "hgfs_forced_unmount": "NOT_RUN",
+  "process_crash": "OFFLINE_TEST_ONLY",
+  "checks": [
+    "terminal",
+    "restart",
+    "share",
+    "final"
+  ]
+}

@@ -1,0 +1,10 @@
+scope,metric,rank,candidate_uid,frequency_hz,error_or_rmse,sse_fraction,rmse_without,change_if_removed,flagged
+sample,gain_db,1,E1B04A_001_BASE,,0.0,,0.0,0.0,False
+sample,gain_db,2,E1B04A_005_POS,,0.0,,0.0,0.0,False
+sample,gain_db,3,E1B04A_003_NEG,,0.0,,0.0,0.0,False
+sample,phase_deg,1,E1B04A_005_POS,,5.279189269234925e-16,0.5507238762914901,3.371645854098212e-16,-7.354955228743617e-17,False
+sample,phase_deg,2,E1B04A_001_BASE,,4.0605994262434927e-16,0.3258214995488471,4.1302156826799925e-16,2.3074305707419016e-18,False
+sample,phase_deg,3,E1B04A_003_NEG,,2.499504717040224e-16,0.12345462415966274,4.709474866734834e-16,6.023334897622601e-17,False
+sample,complex,1,E1B04A_001_BASE,,0.0,,0.0,0.0,False
+sample,complex,2,E1B04A_005_POS,,0.0,,0.0,0.0,False
+sample,complex,3,E1B04A_003_NEG,,0.0,,0.0,0.0,False

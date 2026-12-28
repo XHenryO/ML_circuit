@@ -1,0 +1,12 @@
+{
+  "live": "NOT_RUN",
+  "configured_s": 2,
+  "measured_linux_s": null,
+  "offline_passed": [
+    17,
+    18,
+    24,
+    29
+  ],
+  "time_source": "local monotonic + worker instance + sequence"
+}

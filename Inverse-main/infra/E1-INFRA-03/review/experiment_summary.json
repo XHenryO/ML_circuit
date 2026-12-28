@@ -1,0 +1,72 @@
+{
+  "experiment_id": "E1-INFRA-03",
+  "phase": 3,
+  "status": "PARTIAL PASS",
+  "code": "PASS",
+  "windows_offline": "PASS",
+  "release_sha256": "be0183482b9a8d2d9109e1c72d2b1abbebb157302120abb423219d06dadfa9fc",
+  "worker_version": "2.0.0",
+  "installer_sha256": "8e75df2f38591821fe30f97ae49c5f7d2c3e7971a8a34023ea8dce4eedb24743",
+  "prior_integrity_checked": {
+    "E1-INFRA-01": 82,
+    "E1-INFRA-02": 458
+  },
+  "input_inventory_entries": 715,
+  "offline": {
+    "cases": 33,
+    "final_passed": 33,
+    "final_failed": 0,
+    "final_skipped": 0,
+    "rounds_s": [
+      12.351,
+      12.625,
+      12.694
+    ],
+    "first_build": {
+      "passed": 25,
+      "failed_or_error": 2,
+      "fixed": true
+    },
+    "windows_embedded_python_368": "PASS"
+  },
+  "archived_inputs_only": {
+    "decks_exact": 24,
+    "parameters_exact": 168,
+    "ac_exact": 28824,
+    "op_exact": 720
+  },
+  "linux_installation": "PASS",
+  "cross_system": "PASS",
+  "live_consistency": "PASS",
+  "terminal_close": "PASS",
+  "service_restart": "PASS",
+  "vm_restart": "NOT_VERIFIED",
+  "real_starts": 3,
+  "limit": 3,
+  "pending": "verification of VM reboot and desktop autostart",
+  "scope": "CTLE-IND, login-mode service in user's desktop session",
+  "real_succeeded": 3,
+  "remaining_A": 0,
+  "remaining_B": 0,
+  "shared_directory_marker_recovery": "PASS",
+  "real_unmount": "NOT_RUN",
+  "headless_boot": "NOT_SUPPORTED_IN_LOGIN_MODE",
+  "exact": {
+    "parameters": 21,
+    "decks": 3,
+    "complex": 3603,
+    "op_including_power": 90,
+    "raw_file_pairs": 3,
+    "unique_matches": 3
+  },
+  "warning_codes": {
+    "SFE-1131": 12,
+    "SPECTRE-8059": 6,
+    "SPECTRE-8282": 6
+  },
+  "numeric_op_pass": 3,
+  "electrical_feasibility": "NOT_ASSESSED",
+  "mean_wall_s": 5.777236499978851,
+  "previous_mean_wall_s": 5.192069799988531,
+  "last_verified_heartbeat": "eb38cdca11b04bb9a08e938616e704a5"
+}

@@ -1,0 +1,47 @@
+{
+  "experiment_id": "E1-INFRA-03",
+  "phase": 1,
+  "status": "PARTIAL PASS",
+  "code": "PASS",
+  "windows_offline": "PASS",
+  "release_sha256": "be0183482b9a8d2d9109e1c72d2b1abbebb157302120abb423219d06dadfa9fc",
+  "worker_version": "2.0.0",
+  "installer_sha256": "8e75df2f38591821fe30f97ae49c5f7d2c3e7971a8a34023ea8dce4eedb24743",
+  "prior_integrity_checked": {
+    "E1-INFRA-01": 82,
+    "E1-INFRA-02": 458
+  },
+  "input_inventory_entries": 715,
+  "offline": {
+    "cases": 33,
+    "final_passed": 33,
+    "final_failed": 0,
+    "final_skipped": 0,
+    "rounds_s": [
+      12.351,
+      12.625,
+      12.694
+    ],
+    "first_build": {
+      "passed": 25,
+      "failed_or_error": 2,
+      "fixed": true
+    },
+    "windows_embedded_python_368": "PASS"
+  },
+  "archived_inputs_only": {
+    "decks_exact": 24,
+    "parameters_exact": 168,
+    "ac_exact": 28824,
+    "op_exact": 720
+  },
+  "linux_installation": "NOT_RUN",
+  "cross_system": "NOT_RUN",
+  "live_consistency": "NOT_RUN",
+  "terminal_close": "NOT_RUN",
+  "service_restart": "NOT_RUN",
+  "vm_restart": "NOT_RUN",
+  "real_starts": 0,
+  "limit": 3,
+  "pending": "manual install and user confirmation"
+}

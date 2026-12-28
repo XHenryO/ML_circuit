@@ -1,0 +1,15 @@
+{
+  "max_per_experiment": 2,
+  "lifetime_simulations": 3,
+  "lifetime_experiments": 2,
+  "heartbeat_s": 2,
+  "poll_s": 0.25,
+  "share_retry_s": 5,
+  "free_min_mib": 2048,
+  "free_warn_mib": 8192,
+  "share_min_mib": 2048,
+  "share_warn_mib": 20480,
+  "cleanup_dry_run": true,
+  "success_keep_hours": 72,
+  "failure_keep_hours": 720
+}
