@@ -1,0 +1,146 @@
+{
+  "SD-CTLE": {
+    "run_id": "mc_20261227T160758_297245Z_SD-CTLE_A4_s42",
+    "sha256": "e1ee0276df05ecb6118ae9b3ff30a8f7fecf2c45ad79b3700f9d57d48b57fec4",
+    "epoch": 7,
+    "version": "V2",
+    "architecture": "C8",
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a"
+    ],
+    "si_units": [
+      "m",
+      "m",
+      "ohm",
+      "ohm",
+      "F",
+      "A"
+    ],
+    "n": 68,
+    "origin": "SD-CTLE/coefficients.json",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "engine": {
+      "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+    }
+  },
+  "CTLE-IND": {
+    "run_id": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+    "sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+    "epoch": 3,
+    "version": "V2",
+    "architecture": "C6",
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "ind_h"
+    ],
+    "si_units": [
+      "m",
+      "m",
+      "ohm",
+      "ohm",
+      "F",
+      "A",
+      "H"
+    ],
+    "n": 91,
+    "origin": "CTLE-IND/coefficients.json",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "engine": {
+      "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+    }
+  },
+  "CTLE-RC": {
+    "run_id": "mc_20261227T160758_297245Z_CTLE-RC_A4_s42",
+    "sha256": "c9c8605c671993daf829223b28254ed0c143155f23261b43f8f47149d266d2a4",
+    "epoch": 5,
+    "version": "V2",
+    "architecture": "C6",
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "rlf_ohm",
+      "clf_f"
+    ],
+    "si_units": [
+      "m",
+      "m",
+      "ohm",
+      "ohm",
+      "F",
+      "A",
+      "ohm",
+      "F"
+    ],
+    "n": 91,
+    "origin": "CTLE-RC/coefficients.json",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "engine": {
+      "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+    }
+  },
+  "CTLE-Path": {
+    "run_id": "mc_20261227T160758_297245Z_CTLE-Path_A4_s42",
+    "sha256": "600dced0a673026c1200194ca74c17b53cb6f73b8e786de7d57789f0cb8a4f91",
+    "epoch": 5,
+    "version": "V2",
+    "architecture": "C6",
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "ws_finger_m",
+      "ls_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "rmul_ohm",
+      "cmul_f",
+      "ibiass_a"
+    ],
+    "si_units": [
+      "m",
+      "m",
+      "m",
+      "m",
+      "ohm",
+      "ohm",
+      "F",
+      "A",
+      "ohm",
+      "F",
+      "A"
+    ],
+    "n": 168,
+    "origin": "CTLE-Path/coefficients.json",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "engine": {
+      "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "run": "E1B03-20261228T073544582710Z-6eb72",
+  "profile": "formal",
+  "stage": "fine",
+  "start": "20261228T074745.386869Z",
+  "signatures": {
+    "fine.py": "150be3fae344738ec97d3b31b788d01de5b04ce54c3ff9e0d4216edebeb4303e",
+    "matrix.py": "52a40f496e84a6a4e4686862ccf6b44f4e20790571a84b1f78bf0384f00cd676"
+  },
+  "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal fine --run E1B03-20261228T073544582710Z-6eb72",
+  "status": "completed",
+  "end": "20261228T074901.350415Z",
+  "elapsed": 75.96319400006905,
+  "peak_mib": 2111.9765625
+}

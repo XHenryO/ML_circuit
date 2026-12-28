@@ -1,0 +1,9 @@
+20261228T074058.922779Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b03\manage.py", line 75, in main
+    mod.execute(path,smoke)
+    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b03\rank.py", line 105, in execute
+    sps.append(dict(scope=t,fc=fc,s=s,version=v,K=k,**hits(x,y,d.topology.values),**select_stat(x,y,min(k,len(y)))))
+               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'ref_ties'
+

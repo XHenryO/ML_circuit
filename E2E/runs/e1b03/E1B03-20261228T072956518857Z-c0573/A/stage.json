@@ -1,0 +1,14 @@
+{
+  "run": "E1B03-20261228T072956518857Z-c0573",
+  "profile": "formal",
+  "stage": "A",
+  "start": "20261228T072957.349626Z",
+  "signatures": {
+    "mathcheck.py": "07f9311fb6a8c1d39c1a1629293058414dd590a6d8a1fce6979768d652b9eb8d"
+  },
+  "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal A",
+  "status": "completed",
+  "end": "20261228T073029.098118Z",
+  "elapsed": 31.748121100012213,
+  "peak_mib": 1212.43359375
+}

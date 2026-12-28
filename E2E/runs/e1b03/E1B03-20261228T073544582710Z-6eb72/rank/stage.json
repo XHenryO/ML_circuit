@@ -1,0 +1,14 @@
+{
+  "run": "E1B03-20261228T073544582710Z-6eb72",
+  "profile": "formal",
+  "stage": "rank",
+  "start": "20261228T074736.470814Z",
+  "signatures": {
+    "rank.py": "cfeb0fbd04271ee7480965be7895c82b555218a2aaa04cebcf9b72f74fcfb2b7"
+  },
+  "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal rank --run E1B03-20261228T073544582710Z-6eb72",
+  "status": "completed",
+  "end": "20261228T074742.473840Z",
+  "elapsed": 6.002641699742526,
+  "peak_mib": 239.63671875
+}

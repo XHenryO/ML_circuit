@@ -1,0 +1,14 @@
+{
+  "run": "E1B03-20261228T073544582710Z-6eb72",
+  "profile": "formal",
+  "stage": "B",
+  "start": "20261228T073628.924758Z",
+  "signatures": {
+    "matrix.py": "52a40f496e84a6a4e4686862ccf6b44f4e20790571a84b1f78bf0384f00cd676"
+  },
+  "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal B --run E1B03-20261228T073544582710Z-6eb72",
+  "status": "completed",
+  "end": "20261228T074658.838671Z",
+  "elapsed": 629.9135500001721,
+  "peak_mib": 2683.734375
+}

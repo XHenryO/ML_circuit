@@ -1,0 +1,14 @@
+{
+  "run": "E1B03-20261228T072945368587Z-bd12a",
+  "profile": "smoke",
+  "stage": "A",
+  "start": "20261228T072946.274583Z",
+  "signatures": {
+    "mathcheck.py": "07f9311fb6a8c1d39c1a1629293058414dd590a6d8a1fce6979768d652b9eb8d"
+  },
+  "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py smoke A",
+  "status": "completed",
+  "end": "20261228T072948.145414Z",
+  "elapsed": 1.870290799997747,
+  "peak_mib": 1088.74609375
+}

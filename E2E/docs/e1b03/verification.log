@@ -1,0 +1,8 @@
+UTC 2026-12-28T08:05:45.9247469Z python e1b03.py verify --run E1B03-20261228T073544582710Z-6eb72
+E1B03-20261228T073544582710Z-6eb72
+PASS 100 signatures 48000 main 414 128 SPS 300 MSE rankings 11700 Top-K 17280 gradient rows
+verified E1B03-20261228T073544582710Z-6eb72
+& $py -m pytest -q --tb=short --deselect=tests/test_link.py::test_checks --deselect=tests/test_link.py::test_learning_and_label_independence --deselect=tests/test_storage.py::test_repeat_replay_and_corruption
+............................................                             [100%]
+44 passed, 3 deselected in 5.01s
+UTC 2026-12-28T08:06:07.1290216Z

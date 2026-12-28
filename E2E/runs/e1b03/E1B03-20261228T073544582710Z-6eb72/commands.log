@@ -1,0 +1,7 @@
+20261228T073546.117723Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b03.py formal A --parent E1B03-20261228T072956518857Z-c0573
+20261228T073628.924758Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b03.py formal B --run E1B03-20261228T073544582710Z-6eb72
+20261228T074702.221260Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b03.py formal stats --run E1B03-20261228T073544582710Z-6eb72
+20261228T074736.470814Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b03.py formal rank --run E1B03-20261228T073544582710Z-6eb72
+20261228T074745.386869Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b03.py formal fine --run E1B03-20261228T073544582710Z-6eb72
+20261228T074948.740167Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b03.py formal C --run E1B03-20261228T073544582710Z-6eb72
+20261228T080434.607706Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b03.py review --run E1B03-20261228T073544582710Z-6eb72

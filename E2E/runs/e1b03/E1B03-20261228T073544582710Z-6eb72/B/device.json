@@ -1,0 +1,6 @@
+{
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "rows": 48000,
+  "gpu_peak_mib": 586.125
+}

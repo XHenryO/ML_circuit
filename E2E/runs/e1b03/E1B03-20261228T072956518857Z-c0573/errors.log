@@ -1,0 +1,1 @@
+B interrupted by operator after memory pressure (available RAM below 0.5 GiB). Preserve partial results, restart under new ID with bounded staging buffers.

@@ -1,0 +1,14 @@
+{
+  "run": "E1B03-20261228T072945368587Z-bd12a",
+  "profile": "smoke",
+  "stage": "B",
+  "start": "20261228T073319.263479Z",
+  "signatures": {
+    "matrix.py": "602eb3391be016475ab0c37a15b77e0e9b2a99cecf35e672b86f6ddd2de38301"
+  },
+  "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py smoke B --run E1B03-20261228T072945368587Z-bd12a",
+  "status": "completed",
+  "end": "20261228T073329.725889Z",
+  "elapsed": 10.462096699979156,
+  "peak_mib": 6375.68359375
+}

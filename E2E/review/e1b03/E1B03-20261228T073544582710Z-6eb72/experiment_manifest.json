@@ -1,0 +1,321 @@
+{
+  "id": "E1B03-20261228T073544582710Z-6eb72",
+  "profile": "formal",
+  "parent": "E1B03-20261228T072956518857Z-c0573",
+  "start": "20261228T073544.598824Z",
+  "config": {
+    "experiment": "E1-B-03",
+    "revision": 1,
+    "baseline": "PAM56-27e24c1e7690a1f3",
+    "oldA": "A-20261228T015103Z-a490fe",
+    "oldB": "B-20261228T015610Z-49e98d",
+    "model": "mc_20261227T160758_297245Z",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "api": "4c033b2566ab9238853e4f64df6615d2074df1c73a0f5029fac91db82d85704e",
+    "old_sha": [
+      "441575b8cdb97235b9efb314300dac97dbd80e527bd74fc0f975a1d75b8e84a3",
+      "cadd0d984e054f2a884d12f773f4eee4681267d4f4a6eb62e9a9cc7d3aeb969b"
+    ],
+    "mc_sha": "c0255ac7892e1ccf85af67e95431a8dd7773ebfe53b6f8e2883d1c0fbf2fc985",
+    "expected": {
+      "SD-CTLE": [
+        7,
+        "e1ee0276df05",
+        381
+      ],
+      "CTLE-IND": [
+        3,
+        "612ea21b98f0",
+        340
+      ],
+      "CTLE-RC": [
+        5,
+        "c9c8605c6719",
+        366
+      ],
+      "CTLE-Path": [
+        5,
+        "600dced0a673",
+        385
+      ]
+    },
+    "sps": {
+      "42": [
+        8,
+        16,
+        32,
+        64
+      ],
+      "43": [
+        8,
+        64
+      ],
+      "44": [
+        8,
+        64
+      ]
+    },
+    "primary": 64,
+    "profile": "R3 independent; cal MSE vs P3 test",
+    "selection": [
+      1,
+      5,
+      10,
+      20,
+      "1%",
+      "5%"
+    ],
+    "bootstrap": 10000,
+    "random": 32026,
+    "step": [
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "tol": 1e-08,
+    "floor": 1e-11,
+    "grad_rel": 0.0001,
+    "historical": [
+      "IND_4B_001662",
+      "IND_4A_000383",
+      "SD_4A_000354",
+      "IND_4A_000467",
+      "IND_4B_001841",
+      "IND_4B_001346",
+      "MP_4A_000653",
+      "MP_4B_001097",
+      "MP_4B_002058",
+      "MP_4B_000626"
+    ]
+  },
+  "communication": {
+    "version": "e1b02-1.0",
+    "model_version": "Model C V1 / Magnitude-supervised frozen baseline",
+    "source": "demo-Fitting/experiments/E1-B-01/runs/run_20261227T142710_073828Z",
+    "measurement_sha256": "1b56acb5998388158b84e4917da8eacf3489781a913cc176a887e5ceb7efdf72",
+    "generator": "iid-periodic-501-v1",
+    "channel": "E1-A-01 Butterworth2",
+    "adapter": "V1-ascending-full_d-1",
+    "receiver": "affine-E1A01-periodic-v1",
+    "metrics": "q01-99-grid-v1",
+    "rate": 56000000000,
+    "bits_per_ui": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "channels": [
+      10,
+      20,
+      40
+    ],
+    "sps": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "length": [
+      4096,
+      16384
+    ],
+    "guard": 80,
+    "period": [
+      5120,
+      18432
+    ],
+    "noise": false,
+    "isi": [
+      24,
+      48,
+      256,
+      4096
+    ],
+    "tail": [
+      32,
+      64,
+      80,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768
+    ],
+    "taper": [
+      80,
+      100
+    ],
+    "dtype": "float64/complex128",
+    "limit": 1e-08,
+    "gradient": {
+      "absolute": 1e-08,
+      "scaled": 0.0001
+    },
+    "near_zero": 1e-11,
+    "delay_ui": 0.002,
+    "eh": 0.02,
+    "ew": 0.02,
+    "isi_abs": 0.001,
+    "decision": 0.01
+  },
+  "head": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "pinned": {
+    "configs/e1b03/formal.json": "3dd021759c43cb6c4d1fd2efb2cf460d350dca7c8c43695a82d74b7f56a84865",
+    "docs/e1b03/protocol.md": "090e136b051dcf3c020e5bcf12517c58c6bb757a7563a685db2807fa226bd9d4",
+    "docs/e1b03/inputs.json": "bbec782cdf096994d8d3ecc3f03d5b953b5159f961ed52f6484fee2f7343681f",
+    "docs/e1b03/uid_audit.csv": "5985317b0f9293791ef31c8a3e2ea12d4ff2cb48fb493b09b223ab2f28648dd6",
+    "docs/e1b03/model_registry.json": "02a3568388d4a65388573645ba1a401c14f9b38685d2e95c15606eb544a7beff",
+    "docs/e1b03/input_audit.md": "0441b8268f7068e4c6c756773a4ee89300fd046965149c6eeb1ab0e1bd59307f",
+    "e1b03.py": "510b09390930d97ddaee5885ede672f9efcf5ba81eb113683945d2d0054a21df",
+    "src/e2e/e1b03/manage.py": "6eeaf8c5b0cd1aaf56b7440a7e273e7769df35d3f250c365b800da9e3d50abdc",
+    "src/e2e/e1b03/common.py": "f84a5c0cb5ff41629f9cc925a369700130fe172a39fdc53ee1f3a5f69fda07a0",
+    "src/e2e/e1b03/v2.py": "836f7cbade2270429f3392369fc695727b0e004144f1cc5fb4af0e99d0fa2610",
+    "src/e2e/physical/audit.py": "381448c0193789157efb390602d15f49f9dc865953a6ebea351721dd517fb216",
+    "src/e2e/physical/base.py": "1be5656dedeb7fbb5622981d30a807dbaffa3fd3e94928b4e772e9c3e7f63ded",
+    "src/e2e/physical/benchmark.py": "13bd4c0f1377d82f24f53a221e9ea8faea2e41b28e8c3565d3c08152567ec775",
+    "src/e2e/physical/cases.py": "0dfc5be18e3ee801403b39cd3b77636c5420fe9bf8ff657d94b75bfc6316a2a0",
+    "src/e2e/physical/plots.py": "0a41212226ac0871b756b387eef8d469b2b43f94791ccf5112a07b472ba4c5b4",
+    "src/e2e/physical/publish.py": "5b47b7a3776d398d314b5186e41aa6947865002141b0e7e4a7f6a0226f080066",
+    "src/e2e/physical/reference.py": "0f868bc3c4a283fbaa97ef1e255d69311525410b448041111bd5b28d3b633a74",
+    "src/e2e/physical/refine.py": "38f5cac6c2fb21d192a9d13cb3b973bbdebf05499f731e8af88febdcbbbf5ba3",
+    "src/e2e/physical/report_a.py": "a6fea55554defca059c7a2640d5f4a6245fc4b34c16e29eba885010fac32bd34",
+    "src/e2e/physical/report_b.py": "9d4aa79131c583d4da97b83a0ea57b4dc6859cf2f8010c3f5cb3ee4a67cdc5aa",
+    "src/e2e/physical/rx.py": "b14b019ed55ea6cadfa231a9d4225978bf516c04c7dfe25e92cb84409b1587b1",
+    "src/e2e/physical/stage_a.py": "92d7925be9c56291124eab04fada53da94b8e39257293b3d4694d959b2614328",
+    "src/e2e/physical/stage_b.py": "68687f32d2e821553c8bfdc8f1bbd7d63b614b09abafbcfbdbf07634da069566",
+    "src/e2e/physical/store.py": "dfa60bbcfd6eeaf630330e5c0f955118d121cbf26a4754964efda6877e1137a4",
+    "src/e2e/physical/study.py": "e0ffb7f1a9fbaaf984b5e71c1929b31a8460d55d9ca4083b9e3079ca6bbcd7dc",
+    "src/e2e/physical/text_b.py": "557088183c5d4e183418595eeb6cf27e814cd845fabe687d91a3ef4781a29158",
+    "src/e2e/physical/__init__.py": "c8127ea792a3525c8d70d5298108291807aedafb40804372b2fc33fa4a284936",
+    "src/e2e/cascade/analysis.py": "ac5445216571edf516e7f6a871e13ede5da6e80b68df624398baf81d16df02d0",
+    "src/e2e/cascade/audit.py": "bc3a18098f0a680b4de7313d1e50332cdc337a422c6602bf150f1c11cdaad540",
+    "src/e2e/cascade/costs.py": "bf916d51ea0eb31852bad03016df3c361497919a560ab1a36eab3eef964eee1a",
+    "src/e2e/cascade/diagnostics.py": "c347365556da4e94ef284b5fbd886d7648a3e7696b14e40827db7b4839abaf79",
+    "src/e2e/cascade/inputs.py": "6c1ab0d63bd3ce2d566b9fcf07795c46b1243a1d2f1d854c0edf7c0977fb9640",
+    "src/e2e/cascade/matrix.py": "6c4a0de2064bc0fc069e2165ffdb6f72c7b91269a28101ffd67c394fc35e22e7",
+    "src/e2e/cascade/physics.py": "d6c5edb61aa4c3e92d2884a257c4725a35f86609f8cd6ee09156cb8d6421c8a3",
+    "src/e2e/cascade/receive.py": "86cdef014cdde3cbb43a54d504ab9a5a4ce5cbf595f8388b0f244557bff606d7",
+    "src/e2e/cascade/report.py": "b83aabc6bc690dfe4137ff5fbff0ae63ef446949aca3acdfbdad2ad287364dfe",
+    "src/e2e/cascade/runner.py": "49e5495eef85f878611a3e6ae02691ac163114cd90b47ecd3c18bdffe5843e74",
+    "src/e2e/cascade/__init__.py": "4a92c89e7e4a1f96379e87a0b960ec7ccd6d6f1d7fa012a7b87660514372fc96",
+    "src/e2e/signals.py": "cc5ed2b44b5c4101a2692f8f0df9833935dcf724644288a66a739b193f6fe6b4",
+    "src/e2e/receiver.py": "4c11b2ec3aff44014dd9b488308c51d7cf485129da476afef49d150aa717f243"
+  },
+  "system": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "cores": 24,
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "numba": "0.65.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "torch": "2.11.0",
+    "psutil": "7.2.2"
+  },
+  "stages": {
+    "A": {
+      "run": "E1B03-20261228T073544582710Z-6eb72",
+      "profile": "formal",
+      "stage": "A",
+      "start": "20261228T073546.117723Z",
+      "signatures": {
+        "mathcheck.py": "07f9311fb6a8c1d39c1a1629293058414dd590a6d8a1fce6979768d652b9eb8d"
+      },
+      "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal A --parent E1B03-20261228T072956518857Z-c0573",
+      "status": "completed",
+      "end": "20261228T073619.448041Z",
+      "elapsed": 33.329895599745214,
+      "peak_mib": 1212.109375
+    },
+    "B": {
+      "run": "E1B03-20261228T073544582710Z-6eb72",
+      "profile": "formal",
+      "stage": "B",
+      "start": "20261228T073628.924758Z",
+      "signatures": {
+        "matrix.py": "52a40f496e84a6a4e4686862ccf6b44f4e20790571a84b1f78bf0384f00cd676"
+      },
+      "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal B --run E1B03-20261228T073544582710Z-6eb72",
+      "status": "completed",
+      "end": "20261228T074658.838671Z",
+      "elapsed": 629.9135500001721,
+      "peak_mib": 2683.734375
+    },
+    "stats": {
+      "run": "E1B03-20261228T073544582710Z-6eb72",
+      "profile": "formal",
+      "stage": "stats",
+      "start": "20261228T074702.221260Z",
+      "signatures": {
+        "stats3.py": "b7ee2e6870a02b8b946fb9726b1056be497506f1281d3fa3869c51f89f318001"
+      },
+      "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal stats --run E1B03-20261228T073544582710Z-6eb72",
+      "status": "completed",
+      "end": "20261228T074731.671417Z",
+      "elapsed": 29.44969809986651,
+      "peak_mib": 980.69921875
+    },
+    "rank": {
+      "run": "E1B03-20261228T073544582710Z-6eb72",
+      "profile": "formal",
+      "stage": "rank",
+      "start": "20261228T074736.470814Z",
+      "signatures": {
+        "rank.py": "cfeb0fbd04271ee7480965be7895c82b555218a2aaa04cebcf9b72f74fcfb2b7"
+      },
+      "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal rank --run E1B03-20261228T073544582710Z-6eb72",
+      "status": "completed",
+      "end": "20261228T074742.473840Z",
+      "elapsed": 6.002641699742526,
+      "peak_mib": 239.63671875
+    },
+    "fine": {
+      "run": "E1B03-20261228T073544582710Z-6eb72",
+      "profile": "formal",
+      "stage": "fine",
+      "start": "20261228T074745.386869Z",
+      "signatures": {
+        "fine.py": "150be3fae344738ec97d3b31b788d01de5b04ce54c3ff9e0d4216edebeb4303e",
+        "matrix.py": "52a40f496e84a6a4e4686862ccf6b44f4e20790571a84b1f78bf0384f00cd676"
+      },
+      "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal fine --run E1B03-20261228T073544582710Z-6eb72",
+      "status": "completed",
+      "end": "20261228T074901.350415Z",
+      "elapsed": 75.96319400006905,
+      "peak_mib": 2111.9765625
+    },
+    "C": {
+      "run": "E1B03-20261228T073544582710Z-6eb72",
+      "profile": "formal",
+      "stage": "C",
+      "start": "20261228T074948.740167Z",
+      "signatures": {
+        "grad.py": "70665e75caa9b22758f03d1f9588c6107e437edc648ece7baed5dd4ca51aa691",
+        "matrix.py": "52a40f496e84a6a4e4686862ccf6b44f4e20790571a84b1f78bf0384f00cd676"
+      },
+      "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py formal C --run E1B03-20261228T073544582710Z-6eb72",
+      "status": "completed",
+      "end": "20261228T075015.937897Z",
+      "elapsed": 27.19721690006554,
+      "peak_mib": 809.11328125
+    }
+  },
+  "review_code": {
+    "publish.py": "388dfc289b97f3b69e95a0621ec419add158f8fc4411662a3a754ed4e61c6e30",
+    "graphics.py": "91c1863c357a669c897f6ef8cd6bb1affb28349ade9f0e44bfb7fc0e39d7b7d6",
+    "writer.py": "7489f6a95db7b530ebcd95a1821e81fec3529b5f4385c160f8afcb2a092e4dda",
+    "recompute.py": "51df470a6a5e3d8310e6539f49a47fd87e67f4fadc0a3bdccb8639431f140783"
+  },
+  "markdown": "3.10.2",
+  "posthoc": {
+    "elapsed": 14.722249300219119,
+    "peak_process_mib": 900.390625
+  }
+}

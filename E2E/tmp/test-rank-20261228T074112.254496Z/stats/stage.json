@@ -1,0 +1,14 @@
+{
+  "run": "E1B03-20261228T072945368587Z-bd12a",
+  "profile": "smoke",
+  "stage": "stats",
+  "start": "20261228T073940.264224Z",
+  "signatures": {
+    "stats3.py": "b7ee2e6870a02b8b946fb9726b1056be497506f1281d3fa3869c51f89f318001"
+  },
+  "cmd": "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe e1b03.py smoke stats --run E1B03-20261228T072945368587Z-bd12a",
+  "status": "completed",
+  "end": "20261228T073941.222758Z",
+  "elapsed": 0.9573286999948323,
+  "peak_mib": 173.9609375
+}
