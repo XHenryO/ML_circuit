@@ -1,0 +1,26 @@
+{
+  "job": "1f22b09dea424debb4b12b92f172b4c6",
+  "session": "4fb15baa36044239b63b738fc8af21ff",
+  "ok": true,
+  "mode": "simulate",
+  "points": 1201,
+  "sha256": {
+    "response.csv": "fe34ed8b9872705dd74083782a15640e26b918febfa6aa95a83ecbda3a43e722",
+    "dc.tsv": "65067a2f8f91ff76d7e657043e71fb22e6db94c726f8b4a4304ada0bae167973"
+  },
+  "op_acceptance": "not_assessed",
+  "phase": "principal degrees",
+  "deck_sha256": "1bb6339286298663cfdb3047ad247a07be5e86715f3837fbc3c495abee4b270e",
+  "parameters_si": {
+    "w_finger_m": 1.04e-06,
+    "l_m": 8.199999999999999e-08,
+    "rl_ohm": 168.420248534251,
+    "rs_ohm": 848.7514344324911,
+    "cs_f": 1.7565835610744614e-14,
+    "ibias_a": 0.00011134714466838067,
+    "ind_h": 1.2270914412428872e-09
+  },
+  "spectre_s": 1.93991749297129,
+  "ocean_s": 3.9371669710380957,
+  "linux_work_dir": "/tmp/ctle_ind__zoxa4xl"
+}

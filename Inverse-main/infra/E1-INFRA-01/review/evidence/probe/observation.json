@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:\\Users\\XHenry\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "ctle_vm.py",
+    "probe"
+  ],
+  "session": "9744458da10246eb8567d8c8bc55345b",
+  "before": [],
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "start": "2026-12-28T19:38:16.656902+08:00",
+  "end": "2026-12-28T19:38:17.315224+08:00",
+  "elapsed_s": 0.6581405997276306,
+  "events": {
+    "request.json": {
+      "first_seen": "2026-12-28T19:38:16.903444+08:00",
+      "elapsed_s": 0.24635689985007048
+    },
+    "result.json": {
+      "first_seen": "2026-12-28T19:38:17.232803+08:00",
+      "elapsed_s": 0.5757271000184119
+    }
+  },
+  "exit_code": 0,
+  "job": "108dd360ced74f9da8b8ac003961d441"
+}

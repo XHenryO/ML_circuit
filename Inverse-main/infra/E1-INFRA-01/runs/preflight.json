@@ -1,0 +1,335 @@
+{
+  "inventory": [
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\ctle_vm.py",
+      "role": "interface",
+      "bytes": 18491,
+      "sha256": "da726ce403b95db0b1a0cf73651429072592e00b46f2a1b757cd8a71dbada069",
+      "mtime_ns": 1798457343295276900,
+      "lf_sha256": "da726ce403b95db0b1a0cf73651429072592e00b46f2a1b757cd8a71dbada069"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\ac.tsv",
+      "role": "historical_evidence",
+      "bytes": 234825,
+      "sha256": "ac0c11b05bc9f8eeaafd056eda1585f4643826268cf6bbdbbbc174fcc60e8208",
+      "mtime_ns": 1797865067920711200,
+      "lf_sha256": "ac0c11b05bc9f8eeaafd056eda1585f4643826268cf6bbdbbbc174fcc60e8208"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\console.log",
+      "role": "historical_evidence",
+      "bytes": 7442,
+      "sha256": "c01a05f2619f7b055219ad7d6133b4150ab78f13f80bd772f346d813e6e22b91",
+      "mtime_ns": 1797865064192161300,
+      "lf_sha256": "c01a05f2619f7b055219ad7d6133b4150ab78f13f80bd772f346d813e6e22b91"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\dc.tsv",
+      "role": "historical_evidence",
+      "bytes": 1593,
+      "sha256": "99c269071fafba2f4867d164522f523c2df288a640a3698f635f7f24d432422f",
+      "mtime_ns": 1797865067863045300,
+      "lf_sha256": "99c269071fafba2f4867d164522f523c2df288a640a3698f635f7f24d432422f"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\execution.json",
+      "role": "historical_evidence",
+      "bytes": 80,
+      "sha256": "2dc5089847b92b48cf88c0117b587b254b075ebbc85dadb892df0da10b35ce4e",
+      "mtime_ns": 1797865064229820500,
+      "lf_sha256": "2dc5089847b92b48cf88c0117b587b254b075ebbc85dadb892df0da10b35ce4e"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\extract_1797865065.4787014.json",
+      "role": "historical_evidence",
+      "bytes": 22,
+      "sha256": "2cec95cf020c2533024e3ba72ea45d173a9c07d5876a20186abd61f1e3005457",
+      "mtime_ns": 1797865064244825100,
+      "lf_sha256": "2cec95cf020c2533024e3ba72ea45d173a9c07d5876a20186abd61f1e3005457"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\extracted.txt",
+      "role": "historical_evidence",
+      "bytes": 5,
+      "sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2",
+      "mtime_ns": 1797865067921711600,
+      "lf_sha256": "9f56e761d79bfdb34304a012586cb04d16b435ef6130091a97702e559260a2f2"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\extraction.log",
+      "role": "historical_evidence",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mtime_ns": 1797865066631087300,
+      "lf_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\fixed.ocn",
+      "role": "required_template",
+      "bytes": 6030,
+      "sha256": "66f57869dd28b1a64b54cbf5e95111d2e1269476db7c82f9d45e20e480e65503",
+      "mtime_ns": 1797865064247825300,
+      "lf_sha256": "66f57869dd28b1a64b54cbf5e95111d2e1269476db7c82f9d45e20e480e65503",
+      "expected_normalized_sha256": "66f57869dd28b1a64b54cbf5e95111d2e1269476db7c82f9d45e20e480e65503"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\input.scs",
+      "role": "required_template",
+      "bytes": 29525,
+      "sha256": "10a6e13a5f5bbbac373197dcb2b6d859b457eb00e344c3b1cb39a8655096a611",
+      "mtime_ns": 1797865062068327500,
+      "lf_sha256": "10a6e13a5f5bbbac373197dcb2b6d859b457eb00e344c3b1cb39a8655096a611",
+      "expected_normalized_sha256": "10a6e13a5f5bbbac373197dcb2b6d859b457eb00e344c3b1cb39a8655096a611"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\ocean_console.log",
+      "role": "historical_evidence",
+      "bytes": 1903,
+      "sha256": "585ae9f13974d66ca3d2582a7e35baed39d7f1444d01a522e7f6975e59c498e6",
+      "mtime_ns": 1797865067929070800,
+      "lf_sha256": "b733861efcb700fa937efbaeab63dbe2abde19d1e6c49c3ff2c5bf40ab91aa9f"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\ocean_done.json",
+      "role": "historical_evidence",
+      "bytes": 332,
+      "sha256": "9cd140f7c47620e5ba6486c8fabd222bb13ab0654951759e5eb7f0293a67b6f0",
+      "mtime_ns": 1797865069154307600,
+      "lf_sha256": "9cd140f7c47620e5ba6486c8fabd222bb13ab0654951759e5eb7f0293a67b6f0"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\parameters.json",
+      "role": "input_crosscheck",
+      "bytes": 214,
+      "sha256": "0ea7b50ef3fe12e8b32688c2f97420715abe36f5b64ad5c6d2669a8192ac89f7",
+      "mtime_ns": 1797865062066326000,
+      "lf_sha256": "0ea7b50ef3fe12e8b32688c2f97420715abe36f5b64ad5c6d2669a8192ac89f7"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\psf_sha256.json",
+      "role": "historical_evidence",
+      "bytes": 325,
+      "sha256": "22e9925f0bc89a3c8a0072989049a096feef3cb75d83356dee7d31a5725c792f",
+      "mtime_ns": 1797865064240824200,
+      "lf_sha256": "22e9925f0bc89a3c8a0072989049a096feef3cb75d83356dee7d31a5725c792f"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\record.json",
+      "role": "input_crosscheck",
+      "bytes": 5412,
+      "sha256": "1f18662a28c2b2c6491d5ca5ced8121e596cf4ec06234549db841424d91bee8b",
+      "mtime_ns": 1797865069262107400,
+      "lf_sha256": "1f18662a28c2b2c6491d5ca5ced8121e596cf4ec06234549db841424d91bee8b"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\response.npy",
+      "role": "historical_evidence",
+      "bytes": 19344,
+      "sha256": "fd23b83a143aa920b0a0358e30007b558a3a88952a844f99c0e5386e9191f420",
+      "mtime_ns": 1797865069179618400
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\running.json",
+      "role": "historical_evidence",
+      "bytes": 64,
+      "sha256": "e285b9f407db9a9e72cd99cae11f0aba726951b41a3cd30030c3a9503153eb37",
+      "mtime_ns": 1797865062088331400,
+      "lf_sha256": "e285b9f407db9a9e72cd99cae11f0aba726951b41a3cd30030c3a9503153eb37"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\_work_tmp\\fixed\\C3B_041\\spectre.log",
+      "role": "historical_evidence",
+      "bytes": 7581,
+      "sha256": "907c5996bcf683f2b34394faeb8b2cf60e4aaa0c440a19202b4dbf1e9054a96d",
+      "mtime_ns": 1797865064192161300,
+      "lf_sha256": "907c5996bcf683f2b34394faeb8b2cf60e4aaa0c440a19202b4dbf1e9054a96d"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\ac_response.npz",
+      "role": "historical_summary",
+      "bytes": 721582,
+      "sha256": "09cb787edb75bb820e82c9906a683438ea6da5019ae59e38bcd56c4290aeb3e3",
+      "mtime_ns": 1797906400283774600
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\candidate_mapping.json",
+      "role": "historical_summary",
+      "bytes": 98949,
+      "sha256": "d20449243dad529b49835e4dbbc9d9c64f94e511509b2c641333852568c20cfb",
+      "mtime_ns": 1797906400300778700,
+      "lf_sha256": "d20449243dad529b49835e4dbbc9d9c64f94e511509b2c641333852568c20cfb"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\circuit_op.csv",
+      "role": "historical_summary",
+      "bytes": 10216,
+      "sha256": "704cc1a615836ca8fa55c4af1ac4597e27e884b550c98990e8cb33c87045acb0",
+      "mtime_ns": 1797906400246206400,
+      "lf_sha256": "704cc1a615836ca8fa55c4af1ac4597e27e884b550c98990e8cb33c87045acb0"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\frequency.npy",
+      "role": "historical_summary",
+      "bytes": 9736,
+      "sha256": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+      "mtime_ns": 1797906400258209600
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\mos_op.csv",
+      "role": "historical_summary",
+      "bytes": 50659,
+      "sha256": "b74ef405d6e1a00fb8cd5bcc37725615e1ead088752678831ad5cbfc2a10db2a",
+      "mtime_ns": 1797906400249207100,
+      "lf_sha256": "b74ef405d6e1a00fb8cd5bcc37725615e1ead088752678831ad5cbfc2a10db2a"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\parameters.csv",
+      "role": "historical_summary",
+      "bytes": 5761,
+      "sha256": "c8e58274a973c32fe7b3997460f8813916d3d4db0d5be99fabddaddcd03ea0d6",
+      "mtime_ns": 1797906400243205800,
+      "lf_sha256": "c8e58274a973c32fe7b3997460f8813916d3d4db0d5be99fabddaddcd03ea0d6"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\response_metrics.csv",
+      "role": "historical_summary",
+      "bytes": 13216,
+      "sha256": "b3fa125f0f0ee506556c5deb0aa305cd93894ce4df0f2d5fa61bcbb262ddeed7",
+      "mtime_ns": 1797906400254208400,
+      "lf_sha256": "b3fa125f0f0ee506556c5deb0aa305cd93894ce4df0f2d5fa61bcbb262ddeed7"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\sampling_manifest.csv",
+      "role": "historical_summary",
+      "bytes": 24192,
+      "sha256": "5160d738ef9256975cd035a515b74d5a6f6c9e5d51eba1a656db08cce80b5c02",
+      "mtime_ns": 1797906400256209000,
+      "lf_sha256": "5160d738ef9256975cd035a515b74d5a6f6c9e5d51eba1a656db08cce80b5c02"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\summary.json",
+      "role": "historical_summary",
+      "bytes": 1231,
+      "sha256": "6f77f3a2fac4ffeb39e0426449a421430efce1379d681495b674ae72000bc5b5",
+      "mtime_ns": 1797906400307780100,
+      "lf_sha256": "6f77f3a2fac4ffeb39e0426449a421430efce1379d681495b674ae72000bc5b5"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\inverse\\step_c3b\\FITTING-C3B-01\\CTLE-IND\\data\\validation.csv",
+      "role": "historical_summary",
+      "bytes": 38778,
+      "sha256": "d93510d6e2fe6d8e213579bdf8fb7a02ab81481a9b1006792fa929e4dfd82b09",
+      "mtime_ns": 1797906400253208200,
+      "lf_sha256": "d93510d6e2fe6d8e213579bdf8fb7a02ab81481a9b1006792fa929e4dfd82b09"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\dataset\\setup\\stage4\\CTLE-IND\\stage4b\\mapping.il",
+      "role": "required_template",
+      "bytes": 809,
+      "sha256": "b5b48426492cc7762b60d84a993a769330c9c055d80745b1562e07ab166df84e",
+      "mtime_ns": 1797166506807163600,
+      "lf_sha256": "b5b48426492cc7762b60d84a993a769330c9c055d80745b1562e07ab166df84e",
+      "expected_normalized_sha256": "b5b48426492cc7762b60d84a993a769330c9c055d80745b1562e07ab166df84e"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\script\\ctle_ind_stage4b.py",
+      "role": "historical_method",
+      "bytes": 78307,
+      "sha256": "6f2de4cf5d8d3ba070f24bfb24f94588b4b4d28185ddeb4cd52ce2ad619c5e6a",
+      "mtime_ns": 1797166205000000000,
+      "lf_sha256": "6f2de4cf5d8d3ba070f24bfb24f94588b4b4d28185ddeb4cd52ce2ad619c5e6a"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\script\\ctle_ind_stage4c.ocn",
+      "role": "historical_method",
+      "bytes": 6958,
+      "sha256": "7858b5650778c22bf75fd6ee9debf4dc3154adad420978b8603a2fa9aaea0ddb",
+      "mtime_ns": 1797559271601705100,
+      "lf_sha256": "7858b5650778c22bf75fd6ee9debf4dc3154adad420978b8603a2fa9aaea0ddb"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\script\\ctle_ind_stage4c.py",
+      "role": "historical_method",
+      "bytes": 1697,
+      "sha256": "8b8d3b2891fe8de0aba4c191711ef3b1fa36457e56aba599bfb03308b372973f",
+      "mtime_ns": 1797559393330195500,
+      "lf_sha256": "8b8d3b2891fe8de0aba4c191711ef3b1fa36457e56aba599bfb03308b372973f"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\script\\inverse_step_c3b.py",
+      "role": "historical_method",
+      "bytes": 42593,
+      "sha256": "f29c734274b42d6519244237e6b27a66a698b30f2b1a9022bc9058d7cf5a4716",
+      "mtime_ns": 1797864864951025300,
+      "lf_sha256": "f29c734274b42d6519244237e6b27a66a698b30f2b1a9022bc9058d7cf5a4716"
+    },
+    {
+      "path": "D:\\git_ML_circuit\\Inverse-main\\script\\stage4c_batch_support.py",
+      "role": "historical_method",
+      "bytes": 53965,
+      "sha256": "767aff345067f9538bd8c8db9aefa3b81026c567f4fde9196cda5eb6386f4fe3",
+      "mtime_ns": 1797560580588419200,
+      "lf_sha256": "767aff345067f9538bd8c8db9aefa3b81026c567f4fde9196cda5eb6386f4fe3"
+    }
+  ],
+  "parameters_si": {
+    "w_finger_m": 1.91e-06,
+    "l_m": 1.1200000000000001e-07,
+    "rl_ohm": 91.452191473452,
+    "rs_ohm": 350.529562750017,
+    "cs_f": 9.14398647712559e-14,
+    "ibias_a": 0.000225772117924684,
+    "ind_h": 5.48090455519654e-10
+  },
+  "declaration": "parameters Vdd=0.90000000000000002 Vin=0.5 Vdc=0.5 W=1.9099999999999999e-06 L=1.1200000000000001e-07 CL=4e-14 RL=91.452191473452004 Rs=350.52956275001702 CS=9.1439864771255902e-14 ibias=0.00022577211792468399 IND=5.4809045551965397e-10",
+  "interface_sha256": "da726ce403b95db0b1a0cf73651429072592e00b46f2a1b757cd8a71dbada069",
+  "historical_validation": {
+    "sample_id": "C3B_041",
+    "parameter_valid": "pass",
+    "run_status": "completed",
+    "dc_success": "pass",
+    "ac_success": "pass",
+    "op_data_pass": "pass",
+    "region_pass": "unknown",
+    "saturation_pass": "pass",
+    "voltage_pass": "pass",
+    "bias_pass": "pass",
+    "node_pass": "pass",
+    "symmetry_pass": "pass",
+    "power_pass": "pass",
+    "body_junction_pass": "pass",
+    "frequency_grid_pass": "pass",
+    "ac_data_pass": "pass",
+    "dc_operating_valid": "unknown",
+    "reliability_status": "unknown",
+    "body_layout_status": "unknown",
+    "reliability_verified": "false",
+    "final_valid": "false",
+    "release_verified": "false",
+    "failure_reason": "REGION_UNKNOWN;LOG_REVIEW;SOA_UNVERIFIED;BODY_LAYOUT_UNVERIFIED",
+    "reasons_json": "[{\"code\":\"REGION_UNKNOWN\",\"severity\":\"review\",\"scope\":\"devices\",\"measured\":null,\"limit\":null,\"message\":\"Raw region recorded; subthreshold accepted for pilot; no region gate\"},{\"code\":\"LOG_REVIEW\",\"severity\":\"review\",\"scope\":\"spectre\",\"measured\":8,\"limit\":0,\"message\":\"LOG_REVIEW\"},{\"code\":\"SOA_UNVERIFIED\",\"severity\":\"review\",\"scope\":\"devices\",\"measured\":null,\"limit\":null,\"message\":\"SOA_UNVERIFIED\"},{\"code\":\"BODY_LAYOUT_UNVERIFIED\",\"severity\":\"review\",\"scope\":\"devices\",\"measured\":null,\"limit\":null,\"message\":\"BODY_LAYOUT_UNVERIFIED\"}]",
+    "simulation_time_s": "2.1456732359947637",
+    "warning_count": "8",
+    "numeric_op_pass": "true"
+  },
+  "limits": {
+    "gain_rmse_db": 0.001,
+    "gain_max_abs_db": 0.01,
+    "phase_rmse_deg": 0.01,
+    "phase_max_abs_deg": 0.1,
+    "normalized_complex_rmse": 0.0001
+  },
+  "op_atol": {
+    "V": 1e-06,
+    "A": 1e-10,
+    "W": 1e-10,
+    "S": 1e-09,
+    "F": 1e-20,
+    "code": 0.0
+  },
+  "op_rtol": 1e-05,
+  "source": "D:\\git_ML_circuit\\Inverse-main",
+  "original_linux_root": "/mnt/hgfs/Inverse-main/",
+  "ocn_procedures_match": true
+}

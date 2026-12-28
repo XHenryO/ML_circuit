@@ -1,0 +1,43 @@
+{
+  "sha256": "2ef4d4c65f6868cfb81ff6f11378cfae86061dec20c7f20a2a56f4705004eee5",
+  "syntax": "Git Bash -n",
+  "lf": true,
+  "test_cases": [
+    [
+      1,
+      [
+        "serve"
+      ],
+      null,
+      null
+    ],
+    [
+      1,
+      [
+        "serve",
+        "--max-runs",
+        "24",
+        "--candidates",
+        "--idle",
+        "7200"
+      ],
+      "cad A:cad B",
+      "mock.so"
+    ],
+    [
+      1,
+      [
+        "serve",
+        "--max-runs",
+        "24",
+        "--candidates",
+        "--idle",
+        "7200"
+      ],
+      "",
+      ""
+    ]
+  ],
+  "real_linux_launch": false,
+  "substitution": "Windows python -I plus isolated recording stub"
+}

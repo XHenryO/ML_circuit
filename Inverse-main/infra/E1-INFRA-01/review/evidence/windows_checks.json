@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-12-28T19:39:50.067724+08:00",
+  "queue_files": {
+    "probe": {
+      "request.json": {
+        "bytes": 134,
+        "sha256": "f7b4ede489cca69c09b2365c9056b4d0c2ae5e739b965f5a06008fedd5e2031f",
+        "mtime_ns": 1798457896900757800,
+        "last_write": "2026-12-28T19:38:16.900758+08:00"
+      },
+      "result.json": {
+        "bytes": 680,
+        "sha256": "3758631450ed6a94c74420e56d9b90c190829e8e51e61c08092e4f14d9075e23",
+        "mtime_ns": 1798457897227513600,
+        "last_write": "2026-12-28T19:38:17.227514+08:00"
+      }
+    },
+    "replay": {
+      "dc.tsv": {
+        "bytes": 1593,
+        "sha256": "99c269071fafba2f4867d164522f523c2df288a640a3698f635f7f24d432422f",
+        "mtime_ns": 1798457909755851800,
+        "last_write": "2026-12-28T19:38:29.755852+08:00"
+      },
+      "request.json": {
+        "bytes": 135,
+        "sha256": "b56065992784aec7a08e3606617a0cd6af0543db27508e2fccbece36a4e4b62e",
+        "mtime_ns": 1798457904441717900,
+        "last_write": "2026-12-28T19:38:24.441718+08:00"
+      },
+      "response.csv": {
+        "bytes": 122649,
+        "sha256": "c7b94342aa8e23d0b77fe143676a17f55892f7028a3427803ffb885613768538",
+        "mtime_ns": 1798457909752850400,
+        "last_write": "2026-12-28T19:38:29.752850+08:00"
+      },
+      "result.json": {
+        "bytes": 998,
+        "sha256": "2e56ea5fad4ea1a7914a86c6aa4ae5dab9e9ea6b941cb4186155460cde349ab7",
+        "mtime_ns": 1798457909757533300,
+        "last_write": "2026-12-28T19:38:29.757533+08:00"
+      },
+      "running.json": {
+        "bytes": 46,
+        "sha256": "7ef95084065c265ab6013d84ca4f28699f5e78e7a95eda33b68a91d06bf049a2",
+        "mtime_ns": 1798457904727881500,
+        "last_write": "2026-12-28T19:38:24.727881+08:00"
+      }
+    }
+  },
+  "session": "9744458da10246eb8567d8c8bc55345b",
+  "session_files": [
+    "0c9e3d0857ae4808b3cb60cf845e5ab8",
+    "108dd360ced74f9da8b8ac003961d441",
+    "closed.json"
+  ],
+  "closed": {
+    "bytes": 21,
+    "sha256": "a54ac5bb1f80f63e97d0fdea2ed11b5d547130e28378703d643019b310611f98",
+    "mtime_ns": 1798457909759524300,
+    "last_write": "2026-12-28T19:38:29.759524+08:00"
+  },
+  "live_read_response_exact": true,
+  "reader": "D:\\git_ML_circuit\\Inverse-main\\ctle_vm.py",
+  "points": 1201,
+  "unchanged_inputs": 34
+}

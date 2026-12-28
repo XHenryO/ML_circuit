@@ -1,0 +1,9 @@
+{
+  "offline_only": true,
+  "submit_count": 0,
+  "unresolved_when_result_missing": true,
+  "recovered_original": true,
+  "completed_skipped": true,
+  "duplicate_request_rejected": true,
+  "corrupt_csv_rejected": true
+}

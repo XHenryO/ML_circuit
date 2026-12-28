@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "completed": "2026-12-28T20:29:28.394664+08:00",
+  "jobs": [
+    "1f22b09dea424debb4b12b92f172b4c6",
+    "7b680721f4d441caba42e7d60681f3ad"
+  ],
+  "distinct_decks": true,
+  "distinct_responses": true,
+  "distinct_work": true,
+  "budget_after": 22
+}

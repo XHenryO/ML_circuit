@@ -1,0 +1,56 @@
+{
+  "roundtrip_pass": true,
+  "probe": {
+    "job": "108dd360ced74f9da8b8ac003961d441",
+    "session": "9744458da10246eb8567d8c8bc55345b",
+    "ok": true,
+    "mode": "probe",
+    "tools": {
+      "spectre": "/opt/cadence/SPECTRE231/bin/spectre",
+      "ocean": "/opt/cadence/IC618/tools/dfII/bin/ocean"
+    },
+    "issues": [],
+    "ready_for_trial": true,
+    "license_checked": false,
+    "example_parameters_si": {
+      "w_finger_m": 1.91e-06,
+      "l_m": 1.1200000000000001e-07,
+      "rl_ohm": 91.452191473452,
+      "rs_ohm": 350.529562750017,
+      "cs_f": 9.14398647712559e-14,
+      "ibias_a": 0.000225772117924684,
+      "ind_h": 5.48090455519654e-10
+    },
+    "historical_ac_present": true,
+    "remaining_runs": 1,
+    "candidates_allowed": false
+  },
+  "request_ids_match": true,
+  "ready_gates_pass": true,
+  "pdk_readable_via_inspect_vm": true,
+  "license_checked_by_probe": false,
+  "linux_session_closed": true,
+  "shared_folder": "D:\\git_ML_circuit\\Inverse-main\\.ctle_vm",
+  "probe_timing": {
+    "mode": "probe",
+    "session": "9744458da10246eb8567d8c8bc55345b",
+    "job": "108dd360ced74f9da8b8ac003961d441",
+    "windows_cli_start": "2026-12-28T19:38:16.656902+08:00",
+    "request_last_write": "2026-12-28T19:38:16.900758+08:00",
+    "request_first_seen": "2026-12-28T19:38:16.903444+08:00",
+    "result_first_seen": "2026-12-28T19:38:17.232803+08:00",
+    "windows_cli_end": "2026-12-28T19:38:17.315224+08:00",
+    "cli_wall_s": 0.6581405997276306,
+    "cli_to_request_s": 0.24635689985007048,
+    "request_to_result_s": 0.3293702001683414,
+    "request_to_cli_end_s": 0.41178369987756014,
+    "request_to_running_s": null,
+    "spectre_s": 0.0,
+    "ocean_s": 0.0,
+    "tools_s": 0.0,
+    "request_result_residual_s": 0.3293702001683414,
+    "cli_residual_s": 0.6581405997276306,
+    "result_to_cli_end_s": 0.08241349970921874,
+    "exit_code": 0
+  }
+}

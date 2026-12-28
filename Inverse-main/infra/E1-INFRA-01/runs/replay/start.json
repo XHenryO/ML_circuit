@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\XHenry\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "ctle_vm.py",
+    "replay"
+  ],
+  "session": "9744458da10246eb8567d8c8bc55345b",
+  "before": [
+    "108dd360ced74f9da8b8ac003961d441"
+  ],
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "start": "2026-12-28T19:38:24.198718+08:00"
+}

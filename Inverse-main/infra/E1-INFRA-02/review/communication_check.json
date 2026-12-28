@@ -1,0 +1,35 @@
+{
+  "run_id": "E1-INFRA-02-4fb15baa3604",
+  "session": "4fb15baa36044239b63b738fc8af21ff",
+  "probe_job": "32eb3c77970143f8814002ae80e00ed0",
+  "probe": {
+    "job": "32eb3c77970143f8814002ae80e00ed0",
+    "session": "4fb15baa36044239b63b738fc8af21ff",
+    "ok": true,
+    "mode": "probe",
+    "tools": {
+      "spectre": "/opt/cadence/SPECTRE231/bin/spectre",
+      "ocean": "/opt/cadence/IC618/tools/dfII/bin/ocean"
+    },
+    "issues": [],
+    "ready_for_trial": true,
+    "license_checked": false,
+    "example_parameters_si": {
+      "w_finger_m": 1.91e-06,
+      "l_m": 1.1200000000000001e-07,
+      "rl_ohm": 91.452191473452,
+      "rs_ohm": 350.529562750017,
+      "cs_f": 9.14398647712559e-14,
+      "ibias_a": 0.000225772117924684,
+      "ind_h": 5.48090455519654e-10
+    },
+    "historical_ac_present": true,
+    "remaining_runs": 24,
+    "candidates_allowed": true
+  },
+  "probe_start": "2026-12-28T20:28:02.289163+08:00",
+  "probe_s": 0.6484433999285102,
+  "freeze_hash": "6c5b261772a745bfb324a1a13f507c55658cc9363bd67c99be3b5b002c6e73aa",
+  "pdk_readable_via_inspect_vm": true,
+  "queue_empty_before": true
+}

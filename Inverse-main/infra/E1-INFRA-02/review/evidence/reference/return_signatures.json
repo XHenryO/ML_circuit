@@ -1,0 +1,13 @@
+{
+  "ac_polar.npz": "507d494474769dcbd6367bb981bac57f1a27a7a178963598c15b1ebf2a470100",
+  "ac_response.npz": "2451da201a8cc24859a05d95f45509d01d84466394bc5e895e2bcc21094dd8b1",
+  "candidate_mapping.json": "83d38d33b009d16f04b322cfac3e581aaa45a3d25264fbe8f9fbf07ce9976238",
+  "circuit_op.csv": "755d34e48f8a143e174d6caca4565cede64cb040ed16e765c18d77439a78610d",
+  "frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+  "mos_op.csv": "4c5e3495fc416390d2f77fdbee720ce86f5ded5c25ed9351b045e58fe446992e",
+  "parameters.csv": "5a42a91c166aa34f9c41df18f5ef6be9160ae5f8d772cdfb01e50d31e13dcf28",
+  "response_metrics.csv": "3cc2db6d8ac2e48eee947f6bcfcdb9d362f5bde91242aebb6235595954871170",
+  "sampling_manifest.csv": "6b5531875a35a6836e94f8ac3afbd5f9978f8599de9606434adb1195dfdbcd49",
+  "summary.json": "feed6c04e97dfe368d599e494c0a81e7c5ef7864247a81e061d99297e0775030",
+  "validation.csv": "e75062fba8705aa39112f578813bc8268c6e4cc5ef437a2387f93c000564acbe"
+}

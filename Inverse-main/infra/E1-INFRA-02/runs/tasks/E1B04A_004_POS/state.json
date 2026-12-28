@@ -1,0 +1,121 @@
+{
+  "run_id": "E1-INFRA-02-4fb15baa3604",
+  "seq": 16,
+  "session_id": "4fb15baa36044239b63b738fc8af21ff",
+  "job_id": "71c15a8238674d379f2259cbd23040de",
+  "failure_reason": null,
+  "anchor_uid": "CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374",
+  "candidate_uid": "E1B04A_004_POS",
+  "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_004_POS",
+  "version": "POS",
+  "initial_category": "Excellent",
+  "difficulty": "Regular",
+  "topology": "CTLE-IND",
+  "sample_id": "E1B04A-20261228T101842Z-836aa_E1B04A_004_POS",
+  "params": {
+    "w_finger_m": 2.3200000000000002e-06,
+    "l_m": 1.16e-07,
+    "rl_ohm": 82.54658559162627,
+    "rs_ohm": 108.37823611271435,
+    "cs_f": 7.479608988432817e-14,
+    "ibias_a": 0.00014888941531901833,
+    "ind_h": 3.139753884962875e-10
+  },
+  "reference_dir": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_004_POS",
+  "historical_sha256": "0834d9b20dd77f8a463b4e569bc25653b2e63e8039531aef2e9ce7dd74fa9cdc",
+  "offline_sha256": "0834d9b20dd77f8a463b4e569bc25653b2e63e8039531aef2e9ce7dd74fa9cdc",
+  "deck_audit": "0834d9b20dd77f8a463b4e569bc25653b2e63e8039531aef2e9ce7dd74fa9cdc",
+  "status_sha256": "0834d9b20dd77f8a463b4e569bc25653b2e63e8039531aef2e9ce7dd74fa9cdc",
+  "status": "COMPLETED",
+  "transitions": [
+    {
+      "state": "PENDING",
+      "time": "2026-12-28T20:29:16.297356+08:00"
+    },
+    {
+      "state": "SUBMITTED",
+      "time": "2026-12-28T20:32:16.451389+08:00"
+    },
+    {
+      "state": "RUNNING",
+      "time": "2026-12-28T20:32:16.940237+08:00"
+    },
+    {
+      "state": "COMPLETED",
+      "time": "2026-12-28T20:32:21.674719+08:00"
+    }
+  ],
+  "submit_time": "2026-12-28T20:32:16.451368+08:00",
+  "events": {
+    "request.json": {
+      "elapsed_s": 0.006619899999350309,
+      "seen": "2026-12-28T20:32:16.461583+08:00"
+    },
+    "running.json": {
+      "elapsed_s": 0.4852364999242127,
+      "seen": "2026-12-28T20:32:16.940201+08:00"
+    },
+    "response.csv": {
+      "elapsed_s": 5.206065999809653,
+      "seen": "2026-12-28T20:32:21.661031+08:00"
+    },
+    "dc.tsv": {
+      "elapsed_s": 5.2061224998906255,
+      "seen": "2026-12-28T20:32:21.661084+08:00"
+    },
+    "result.json": {
+      "elapsed_s": 5.212053899653256,
+      "seen": "2026-12-28T20:32:21.667016+08:00"
+    }
+  },
+  "budget_before": 9,
+  "return_time": "2026-12-28T20:32:21.665771+08:00",
+  "submit_call_s": 5.210808199830353,
+  "actual_sha256": "0834d9b20dd77f8a463b4e569bc25653b2e63e8039531aef2e9ce7dd74fa9cdc",
+  "returned_params": {
+    "w_finger_m": 2.3200000000000002e-06,
+    "l_m": 1.16e-07,
+    "rl_ohm": 82.54658559162627,
+    "rs_ohm": 108.37823611271435,
+    "cs_f": 7.479608988432817e-14,
+    "ibias_a": 0.00014888941531901833,
+    "ind_h": 3.139753884962875e-10
+  },
+  "spectre_s": 1.5304978460189886,
+  "ocean_s": 3.1816861589904875,
+  "linux_work_dir": "/tmp/ctle_ind_kyr_9z5g",
+  "remaining_runs": 8,
+  "files": {
+    "request.json": "f1d98034ef6c44e2b8a2d3c0685b9f0d2451e0f7bcdf07a0081b10e3c2a936c1",
+    "running.json": "a2b9ce4bdcb88699391c71244a263cde27a580ba2f555d4f87c3b5a2d8f80352",
+    "result.json": "a2b3b96dc86e2780ac833850ac01bc3bfea465394ab4f9948b6f1e2d4445ff78",
+    "response.csv": "141a1d6ef00d59e73c03a4556f5a5349b9057c1897deb379e16534ecf0cf42d8",
+    "dc.tsv": "31150946f9463a8caac7f1b7c53777edcbd8d167d919400783a1a8a8a92f0e2e"
+  },
+  "file_mtime_ns": {
+    "request.json": 1798461136455493800,
+    "running.json": 1798461136935079800,
+    "result.json": 1798461141662940700,
+    "response.csv": 1798461141656940100,
+    "dc.tsv": 1798461141658940000
+  },
+  "checks": {
+    "metrics": {
+      "gain_rmse_db": 0.0,
+      "gain_max_abs_db": 0.0,
+      "phase_rmse_deg": 4.722355565878918e-16,
+      "phase_max_abs_deg": 2.8606179432126387e-15,
+      "normalized_complex_rmse": 0.0
+    },
+    "op_passed": 30,
+    "op_exact": 30,
+    "exact_points": 1201,
+    "nearest": "E1B04A-20261228T101842Z-836aa_E1B04A_004_POS",
+    "gain_recalculation_max_db": 3.552713678800501e-15,
+    "phase_recalculation_max_deg": 2.842170943040401e-14
+  },
+  "electrical_acceptance": "NOT_ASSESSED",
+  "validation_s": 0.007416000124067068,
+  "end_to_end_s": 5.2197330999188125,
+  "finish_time": "2026-12-28T20:32:21.674697+08:00"
+}

@@ -1,0 +1,26 @@
+{
+  "job": "9d493628ce8a4703a67ef21c4e0b4dfd",
+  "session": "4fb15baa36044239b63b738fc8af21ff",
+  "ok": true,
+  "mode": "simulate",
+  "points": 1201,
+  "sha256": {
+    "response.csv": "c4d56bddf9bf6d4c64d53c3bd4621031acbce3225b61572d3538191b428b8450",
+    "dc.tsv": "2e9c8a8292999e29be1a3846ed47501fba28e8be7f717131460dab095cddb5d3"
+  },
+  "op_acceptance": "not_assessed",
+  "phase": "principal degrees",
+  "deck_sha256": "3e5f869ebe287ed71bbbf5885c761b6460d2778e102234702969675369b7a102",
+  "parameters_si": {
+    "w_finger_m": 2.4000000000000003e-06,
+    "l_m": 3.6e-08,
+    "rl_ohm": 394.31103761538526,
+    "rs_ohm": 433.32516080133973,
+    "cs_f": 2.5512836769261227e-14,
+    "ibias_a": 0.0014793299876692206,
+    "ind_h": 1.5543823031580561e-09
+  },
+  "spectre_s": 1.4299715060042217,
+  "ocean_s": 3.3461794549948536,
+  "linux_work_dir": "/tmp/ctle_ind_k80pombs"
+}

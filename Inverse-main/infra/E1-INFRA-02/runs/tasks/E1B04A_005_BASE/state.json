@@ -1,0 +1,121 @@
+{
+  "run_id": "E1-INFRA-02-4fb15baa3604",
+  "seq": 18,
+  "session_id": "4fb15baa36044239b63b738fc8af21ff",
+  "job_id": "014404a11360479d96ac0bb8589e1cea",
+  "failure_reason": null,
+  "anchor_uid": "CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243",
+  "candidate_uid": "E1B04A_005_BASE",
+  "simulation_uid": "E1B04A-20261228T101842Z-836aa_E1B04A_005_BASE",
+  "version": "BASE",
+  "initial_category": "Difficult_or_Boundary",
+  "difficulty": "Difficult",
+  "topology": "CTLE-IND",
+  "sample_id": "E1B04A-20261228T101842Z-836aa_E1B04A_005_BASE",
+  "params": {
+    "w_finger_m": 2.4000000000000003e-06,
+    "l_m": 3.6e-08,
+    "rl_ohm": 390.5836044859907,
+    "rs_ohm": 431.1945665738103,
+    "cs_f": 2.544645958554069e-14,
+    "ibias_a": 0.0014570272932466842,
+    "ind_h": 1.575685728556942e-09
+  },
+  "reference_dir": "dataset/setup/inverse/e1b04a/E1B04A-20261228T101842Z-836aa/CTLE-IND/_work_tmp/fixed/E1B04A-20261228T101842Z-836aa_E1B04A_005_BASE",
+  "historical_sha256": "577d5b4605810ae72cabe1920d168b5cf0b49435c5ac0f60b2dd79def39076ec",
+  "offline_sha256": "577d5b4605810ae72cabe1920d168b5cf0b49435c5ac0f60b2dd79def39076ec",
+  "deck_audit": "577d5b4605810ae72cabe1920d168b5cf0b49435c5ac0f60b2dd79def39076ec",
+  "status_sha256": "577d5b4605810ae72cabe1920d168b5cf0b49435c5ac0f60b2dd79def39076ec",
+  "status": "COMPLETED",
+  "transitions": [
+    {
+      "state": "PENDING",
+      "time": "2026-12-28T20:29:16.303357+08:00"
+    },
+    {
+      "state": "SUBMITTED",
+      "time": "2026-12-28T20:32:26.922962+08:00"
+    },
+    {
+      "state": "RUNNING",
+      "time": "2026-12-28T20:32:27.096626+08:00"
+    },
+    {
+      "state": "COMPLETED",
+      "time": "2026-12-28T20:32:31.753346+08:00"
+    }
+  ],
+  "submit_time": "2026-12-28T20:32:26.922941+08:00",
+  "events": {
+    "request.json": {
+      "elapsed_s": 0.006668499670922756,
+      "seen": "2026-12-28T20:32:26.932824+08:00"
+    },
+    "running.json": {
+      "elapsed_s": 0.1704523996450007,
+      "seen": "2026-12-28T20:32:27.096608+08:00"
+    },
+    "response.csv": {
+      "elapsed_s": 4.745485099963844,
+      "seen": "2026-12-28T20:32:31.671643+08:00"
+    },
+    "dc.tsv": {
+      "elapsed_s": 4.745620499830693,
+      "seen": "2026-12-28T20:32:31.671775+08:00"
+    },
+    "result.json": {
+      "elapsed_s": 4.751419299747795,
+      "seen": "2026-12-28T20:32:31.677577+08:00"
+    }
+  },
+  "budget_before": 7,
+  "return_time": "2026-12-28T20:32:31.739721+08:00",
+  "submit_call_s": 4.813565599732101,
+  "actual_sha256": "577d5b4605810ae72cabe1920d168b5cf0b49435c5ac0f60b2dd79def39076ec",
+  "returned_params": {
+    "w_finger_m": 2.4000000000000003e-06,
+    "l_m": 3.6e-08,
+    "rl_ohm": 390.5836044859907,
+    "rs_ohm": 431.1945665738103,
+    "cs_f": 2.544645958554069e-14,
+    "ibias_a": 0.0014570272932466842,
+    "ind_h": 1.575685728556942e-09
+  },
+  "spectre_s": 1.4349666750058532,
+  "ocean_s": 3.1251573740155436,
+  "linux_work_dir": "/tmp/ctle_ind_hqj7zf8h",
+  "remaining_runs": 6,
+  "files": {
+    "request.json": "cae588d9137c97e998fac8dc84c5aac26ef62f8d4374d931a04c43f19626bf9e",
+    "running.json": "f85b4318b6def8dfd920183d775330872ae318ec9135f694bb8a4b351f0fde58",
+    "result.json": "a19ad4328882687c05732f5759b2aada5ef31bf0340034fac49d5c79b966b2cd",
+    "response.csv": "34eabbce9a799468ca97923d86d5f6303f03afcc8644a3c1b95e1f47be47ee85",
+    "dc.tsv": "a9cb4590b2df9355c37c5dfeceffb7a04dca16d7c284fdda6388041e6a2d426d"
+  },
+  "file_mtime_ns": {
+    "request.json": 1798461146926470100,
+    "running.json": 1798461147094130900,
+    "result.json": 1798461151670418500,
+    "response.csv": 1798461151665476400,
+    "dc.tsv": 1798461151668465700
+  },
+  "checks": {
+    "metrics": {
+      "gain_rmse_db": 0.0,
+      "gain_max_abs_db": 0.0,
+      "phase_rmse_deg": 5.161151383306067e-16,
+      "phase_max_abs_deg": 2.5816255740114513e-15,
+      "normalized_complex_rmse": 0.0
+    },
+    "op_passed": 30,
+    "op_exact": 30,
+    "exact_points": 1201,
+    "nearest": "E1B04A-20261228T101842Z-836aa_E1B04A_005_BASE",
+    "gain_recalculation_max_db": 3.552713678800501e-15,
+    "phase_recalculation_max_deg": 2.842170943040401e-14
+  },
+  "electrical_acceptance": "NOT_ASSESSED",
+  "validation_s": 0.007488999981433153,
+  "end_to_end_s": 4.827176299877465,
+  "finish_time": "2026-12-28T20:32:31.753331+08:00"
+}

@@ -1,0 +1,43 @@
+{
+  "command": [
+    "C:\\Users\\XHenry\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "ctle_vm.py",
+    "replay"
+  ],
+  "session": "9744458da10246eb8567d8c8bc55345b",
+  "before": [
+    "108dd360ced74f9da8b8ac003961d441"
+  ],
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "start": "2026-12-28T19:38:24.198718+08:00",
+  "end": "2026-12-28T19:38:30.065201+08:00",
+  "elapsed_s": 5.865966499783099,
+  "events": {
+    "request.json": {
+      "first_seen": "2026-12-28T19:38:24.444968+08:00",
+      "elapsed_s": 0.24573649978265166
+    },
+    "running.json": {
+      "first_seen": "2026-12-28T19:38:24.730970+08:00",
+      "elapsed_s": 0.5317365997470915
+    },
+    "response.csv": {
+      "first_seen": "2026-12-28T19:38:29.757612+08:00",
+      "elapsed_s": 5.558378699701279
+    },
+    "dc.tsv": {
+      "first_seen": "2026-12-28T19:38:29.757674+08:00",
+      "elapsed_s": 5.558413200080395
+    },
+    "result.json": {
+      "first_seen": "2026-12-28T19:38:29.763106+08:00",
+      "elapsed_s": 5.563855099957436
+    },
+    "closed.json": {
+      "first_seen": "2026-12-28T19:38:29.763151+08:00",
+      "elapsed_s": 5.563889800105244
+    }
+  },
+  "exit_code": 0,
+  "job": "0c9e3d0857ae4808b3cb60cf845e5ab8"
+}

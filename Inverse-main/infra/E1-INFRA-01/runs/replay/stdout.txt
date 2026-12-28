@@ -1,0 +1,31 @@
+{
+  "job": "0c9e3d0857ae4808b3cb60cf845e5ab8",
+  "session": "9744458da10246eb8567d8c8bc55345b",
+  "ok": true,
+  "mode": "replay",
+  "points": 1201,
+  "sha256": {
+    "response.csv": "c7b94342aa8e23d0b77fe143676a17f55892f7028a3427803ffb885613768538",
+    "dc.tsv": "99c269071fafba2f4867d164522f523c2df288a640a3698f635f7f24d432422f"
+  },
+  "op_acceptance": "not_assessed",
+  "phase": "principal degrees",
+  "reference": "C3B_041/ac.tsv",
+  "max_abs_delta_H": 0.0,
+  "max_abs_delta_db": 0.0,
+  "max_abs_delta_phase_deg": 4.453779548085383e-15,
+  "deck_sha256": "10a6e13a5f5bbbac373197dcb2b6d859b457eb00e344c3b1cb39a8655096a611",
+  "parameters_si": {
+    "w_finger_m": 1.91e-06,
+    "l_m": 1.1200000000000001e-07,
+    "rl_ohm": 91.452191473452,
+    "rs_ohm": 350.529562750017,
+    "cs_f": 9.14398647712559e-14,
+    "ibias_a": 0.000225772117924684,
+    "ind_h": 5.48090455519654e-10
+  },
+  "spectre_s": 1.8053432930028066,
+  "ocean_s": 3.1991722679813392,
+  "linux_work_dir": "/tmp/ctle_ind_8uy48pjv",
+  "result_dir": "D:\\git_ML_circuit\\Inverse-main\\.ctle_vm\\9744458da10246eb8567d8c8bc55345b\\0c9e3d0857ae4808b3cb60cf845e5ab8"
+}

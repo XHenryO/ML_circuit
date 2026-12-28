@@ -1,0 +1,71 @@
+{
+  "result": {
+    "job": "0c9e3d0857ae4808b3cb60cf845e5ab8",
+    "session": "9744458da10246eb8567d8c8bc55345b",
+    "ok": true,
+    "mode": "replay",
+    "points": 1201,
+    "sha256": {
+      "response.csv": "c7b94342aa8e23d0b77fe143676a17f55892f7028a3427803ffb885613768538",
+      "dc.tsv": "99c269071fafba2f4867d164522f523c2df288a640a3698f635f7f24d432422f"
+    },
+    "op_acceptance": "not_assessed",
+    "phase": "principal degrees",
+    "reference": "C3B_041/ac.tsv",
+    "max_abs_delta_H": 0.0,
+    "max_abs_delta_db": 0.0,
+    "max_abs_delta_phase_deg": 4.453779548085383e-15,
+    "deck_sha256": "10a6e13a5f5bbbac373197dcb2b6d859b457eb00e344c3b1cb39a8655096a611",
+    "parameters_si": {
+      "w_finger_m": 1.91e-06,
+      "l_m": 1.1200000000000001e-07,
+      "rl_ohm": 91.452191473452,
+      "rs_ohm": 350.529562750017,
+      "cs_f": 9.14398647712559e-14,
+      "ibias_a": 0.000225772117924684,
+      "ind_h": 5.48090455519654e-10
+    },
+    "spectre_s": 1.8053432930028066,
+    "ocean_s": 3.1991722679813392,
+    "linux_work_dir": "/tmp/ctle_ind_8uy48pjv"
+  },
+  "request": {
+    "mode": "replay",
+    "params": null,
+    "session": "9744458da10246eb8567d8c8bc55345b",
+    "job": "0c9e3d0857ae4808b3cb60cf845e5ab8"
+  },
+  "running": {
+    "mode": "replay",
+    "remaining_runs": 0
+  },
+  "timing": {
+    "mode": "replay",
+    "session": "9744458da10246eb8567d8c8bc55345b",
+    "job": "0c9e3d0857ae4808b3cb60cf845e5ab8",
+    "windows_cli_start": "2026-12-28T19:38:24.198718+08:00",
+    "request_last_write": "2026-12-28T19:38:24.441718+08:00",
+    "request_first_seen": "2026-12-28T19:38:24.444968+08:00",
+    "result_first_seen": "2026-12-28T19:38:29.763106+08:00",
+    "windows_cli_end": "2026-12-28T19:38:30.065201+08:00",
+    "cli_wall_s": 5.865966499783099,
+    "cli_to_request_s": 0.24573649978265166,
+    "request_to_result_s": 5.318118600174785,
+    "request_to_cli_end_s": 5.620230000000447,
+    "request_to_running_s": 0.28600009996443987,
+    "spectre_s": 1.8053432930028066,
+    "ocean_s": 3.1991722679813392,
+    "tools_s": 5.004515560984146,
+    "request_result_residual_s": 0.3136030391906388,
+    "cli_residual_s": 0.8614509387989528,
+    "result_to_cli_end_s": 0.3021113998256624,
+    "exit_code": 0
+  },
+  "error": null,
+  "replay_jobs": 1,
+  "closed": true,
+  "hashes_verified": true,
+  "independent_new_job": true,
+  "evidence": "Fresh job, budget 1 to 0, distinct /tmp directory, positive tool times, successful PSF and extraction gates, ordered file events.",
+  "limits": "Worker does not export live code hash, process logs, PSF hashes or raw new four-port AC."
+}

@@ -1,0 +1,26 @@
+{
+  "job": "4e5f4d38397249f0b7e878f56a878c12",
+  "session": "4fb15baa36044239b63b738fc8af21ff",
+  "ok": true,
+  "mode": "simulate",
+  "points": 1201,
+  "sha256": {
+    "response.csv": "1ba07ad49935307e6e05964d8f08e9d805b608ee6e0e9d3897c1a26d03180d23",
+    "dc.tsv": "aabda5eeeafc83cbf4a0697a24840179ba4c244800e8db74a7d1dc68afcb8cdb"
+  },
+  "op_acceptance": "not_assessed",
+  "phase": "principal degrees",
+  "deck_sha256": "728703c8495e1dc1a038a43cd86a46fcdd31b0c3702484545fb51e50697eb001",
+  "parameters_si": {
+    "w_finger_m": 1.04e-06,
+    "l_m": 8.199999999999999e-08,
+    "rl_ohm": 169.75662248370435,
+    "rs_ohm": 841.9022483222793,
+    "cs_f": 1.742991546403901e-14,
+    "ibias_a": 0.00011134189961519013,
+    "ind_h": 1.1971948323574311e-09
+  },
+  "spectre_s": 1.9193094639922492,
+  "ocean_s": 2.7830120770377107,
+  "linux_work_dir": "/tmp/ctle_ind_mtgdqsqt"
+}
