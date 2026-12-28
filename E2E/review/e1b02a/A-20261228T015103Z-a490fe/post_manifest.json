@@ -1,0 +1,22 @@
+{
+  "timestamp": "20261228T020121Z",
+  "command": [
+    "e1b.py",
+    "review",
+    "A-20261228T015103Z-a490fe"
+  ],
+  "source": {
+    "audit.py": "381448c0193789157efb390602d15f49f9dc865953a6ebea351721dd517fb216",
+    "base.py": "1be5656dedeb7fbb5622981d30a807dbaffa3fd3e94928b4e772e9c3e7f63ded",
+    "plots.py": "854bfcd329bb2b1879d213425166e701b02320e5be7724fe5809cebf78791444",
+    "publish.py": "916dc39dbeaab913f8a53253615735a34ac25db16e6e04e1199223e3fa9da62c",
+    "reference.py": "0f868bc3c4a283fbaa97ef1e255d69311525410b448041111bd5b28d3b633a74",
+    "report_a.py": "a6fea55554defca059c7a2640d5f4a6245fc4b34c16e29eba885010fac32bd34",
+    "rx.py": "b14b019ed55ea6cadfa231a9d4225978bf516c04c7dfe25e92cb84409b1587b1",
+    "stage_a.py": "92d7925be9c56291124eab04fada53da94b8e39257293b3d4694d959b2614328",
+    "stage_b.py": "68687f32d2e821553c8bfdc8f1bbd7d63b614b09abafbcfbdbf07634da069566",
+    "store.py": "dfa60bbcfd6eeaf630330e5c0f955118d121cbf26a4754964efda6877e1137a4",
+    "study.py": "90506a13ecab2d3218fcb47d70bcf70e83ddfb7849e0d07a382773cbaef4f734",
+    "__init__.py": "c8127ea792a3525c8d70d5298108291807aedafb40804372b2fc33fa4a284936"
+  }
+}

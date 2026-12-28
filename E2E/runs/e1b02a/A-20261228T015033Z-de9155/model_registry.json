@@ -1,0 +1,66 @@
+{
+  "SD-CTLE": {
+    "model": "C8",
+    "count": 68,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a"
+    ],
+    "sha256": "880920daabcd31b3ee8ca95032056f0c8df1c21a7adeff1ae2084ec90cda5d50",
+    "engine": "sd"
+  },
+  "CTLE-IND": {
+    "model": "C6",
+    "count": 91,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "ind_h"
+    ],
+    "sha256": "7c1e941c37f379857e7c0a63a71ad32c94d51d0dc070c79a8194cf8a7f0bc13d",
+    "engine": "three"
+  },
+  "CTLE-RC": {
+    "model": "C6",
+    "count": 91,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "rlf_ohm",
+      "clf_f"
+    ],
+    "sha256": "07481cda7c51aee653bd781b71bf898371fc0326957017e9c38cda914934d370",
+    "engine": "three"
+  },
+  "CTLE-Path": {
+    "model": "C6",
+    "count": 168,
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "ws_finger_m",
+      "ls_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "rmul_ohm",
+      "cmul_f",
+      "ibiass_a"
+    ],
+    "sha256": "7152d73e3d7ed7fc16609c37738b77ef0cf9231984af32775c76bd050429cb07",
+    "engine": "three"
+  }
+}

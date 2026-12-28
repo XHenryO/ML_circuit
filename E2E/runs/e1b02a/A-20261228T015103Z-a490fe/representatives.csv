@@ -1,0 +1,44 @@
+uid,index,reason,op,difficulty
+SD-CTLE|4A|stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data|SD_4A_000021,20,"('Difficult', np.False_)",False,Difficult
+SD-CTLE|4A|stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data|SD_4A_000001,0,"('Difficult', np.True_)",True,Difficult
+SD-CTLE|4A|stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data|SD_4A_000004,3,"('Regular', np.False_)",False,Regular
+SD-CTLE|4A|stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data|SD_4A_000002,1,"('Regular', np.True_)",True,Regular
+SD-CTLE|4A|stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data|SD_4A_000023,22,median,True,Regular
+SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_000470,1469,highest_pole_hz,True,Regular
+SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_001142,2141,pole_real_max,True,Difficult
+SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_002697,3696,complex_nrmse|delay_rmse,False,Difficult
+SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_000584,1583,near_pz,True,Regular
+SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_000384,1383,dip,True,Regular
+CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000048,47,"('Difficult', np.False_)|complex_nrmse",False,Difficult
+CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000002,1,"('Difficult', np.True_)",True,Difficult
+CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000001,0,"('Regular', np.False_)",False,Regular
+CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000003,2,"('Regular', np.True_)",True,Regular
+CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000584,1583,median,True,Regular
+CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_003406,4405,highest_pole_hz,False,Regular
+CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000251,250,pole_real_max,True,Regular
+CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_003557,4556,delay_rmse,False,Difficult
+CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002874,3873,near_pz,True,Regular
+CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000598,597,dip,True,Difficult
+CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000109,108,"('Difficult', np.False_)",False,Difficult
+CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000002,1,"('Difficult', np.True_)",True,Difficult
+CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000007,6,"('Regular', np.False_)",False,Regular
+CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000001,0,"('Regular', np.True_)",True,Regular
+CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000244,1243,median,True,Regular
+CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002301,3300,highest_pole_hz,False,Regular
+CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003936,4935,pole_real_max,False,Regular
+CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003755,4754,complex_nrmse|delay_rmse,False,Difficult
+CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002346,3345,near_pz,True,Regular
+CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003024,4023,dip,False,Difficult
+CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000007,6,"('Difficult', np.False_)",False,Difficult
+CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000004,3,"('Difficult', np.True_)",True,Difficult
+CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000006,5,"('Regular', np.False_)",False,Regular
+CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000001,0,"('Regular', np.True_)",True,Regular
+CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000106,105,median,True,Regular
+CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_001572,2571,highest_pole_hz,False,Regular
+CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_002596,3595,pole_real_max,True,Regular
+CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_001097,2096,complex_nrmse|prior,False,Difficult
+CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000300,299,delay_rmse,True,Difficult
+CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_002795,3794,near_pz,True,Regular
+CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_001913,2912,dip,True,Difficult
+CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000653,652,prior,False,Regular
+CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_003834,4833,prior,True,Difficult

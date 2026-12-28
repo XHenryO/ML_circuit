@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\src\e2e\physical\store.py", line 44, in start
+    fn(out,info)
+    ~~^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\physical\stage_a.py", line 274, in experiment
+    longcase(uid,pair,fc,seed,tab,not smoke and seed==42 and (k==0 or 'prior' in why or 'pole_real_max' in why))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\physical\stage_a.py", line 217, in longcase
+    tab['tail_check'].append(dict(**tag,pulse_error=err(win,imp[:4096]),tail64=abs(full_tails[1]-np.sqrt((imp[512:]@imp[512:])/tail_denom+full_tails[-3]**2))))
+                                                    ~~~^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\physical\base.py", line 97, in err
+    return np.linalg.norm(x-r)/max(np.linalg.norm(r),1e-11)
+                          ~^~
+ValueError: operands could not be broadcast together with shapes (4103,) (4096,) 

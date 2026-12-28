@@ -1,0 +1,27 @@
+{
+  "timestamp": "20261228T021230Z",
+  "command": [
+    "e1b.py",
+    "review",
+    "B-20261228T015610Z-49e98d"
+  ],
+  "source": {
+    "audit.py": "381448c0193789157efb390602d15f49f9dc865953a6ebea351721dd517fb216",
+    "base.py": "1be5656dedeb7fbb5622981d30a807dbaffa3fd3e94928b4e772e9c3e7f63ded",
+    "benchmark.py": "0372b737a7dd6dbebed16b0ad11c7da839786479654c37c211f4b0da35d69c30",
+    "cases.py": "0dfc5be18e3ee801403b39cd3b77636c5420fe9bf8ff657d94b75bfc6316a2a0",
+    "plots.py": "0a41212226ac0871b756b387eef8d469b2b43f94791ccf5112a07b472ba4c5b4",
+    "publish.py": "5b47b7a3776d398d314b5186e41aa6947865002141b0e7e4a7f6a0226f080066",
+    "reference.py": "0f868bc3c4a283fbaa97ef1e255d69311525410b448041111bd5b28d3b633a74",
+    "refine.py": "38f5cac6c2fb21d192a9d13cb3b973bbdebf05499f731e8af88febdcbbbf5ba3",
+    "report_a.py": "a6fea55554defca059c7a2640d5f4a6245fc4b34c16e29eba885010fac32bd34",
+    "report_b.py": "9d4aa79131c583d4da97b83a0ea57b4dc6859cf2f8010c3f5cb3ee4a67cdc5aa",
+    "rx.py": "b14b019ed55ea6cadfa231a9d4225978bf516c04c7dfe25e92cb84409b1587b1",
+    "stage_a.py": "92d7925be9c56291124eab04fada53da94b8e39257293b3d4694d959b2614328",
+    "stage_b.py": "68687f32d2e821553c8bfdc8f1bbd7d63b614b09abafbcfbdbf07634da069566",
+    "store.py": "dfa60bbcfd6eeaf630330e5c0f955118d121cbf26a4754964efda6877e1137a4",
+    "study.py": "e0ffb7f1a9fbaaf984b5e71c1929b31a8460d55d9ca4083b9e3079ca6bbcd7dc",
+    "text_b.py": "557088183c5d4e183418595eeb6cf27e814cd845fabe687d91a3ef4781a29158",
+    "__init__.py": "c8127ea792a3525c8d70d5298108291807aedafb40804372b2fc33fa4a284936"
+  }
+}
