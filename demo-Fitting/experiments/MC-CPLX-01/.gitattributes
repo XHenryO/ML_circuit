@@ -1,0 +1,4 @@
+*.py -text
+*.json -text
+*.csv -text
+review/** -text

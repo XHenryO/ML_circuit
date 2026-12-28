@@ -1,0 +1,11 @@
+{
+  "mc_20261227T160758_297245Z": {
+    "at": "2026-12-28T02:44:13.636154+00:00",
+    "run_id": "mc_20261227T160758_297245Z",
+    "checksums": "c0255ac7892e1ccf85af67e95431a8dd7773ebfe53b6f8e2883d1c0fbf2fc985",
+    "local": "PASS 2520 aggregate rows, 99 representative predictions, 240 tail checks, 60 selection rows",
+    "github": "PASS 2520 aggregate rows, 99 representative predictions, 240 tail checks, 60 selection rows",
+    "files": 296,
+    "review_mb": 245.641638
+  }
+}

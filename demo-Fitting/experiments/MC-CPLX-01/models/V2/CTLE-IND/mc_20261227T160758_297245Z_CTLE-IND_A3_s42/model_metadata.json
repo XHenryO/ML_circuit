@@ -1,0 +1,50 @@
+{
+  "topology": "CTLE-IND",
+  "architecture_version": "C6",
+  "experiment_id": "MC-CPLX-01",
+  "run_id": "mc_20261227T160758_297245Z_CTLE-IND_A3_s42",
+  "loss_group": "A3",
+  "seed": 42,
+  "best_epoch": 3,
+  "coefficient_count": 91,
+  "coefficient_hash": "350b0865810d584a0d9b299895d74ff2e0ed63ec19db0fdaeca8a0ab1ee8be98",
+  "parameter_order": [
+    "w_finger_m",
+    "l_m",
+    "rl_ohm",
+    "rs_ohm",
+    "cs_f",
+    "ibias_a",
+    "ind_h"
+  ],
+  "original_model_hash": "7c1e941c37f379857e7c0a63a71ad32c94d51d0dc070c79a8194cf8a7f0bc13d",
+  "engine_hash": {
+    "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+    "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+    "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+    "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+  },
+  "data_hash": "247304a6f2ecba886cab8d692970eb22963a9c34966db36347c9b3c27db06b1e",
+  "validation_metrics": {
+    "mag": 0.05443787983480121,
+    "phase": 0.29979722102141043,
+    "complex_pct": 0.9684097080683307,
+    "delay": 0.15340213769168337,
+    "link_pass": 1.161798411792466,
+    "phase_pass": 0.3032688194315839,
+    "p95": 2.127919541229315,
+    "p99": 2.8549530224850423,
+    "worst": 12.674516825425727,
+    "max_angle": 6.058309728008408,
+    "min_abs": 0.07485586997164848,
+    "L_mag": 0.005664017941393926,
+    "L_phase": 3.7119263490084143e-05,
+    "L_complex": 0.00015092878410314885,
+    "L_regularization": 0.00013817241658899493,
+    "L_total": 1.7987725747283654
+  },
+  "stability_status": true,
+  "status": "research",
+  "role": "AC only",
+  "file": "CTLE-IND/mc_20261227T160758_297245Z_CTLE-IND_A3_s42/coefficients.json"
+}

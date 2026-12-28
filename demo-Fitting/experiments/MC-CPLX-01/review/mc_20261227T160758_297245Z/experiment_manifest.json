@@ -1,0 +1,412 @@
+{
+  "files": {
+    "demo/dataset/CTLE-IND/ac_response.npz": "247304a6f2ecba886cab8d692970eb22963a9c34966db36347c9b3c27db06b1e",
+    "demo/dataset/CTLE-IND/dataset.csv": "bc2178f473ca1c5cbb3ad75884ab97c95a4262f458f627635f4f1adb81c70bca",
+    "demo/dataset/CTLE-IND/design.json": "78c3a494fb4f5d8b20868b8a48c0f6ce72216c5d78695d9c9f050233832c659f",
+    "demo/dataset/CTLE-IND/mos_op.csv": "ad4bf50533781a28891dba02b713d6eb0e4f68f2d3260aa19b8353115feb8910",
+    "demo/dataset/CTLE-IND/op_data.csv": "3fa90daf00c6b7a0e742edf32fa66860ad8c16495f3df6785d24e6c74ad2bf4e",
+    "demo/dataset/CTLE-IND/template.scs": "665c2bb9950b902d6f8958895e22ebf97fdcfb30023c0c74656ce1f665132b91",
+    "demo/dataset/CTLE-IND/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "demo/dataset/CTLE-Path/ac_response.npz": "2227c98ab307a42c673d531d0d8060b2319ac9a60175cfcfafb8865fdde5172c",
+    "demo/dataset/CTLE-Path/dataset.csv": "de2bdfd252412104e40850ac2ea9b421dedd32bc3abeca19ed019857f824a4e5",
+    "demo/dataset/CTLE-Path/design.json": "8dfbf167fdeec086a4b3fd9d6625f424adeae5014c4308cbaa49ebccfb605cd2",
+    "demo/dataset/CTLE-Path/mos_op.csv": "bf0690c336adf4472e504a5fa749fad8ca88385951db2a59d231f311674571ea",
+    "demo/dataset/CTLE-Path/op_data.csv": "05e723794ff2934181a3cc1e0af178a20a903d048343e247f35bfc0b0fe9ca4f",
+    "demo/dataset/CTLE-Path/template.scs": "4800c14a636b937843681fcca6a0eae2046f6b29deeab3fdc71b759a6f6925e6",
+    "demo/dataset/CTLE-Path/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "demo/dataset/CTLE-RC/ac_response.npz": "3773f7d133ac530ad7d356ab0fc9dc2d0fdec051bb7880fec647a825a6971503",
+    "demo/dataset/CTLE-RC/dataset.csv": "f40dd3b84f9e1aed3e7a134145e20aa6b5b58b51b4b27be70f17f75bba5cb3ba",
+    "demo/dataset/CTLE-RC/design.json": "bc99c6c09850e1f10e2b57160b92a9c8ebbf2f9fa49f4bea881fb5edc4c933e4",
+    "demo/dataset/CTLE-RC/mos_op.csv": "216d16858272be15296a00be61f0786a5e3f294de473a477ddf069c162b2f5f0",
+    "demo/dataset/CTLE-RC/op_data.csv": "a10f197b52dc0080a6cf97ef9452cefcdbb5c072cdd56902b911b857c026c329",
+    "demo/dataset/CTLE-RC/template.scs": "5c2271c7095962c2c9c6a346da8b0839d3608c9b259f184b2f5cbe71335a517e",
+    "demo/dataset/CTLE-RC/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "demo/dataset/sample_index.csv": "99d32dc466647740ac2d6fe841bcf47ad9fe1f62c41e7f9e162a977abf84a818",
+    "demo/dataset/SD-CTLE/ac_response.npz": "48fa3b67f5ceb0aec713ffdab8c9f2559c2a85a20bef98522934fa92e13da517",
+    "demo/dataset/SD-CTLE/dataset.csv": "2a7c7532a699b7e829cbe105119fc0eff372c7238f234e9a9ea1a7f37baa9424",
+    "demo/dataset/SD-CTLE/design.json": "068f458bb806231892f2c4f9625db72fae1169fae759b423471ca0244078e94d",
+    "demo/dataset/SD-CTLE/mos_op.csv": "7cd0bab179e7b3343ac148337a592c5168d5607c150083b36794941b91299523",
+    "demo/dataset/SD-CTLE/op_data.csv": "92c84e7fac074d762fc39c82af2a68dd01692f4a06c35abe927875fd15b39ba4",
+    "demo/dataset/SD-CTLE/template.scs": "99383c1bae01f34955b2c784f2b96aef564ab4fe451000300afd3cf16f1a307c",
+    "demo/dataset/SD-CTLE/values.yaml": "dded225c422cd13cba0e549074f1685113656888a4496b158890ecfe781ee4a6",
+    "demo-Fitting/models/sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+    "demo-Fitting/models/three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+    "demo-Fitting/models/__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+    "demo-Fitting/models/model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e",
+    "demo-Fitting/reports/forward/summary/report.md": "802a2ff7477894f1302d3cdb0e8049f09bc4a749abc59ca74c29f7b2fa7469d7",
+    "Inverse-main/script/ctle_ind_stage4a.py": "0d3586835e7aae818aebf41746806dde012157075212fcacd5eded3bcc20c8a9",
+    "Inverse-main/script/ctle_ind_stage4b.py": "6f2de4cf5d8d3ba070f24bfb24f94588b4b4d28185ddeb4cd52ce2ad619c5e6a",
+    "Inverse-main/script/ctle_multi_path_lhs.py": "dfe24b018a9a6e8b0dcb0395249b353e62c62e137553e81a766f9673677c4817",
+    "Inverse-main/script/ctle_path_stage4a.py": "7507de7cb244bcac4c8aee39ec574c03d37476a858de17ce8ff9ce5ba03158b7",
+    "Inverse-main/script/ctle_path_stage4b.py": "0bc7b969818ad97b5e92fe823b7ce633eaa69bc58124e622ec46af371ac48741",
+    "Inverse-main/script/ctle_rc_stage4a.py": "352a4fea38176e1bde91e9bf1851289d4a4aa312cdf629e36a853fa24a879e95",
+    "Inverse-main/script/ctle_rc_stage4b.py": "8d707ac373de40dd6019c164db7a3f982e35a27acadd94e49234b85be43781dc",
+    "Inverse-main/script/offline_test_stage4b.py": "2c46d3781700265407cfde5f59bd232c8697165b9c83997f9ff8666a8e7aa4b0",
+    "Inverse-main/script/sd_ctle_five.py": "719e43b6d872bebb06945e822258ce7f7fd926de47d8f7bf03c59cf614db95e8",
+    "Inverse-main/script/sd_ctle_stage4a.py": "1d95a0f286ae87b3138fd0cdd488231a2313a9ab6a465b3555294e76f5bd8396",
+    "Inverse-main/script/sd_ctle_stage4b.py": "3f2c3eb4af3149a743455e43a5bad2493744a06180d50b8d30dad0ef07238b55",
+    "E2E/docs/e1_cascade/design_v1.0.md": "7ee700aeb25dfc16a3ab869978723c3c3c408b0732db8c116659264331f3a689",
+    "demo-Fitting/models/SD-CTLE/coefficients.json": "880920daabcd31b3ee8ca95032056f0c8df1c21a7adeff1ae2084ec90cda5d50",
+    "demo-Fitting/reports/forward/SD-CTLE/report.md": "71f33519b93b23cbd683dc9bb46ef303c686a964918ac859ac36dff507de5094",
+    "demo-Fitting/reports/forward/SD-CTLE/formula.md": "49335a9e98ca9266ceafc5f2c5b8642a93733e3e966fc3f8dafa004f53f47259",
+    "demo-Fitting/results/forward/SD-CTLE/identity.csv": "5a1346bfc65573ee3ab7fa39eb7caf0210dff59e21867c700ce067adbce76287",
+    "demo-Fitting/results/forward/SD-CTLE/metrics.csv": "38040dcafa66ee1cf984c2dafe40775bdc05ed27b1b2de1fb5d9fa54afb4f47c",
+    "demo-Fitting/results/forward/SD-CTLE/per_uid.csv": "e37fb72118e69685d868f41c4a4db6963ec62ca3f8a6763469ddd3b4ca9d20cd",
+    "demo-Fitting/results/forward/SD-CTLE/oof.csv": "c21f9d3dfb4b929c01c8774ed474eb6ba5d98e06f3a65527f54d3784b0ce357d",
+    "demo-Fitting/results/forward/SD-CTLE/freeze.json": "b5f16b1778b1c161f968ac4bd52db15e8f8c90b1a002ce7fc581659457d44d97",
+    "demo-Fitting/results/forward/SD-CTLE/source_sha.json": "d469e7a089a149b1db7da83b102c12529967a2939a2d56ba1596a4419209af4d",
+    "demo/dataset/manifest.json": "756a7d5feb4aedc37c9ae27c95d1100ff5b0263067acdf19dd75092188681017",
+    "demo/dataset/splits.csv": "161e5153e91bc0e59adf646e3c4bcc4017bb38a0e3540109ed99896532ad78eb",
+    "demo/dataset/data_splits.npz": "f1b39a16f07ff55f02c9db3244da25eb3e57f2f479f8c20e46d5a051669ed0df",
+    "demo/dataset/SD-CTLE/netlist": "6e63008ab5f27eefa554fcd7c2b2a74201b37879a31fc0747297a6629d096009",
+    "demo-Fitting/models/CTLE-IND/coefficients.json": "7c1e941c37f379857e7c0a63a71ad32c94d51d0dc070c79a8194cf8a7f0bc13d",
+    "demo-Fitting/reports/forward/CTLE-IND/report.md": "fc57fdb540b1df970ba3ef8f348ca08abc67aff621bda010a34416eb5d9362aa",
+    "demo-Fitting/reports/forward/CTLE-IND/formula.md": "1dd71eac7fefa36e37aabe2e3180021edfda1ac650903d3d380ed998f0178a66",
+    "demo-Fitting/results/forward/CTLE-IND/identity.csv": "eb6a9ae4575f7a164beef998da7bfe4d4ce801bf1aef7e187dbd8e61c74d64ea",
+    "demo-Fitting/results/forward/CTLE-IND/metrics.csv": "972de20af2116ff6ffeb43879cd068c997af5f53f83a099418d8adfd9d78cd66",
+    "demo-Fitting/results/forward/CTLE-IND/per_uid.csv": "577a4028d97de929a0fb7e5c8707c0cd3c7ef6815f3c17c29aded79463d9e41d",
+    "demo-Fitting/results/forward/CTLE-IND/oof.csv": "effe817bddb09b4978f358aa1aaad10748c314cbcf95f2eda76360493945c791",
+    "demo-Fitting/results/forward/CTLE-IND/freeze.json": "d5a2927d8f0c73c677835e3ef41433b5b50f101676ee3963a0495e477d70db22",
+    "demo-Fitting/results/forward/CTLE-IND/audit.json": "972af7b34a0f88bee87803d9115fa78c5aca2247b443aa1bd4e64efd23ed314d",
+    "demo/dataset/CTLE-IND/netlist": "75800962db27b3751fd18b8728ee1475393f2bf51bfcfcb456bd66a1ca20a458",
+    "demo/dataset/CTLE-IND/graph.json": "e6f41a245f28adb11f6a14d5ecac2b096b02d753865dd6820928fd0359705c69",
+    "demo-Fitting/models/CTLE-RC/coefficients.json": "07481cda7c51aee653bd781b71bf898371fc0326957017e9c38cda914934d370",
+    "demo-Fitting/reports/forward/CTLE-RC/report.md": "402c36a390dea6067a75a1d5e4bda0393d221b85dc881eaab46454f6f3a103e5",
+    "demo-Fitting/reports/forward/CTLE-RC/formula.md": "749d9edc953c6676c3f03cbe439e9324fd6db579a6b60a869835465dae7a6c08",
+    "demo-Fitting/results/forward/CTLE-RC/identity.csv": "0678bab013362e0150336bf0ed104c4d5b74bb596bce70c562db9d44daac5d86",
+    "demo-Fitting/results/forward/CTLE-RC/metrics.csv": "066f32be7dda779e3dd2c3016a4fe55370f4fea0679e8abd9a5fa0ad51e63d5a",
+    "demo-Fitting/results/forward/CTLE-RC/per_uid.csv": "400ee535d8b1ebef43f62d094d38ba34822efa1135a8f3b7a90c087af50ab32a",
+    "demo-Fitting/results/forward/CTLE-RC/oof.csv": "9442ecb5a7a3e45987ecde4fcf75f7f2e2efe1214574eaac902b7280896385ac",
+    "demo-Fitting/results/forward/CTLE-RC/freeze.json": "bcd6a05975fd8ee1000f0951d5f986b57f54bbdfdff2813c809866d02840a0d2",
+    "demo-Fitting/results/forward/CTLE-RC/audit.json": "1106a8f21786508416d3004699ae982998ac97f5112cbff5418ee058f49688c5",
+    "demo/dataset/CTLE-RC/netlist": "1aace75fa34b498a7e755213872cd37719eab76d1e0335357bb4159ff93aa916",
+    "demo/dataset/CTLE-RC/graph.json": "dafab8e098034936cace91a4fb961eff344d5274d712e512be8a76d57663e9b8",
+    "demo-Fitting/models/CTLE-Path/coefficients.json": "7152d73e3d7ed7fc16609c37738b77ef0cf9231984af32775c76bd050429cb07",
+    "demo-Fitting/reports/forward/CTLE-Path/report.md": "97e4f4dabebf85d1c15c416cd810942477c322198de380cfa6bc53f41bdf5beb",
+    "demo-Fitting/reports/forward/CTLE-Path/formula.md": "769cfc5f0df5e990af820988d4189035854ebc836cd6cc87d2980d42368b6443",
+    "demo-Fitting/results/forward/CTLE-Path/identity.csv": "c24aba0aa5c9ab0a172c6d2b69cdf8031114f1c4a6f48170a627a1e1db25db74",
+    "demo-Fitting/results/forward/CTLE-Path/metrics.csv": "404dea28e346c40bced12be159d678a739725d257bcb8780ea3642abcba15a16",
+    "demo-Fitting/results/forward/CTLE-Path/per_uid.csv": "bd01bea13b8e9bf2c1483487679cfc503f90de96baf4bfa7787ecdaecb282cc7",
+    "demo-Fitting/results/forward/CTLE-Path/oof.csv": "2add8da4d055ee30c20f1a8689f22c9b1ba6148cf78e49c91f884d59f008c468",
+    "demo-Fitting/results/forward/CTLE-Path/freeze.json": "cac6345ab7f065eb65013aa615358fc9200a7f6ef4b99fd9b5c79dfe6538742a",
+    "demo-Fitting/results/forward/CTLE-Path/audit.json": "9bea388b0a5f0de7659161ffd5d93d2c4fd3101731504e3b24c9f624dc3992a0",
+    "demo/dataset/CTLE-Path/netlist": "63e41d905d9d94ad74dc4c93007f2ac538756bd361deeba2bbc9b4754c429960",
+    "demo/dataset/CTLE-Path/graph.json": "140d4ffc057a1429514a69dc213c8350facb5a9fb4486c0113ef0571fe6fbc01",
+    "demo-Fitting/experiments/E1-B-01/src/diagnostics.py": "d8bb6f12ae7590a8055cd9b6c04255fcbb620509f07621d61d700ccf0d9ee64f",
+    "demo-Fitting/experiments/E1-B-01/src/inputs.py": "bbc9d80246c6b0f8eba922a30d5d6e40f0b468cc31621e0ec9bb4ebe3a97764c",
+    "demo-Fitting/experiments/E1-B-01/src/measure.py": "349c046d2d28ea7a4ba3a0ad02e53c2760b74a5dbf508b51f4b0241e10a74a50",
+    "demo-Fitting/experiments/E1-B-01/src/plots.py": "726a8eab7cc42549be6ea59d9a6798b98d98fd7f37cc485becdea53f0d41de68",
+    "demo-Fitting/experiments/E1-B-01/src/report.py": "2bdb198164888a5d52fa395b8a1b5923f8b34d9bf01d3ea6c94ca795534fab85",
+    "demo-Fitting/experiments/E1-B-01/src/response.py": "3c7473af4b6fb188f15103a42ded1e4df0fc279de131e91b2ec77eab3f513dce",
+    "demo-Fitting/experiments/E1-B-01/src/review.py": "0ae9e3b59f5178c8117c49038268cada07cc11c0cd132c81bd8be843fbdd8bbb",
+    "demo-Fitting/experiments/E1-B-01/src/stability.py": "078945b1e7de659e268a339d7226b663522c337901f5bc225f4996334d20b4fd",
+    "demo-Fitting/experiments/E1-B-01/src/statistics_e1.py": "75f056ebd9a7b30c3f46558f9a180d4da6641776293e192ac3fd094d6a0f9b53",
+    "demo-Fitting/experiments/E1-B-01/configs/experiment_config.yaml": "7d5b5813f3d2191fcddfff95bd1bc0bb2482ca6b834fa9e478d0d200abe3449a",
+    "demo-Fitting/experiments/E1-B-01/review/run_20261227T142710_073828Z/checksums.sha256": "4c7afefdb3b0d0312aefbe5b17b0de5d4b42a2509ee73a63f67fa8573fd1daa3",
+    "demo-Fitting/experiments/E1-B-01/review/run_20261227T142710_073828Z/per_sample_metrics.csv": "eca6d23eea667e558b50486c2f495ffb07b1d911b6c3afd864552ccda02895b1",
+    "demo-Fitting/experiments/E1-B-01/review/run_20261227T142710_073828Z/summary_by_band.csv": "2c00ebd63bb0b6916ac4d2d9ae1a68fd1d9d7011005f5ab936aa61d2c14f2abf",
+    "demo-Fitting/fitting/common/fit.py": "819253dd3535c979bb2bd87300184cdc31d6c4c07829868784e07bb38e6ede40",
+    "demo-Fitting/fitting/SD-CTLE/fit.py": "a2c129f434a0d5a9d8da342cae86a072ecc9d3122323683bc56114846053fada",
+    "demo-Fitting/results/forward/common/protocol.json": "85363911540f2dae66b3b090ecfe7dffa8cb01610a16217879a33dc6a5055e9f",
+    "demo-Fitting/results/forward/SD-CTLE/protocol.json": "66f6c6e39b2d0079cd547186ab32c08b487735df42630dc76f4a8eee1b58f7aa",
+    "demo-Fitting/results/forward/SD-CTLE/logs/full_C8.json": "5389023124313b1025da4717eadac9a5a1180e622c88b556732350d74629ab09",
+    "demo-Fitting/results/forward/CTLE-IND/logs/full_C6.json": "c00b77c9266233695779acee691ac6fc6fde40d60b63e2422ec99aa8b9f87796",
+    "demo-Fitting/results/forward/CTLE-RC/logs/full_C6.json": "8b3d21fcc1ce1e0f9abbf75e32aea8e1a467cc2d3eb31da87af991c4fc202814",
+    "demo-Fitting/results/forward/CTLE-Path/logs/full_C6.json": "6a4a8bf09c794cafbde6d1e0e418fd606c6814f8996368b6d1fc27b1da47396b"
+  },
+  "checks": [
+    {
+      "topology": "SD-CTLE",
+      "model": "C8",
+      "n": 5000,
+      "op_pass": 3804,
+      "mos": 10000,
+      "difficult": 505,
+      "cut": 1.04359063327018,
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A"
+      ],
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a"
+      ],
+      "optional_missing": {
+        "op": {},
+        "mos": {
+          "region_label": 10000
+        },
+        "parameters": {
+          "post_peak_3db_frequency_hz": 340,
+          "batch_assignment_seed": 1000,
+          "exploratory_group": 1000
+        }
+      }
+    },
+    {
+      "topology": "CTLE-IND",
+      "model": "C6",
+      "n": 5000,
+      "op_pass": 3393,
+      "mos": 10000,
+      "difficult": 493,
+      "cut": 1.076492920177911,
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "optional_missing": {
+        "op": {},
+        "mos": {
+          "region_label": 10000
+        },
+        "parameters": {
+          "post_peak_3db_frequency_hz": 157,
+          "peak_minus_3db_lower_hz": 1872,
+          "peak_minus_3db_upper_hz": 157,
+          "peak_minus_3db_width_hz": 1998,
+          "peak_minus_3db_width_decades": 1998,
+          "sampling_evidence_status": 1000
+        }
+      }
+    },
+    {
+      "topology": "CTLE-RC",
+      "model": "C6",
+      "n": 5000,
+      "op_pass": 3659,
+      "mos": 10000,
+      "difficult": 498,
+      "cut": 1.0190172277012368,
+      "units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "ohm",
+        "F"
+      ],
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rlf_ohm",
+        "clf_f"
+      ],
+      "optional_missing": {
+        "op": {},
+        "mos": {
+          "region_label": 10000
+        },
+        "parameters": {
+          "post_peak_3db_frequency_hz": 218,
+          "outside_global_bounds": 4830
+        }
+      }
+    },
+    {
+      "topology": "CTLE-Path",
+      "model": "C6",
+      "n": 5000,
+      "op_pass": 3857,
+      "mos": 20000,
+      "difficult": 513,
+      "cut": 1.42138527969466,
+      "units": [
+        "m",
+        "m",
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "ohm",
+        "F",
+        "A"
+      ],
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "ws_finger_m",
+        "ls_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rmul_ohm",
+        "cmul_f",
+        "ibiass_a"
+      ],
+      "optional_missing": {
+        "op": {
+          "i_ibiass2_a": 5000
+        },
+        "mos": {
+          "region_label": 20000
+        },
+        "parameters": {
+          "post_peak_3db_frequency_hz": 942,
+          "diagnostic_flags": 4988
+        }
+      }
+    }
+  ],
+  "model_paths": [
+    "D:\\git_ML_circuit\\demo-Fitting\\models\\__init__.py",
+    "D:\\git_ML_circuit\\demo-Fitting\\models\\sd.py",
+    "D:\\git_ML_circuit\\demo-Fitting\\models\\three.py"
+  ],
+  "registry": {
+    "SD-CTLE": {
+      "model": "C8",
+      "count": 68,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a"
+      ],
+      "sha256": "880920daabcd31b3ee8ca95032056f0c8df1c21a7adeff1ae2084ec90cda5d50",
+      "engine": "sd"
+    },
+    "CTLE-IND": {
+      "model": "C6",
+      "count": 91,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "sha256": "7c1e941c37f379857e7c0a63a71ad32c94d51d0dc070c79a8194cf8a7f0bc13d",
+      "engine": "three"
+    },
+    "CTLE-RC": {
+      "model": "C6",
+      "count": 91,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rlf_ohm",
+        "clf_f"
+      ],
+      "sha256": "07481cda7c51aee653bd781b71bf898371fc0326957017e9c38cda914934d370",
+      "engine": "three"
+    },
+    "CTLE-Path": {
+      "model": "C6",
+      "count": 168,
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "ws_finger_m",
+        "ls_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "rmul_ohm",
+        "cmul_f",
+        "ibiass_a"
+      ],
+      "sha256": "7152d73e3d7ed7fc16609c37738b77ef0cf9231984af32775c76bd050429cb07",
+      "engine": "three"
+    }
+  },
+  "at": "2026-12-27T16:08:10.461743+00:00",
+  "base_id": "run_20261227T142710_073828Z",
+  "code": {
+    "run.py": "75bf7e798480c76f4c1147f3956b97a6945868f27089269f4485d43e2d62d045",
+    "src/api.py": "4c033b2566ab9238853e4f64df6615d2074df1c73a0f5029fac91db82d85704e",
+    "src/base01.py": "1a4b4faa9dd01b72c56e04759b3667473593ca741638ed81ad2a7726fa40ed02",
+    "src/compact.py": "920cff6df6db73c77baac69edac6d41412eab72830537f3a52bd47b4f01bd235",
+    "src/export01.py": "32aabac661163ad0faac3fb2c9ea7e5dd746925049e3d6827f275756a2cb012a",
+    "src/fig01.py": "8e0281ff46f20609005abe683cab37e95de9ee22ec49c9b10762868f93e87524",
+    "src/fit01.py": "5fb9c50babfbb29a393cf5943fd2e3ba57e4b8232ba21973acb7a65fc6e9f30e",
+    "src/grad_run.py": "0532c5e7c652b655d9ccad367fba60ec77203cc277459feb26ad630b28246d74",
+    "src/lm.py": "75180662c74bf356e2316043294fe7c5f890116115015afcbc8d349ddb517188",
+    "src/publish01.py": "beaf7bdb7d2a91260ef64a6f318b6f4844699517d90d5120991250653b9d2218",
+    "src/report01.py": "181a70829964f0bc5c05b78da9a129a35bc0fd06dce37b9b033f8798385a10eb",
+    "src/score01.py": "9f9ce404cf86281c083bfc78f3cdcc31a604b6ba4b78fca86304345b58dc5cf5",
+    "src/stats01.py": "bb539edef0fb6775ab745f9cb5e3f41bc2a2e7f707eeab43d28cfdc24a9a6959",
+    "tests/checks01.py": "52dea641becfb955b73f2795a1e48cb2414649db494a7df64a31cb1270704ecf",
+    "tests/grad01.py": "a113ed1d5c37fd2784164ce6df57c0a22cd4c1575196a9efa473e209d1eb11f7",
+    "tests/recompute.py": "a4a3208d8ce94cc607b14d55dc314f006a5adddeb2d8285ddf36c5c67ce7302f",
+    "configs/plan.json": "96947e0e10f75b60202765b3efb5ba64028dd4fb15b398998240baa9e545ee8c"
+  },
+  "git": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "run_id": "mc_20261227T160758_297245Z",
+  "completed": "2026-12-28T02:43:58.954419+00:00",
+  "frozen_hash": "9b1f8e6b3b55173e099336e5d32e8af65c0e90e93485f33ccbb3f07c87c3159a",
+  "lock_hash": "2bff8c412518f943ce2337ca8a83a9f37f4d5495f37d029fd37b8899ac5bcb8f",
+  "audit_hash": "22398514b6143091dfe2601d8188d1a4c0720bfedeb1efb3a754e0451349b564",
+  "commands": [
+    "2026-12-27T16:07:58.297552+00:00 audit D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe ['run.py', 'audit']",
+    "2026-12-27T16:09:24.968083+00:00 smoke D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe ['run.py', 'smoke', 'mc_20261227T160758_297245Z']",
+    "Smoke 1: all design tests passed, last synthetic near-zero test had CPU fixture with CUDA coefficient regularizer. Fixed fixture placement, reran full smoke.",
+    "2026-12-27T16:09:49.504092+00:00 smoke D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe ['run.py', 'smoke', 'mc_20261227T160758_297245Z']",
+    "2026-12-27T16:10:45.274066+00:00 train D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe ['run.py', 'train', 'mc_20261227T160758_297245Z']",
+    "2026-12-28T01:50:39.376279+00:00 score D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe ['run.py', 'score', 'mc_20261227T160758_297245Z']",
+    "Stage plots initial try stopped on a local name shadowing the V1 loader. Qualified loader, restarted plots.",
+    "2026-12-28T02:43:55.594346+00:00 publish D:\\git_ML_circuit\\demo\\.venv\\Scripts\\python.exe ['run.py', 'publish', 'mc_20261227T160758_297245Z']"
+  ],
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "Markdown": "3.10.2",
+    "torch": "2.11.0+cu128",
+    "PyYAML": "6.0.3",
+    "Pillow": "13.0.0"
+  },
+  "images": 85,
+  "groups": 30,
+  "fits": 30,
+  "observations": 150000,
+  "baseline_verified": true,
+  "original_hashes_unchanged": true
+}

@@ -1,0 +1,5 @@
+{
+  "frequency_error_statistics/CTLE-Path/V1.csv": "19c5658b0156a6bfc69eceb1b3707f5c7f742bdd866788af5eef48653c0fb840",
+  "per_sample_metrics/CTLE-Path/V1.csv": "095ce697d110486aaaeed3ef50cc8251115ebf1a6b2e7a383881f18231ec5ac8",
+  "pole_zero_metrics/CTLE-Path/V1.csv": "2d0a7e8b9332d77874300fe384b2e654b278f043df7ca04d36498a149598c4d3"
+}

@@ -1,0 +1,34 @@
+topology,uid,sample_id,split,passed,group,reason
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_000809,SD_4B_000809,test,True,A4,P50.0
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_002403,SD_4B_002403,test,True,A4,P95.0
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_000905,SD_4B_000905,test,False,A4,P100
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_003195,SD_4B_003195,test,False,A4,phase gain
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_001407,SD_4B_001407,test,False,A4,mag regression
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_003755,SD_4B_003755,test,False,A4,complex gain
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_002697,SD_4B_002697,train,False,A4,All V1 worst complex
+SD-CTLE,SD-CTLE|4B|stage4/SD-CTLE/stage4b/data|SD_4B_003580,SD_4B_003580,train,False,A4,All new max mag_rmse
+SD-CTLE,SD-CTLE|4A|stage4/SD-CTLE/stage4a/_checkpoints/batch_001/data|SD_4A_000075,SD_4A_000075,test,False,A4,test V1 worst complex
+CTLE-IND,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_003319,IND_4B_003319,test,True,A4,P50.0
+CTLE-IND,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001846,IND_4B_001846,test,False,A4,P95.0
+CTLE-IND,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000510,IND_4B_000510,test,True,A4,P100
+CTLE-IND,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002957,IND_4B_002957,test,False,A4,phase gain
+CTLE-IND,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243,IND_4A_000243,test,True,A4,"mag regression, test new max delay_rmse"
+CTLE-IND,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002861,IND_4B_002861,test,False,A4,"complex gain, test V1 worst complex"
+CTLE-IND,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000048,IND_4A_000048,val,False,A4,All V1 worst complex
+CTLE-IND,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000207,IND_4A_000207,test,True,A4,test new max mag_rmse
+CTLE-IND,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000980,IND_4B_000980,test,True,A4,test new max mag_rmse
+CTLE-RC,CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003263,ARC_4B_003263,test,False,A4,P50.0
+CTLE-RC,CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_000186,ARC_4B_000186,test,False,A4,P95.0
+CTLE-RC,CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001668,ARC_4B_001668,test,False,A4,P100
+CTLE-RC,CTLE-RC|4A|stage4/CTLE-RC/stage4a/data|ARC_4A_000908,ARC_4A_000908,test,True,A4,"phase gain, mag regression, complex gain"
+CTLE-RC,CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_003755,ARC_4B_003755,train,False,A4,All V1 worst complex
+CTLE-RC,CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_002796,ARC_4B_002796,test,True,A4,test V1 worst complex
+CTLE-RC,CTLE-RC|4B|stage4/CTLE-RC/stage4b/data|ARC_4B_001965,ARC_4B_001965,test,False,A4,test new max delay_rmse
+CTLE-Path,CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_002046,MP_4B_002046,test,True,A4,P50.0
+CTLE-Path,CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000205,MP_4A_000205,test,True,A4,P95.0
+CTLE-Path,CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_001097,MP_4B_001097,test,False,A4,"P100, All V1 worst complex, All influential mag_rmse, test V1 worst complex, test influential mag_rmse, test influential complex_pct, historical"
+CTLE-Path,CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_000201,MP_4B_000201,test,False,A4,phase gain
+CTLE-Path,CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000653,MP_4A_000653,test,False,A4,"mag regression, test new max delay_rmse, test influential delay_rmse, historical"
+CTLE-Path,CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_002911,MP_4B_002911,test,True,A4,complex gain
+CTLE-Path,CTLE-Path|4A|stage4/CTLE-Path/stage4a/data|MP_4A_000300,MP_4A_000300,train,True,A4,"All new max delay_rmse, All influential delay_rmse"
+CTLE-Path,CTLE-Path|4B|stage4/CTLE-Path/stage4b/data|MP_4B_003303,MP_4B_003303,train,True,A4,All new max delay_rmse

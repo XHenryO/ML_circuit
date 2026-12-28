@@ -1,0 +1,8 @@
+2026-12-27T16:07:58.297552+00:00 audit D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'audit']
+2026-12-27T16:09:24.968083+00:00 smoke D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'smoke', 'mc_20261227T160758_297245Z']
+Smoke 1: all design tests passed, last synthetic near-zero test had CPU fixture with CUDA coefficient regularizer. Fixed fixture placement, reran full smoke.
+2026-12-27T16:09:49.504092+00:00 smoke D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'smoke', 'mc_20261227T160758_297245Z']
+2026-12-27T16:10:45.274066+00:00 train D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'train', 'mc_20261227T160758_297245Z']
+2026-12-28T01:50:39.376279+00:00 score D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'score', 'mc_20261227T160758_297245Z']
+Stage plots initial try stopped on a local name shadowing the V1 loader. Qualified loader, restarted plots.
+2026-12-28T02:43:55.594346+00:00 publish D:\git_ML_circuit\demo\.venv\Scripts\python.exe ['run.py', 'publish', 'mc_20261227T160758_297245Z']

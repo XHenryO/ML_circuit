@@ -1,0 +1,5 @@
+{
+  "frequency_error_statistics/CTLE-IND/A0.csv": "e407dba50aa82ccda17e380525d4b0c5142d5f97b21482e5d8ba8f609052e0f4",
+  "per_sample_metrics/CTLE-IND/A0.csv": "67f3d5ada76eaba922d6deb1437e7e3d452823e6d12f896d2a337ac1aed49244",
+  "pole_zero_metrics/CTLE-IND/A0.csv": "984d6e7a979415a9766d484ad88894f359f61172876b5b5893e4dd3facbc2384"
+}

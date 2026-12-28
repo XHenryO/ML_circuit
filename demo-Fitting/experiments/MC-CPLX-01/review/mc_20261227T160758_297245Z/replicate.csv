@@ -1,0 +1,5 @@
+topology,group,max_theta_delta,max_link_diff
+SD-CTLE,A2,0.0,0.0
+CTLE-IND,A2,0.0,0.0
+CTLE-RC,A2,0.0,0.0
+CTLE-Path,A2,0.0,0.0

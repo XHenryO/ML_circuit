@@ -1,0 +1,80 @@
+{
+  "at": "2026-12-27T16:10:45.744871+00:00",
+  "config": {
+    "experiment": "MC-CPLX-01",
+    "seed": 42,
+    "start": "V1",
+    "prior": "original full_C*.json prior",
+    "ridge": 1e-05,
+    "scales": [
+      0.1,
+      0.017453292519943295,
+      0.01
+    ],
+    "complex_eps": 1e-30,
+    "zero_guard": 1e-15,
+    "phase_weight": "r²/(r²+(peak*0.01)²) normalized separately per design and band",
+    "groups": {
+      "A0": [
+        0,
+        0
+      ],
+      "A1": [
+        0.1,
+        0
+      ],
+      "A2": [
+        1,
+        0
+      ],
+      "A3": [
+        10,
+        0
+      ],
+      "A4": [
+        0,
+        1
+      ],
+      "A5": [
+        1,
+        1
+      ]
+    },
+    "w1": "if best eligible joint val OP Pass link >1 percent, use its weights with 50/50 full and link. Exploratory only, exclude from primary selection.",
+    "repeat": "A2 once per topology, seed 43, same deterministic full batch",
+    "max_steps": 65,
+    "lambda0": 0.001,
+    "up": 6,
+    "down": 0.35,
+    "trials": 14,
+    "stop_unscaled": 1e-10,
+    "chunk": 1000,
+    "selection": "post-update checkpoints only, stable and finite Train+Val, then Val full mean mag <=1.10*V1, minimize Val OP Pass 1-60GHz complex %, ties by Pass phase, full complex p95, p99, worst, epoch and ID. If none, unconstrained research only. A0 separate. Recommend only if eligible and beats V1 and A0 on primary.",
+    "guard": 1.1,
+    "sensitivity": [
+      1.05,
+      1.1,
+      1.2
+    ],
+    "bootstrap": 2000,
+    "severe": "worse by >50% and increase above 0.05 dB / 1 deg / 1 pp / 1 ps; extreme if exceeds V1 maximum or >=25% of new sum of squares",
+    "e1": "run_20261227T142710_073828Z",
+    "interpolation": "linear real and imaginary in Hz at 28 GHz",
+    "dtype": "float64/complex128",
+    "optimizer": "full batch LM",
+    "order": "ascending powers of s",
+    "gd_interval": 1
+  },
+  "sources": {
+    "run.py": "75bf7e798480c76f4c1147f3956b97a6945868f27089269f4485d43e2d62d045",
+    "src/api.py": "4c033b2566ab9238853e4f64df6615d2074df1c73a0f5029fac91db82d85704e",
+    "src/base01.py": "1a4b4faa9dd01b72c56e04759b3667473593ca741638ed81ad2a7726fa40ed02",
+    "src/fit01.py": "5fb9c50babfbb29a393cf5943fd2e3ba57e4b8232ba21973acb7a65fc6e9f30e",
+    "src/lm.py": "75180662c74bf356e2316043294fe7c5f890116115015afcbc8d349ddb517188",
+    "tests/checks01.py": "52dea641becfb955b73f2795a1e48cb2414649db494a7df64a31cb1270704ecf",
+    "configs/plan.json": "96947e0e10f75b60202765b3efb5ba64028dd4fb15b398998240baa9e545ee8c"
+  },
+  "device": "cuda",
+  "smoke": "7bd1f5a2e00f3a2d0e6d7042ec16450f92cef2e8344daa69cf4117540f20075a",
+  "audit": "22398514b6143091dfe2601d8188d1a4c0720bfedeb1efb3a754e0451349b564"
+}
