@@ -1,0 +1,26 @@
+20261229T080957.170894Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py init
+20261229T080959.959363Z completed init
+20261229T081012.394627Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py replay --run E1B05_20261229T080957Z_8c300
+20261229T081026.064974Z completed replay
+20261229T081113.942562Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py optimize --run E1B05_20261229T080957Z_8c300
+20261229T081139.365328Z completed optimize
+20261229T081157.702148Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py plan --run E1B05_20261229T080957Z_8c300
+20261229T081446.833405Z completed plan
+20261229T081458.612229Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py preflight --run E1B05_20261229T080957Z_8c300
+20261229T081629.903073Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py preflight --run E1B05_20261229T080957Z_8c300
+20261229T081935.892612Z completed preflight
+20261229T081941.475028Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py run --run E1B05_20261229T080957Z_8c300 --execute
+20261229T082736.920051Z completed run
+20261229T082742.518383Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py evaluate --run E1B05_20261229T080957Z_8c300
+20261229T082830.681597Z completed evaluate
+20261229T082836.323700Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py analyze --run E1B05_20261229T080957Z_8c300
+20261229T082901.337552Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py analyze --run E1B05_20261229T080957Z_8c300
+20261229T082912.661507Z completed analyze
+20261229T082918.884980Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py validate --run E1B05_20261229T080957Z_8c300
+20261229T082948.864441Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py validate --run E1B05_20261229T080957Z_8c300
+20261229T083043.532530Z completed validate
+20261229T083657.058146Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py report --run E1B05_20261229T080957Z_8c300
+20261229T083740.519723Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py report --run E1B05_20261229T080957Z_8c300
+20261229T083824.044605Z completed report
+20261229T083836.147102Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b05.py verify --run E1B05_20261229T080957Z_8c300
+20261229T083902.622760Z completed verify

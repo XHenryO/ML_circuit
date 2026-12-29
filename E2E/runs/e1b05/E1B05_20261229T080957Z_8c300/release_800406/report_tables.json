@@ -1,0 +1,72 @@
+[
+  {
+    "headers": "组别 样本 平均收益 中位数 最小值 最大值 留出电路 剩余数 留出后均值",
+    "files": {
+      "summary_regular_difficult_full": "563b602f01d7925a3dedd84699d9e51ccaeccc0c78a37cb79d0020773a20299f"
+    },
+    "sha256": "868dd72f872486625130cc6b29629011f9d2b56fdf32e9bfb45a35f6f35f4e65"
+  },
+  {
+    "headers": "电路 04C 05 改善 04C功耗 05功耗 04C误比特 05误比特",
+    "files": {
+      "paired_04c_05_comparison": "d4209aeca48b32c38d48612c50a30291bf54fcf4196628782ad42f1a07af3d7c"
+    },
+    "sha256": "d10e784cf4ade8df4c5f54cdbc181e4bfa9b6ede28c002073d294fe0d3db063b"
+  },
+  {
+    "headers": "码型 接收机 04C均值 05均值 均值降幅 严格改善数 工程改善数",
+    "files": {
+      "paired_group_summary": "df51164acc908b9f8606a591114b8807060dedde20d225d49644d759ee7d909a"
+    },
+    "sha256": "648369830320bd8417b2bc3268e33fa4ea4bb2ddfbd9b92d6a732964e0a774dd"
+  },
+  {
+    "headers": "电路 A−B 相对A B−C 相对B A−C 相对A",
+    "files": {
+      "calibration_gain_decomposition": "2d01d7eed4b640588c6c4aee5e1c1f2ec6f1460dca2abe4d8f4b21a150528412"
+    },
+    "sha256": "e77ffbc33b49a42d8b2a03e0d1a7cc3f148f2a81659f642d20657969120a12c6"
+  },
+  {
+    "headers": "电路 0→20 0→50 20→50 最佳已验步 终点退化",
+    "files": {
+      "iteration_improvement": "be4dbb75c2a673fc04334325c4925bba8b2a904d52c6b20c54d3fdc3d186994a"
+    },
+    "sha256": "d749645454d373f6ab3a3d65fb542dcc394f1ac3c04930400e3bb37364d04cf2"
+  },
+  {
+    "headers": "电路 F 只调时刻 只调增益 C_TG R",
+    "files": {
+      "checkpoint_ablation": "c5cd7efbb24164b147390a9d29567e6952ad0c4a6f306ad8d02b85921bc997fc"
+    },
+    "sha256": "7adadb4bfb2f1e0c07240df37afe373df169b4e7d887253316aacd386fe13da8"
+  },
+  {
+    "headers": "电路 RMS 降幅 |a| 增益dB 共模V 上侧mV 最小VDS余量mV",
+    "files": {
+      "receiver_transfer": "b15e3fdf91159a03d2134429fb13247ad6c02d0737d6b72837bbc5379eecd199"
+    },
+    "sha256": "d7a7dd95bc15edab5e9c1bfde8c07faf98896ac764881d07aef0df6a6c5f4690"
+  },
+  {
+    "headers": "步数 04C_MSE 05_MSE UI 功耗mW ISI 误比特数",
+    "files": {
+      "receiver_transfer": "b15e3fdf91159a03d2134429fb13247ad6c02d0737d6b72837bbc5379eecd199"
+    },
+    "sha256": "afdd3dd0454708b5dc39a4ce2f458f3b8ccca8c04eaa065bdf17d87602f90ea5"
+  },
+  {
+    "headers": "代次 电路 主抽头 ISI 低频dB 28GHz_dB 峰值dB 峰频GHz 相位° 群延迟ps",
+    "files": {
+      "receiver_transfer": "b15e3fdf91159a03d2134429fb13247ad6c02d0737d6b72837bbc5379eecd199"
+    },
+    "sha256": "65da9a80cda9b5596c56ebd186a032638da247721574ea9f3067ee993ed6a9ae"
+  },
+  {
+    "headers": "电路 P1−P2 P2−P3 e₅₀ e₅₀−e₀ e₅₀−e₂₀ 增益差 直迁代价",
+    "files": {
+      "receiver_transfer": "b15e3fdf91159a03d2134429fb13247ad6c02d0737d6b72837bbc5379eecd199"
+    },
+    "sha256": "a3f3f99cedcdc2aa7984a66450eca615e1537aaecaa5c1474f239c249683df78"
+  }
+]

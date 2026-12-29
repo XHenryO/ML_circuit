@@ -1,0 +1,42 @@
+{
+  "job_id": "b070ac05151ae70bee952a49172ab79f",
+  "failed": false,
+  "action": "run",
+  "result": {
+    "action": "result",
+    "job_id": "b070ac05151ae70bee952a49172ab79f",
+    "topology": "CTLE-IND",
+    "experiment_id": "E1B05_20261229T080957Z_8c300",
+    "candidate_id": "A005_S030",
+    "status": "SUCCEEDED",
+    "points": 1201,
+    "power_w": 0.0026999999276698257,
+    "numeric_status": "NUMERIC_PASS",
+    "electrical_feasibility": "NOT_ASSESSED",
+    "warning_count": 8,
+    "worker_version": "2.4.0",
+    "parameter_hash": "fb0bae02a96ce6124c73a087d63b9876d454f11868e346b21f60ecd487964f93",
+    "deck_sha256": "a5040f4d4a8e9c08edb2b8970f42c690a22c41b8d0e4a1fae9cddd69752d6836",
+    "spectre_s": 2.060599390999414,
+    "ocean_s": 3.819114178997552,
+    "worker_s": 6.164086595999834,
+    "output": "D:\\git_ML_circuit\\E2E\\runs\\e1b05\\E1B05_20261229T080957Z_8c300\\spectre\\results\\A005_S030"
+  },
+  "log": "spectre/logs/A005_S030_2ab7186a.jsonl",
+  "folder": "spectre/results/A005_S030",
+  "hashes": {
+    "ac.tsv": "c13f68326d4456f493f2f8d04aa9bddcbf187b5e523dc84fcdb92841d554946a",
+    "ac_response.npz": "5cda898aa389aa3494d8035514bd5a59ec5587fc9f4c0bcc9906a6d56c81fafd",
+    "circuit_op.csv": "1fdbf133032da1d9422e27923d25955e14510f0894615dd6ae768c9ec40da29b",
+    "dc.tsv": "7c7565f9f911052e4fb2762446aaffafe5d3770dfcc019b49cc956878dca7b45",
+    "frequency.npy": "9350c1dcd1d7201212dda25cff09ba9ec6288f28801bea8d0a6b52371d669a20",
+    "frequency_raw.npy": "9d564833f1a27592d1c96a4a0cd6da2bd75deea454f0df2290397e3dc1e5e5a0",
+    "job_receipt.json": "0003bc2a22d425d73a0d7a4edde7112f59f1e9556a4021d589923ec1ff6bfcda",
+    "mos_op.csv": "7e3ebe082de5208b7c696558992429e6eb01e87a0ecaa1f43f740a576371b7dd",
+    "parameters.csv": "adb19fd0eca0a75efe5857fcae83495d2137cfb643be943e460734b724d00b82",
+    "response.csv": "7d6b150a4fc408f38d48a7e40102730531760c1eff672bd42ecd76dfb34e366e",
+    "sampling_manifest.csv": "c1563b99b32d5899e160535d8fdb64a6bed6f7dda0729b96049ed847d01bc0fc",
+    "summary.json": "57fd3427200f1ac3d1b92e89ce56ccd05e579da7f8d4f29bc5a7004292fb5254",
+    "validation.csv": "6493c395c35054a0a19240017538440250bedbc00dd877a158690b1095c79cd4"
+  }
+}

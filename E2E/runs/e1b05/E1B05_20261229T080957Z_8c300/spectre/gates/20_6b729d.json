@@ -1,0 +1,43 @@
+{
+  "ledger": {
+    "accepted_count": 0,
+    "available_to_submit": 20,
+    "cancelled_count": 0,
+    "completed_count": 20,
+    "created_at": "2026-12-29T08:19:48.848789Z",
+    "experiment_id": "E1B05_20261229T080957Z_8c300",
+    "failed_count": 0,
+    "max_simulations": 40,
+    "remaining_budget": 20,
+    "run_id": "78db479159af43d29812af39524050c7",
+    "running_count": 0,
+    "started_count": 20,
+    "status": "OPEN",
+    "submitted_count": 20,
+    "topology": "CTLE-IND",
+    "unlimited": false,
+    "unresolved_count": 0
+  },
+  "ids": [
+    "5caeddaaaf98e18d12b5e6d4db886d5b",
+    "e2d20da0cc3e727480db23fe9f910635",
+    "173337bde9aaac01361922e4a4e91418",
+    "ba94162bfa385e517b4d25eba136a322",
+    "ac7045c934b0fdd17c6006cc207f0075",
+    "d735c21379901250a699d37d077c6b3f",
+    "24e81bcdd6bd320a50226687558f41cc",
+    "c6d4c3aebad53e04de453345f85ed4d0",
+    "8465486be20719917dd4642e11b33348",
+    "5c177f2b61a5fd8aaa29826d2effd8ac",
+    "adc844c287be42461071b5f485c87b07",
+    "e9f27ad780aae7dea3006ba5a481ad11",
+    "3f28fda2433963913ca66e9a9cbc3dba",
+    "b86b23e2450a6b0980305e2d73dae38e",
+    "cd4210bcb4a5e91612ac89627340430f",
+    "7106277d7aeeec80ca00992641471e48",
+    "2cf95680c2825f0fc9f298dd6b06e03f",
+    "1ebe07aa788c86b11d41dd085a73d2ae",
+    "2cb83fb03eb492a0e304ed2411596ccb",
+    "a4d9e9a158c729db7e11ef6064300d99"
+  ]
+}

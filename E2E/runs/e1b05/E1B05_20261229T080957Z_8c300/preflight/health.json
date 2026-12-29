@@ -1,0 +1,106 @@
+{
+  "allocated": 239,
+  "code_sha256": "08766db94521934691b09e6c793e504ff4b30eb89b015f122ce1412396edadc7",
+  "current_experiment": null,
+  "current_job": null,
+  "current_topology": null,
+  "disk_thresholds_mib": {
+    "free_min_mib": 2048,
+    "free_warn_mib": 3072,
+    "share_min_mib": 2048,
+    "share_warn_mib": 3072
+  },
+  "disk_warning": false,
+  "environment": {
+    "backend": "spectre",
+    "capabilities": {
+      "CTLE-IND": {
+        "adapter": "legacy_pinned",
+        "qualification": "VALIDATED"
+      },
+      "CTLE-Path": {
+        "adapter": "rf_symbolic_v1",
+        "qualification": "VALIDATED",
+        "template_sha256": "db0fe8eaf2909775f45bab3b27319c70e0f03014387a0256a25ed814d987fd58"
+      },
+      "CTLE-RC": {
+        "adapter": "rf_symbolic_v1",
+        "qualification": "VALIDATED",
+        "template_sha256": "870b6ecf6d0a43ac62445e7759356677a550db816d63735efb0bd0efe8e04f94"
+      },
+      "FFCH-CTLE": {
+        "adapter": "rf_mapped_v1",
+        "qualification": "PROVISIONAL_SMOKE_ONLY",
+        "template_sha256": "6777a4c787703d7277bdd3e989fe101ec9651ca092d431ce30eea9cb472e88c9"
+      },
+      "FFCH-CTLE-ULVT8": {
+        "adapter": "rf_symbolic_ffch_v1",
+        "qualification": "PROVISIONAL_SMOKE_ONLY",
+        "template_sha256": "d503160f7e1dd039a487d7eaa153b422ddb1e4fbbd6e8b90f4e3b7168c9fee06"
+      },
+      "SD-CTLE": {
+        "adapter": "rf_symbolic_v1",
+        "qualification": "VALIDATED",
+        "template_sha256": "ad7247cfec21ec876ecde03dd22544d28fc39033e21de227ddd1f0a516e925ad"
+      }
+    },
+    "license_checked": false,
+    "ocean": true,
+    "pdk_readable": true,
+    "ready": true,
+    "reason": null,
+    "service_id": "9eac9a83dab44b1e95744d9db158df14",
+    "spectre": true,
+    "supported_topologies": [
+      "CTLE-IND",
+      "CTLE-Path",
+      "CTLE-RC",
+      "FFCH-CTLE",
+      "FFCH-CTLE-ULVT8",
+      "SD-CTLE"
+    ],
+    "templates_verified": true
+  },
+  "experiments": 20,
+  "interval_s": 2,
+  "job_elapsed_s": 0,
+  "last_failure": null,
+  "last_success": "2026-12-29T08:19:33.600439Z",
+  "limits": {
+    "lifetime_experiments": null,
+    "lifetime_simulations": null,
+    "max_per_experiment": null
+  },
+  "local_free_mib": 88626,
+  "max_rss_kib": 22508,
+  "protocol_version": 2,
+  "queue_length": 0,
+  "reason": null,
+  "remaining_budget": null,
+  "sequence": 1475,
+  "service_id": "9eac9a83dab44b1e95744d9db158df14",
+  "share_free_mib": 16193,
+  "started": 220,
+  "started_at": "2026-12-29T07:34:42.891549Z",
+  "state": "IDLE",
+  "supported_topologies": [
+    "CTLE-IND",
+    "CTLE-Path",
+    "CTLE-RC",
+    "FFCH-CTLE",
+    "FFCH-CTLE-ULVT8",
+    "SD-CTLE"
+  ],
+  "tmp_free_mib": 88626,
+  "unlimited_default": true,
+  "unlimited_experiments": 0,
+  "unresolved": 0,
+  "uptime_s": 2692.8507432540027,
+  "version": "2.4.0",
+  "worker_cpu_percent": 1.0107661568660145,
+  "worker_instance_id": "37e372e710ac4eb98a20c61fb526dda5",
+  "online": true,
+  "query_s": 1.5143834999762475,
+  "action": "check",
+  "can_submit": true
+}

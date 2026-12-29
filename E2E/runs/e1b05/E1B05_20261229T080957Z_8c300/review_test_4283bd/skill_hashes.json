@@ -1,0 +1,7 @@
+{
+  "SKILL.md": "5d52d59f3b58803951d4ebf55f7456197d9502fc742539077fbe1918f7596e31",
+  "scripts/spectre.py": "fb3b8b2f1a1c819a45c149e850fecda9dd5dac81cdd5c09ca1ed2c4cb57f2842",
+  "scripts/ctle_protocol.py": "dec1640155d5f0fd21d79833d80f17ded05eca07eb12ea9417e79c61ad03a0d7",
+  "scripts/spectre_client.py": "563c23704d6dfb3110c0c8210f0f09489063b0e513ccacbd5f81a287566dfd02",
+  "configs/release.json": "13d9fad71dd1b594fe344b4a8f08b5091c02177cf9259c42f27471778bdde40e"
+}

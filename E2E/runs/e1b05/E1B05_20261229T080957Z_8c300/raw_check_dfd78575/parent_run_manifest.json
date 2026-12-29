@@ -1,0 +1,27 @@
+{
+  "run_id": "E1B04C_20261229T035351Z_44cd8",
+  "review": "41c74a280eba922425f680129a37442f3566569f311f437ff5a2e13595eca976",
+  "receipt": "f652d25eaff8710788157f46f62d1078dfebbe8acb7c2ae040aa5984bdbbe212",
+  "parent": "E1B04B_20261229T020132Z_1b5d3",
+  "historical_skill": {
+    "SKILL.md": "15f1b5778000787228314f2d054d36acaacc9202686063f019a57dd4aa887bb5",
+    "agents/openai.yaml": "410e077204c038db5c22b0b424048537dbb6049516c40544330d83dc80480794",
+    "assets/ctle_ind.json": "57d7ebadd8cef8332463b1a98051ab0fcbc5dbc5063cac16cd5d554fba528f92",
+    "references/usage.md": "a2e08fbd4e5b307a2fb45e72824aa5ace599fb487d606313cabf8341123c90b3",
+    "scripts/ctle_protocol.py": "c8a2d3d0ee23b6b1e453eb51bff57f0ba1db40b65f351495083a64b705522f3f",
+    "scripts/spectre_client.py": "39210efa555d2e1327e3ff738aa0bd95f0a0d110593fe20a05ecabd4f61735ed",
+    "scripts/spectre.py": "46b83dd880e70c10897e1eaea505f389538ec718b3af26a2f3668a23523396f4"
+  },
+  "historical_path": "infra\\handoff\\ctle-spectre",
+  "stages": {
+    "manifest": "1eee5c156e3d5ffd213c9ac6ac52368e5b1604fb1649cf99612bea29f397796b",
+    "replay": "67032741f11ea477c6b4aacdf2c5398236596420377bd68b70ed8c1e1fca71d0",
+    "trajectories": "0995f3d3d9acd174abdca78f1034eaa986fd9e15fb77f4a4da82208750f62d4d",
+    "checkpoints": "ca5b8426c3fa9ab1206073b19903995fae0b9e8f7da5a99baa6237265fc922af",
+    "preflight": "f4787ae0120f872709f03eb01e954464400ca7dbeb7e4b00d64766b80c961d50",
+    "returns": "8eb69b6ae11899dc75e3f6c165638eccce8c362ed88b446c628f4e79c54b075b",
+    "evaluation": "2f7026a157d2cc18b1ddd0787c029921667aa562464f92d52fcf8833c65a62ec",
+    "analysis": "f58d2dc34ea8aba9a2a834fb53afdb0f7b312da8303a6e61396feaa68517a758",
+    "validation": "5908f4123770b4fe2f271b71c7fce2bdcba0c37f60301a4b5d0b3b80deb5d87a"
+  }
+}

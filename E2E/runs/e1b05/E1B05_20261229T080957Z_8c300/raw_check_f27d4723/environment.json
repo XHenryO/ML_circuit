@@ -1,0 +1,19 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.11.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "numba": "0.65.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "pytest": "9.2.0",
+    "markdown": "3.10.2"
+  },
+  "installed": "2.3.0",
+  "installed_check": "DEPLOYED_RELEASE_MISMATCH",
+  "worker": "2.4.0",
+  "protocol": 2,
+  "release": "08766db94521934691b09e6c793e504ff4b30eb89b015f122ce1412396edadc7"
+}

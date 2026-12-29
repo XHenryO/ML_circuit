@@ -1,0 +1,22 @@
+[
+  "client_commands.json",
+  "commands.log",
+  "evidence.json",
+  "gradient_directions.csv",
+  "gradient_history.csv",
+  "gradient_validation.csv",
+  "historical_recheck.csv",
+  "independent_recheck.csv",
+  "initial_gradient.csv",
+  "optimization_attempts.csv",
+  "optimization_trajectory.csv",
+  "parameter_history.csv",
+  "preflight_log.md",
+  "receiver_calibration.csv",
+  "receiver_history.csv",
+  "receiver_sensitivity.csv",
+  "receiver_settings.csv",
+  "receiver_switching.csv",
+  "trajectory_prediction_metrics.csv",
+  "trial_recheck.csv"
+]

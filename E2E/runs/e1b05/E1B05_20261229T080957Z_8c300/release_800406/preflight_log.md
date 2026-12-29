@@ -1,0 +1,1 @@
+初次健康检查 Worker 忙，未提交任何任务。待空闲通过后启动。详见本地 runs 下的 preflight_work、preflight、commands.log 与 errors.log。

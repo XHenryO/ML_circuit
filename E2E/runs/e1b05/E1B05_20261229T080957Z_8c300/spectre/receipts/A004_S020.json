@@ -1,0 +1,42 @@
+{
+  "job_id": "07c1831b8218cf46bc6270747694f95d",
+  "failed": false,
+  "action": "run",
+  "result": {
+    "action": "result",
+    "job_id": "07c1831b8218cf46bc6270747694f95d",
+    "topology": "CTLE-IND",
+    "experiment_id": "E1B05_20261229T080957Z_8c300",
+    "candidate_id": "A004_S020",
+    "status": "SUCCEEDED",
+    "points": 1201,
+    "power_w": 0.00028835519055347677,
+    "numeric_status": "NUMERIC_PASS",
+    "electrical_feasibility": "NOT_ASSESSED",
+    "warning_count": 8,
+    "worker_version": "2.4.0",
+    "parameter_hash": "f90ddbcb531a2996c5e2edc2a89cfd6bf4ea9d5c87cd8f9fea6928add71aac1c",
+    "deck_sha256": "c5844c9ffbd14874b889998d7c8cd5b04e421087ca6b1490ef05915da3c1e9c0",
+    "spectre_s": 2.0967557080002734,
+    "ocean_s": 4.045353797999269,
+    "worker_s": 6.364483886001835,
+    "output": "D:\\git_ML_circuit\\E2E\\runs\\e1b05\\E1B05_20261229T080957Z_8c300\\spectre\\results\\A004_S020"
+  },
+  "log": "spectre/logs/A004_S020_ae14a426.jsonl",
+  "folder": "spectre/results/A004_S020",
+  "hashes": {
+    "ac.tsv": "5916b6eb8b30a886a05131fc0fa8d40d08850bdfad42e5649a87f7fd8d9b60e7",
+    "ac_response.npz": "4bf03913c09017e19d3cf3a26b1b2921bc659ff1d6598278aa1c4d2cc6ac29d0",
+    "circuit_op.csv": "b386785a826fe1df9df2124ea4c1ab9c833f539d79cd04b0bb18992c218dab16",
+    "dc.tsv": "ecc73850dd1568fdb479f4030c2407e5b566afb22bff6b31f8945e1b9bce1993",
+    "frequency.npy": "9350c1dcd1d7201212dda25cff09ba9ec6288f28801bea8d0a6b52371d669a20",
+    "frequency_raw.npy": "9d564833f1a27592d1c96a4a0cd6da2bd75deea454f0df2290397e3dc1e5e5a0",
+    "job_receipt.json": "4678bf426efd90cb98403ae1966b4c703ef167bf293f600c3778c39c49c8fd35",
+    "mos_op.csv": "d3a45abf3aae62a8d0e01ba5dab7ae907688ec73b00b99e4d65fd2548875f6e9",
+    "parameters.csv": "e3fc4a486d66efd8f66fcec9c6d2be1e330e6b45e333dab824adbf317bf9c587",
+    "response.csv": "a458bae4b9c90fb6821b416fa5e8bbf229731a5556a8379cd55bb19997a050e9",
+    "sampling_manifest.csv": "5b1d5636e389cce97dc5842cbf565364e38adc535694c6192e3f51cd436aec75",
+    "summary.json": "dbbd4e391f2d0f722cb7d3e0af663e8ea214f5cdab5f1107caa5e0671cb1b2cb",
+    "validation.csv": "67ac25c9ba4c272a4a6a2aa231d5ae0cddb104fe283110866ecac56cea9d5b87"
+  }
+}

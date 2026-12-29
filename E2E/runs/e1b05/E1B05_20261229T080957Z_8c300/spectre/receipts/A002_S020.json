@@ -1,0 +1,42 @@
+{
+  "job_id": "2a169f3697e9587fecaf42318bb9c3c2",
+  "failed": false,
+  "action": "run",
+  "result": {
+    "action": "result",
+    "job_id": "2a169f3697e9587fecaf42318bb9c3c2",
+    "topology": "CTLE-IND",
+    "experiment_id": "E1B05_20261229T080957Z_8c300",
+    "candidate_id": "A002_S020",
+    "status": "SUCCEEDED",
+    "points": 1201,
+    "power_w": 0.0010275895833923019,
+    "numeric_status": "NUMERIC_PASS",
+    "electrical_feasibility": "NOT_ASSESSED",
+    "warning_count": 8,
+    "worker_version": "2.4.0",
+    "parameter_hash": "7272bcfee404774becc8d37775a798084e346106b4c17005661cc2e504dd9193",
+    "deck_sha256": "9b26b0159a03f5505cedefcef756abe2981bff330ed056adf80092279193e5b9",
+    "spectre_s": 2.177086738000071,
+    "ocean_s": 3.6505839490018843,
+    "worker_s": 5.846498629998678,
+    "output": "D:\\git_ML_circuit\\E2E\\runs\\e1b05\\E1B05_20261229T080957Z_8c300\\spectre\\results\\A002_S020"
+  },
+  "log": "spectre/logs/A002_S020_d1767646.jsonl",
+  "folder": "spectre/results/A002_S020",
+  "hashes": {
+    "ac.tsv": "687d57954bc5ee802658e2878ae4cd3f22edc187914b9796f0e03112a49bac68",
+    "ac_response.npz": "39498640942d13e5d78b609ae28ffac4d7a2dd2b6055d8021fc9011accad7fcf",
+    "circuit_op.csv": "e1f6b2fff207cd412e3f2a0c10a0dcbf47a86a566a9b81401f26ea2478290be2",
+    "dc.tsv": "62f8e140c88bf1874cd94740a4590eac9109031963ccc5a09c7e6ef8eb4e8284",
+    "frequency.npy": "9350c1dcd1d7201212dda25cff09ba9ec6288f28801bea8d0a6b52371d669a20",
+    "frequency_raw.npy": "9d564833f1a27592d1c96a4a0cd6da2bd75deea454f0df2290397e3dc1e5e5a0",
+    "job_receipt.json": "d224927abd19e93852ab24ee42f85e70c814c3eab08a713ccdb3c8507897ff54",
+    "mos_op.csv": "920392838d4d21533170e698fed47004618c02edf49affc50780fb64c6232dc2",
+    "parameters.csv": "002cc7acfe104c5de9c0ff5716154325872041368cb6e882e66eb3fc8ef41a89",
+    "response.csv": "edd57bd4d38efac62996c85c600e18083714dd3c679df159ba0e05065ed3d09d",
+    "sampling_manifest.csv": "43fa953848e88700c4389f002565f21dbef6f3b9db7d014ee1878517e6451ee3",
+    "summary.json": "f2b5d6f877dd8bfbbc7e7031bb3b81f2e2c30798eb0bf909d47059614067f7cd",
+    "validation.csv": "a6ca81c9e8ede3fb905fdba055c1bb63d2324ff5e633fcd7bfb89ca416329704"
+  }
+}

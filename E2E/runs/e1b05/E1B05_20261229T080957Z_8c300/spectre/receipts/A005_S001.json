@@ -1,0 +1,42 @@
+{
+  "job_id": "ac7045c934b0fdd17c6006cc207f0075",
+  "failed": false,
+  "action": "run",
+  "result": {
+    "action": "result",
+    "job_id": "ac7045c934b0fdd17c6006cc207f0075",
+    "topology": "CTLE-IND",
+    "experiment_id": "E1B05_20261229T080957Z_8c300",
+    "candidate_id": "A005_S001",
+    "status": "SUCCEEDED",
+    "points": 1201,
+    "power_w": 0.00261677830727341,
+    "numeric_status": "NUMERIC_PASS",
+    "electrical_feasibility": "NOT_ASSESSED",
+    "warning_count": 8,
+    "worker_version": "2.4.0",
+    "parameter_hash": "7957016443eaf87b4a9e02f8a6123bb5d391c35f43ba58efd4888bb4e0af62ab",
+    "deck_sha256": "e139ebec98754b05134b0035e3f8b16a49aabe5d912281c861d22af515d66395",
+    "spectre_s": 2.0436153570008173,
+    "ocean_s": 3.5714971759989567,
+    "worker_s": 5.83648952799922,
+    "output": "D:\\git_ML_circuit\\E2E\\runs\\e1b05\\E1B05_20261229T080957Z_8c300\\spectre\\results\\A005_S001"
+  },
+  "log": "spectre/logs/A005_S001_3037bacc.jsonl",
+  "folder": "spectre/results/A005_S001",
+  "hashes": {
+    "ac.tsv": "cc89cbc56256c1dcc044a151e77d996a47baeb71fc844da49a0c3eece187b27e",
+    "ac_response.npz": "0bdbde85b88f7ce93412c1451336654aed3dbf7abd94d2cc3239d03d49190e61",
+    "circuit_op.csv": "7c858a2bad5d89856000d51eda5da8b4e8fa6a5d07987c82a4d72a028eda0e67",
+    "dc.tsv": "c3b4f0d3f70a5b9c7fc3fd91591189f7fd5ddb63c6ac306dbc854971433c025d",
+    "frequency.npy": "9350c1dcd1d7201212dda25cff09ba9ec6288f28801bea8d0a6b52371d669a20",
+    "frequency_raw.npy": "9d564833f1a27592d1c96a4a0cd6da2bd75deea454f0df2290397e3dc1e5e5a0",
+    "job_receipt.json": "580680d898eb0a2ef770aa174591b91ca9ac4c53fb392f5a412de243bf1d8e4a",
+    "mos_op.csv": "2fad67d754192fd5de15f83dea2bd703e85fff96544b747d5fff285c828bcf4a",
+    "parameters.csv": "42a907bee92ae48e225afcb2461ee68ce4c5540eeb9577c9d99377095f767dcc",
+    "response.csv": "624449fceddc91a44edc87b18847cd05c9864e9c76621899cf1d3fcd6ac28134",
+    "sampling_manifest.csv": "f1bebc91737fa75e422c3bd7fa8352a27d59210c4dcde2981eaca980787094d1",
+    "summary.json": "4e40f2dc6f7064f80b7ded36aa8031d99ca90942091e135903739d87cab5a368",
+    "validation.csv": "e237d32f75d9f087984851532b66f3ff0004d65b28f8cadcc9d811927c13d4a3"
+  }
+}

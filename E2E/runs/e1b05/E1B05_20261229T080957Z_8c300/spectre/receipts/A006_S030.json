@@ -1,0 +1,42 @@
+{
+  "job_id": "01f770d24f2462061a84f3c5923b7716",
+  "failed": false,
+  "action": "run",
+  "result": {
+    "action": "result",
+    "job_id": "01f770d24f2462061a84f3c5923b7716",
+    "topology": "CTLE-IND",
+    "experiment_id": "E1B05_20261229T080957Z_8c300",
+    "candidate_id": "A006_S030",
+    "status": "SUCCEEDED",
+    "points": 1201,
+    "power_w": 0.00024184935901461248,
+    "numeric_status": "NUMERIC_PASS",
+    "electrical_feasibility": "NOT_ASSESSED",
+    "warning_count": 8,
+    "worker_version": "2.4.0",
+    "parameter_hash": "9d5c887874c32c6f30aac933cc1050ec4658555ac1695d77c7efb5b8f80bb217",
+    "deck_sha256": "71dd252a2e6fb9b7ea6af8fe29a1d8bdc71458e83329df08d397b3d4621819f2",
+    "spectre_s": 2.413925738997932,
+    "ocean_s": 3.7252984279984958,
+    "worker_s": 6.386730043999705,
+    "output": "D:\\git_ML_circuit\\E2E\\runs\\e1b05\\E1B05_20261229T080957Z_8c300\\spectre\\results\\A006_S030"
+  },
+  "log": "spectre/logs/A006_S030_23fb724c.jsonl",
+  "folder": "spectre/results/A006_S030",
+  "hashes": {
+    "ac.tsv": "07efcd85728e5d895174706cbbb073cad05c0bee274af66fd4830a5f12b80a77",
+    "ac_response.npz": "ef2b74f6a306df41173376b7501dc9f400898282641102e21d1979db4435104c",
+    "circuit_op.csv": "bcf7e116752e6f61f7ea2cf9c0c0148748e55770522a2c982af4e3dd391ce9e9",
+    "dc.tsv": "039d2e7f71a2ac0715e28131eebece9ab566a6d159d1b776ba73e463ab84810b",
+    "frequency.npy": "9350c1dcd1d7201212dda25cff09ba9ec6288f28801bea8d0a6b52371d669a20",
+    "frequency_raw.npy": "9d564833f1a27592d1c96a4a0cd6da2bd75deea454f0df2290397e3dc1e5e5a0",
+    "job_receipt.json": "1109c84c11f51dc90835d5ac5c79a45302b3afeb0e8a44b1c39f9b93cb48a1d2",
+    "mos_op.csv": "1a800485067a6aff1f86ee10ecaaae02f33617c96db13039d400a2d3feea3019",
+    "parameters.csv": "b215b498308788d456ce257d4ece144fe138dd692722ffb019955312c7338c96",
+    "response.csv": "f70d70284c91a9cd801d304be1a5bb2e024f65f4fbf6cab1056ea4a74a5c225e",
+    "sampling_manifest.csv": "5f8de7910273ed7aeb810a4663c21c9f2c0074d61680f251b6cf8812473b2030",
+    "summary.json": "4d32e4d02982c09a28457cfcab93811dde44335ce9ae0f864eae7b154bf24a4d",
+    "validation.csv": "1c087f49e601f5230bc6315d520b98e5aa920d9c530015ad4942591b0e73fef9"
+  }
+}

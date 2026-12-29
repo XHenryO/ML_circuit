@@ -1,0 +1,51 @@
+20261229T081538.883359Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b05.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b05.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\bridge.py", line 54, in preflight
+    assert ready(health)
+           ~~~~~^^^^^^^^
+AssertionError
+
+20261229T082837.021480Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b05.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b05.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\diagnostics.py", line 115, in analyze
+    t,tg,s,paired=comparisons(e,d,r)
+                  ~~~~~~~~~~~^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\diagnostics.py", line 103, in comparisons
+    s['switch_count']=s.groupby('slot').d.transform(lambda x:x.diff().abs().gt(0).cumsum())
+                      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\XHenry\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\groupby\groupby.py", line 1365, in __getattr__
+    raise AttributeError(
+        f"'{type(self).__name__}' object has no attribute '{attr}'"
+    )
+AttributeError: 'DataFrameGroupBy' object has no attribute 'd'
+
+20261229T082933.515502Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b05.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b05.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\validation.py", line 23, in validate
+    result=independent(v,dict(historical_04B=R/'spectre/raw',new_04C=CR/'spectre/raw',new_05=r/'spectre/raw'))
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\recompute.py", line 231, in run
+    assert len(a)==1201 and set(a.job_id)=={q['job_id']} and set(a.source)=={q['source']}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+20261229T083714.694018Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b05.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b05.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\report.py", line 347, in report
+    webpage(v,narrative(v))
+    ~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\report.py", line 303, in webpage
+    for n,h in x['files'].items():check(v/n,h)
+                                  ~~~~~^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\physical\audit.py", line 20, in check
+    if not p.is_file() or sha(p)!=h:raise ValueError(f'missing or incorrect signature {p}')
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: missing or incorrect signature D:\git_ML_circuit\E2E\runs\e1b05\E1B05_20261229T080957Z_8c300\release_800406\summary_regular_difficult_full
+

@@ -1,0 +1,40 @@
+{
+  "run_id": "E1B05_20261229T080957Z_8c300",
+  "experiment_id": "E1B05_20261229T080957Z_8c300",
+  "parent_run_id": "E1B04C_20261229T035351Z_44cd8",
+  "start": "20261229T080959.732612Z",
+  "head": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "generator": "PCG64 [seed,split+1,501] uint8 Gray PAM4 v1",
+  "streams": {
+    "40401": "c5614cf7fe0247689040d1e38e923c1dd08937b5605c071477108d498766681b",
+    "40402": "43ba32590e885d2206d8ece22caad770e392f4e5c9a23d452318f04dec03526d",
+    "40411": "2bd2dbd8cac32f0eda230211a0f4f39c89982a4e04dab80ef56e158aca980f61",
+    "40412": "c0044cf105083e51eabece9ead84f17814076a1f2a9f613baecf6ce27cab0add",
+    "40413": "27bd1bcdfba9e736e25b2e60f44bcaf75382f1fefcb16f4d7966022dda0f86f3",
+    "40511": "4e44fa35c43914f190f798bc4edfdd1e1de0ed5437d8b9f5c16f7e22b21ecaf2",
+    "40512": "7338dd85ec6a764e017b379dffd82483cf13644247b30a18b9ef79b252cd2448",
+    "40513": "a7011026816b1810aad6e91b2e86eb240030e260ebfb8a020454e583fb45b626",
+    "40611": "08b2aeb569bd76db9c791d52d3e1ec7dc690f9e361cccd42e714dc452d30b939",
+    "40612": "f1c020a72a1fd6b3fb2756b79e7568eac57625d6c47d9e13c2accec59eb236da",
+    "40613": "22aaf1756714d2210ae8bd3e3e0152c21638c88e4338d835da6f7af2f9dda9c1"
+  },
+  "registered": {
+    "test": [
+      40511,
+      40512,
+      40513
+    ],
+    "confirm": [
+      40611,
+      40612,
+      40613
+    ],
+    "fresh": [
+      40711,
+      40712,
+      40713
+    ]
+  },
+  "config_sha256": "6d36205495883f1a18a1f234b16f83757bfa2c3d68702776e4261c5009ce684a",
+  "inputs": "ce5bb929e320ae261280f7458e4aed60b8a8d9817c537e3bb0a2f2d66a49d402"
+}

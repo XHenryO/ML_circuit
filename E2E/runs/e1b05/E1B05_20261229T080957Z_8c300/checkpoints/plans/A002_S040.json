@@ -1,0 +1,46 @@
+[
+  {
+    "utc": "20261229T081417.626013Z",
+    "args": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--topology",
+      "CTLE-IND",
+      "--experiment",
+      "E1B05_20261229T080957Z_8c300",
+      "--candidate",
+      "A002_S040",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b05\\E1B05_20261229T080957Z_8c300\\checkpoints_work_0ad6e29\\parameters\\A002_S040.json"
+    ],
+    "status": 0,
+    "stdout": "{\"action\": \"plan\", \"topology\": \"CTLE-IND\", \"experiment_id\": \"E1B05_20261229T080957Z_8c300\", \"candidate_id\": \"A002_S040\", \"job_id\": \"d24a68c0b4bdb264d0a4d997b952cd64\", \"parameters\": {\"w_finger_m\": 1.72e-06, \"l_m\": 1.06e-07, \"rl_ohm\": 147.0417848303712, \"rs_ohm\": 247.49748294100496, \"cs_f\": 3.650980791095083e-14, \"ibias_a\": 0.0005301376326043222, \"ind_h\": 6.766020810279636e-10}, \"parameter_hash\": \"6c7aeb53c28af70f94b5674eaa5415825e2629d47c6f31624a3bda6ff3b2e41e\"}\n",
+    "stderr": ""
+  },
+  {
+    "utc": "20261229T081420.802833Z",
+    "args": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "D:\\git_ML_circuit\\Inverse-main\\infra\\E1-INFRA-06\\scripts\\spectre_multi.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--topology",
+      "CTLE-IND",
+      "--experiment",
+      "E1B05_20261229T080957Z_8c300",
+      "--candidate",
+      "A002_S040",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b05\\E1B05_20261229T080957Z_8c300\\checkpoints_work_0ad6e29\\parameters\\A002_S040.json"
+    ],
+    "status": 0,
+    "stdout": "{\"action\": \"plan\", \"topology\": \"CTLE-IND\", \"experiment_id\": \"E1B05_20261229T080957Z_8c300\", \"candidate_id\": \"A002_S040\", \"job_id\": \"d24a68c0b4bdb264d0a4d997b952cd64\", \"parameters\": {\"w_finger_m\": 1.72e-06, \"l_m\": 1.06e-07, \"rl_ohm\": 147.0417848303712, \"rs_ohm\": 247.49748294100496, \"cs_f\": 3.650980791095083e-14, \"ibias_a\": 0.0005301376326043222, \"ind_h\": 6.766020810279636e-10}, \"parameter_hash\": \"6c7aeb53c28af70f94b5674eaa5415825e2629d47c6f31624a3bda6ff3b2e41e\"}\n",
+    "stderr": ""
+  }
+]

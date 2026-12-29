@@ -1,0 +1,19 @@
+{
+  "accepted_count": 0,
+  "available_to_submit": 0,
+  "cancelled_count": 0,
+  "completed_count": 40,
+  "created_at": "2026-12-29T08:19:48.848789Z",
+  "experiment_id": "E1B05_20261229T080957Z_8c300",
+  "failed_count": 0,
+  "max_simulations": 40,
+  "remaining_budget": 0,
+  "run_id": "78db479159af43d29812af39524050c7",
+  "running_count": 0,
+  "started_count": 40,
+  "status": "EXHAUSTED",
+  "submitted_count": 40,
+  "topology": "CTLE-IND",
+  "unlimited": false,
+  "unresolved_count": 0
+}
