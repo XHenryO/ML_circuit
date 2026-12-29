@@ -1,0 +1,126 @@
+{
+  "experiment": "E1-B-06B",
+  "version": 1,
+  "generator": "pam4-pcg-v606b1",
+  "model_version": "sym-zero-bb-pi-v1",
+  "baud": 56000000000,
+  "sps": 8,
+  "filter_GHz": 20,
+  "pass_GHz": [
+    80,
+    100
+  ],
+  "snr": [
+    "clean",
+    "25",
+    "20",
+    "15"
+  ],
+  "stress": "10",
+  "phases": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875
+  ],
+  "ppm": [
+    0,
+    50,
+    -50,
+    100,
+    -100
+  ],
+  "cal": 40401,
+  "history": [
+    40511,
+    40512,
+    40513
+  ],
+  "development": [
+    61001,
+    61002
+  ],
+  "test": [
+    62011,
+    62012,
+    62013
+  ],
+  "confirm": [
+    63011,
+    63012,
+    63013
+  ],
+  "bit_root": 60611,
+  "white_root": 60612,
+  "development_length": [
+    8192,
+    16384
+  ],
+  "short": [
+    8192,
+    16384
+  ],
+  "long": [
+    32768,
+    65536
+  ],
+  "guard": 80,
+  "extra": 2048,
+  "formal_reps": 8,
+  "confirm_reps": 8,
+  "long_reps": 8,
+  "long_secondary_reps": 2,
+  "extra_reps": 32,
+  "stress_reps": 2,
+  "workers": 6,
+  "fit_window": [
+    0,
+    9
+  ],
+  "interpolation_gate": 0.0001,
+  "history_mse_gate": 1e-8,
+  "history_ac_gate": 1e-10,
+  "code_count": 64,
+  "block": 16,
+  "delay_blocks": 1,
+  "kp_ki": [
+    [
+      0.015625,
+      0.000004
+    ],
+    [
+      0.0234375,
+      0.000007
+    ],
+    [
+      0.03125,
+      0.000012
+    ]
+  ],
+  "integrator_limit": 0.00045,
+  "lock_block": 1024,
+  "window_valid": 0.05,
+  "window_imbalance": 0.16,
+  "window_frequency_range": 0.00022,
+  "window_phase_span": 0.145,
+  "window_saturation": 0.1,
+  "confirm_windows": 2,
+  "offline_ppm": 4,
+  "offline_span": 0.32,
+  "offline_sigma": 0.07,
+  "min_corr": 0.72,
+  "too_slow_ui": 6144,
+  "slip_hysteresis": 0.08,
+  "frame": 2048,
+  "align_range": [
+    -12,
+    12
+  ],
+  "ci": 0.95,
+  "engineering_rel": 0.001,
+  "engineering_abs": 0.000001
+}
