@@ -1,0 +1,11 @@
+20261229T080943.771844Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b05.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b05.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b05\audit.py", line 47, in audit
+    hashes={p.relative_to(ROOT.parent).as_posix():sha(p) for p in paths}
+            ~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\XHenry\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 385, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\SKILL.md' is not in the subpath of 'D:\\git_ML_circuit'
+
