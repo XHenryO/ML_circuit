@@ -1,0 +1,802 @@
+[
+  {
+    "candidate_uid": "A005_S015",
+    "job_id": "5d75ef2b2b1e2bfb2ff23a0daee96abd",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A005_S015",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A005_S015.json"
+    ],
+    "run": {
+      "utc": "20261229T035919.231559Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A005_S015",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A005_S015.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A005_S015",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T035922.376255Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "5d75ef2b2b1e2bfb2ff23a0daee96abd",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T035930.708984Z",
+    "receipt": "81fdf8508dd34603fac3fc4a991891b9ff2758c53cc9cc8521b6a2f794471379"
+  },
+  {
+    "candidate_uid": "A001_S030",
+    "job_id": "9dbecf27174d837ec3a2e758c4627611",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A001_S030",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A001_S030.json"
+    ],
+    "run": {
+      "utc": "20261229T035934.671985Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A001_S030",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A001_S030.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A001_S030",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T035937.471076Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "9dbecf27174d837ec3a2e758c4627611",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T035944.764135Z",
+    "receipt": "bc3fb10d054bc6af2d1735b1eb428241b2ae1aa8404be8394f11dd32a5bb4d38"
+  },
+  {
+    "candidate_uid": "A002_S030",
+    "job_id": "d1972f61d09c374420eb29ee44b627e9",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A002_S030",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A002_S030.json"
+    ],
+    "run": {
+      "utc": "20261229T035944.969385Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A002_S030",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A002_S030.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A002_S030",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T035949.437406Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "d1972f61d09c374420eb29ee44b627e9",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T035955.053807Z",
+    "receipt": "153159b07cf43adcde2cdea309a8846807a71bfa7fd27b56d19c86633a74233d"
+  },
+  {
+    "candidate_uid": "A003_S030",
+    "job_id": "0118e8670f4d525c96a2953271b63623",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A003_S030",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A003_S030.json"
+    ],
+    "run": {
+      "utc": "20261229T035955.174594Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A003_S030",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A003_S030.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A003_S030",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T035959.771044Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "0118e8670f4d525c96a2953271b63623",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040004.773239Z",
+    "receipt": "80af2ebc71d7e76f2ff8d830db77110f955d6938e9b773c84c4b57c0aeff4f06"
+  },
+  {
+    "candidate_uid": "A004_S030",
+    "job_id": "1c88c54205d63424dc09266c09e14637",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A004_S030",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A004_S030.json"
+    ],
+    "run": {
+      "utc": "20261229T040004.810946Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A004_S030",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A004_S030.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A004_S030",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040009.457831Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "1c88c54205d63424dc09266c09e14637",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040015.982149Z",
+    "receipt": "d82506ffce4ec37f9ed9ff6ca11e76b59c375f23dd5af3268ca41541ecc2e91c"
+  },
+  {
+    "candidate_uid": "A005_S030",
+    "job_id": "0fc09ac614ac1fc6f793359f4f967051",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A005_S030",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A005_S030.json"
+    ],
+    "run": {
+      "utc": "20261229T040016.018615Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A005_S030",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A005_S030.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A005_S030",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040020.663341Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "0fc09ac614ac1fc6f793359f4f967051",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040025.980566Z",
+    "receipt": "1d56d7b330cd9e6859efc9a7b68857c6741fae9e6ef17abbd17202707345ec6d"
+  },
+  {
+    "candidate_uid": "A006_S030",
+    "job_id": "bab56e6680d273bc1187664652f13a16",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A006_S030",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A006_S030.json"
+    ],
+    "run": {
+      "utc": "20261229T040026.016616Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A006_S030",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A006_S030.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A006_S030",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040030.841695Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "bab56e6680d273bc1187664652f13a16",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040036.026596Z",
+    "receipt": "78669a82b8477613b95c9ac9bb5e2f0ec1cdd7917979cbe84c48355d8abb0eed"
+  },
+  {
+    "candidate_uid": "A001_S040",
+    "job_id": "ffdab1884ea4f0f6eba99bd5bb9baf2e",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A001_S040",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A001_S040.json"
+    ],
+    "run": {
+      "utc": "20261229T040039.708767Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A001_S040",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A001_S040.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A001_S040",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040043.462240Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "ffdab1884ea4f0f6eba99bd5bb9baf2e",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040048.776292Z",
+    "receipt": "fa16990303c1124c614871327aa4313d15cbf5268fbefd0cdf912879b8ac0a57"
+  },
+  {
+    "candidate_uid": "A002_S040",
+    "job_id": "0db74d508cc4f222fa5b2a5f9b49b522",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A002_S040",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A002_S040.json"
+    ],
+    "run": {
+      "utc": "20261229T040048.822565Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A002_S040",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A002_S040.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A002_S040",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040053.471446Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "0db74d508cc4f222fa5b2a5f9b49b522",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040100.676824Z",
+    "receipt": "ace78b783f5cddffb819b54bddb57a3231a10a1fd72e50a8bb5e3eba97cbf2f3"
+  },
+  {
+    "candidate_uid": "A005_S040",
+    "job_id": "c1eacf9a8ae10712c67bd70d5d85d26f",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A005_S040",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A005_S040.json"
+    ],
+    "run": {
+      "utc": "20261229T040100.721445Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A005_S040",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A005_S040.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A005_S040",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040105.383658Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "c1eacf9a8ae10712c67bd70d5d85d26f",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040110.283293Z",
+    "receipt": "38b979e8189d54d99734ec6ec8d2fd07d7574f4dd20e2ade85c6565c373366c1"
+  },
+  {
+    "candidate_uid": "A001_S050",
+    "job_id": "756e382ef29ab4918251036fa5fd46ff",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A001_S050",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A001_S050.json"
+    ],
+    "run": {
+      "utc": "20261229T040114.422024Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A001_S050",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A001_S050.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A001_S050",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040119.149234Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "756e382ef29ab4918251036fa5fd46ff",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040124.759409Z",
+    "receipt": "1557b4d0069ecea3c9780417cb083f0597c9df84c226311b763e2f4c2d811556"
+  },
+  {
+    "candidate_uid": "A002_S050",
+    "job_id": "a9a283b4636e7aea61974f601fd2ed38",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A002_S050",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A002_S050.json"
+    ],
+    "run": {
+      "utc": "20261229T040124.793720Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A002_S050",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A002_S050.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A002_S050",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040127.811602Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "a9a283b4636e7aea61974f601fd2ed38",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040133.892009Z",
+    "receipt": "cc0fdc3e23f1f9861ed1bf1231673f3f32c7eb28dfef0158ed30ea500e12be54"
+  },
+  {
+    "candidate_uid": "A003_S050",
+    "job_id": "fafdf309f052c88452a9fa6f8b27e0d8",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A003_S050",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A003_S050.json"
+    ],
+    "run": {
+      "utc": "20261229T040133.927127Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A003_S050",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A003_S050.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A003_S050",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040136.538813Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "fafdf309f052c88452a9fa6f8b27e0d8",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040141.439770Z",
+    "receipt": "0d6e6e371e15aafd45875cb621153ef2f1303f8caf574ee211faf25fdf224072"
+  },
+  {
+    "candidate_uid": "A004_S050",
+    "job_id": "299ed0806adcc6c5d843e4fff1a9f2a0",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A004_S050",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A004_S050.json"
+    ],
+    "run": {
+      "utc": "20261229T040141.482405Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A004_S050",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A004_S050.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A004_S050",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040146.428288Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "299ed0806adcc6c5d843e4fff1a9f2a0",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040151.643611Z",
+    "receipt": "10dacbf8d59f34795e2eb5e5c98aaabd73c53d909d86e5880bdb8d1be22e8e5a"
+  },
+  {
+    "candidate_uid": "A005_S050",
+    "job_id": "2bda9bebd29669a3e0362c1e9becf283",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A005_S050",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A005_S050.json"
+    ],
+    "run": {
+      "utc": "20261229T040151.683621Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A005_S050",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A005_S050.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A005_S050",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040154.292880Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "2bda9bebd29669a3e0362c1e9becf283",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040201.100940Z",
+    "receipt": "d20fabebe0d2d86ce9e8fc0d4f645a6ae8442bc72521038afa361d41d2665a1e"
+  },
+  {
+    "candidate_uid": "A006_S050",
+    "job_id": "cd3e20f627225aca1985e075a75f2b62",
+    "plan": [
+      "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+      "--project",
+      "D:\\git_ML_circuit\\Inverse-main",
+      "plan",
+      "--experiment",
+      "E1B04C_20261229T035351Z_44cd8",
+      "--candidate",
+      "A006_S050",
+      "--params",
+      "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints_work_8df9daa\\parameters\\A006_S050.json"
+    ],
+    "run": {
+      "utc": "20261229T040201.135834Z",
+      "data": [
+        "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+        "--project",
+        "D:\\git_ML_circuit\\Inverse-main",
+        "run",
+        "--experiment",
+        "E1B04C_20261229T035351Z_44cd8",
+        "--candidate",
+        "A006_S050",
+        "--params",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\checkpoints\\parameters\\A006_S050.json",
+        "--limit",
+        "16",
+        "--out",
+        "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A006_S050",
+        "--execute"
+      ]
+    },
+    "accepted": {
+      "utc": "20261229T040203.719127Z",
+      "data": {
+        "action": "accepted",
+        "job_id": "cd3e20f627225aca1985e075a75f2b62",
+        "run_id": "0013ce19a3be4a4597563d7e6915e111"
+      }
+    },
+    "completed": "20261229T040208.722014Z",
+    "receipt": "0789cded98d8b3e16b54044680a8854fa3250f073afd3191684c0094ff75d7c8"
+  }
+]

@@ -1,0 +1,3 @@
+D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B -m pytest -q
+....................................................................     [100%]
+68 passed in 24.32s

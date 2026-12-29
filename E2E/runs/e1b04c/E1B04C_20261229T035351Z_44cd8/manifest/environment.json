@@ -1,0 +1,26 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.11.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "numba": "0.65.1",
+    "matplotlib": "3.10.9",
+    "pandas": "2.3.3",
+    "pytest": "9.2.0",
+    "markdown": "3.10.2"
+  },
+  "skill_sha256": {
+    "SKILL.md": "15f1b5778000787228314f2d054d36acaacc9202686063f019a57dd4aa887bb5",
+    "agents/openai.yaml": "410e077204c038db5c22b0b424048537dbb6049516c40544330d83dc80480794",
+    "assets/ctle_ind.json": "57d7ebadd8cef8332463b1a98051ab0fcbc5dbc5063cac16cd5d554fba528f92",
+    "references/usage.md": "a2e08fbd4e5b307a2fb45e72824aa5ace599fb487d606313cabf8341123c90b3",
+    "scripts/ctle_protocol.py": "c8a2d3d0ee23b6b1e453eb51bff57f0ba1db40b65f351495083a64b705522f3f",
+    "scripts/spectre_client.py": "39210efa555d2e1327e3ff738aa0bd95f0a0d110593fe20a05ecabd4f61735ed",
+    "scripts/spectre.py": "46b83dd880e70c10897e1eaea505f389538ec718b3af26a2f3668a23523396f4"
+  },
+  "protocol": 2,
+  "release": "a4b599cb4b7757642a4a946c9072d8fb06ac45350abd298aef0f2342415e90c8",
+  "share_verified": true
+}

@@ -1,0 +1,13 @@
+run_id,experiment_id,candidate_id,candidate_uid,slot,iteration,anchor_uid,sample_id,initial_category,difficulty,prior,param_max,z_max,base_gradient_diff,loss_diff,step_diff,cosine_diff
+reconstruction,reconstruction,A001_S000,A001_S000,1,0,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000177,IND_4A_000177,Ordinary,Regular,E1B04A_001_BASE,0,0,0,0,0,0
+reconstruction,reconstruction,A001_S001,A001_S001,1,1,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000177,IND_4A_000177,Ordinary,Regular,E1B04A_001_NEG,0,0,0,0,0,0
+reconstruction,reconstruction,A002_S000,A002_S000,2,0,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000626,IND_4B_000626,Ordinary,Regular,E1B04A_002_BASE,0,0,0,0,0,0
+reconstruction,reconstruction,A002_S001,A002_S001,2,1,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000626,IND_4B_000626,Ordinary,Regular,E1B04A_002_NEG,0,0,0,0,0,1.1102230246251565e-16
+reconstruction,reconstruction,A003_S000,A003_S000,3,0,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001841,IND_4B_001841,Excellent,Regular,E1B04A_003_BASE,0,0,0,0,0,0
+reconstruction,reconstruction,A003_S001,A003_S001,3,1,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001841,IND_4B_001841,Excellent,Regular,E1B04A_003_NEG,0,0,0,0,0,0
+reconstruction,reconstruction,A004_S000,A004_S000,4,0,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374,IND_4B_001374,Excellent,Regular,E1B04A_004_BASE,0,0,0,0,0,0
+reconstruction,reconstruction,A004_S001,A004_S001,4,1,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374,IND_4B_001374,Excellent,Regular,E1B04A_004_NEG,0,0,0,0,0,1.1102230246251565e-16
+reconstruction,reconstruction,A005_S000,A005_S000,5,0,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243,IND_4A_000243,Difficult_or_Boundary,Difficult,E1B04A_005_BASE,0,0,0,0,0,0
+reconstruction,reconstruction,A005_S001,A005_S001,5,1,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243,IND_4A_000243,Difficult_or_Boundary,Difficult,E1B04A_005_NEG,0,0,0,0,0,1.1102230246251565e-16
+reconstruction,reconstruction,A006_S000,A006_S000,6,0,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002360,IND_4B_002360,Difficult_or_Boundary,Difficult,E1B04A_006_BASE,0,0,0,0,0,0
+reconstruction,reconstruction,A006_S001,A006_S001,6,1,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002360,IND_4B_002360,Difficult_or_Boundary,Difficult,E1B04A_006_NEG,0,0,0,0,0,1.1102230246251565e-16

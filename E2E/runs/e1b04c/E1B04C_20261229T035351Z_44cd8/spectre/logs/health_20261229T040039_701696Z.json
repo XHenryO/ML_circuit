@@ -1,0 +1,42 @@
+{
+  "action": "check",
+  "environment": {
+    "backend": "spectre",
+    "license_checked": false,
+    "ocean": true,
+    "pdk_readable": true,
+    "ready": true,
+    "reason": null,
+    "service_id": "9eac9a83dab44b1e95744d9db158df14",
+    "spectre": true,
+    "templates_verified": true
+  },
+  "can_submit": true,
+  "blocked": null,
+  "online": true,
+  "version": "2.1.0",
+  "state": "IDLE",
+  "reason": null,
+  "worker_instance_id": "c6e79198e03c40998eba460fe3a589d0",
+  "sequence": 4637,
+  "started": 41,
+  "current_job": null,
+  "queue_length": 0,
+  "unresolved": 0,
+  "unlimited_default": true,
+  "limits": {
+    "lifetime_experiments": null,
+    "lifetime_simulations": null,
+    "max_per_experiment": null
+  },
+  "local_free_mib": 89133,
+  "tmp_free_mib": 89133,
+  "share_free_mib": 16945,
+  "disk_thresholds_mib": {
+    "free_min_mib": 2048,
+    "free_warn_mib": 3072,
+    "share_min_mib": 2048,
+    "share_warn_mib": 3072
+  },
+  "disk_warning": false
+}

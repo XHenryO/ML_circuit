@@ -1,0 +1,151 @@
+{
+  "ac_data_valid": true,
+  "acknowledged": false,
+  "audit": true,
+  "backend": "spectre",
+  "candidate_id": "A001_S040",
+  "cleaned": false,
+  "code_sha256": "a4b599cb4b7757642a4a946c9072d8fb06ac45350abd298aef0f2342415e90c8",
+  "conditions": {
+    "ac_hz": [
+      100000.0,
+      100000000000.0
+    ],
+    "cl_f": 4e-14,
+    "corner": "top_tt",
+    "dec": 200,
+    "iabstol": 1e-12,
+    "input_ac_v": [
+      0.5,
+      0.5
+    ],
+    "input_phase_deg": [
+      0,
+      180
+    ],
+    "model": "iPDK_CRN28HPC",
+    "mos": "nmos_rf_ulvt_nw",
+    "points": 1201,
+    "reltol": 0.001,
+    "temperature_c": 27,
+    "tnom_c": 27,
+    "vabstol": 1e-06,
+    "vdd_v": 0.9,
+    "vin_cm_v": 0.5
+  },
+  "deck_sha256": "e72e197b56880f26b7ad4acd70108e8892ea5cc3b3ae74647dde3dafa4478bab",
+  "effective_parameters": {
+    "cs_f": 1.3892091449690402e-14,
+    "ibias_a": 0.00016712322985290278,
+    "ind_h": 6.636259535760024e-10,
+    "l_m": 9.2e-08,
+    "rl_ohm": 134.3525722486077,
+    "rs_ohm": 487.9183963890938,
+    "w_finger_m": 1.22e-06
+  },
+  "electrical_feasibility": "NOT_ASSESSED",
+  "events": [
+    {
+      "stamp": "2026-12-29T04:00:43.500547Z",
+      "state": "PENDING"
+    },
+    {
+      "stamp": "2026-12-29T04:00:43.500652Z",
+      "state": "ACCEPTED"
+    },
+    {
+      "stamp": "2026-12-29T04:00:43.504574Z",
+      "state": "RUNNING"
+    },
+    {
+      "stamp": "2026-12-29T04:00:48.222326Z",
+      "state": "SUCCEEDED"
+    }
+  ],
+  "experiment_id": "E1B04C_20261229T035351Z_44cd8",
+  "extraction_pass": true,
+  "failure_reason": null,
+  "failure_type": null,
+  "finish_time": "2026-12-29T04:00:48.221943Z",
+  "job_id": "ffdab1884ea4f0f6eba99bd5bb9baf2e",
+  "numeric_checks": {
+    "bias": true,
+    "common_mode": true,
+    "devices": true,
+    "output": true,
+    "power": true,
+    "supply": true
+  },
+  "numeric_op_pass": true,
+  "ocean_exit": 0,
+  "ocean_script_sha256": "320e64394a0308b96733182a0b923b29dfc5c48fecc922ffd610d1c52ca5e2d0",
+  "ocean_time": 2.68144943399966,
+  "ocean_version": "IC618",
+  "op_data_valid": true,
+  "parameter_changes": {},
+  "parameter_hash": "89421f135c49a74d91852d77ddcb852fe93cd08ede88f0d3562f486e7126c81e",
+  "parameters": {
+    "cs_f": 1.3892091449690402e-14,
+    "ibias_a": 0.00016712322985290278,
+    "ind_h": 6.636259535760024e-10,
+    "l_m": 9.2e-08,
+    "rl_ohm": 134.3525722486077,
+    "rs_ohm": 487.9183963890938,
+    "w_finger_m": 1.22e-06
+  },
+  "points": 1201,
+  "protocol_version": 2,
+  "psf": {
+    "acResp.ac": {
+      "bytes": 310444,
+      "sha256": "2a5c774973e40bacc0542a5b437b68bc6a73e359dfc8a78774b597841e43f5f4"
+    },
+    "dcOp.dc": {
+      "bytes": 2912,
+      "sha256": "875b467b7ecd83019c61e896aab9724b9c5d8060e06d681b2187af749635ae39"
+    },
+    "dcOpInfo.info": {
+      "bytes": 25512,
+      "sha256": "c871d4b4d07b7b5c6e8c38a8d775c864e6e0a51c32336380eb738360a19984ae"
+    },
+    "logFile": {
+      "bytes": 887,
+      "sha256": "10c8e24dacc324e8c33f238cff8359a18c1e0fcc75a92d4c077b511da535cb89"
+    }
+  },
+  "raw_ac_sha256": "1aff981f5d591b29702dbf95e4f3c5235dfcaac1e1138da140b3f0f54a16758c",
+  "requested_parameters": {
+    "cs_f": 1.3892091449690402e-14,
+    "ibias_a": 0.00016712322985290278,
+    "ind_h": 6.636259535760024e-10,
+    "l_m": 9.2e-08,
+    "rl_ohm": 134.3525722486077,
+    "rs_ohm": 487.9183963890938,
+    "w_finger_m": 1.22e-06
+  },
+  "run_id": "0013ce19a3be4a4597563d7e6915e111",
+  "sha256": {
+    "ac.tsv": "1aff981f5d591b29702dbf95e4f3c5235dfcaac1e1138da140b3f0f54a16758c",
+    "dc.tsv": "d267f9e613425fc2859a0cd46e5205402577bec19db6c87a866137b5da34c1a8",
+    "response.csv": "11c953a4b41afbc5aa5704545df2d865f837ab70fcabe0e26166a4d58f27dc95"
+  },
+  "simulation_success": true,
+  "spectre_exit": 0,
+  "spectre_time": 1.8781204389997583,
+  "spectre_version": "23.1.0.242.isr1",
+  "start_time": "2026-12-29T04:00:43.504468Z",
+  "status": "SUCCEEDED",
+  "submit_time": "2026-12-29T04:00:43.500374Z",
+  "topology": "CTLE-IND",
+  "total_time": 4.71618251900145,
+  "warning_codes": {
+    "SFE-1131": 4,
+    "SPECTRE-8059": 2,
+    "SPECTRE-8282": 2
+  },
+  "warning_count": 8,
+  "work_bytes": 629949,
+  "work_id": "ffdab1884ea4f0f6eba99bd5bb9baf2e",
+  "worker_instance_id": "c6e79198e03c40998eba460fe3a589d0",
+  "worker_version": "2.1.0"
+}

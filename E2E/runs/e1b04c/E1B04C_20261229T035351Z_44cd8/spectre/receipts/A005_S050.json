@@ -1,0 +1,37 @@
+{
+  "job_id": "2bda9bebd29669a3e0362c1e9becf283",
+  "failed": false,
+  "action": "run",
+  "result": {
+    "action": "result",
+    "status": "SUCCEEDED",
+    "experiment_id": "E1B04C_20261229T035351Z_44cd8",
+    "candidate_id": "A005_S050",
+    "job_id": "2bda9bebd29669a3e0362c1e9becf283",
+    "worker_version": "2.1.0",
+    "parameter_hash": "4caaf4a0de103eef8ac298d2448164a8cf27ffdaf17bcda6c0c881e370ef8cd9",
+    "deck_sha256": "ff5d4de7f02301959c68e20035aa32288cc6185f3395bd92781199aaeeb6a1ae",
+    "points": 1201,
+    "power_w": 0.0013160518585351429,
+    "numeric_status": "NUMERIC_PASS",
+    "electrical_feasibility": "NOT_ASSESSED",
+    "warning_count": 8,
+    "spectre_s": 1.5208922820002044,
+    "ocean_s": 4.528879497000162,
+    "worker_s": 6.331077351000204,
+    "output": "D:\\git_ML_circuit\\E2E\\runs\\e1b04c\\E1B04C_20261229T035351Z_44cd8\\spectre\\results\\A005_S050"
+  },
+  "log": "spectre/logs/A005_S050_1fb1b228.jsonl",
+  "folder": "spectre/results/A005_S050",
+  "hashes": {
+    "ac_response.npz": "327793e2096da559f06d444e4eb12de790489da15ca71bac943ca3ea5a46f35c",
+    "circuit_op.csv": "9b1da743f861b1faf4027ca29a9f3a0b77acf0ef5dd647124fe7197417bf1a11",
+    "frequency.npy": "9350c1dcd1d7201212dda25cff09ba9ec6288f28801bea8d0a6b52371d669a20",
+    "frequency_raw.npy": "9d564833f1a27592d1c96a4a0cd6da2bd75deea454f0df2290397e3dc1e5e5a0",
+    "mos_op.csv": "d5acef29552a1c4f773eecfcb1b515bb089de5afbb5d74298ffdfd2b3e0d9e53",
+    "parameters.csv": "4bcb8d9a84fe51f507c744324e94b53dd60ee926815f8357fd7f16829ee4fe5c",
+    "receipt.json": "d20fabebe0d2d86ce9e8fc0d4f645a6ae8442bc72521038afa361d41d2665a1e",
+    "sampling_manifest.csv": "107f3a36b2034640d3e5890af6887a526c06933cfae6842de0a360a722a7201b",
+    "validation.csv": "2994096e93b545c4435783a47a41c327a750e3401346403cddabbe44f084d427"
+  }
+}

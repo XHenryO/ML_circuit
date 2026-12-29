@@ -1,0 +1,7 @@
+run_id,experiment_id,candidate_id,candidate_uid,anchor_uid,sample_id,slot,iteration,initial_category,difficulty,train_mse
+reconstruction,reconstruction,A001_S020,A001_S020,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000177,IND_4A_000177,1,20,Ordinary,Regular,0.084354800049757039
+reconstruction,reconstruction,A002_S020,A002_S020,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_000626,IND_4B_000626,2,20,Ordinary,Regular,0.1978299680554646
+reconstruction,reconstruction,A003_S020,A003_S020,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001841,IND_4B_001841,3,20,Excellent,Regular,0.011745848425038723
+reconstruction,reconstruction,A004_S020,A004_S020,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_001374,IND_4B_001374,4,20,Excellent,Regular,0.0081899014478515851
+reconstruction,reconstruction,A005_S020,A005_S020,CTLE-IND|4A|stage4/CTLE-IND/stage4a/data|IND_4A_000243,IND_4A_000243,5,20,Difficult_or_Boundary,Difficult,0.40472837451391946
+reconstruction,reconstruction,A006_S020,A006_S020,CTLE-IND|4B|stage4/CTLE-IND/stage4b/data|IND_4B_002360,IND_4B_002360,6,20,Difficult_or_Boundary,Difficult,0.0079285506582732687

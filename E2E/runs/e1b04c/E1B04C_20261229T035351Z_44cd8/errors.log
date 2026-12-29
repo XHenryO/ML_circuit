@@ -1,0 +1,58 @@
+20261229T035409.491679Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b04c.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b04c.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04c\audit.py", line 120, in replay
+    write(d/'ac0.json',settings)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04a\common.py", line 34, in write
+    p.write_text(json.dumps(x,default=default,allow_nan=False,ensure_ascii=False,indent=2)+'\n',encoding='utf8',newline='\n')
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\XHenry\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\XHenry\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\XHenry\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+TypeError: keys must be str, int, float, bool or None, not numpy.int64
+
+20261229T035503.067041Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b04c.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b04c.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04c\optimizer.py", line 7, in optimize
+    compute(r,d)
+    ~~~~~~~^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04c\optimizer.py", line 35, in compute
+    must(e['passed'],'step20 FD')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04a\common.py", line 27, in must
+    if not x:raise ValueError(why)
+             ^^^^^^^^^^^^^^^^^^^^^
+ValueError: step20 FD
+
+20261229T040346.427350Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b04c.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b04c.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04c\evaluation.py", line 61, in evaluate
+    collect(r,d)
+    ~~~~~~~^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04c\evaluation.py", line 122, in collect
+    assert list(actual)==ac0[str(slot)]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+20261229T042105.642917Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b04c.py", line 46, in main
+    getattr(importlib.import_module('e2e.e1b04c.'+module),fn)(r)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04c\report.py", line 348, in report
+    check_links(v)
+    ~~~~~~~~~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04c\report.py", line 265, in check_links
+    else:assert (v/link).is_file(),link
+                ~~~~~~~~~~~~~~~~^^
+AssertionError: FILES.csv
+
