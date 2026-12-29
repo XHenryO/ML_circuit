@@ -1,0 +1,30 @@
+{
+  "run_id": "E1B06B_20261229T122344Z_26729",
+  "created": "20261229T122346Z",
+  "git": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "parents": {
+    "04C": [
+      "E1B04C_20261229T035351Z_44cd8",
+      "41c74a280eba922425f680129a37442f3566569f311f437ff5a2e13595eca976",
+      "f652d25eaff8710788157f46f62d1078dfebbe8acb7c2ae040aa5984bdbbe212"
+    ],
+    "05": [
+      "E1B05_20261229T080957Z_8c300",
+      "cd5a9fbed1109510a002b1857d60878338617486652cfdd9e7b665bf3d6b95b8",
+      "51e9d9c60bcdf98547d1415aee0648a0187d3c18ef07733a45e4aeecdf2d19cd"
+    ]
+  },
+  "source": "E1B06A_20261229T104740Z_1c6a9",
+  "Ps": 3.164603754827917,
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": "2.4.6",
+    "numba": "0.65.1",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "pytest": "9.2.0",
+    "markdown": "3.10.2"
+  }
+}

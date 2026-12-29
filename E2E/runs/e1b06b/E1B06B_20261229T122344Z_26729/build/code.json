@@ -1,0 +1,23 @@
+{
+  "e1b06b.py": "3d74998b1507058b0714cf577eec98e8f27e802648ac2396a84fee99f3a9778d",
+  "src/e2e/e1b06b/__init__.py": "01d51a38b9fe299b987d64b0e91be650df8463c1d013c7f2347795aea6e4eb98",
+  "src/e2e/e1b06b/audit.py": "4fc9b3a139fb4533ee2ff83f8e38d1eb74f8ba3f3eb4726895d3eb92ef97f19f",
+  "src/e2e/e1b06b/baseline.py": "f08dfce618515af7027574d49f7edbfb5a7c2d622ed3de5969b33134979c0abf",
+  "src/e2e/e1b06b/cdr.py": "5aa6fbe368235c0ad4ab110669d117c52b5c513de98a173c1f2ed9ac7c6dafa5",
+  "src/e2e/e1b06b/common.py": "916c4f8a6a0556a74e834ca21404e49b0a07d4847dddfa07848531d4a641c7eb",
+  "src/e2e/e1b06b/controller.py": "be303ed87339f22284284738124fae3996d415c85f90df8154dcdfc3215ce280",
+  "src/e2e/e1b06b/interpolation.py": "babdafeb6e27682a9d68403a324a00f3fc9f6542da3db7a265ae18b28b40c199",
+  "src/e2e/e1b06b/protocol.py": "bb0f03c6903f2eb460bf619441474102dfe2aaf818de47468da1db11c48fba94",
+  "src/e2e/e1b06b/receiver.py": "914ac93024722fa47df0e235ff07490bc9d348e3ed7d48b9093ccc321310c75c",
+  "src/e2e/e1b06b/signals.py": "9ac20ee03b073dae37a0ddc21fd09e09be27d7c47eeaf981bb4ee05af3f9a0ee",
+  "src/e2e/e1b06b/tests.py": "a583070059a60c3ff03aa6b8bb9975b28712fc4732f09d7f85755cf6cb80de92",
+  "tests/test_e1b06b.py": "0e2b4f1f7631309c749d9629201e3a0cb82fe0be71ed6dad02ae8c772e8d971c",
+  "tests/test_e1b06b_cdr.py": "2f9b35b63cfa64403efd7f67d79d975a39eee1c1e4083b5c2e51089b18df88a1",
+  "docs/e1b06b/cdr_model_definition.md": "a841f7738f5d6d47b35ce922d587a141150ca3602688a47254db1d4a1d536dda",
+  "docs/e1b06b/development_notes.md": "b90ac94b23852cecf6e27c11a1d71ed89e5b622ff8b7ab55df29f03d33364742",
+  "docs/e1b06b/protocol.md": "8bef8427dba7926380a83cb1e08e443ed8cfb3e442e7f955efd4a968c23fe850",
+  "docs/e1b06b/receiver_definition.md": "b0a5a08cbf28e0f9e20f96a4bb52bad3a9ca65e3b2271a95a0dcde439110cf27",
+  "docs/e1b06b/reference.md": "8b449eb0cbff55392f87ccb26c265dd483ca3c96e3187a77ad2cccfe49f71af5",
+  "docs/e1b06b/validation_definition.md": "0b09cbb9c64231a12a3cf45b2b250374df4f1c1f89e0c70b5de4ce01cdf20ea6",
+  "configs/e1b06b/formal.json": "cbe746c444ece4052f36a45711d8e6630faca9d82c453a71881f9866ca8e3f44"
+}
