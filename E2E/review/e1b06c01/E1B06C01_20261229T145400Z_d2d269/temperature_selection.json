@@ -1,0 +1,5 @@
+{
+  "temperature": 0.08,
+  "criterion": "minimum paired development phase MAE vs unseen hard noise",
+  "sha": "0c07e55a1537f93c11d12cef4c3b6a6d233fc20dcb9ac064627c0aaf814bd0ac"
+}

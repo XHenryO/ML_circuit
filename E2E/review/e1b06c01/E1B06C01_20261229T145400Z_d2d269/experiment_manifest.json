@@ -1,0 +1,37 @@
+{
+  "run_id": "E1B06C01_20261229T145400Z_d2d269",
+  "experiment": "E1-B-06C-01",
+  "version": 1,
+  "source_runs": [
+    "E1B04C_20261229T035351Z_44cd8",
+    "E1B05_20261229T080957Z_8c300",
+    "E1B06A_20261229T104740Z_1c6a9",
+    "E1B06B_20261229T122344Z_26729"
+  ],
+  "parent": "E1B06C01_20261229T145026Z_2597b2",
+  "counts": {
+    "conditions": 1126,
+    "closed_trials": 216192,
+    "updates": 736,
+    "directions": 324,
+    "forward": 480,
+    "loss_groups": 50
+  },
+  "created": "20261229T152240Z",
+  "tests": "102 passed in 21.18s",
+  "stage_hashes": {
+    "init": "29685f205930836dbe89e1dc2d1a7725e1493d054f8727e036771397b1c2c259",
+    "baseline": "f84ad1241850347d8bf66dc6f5bf4208c0ff6ca1858c6ef609ba5dc555d748e1",
+    "hard": "a18de7c78c9997233c3da6e628cd3a349a77cab61ecc78f7b7c5001d5465755b",
+    "soft": "5f919e2b2a44e7bdd7b5f5bb0a780f2bb166ac1015e651c5ea256fe879bcf04e",
+    "fd": "f239f92115c791b61c0b96f6dd71b4169fa9029ad58e9c1f7051c2f42c3adfd9",
+    "gradients": "5c0c44a01c01a2a1b296412cd5402284d3ae84d0bbd7335f77ead7ae00ffa1f8",
+    "steps": "b10d89031acfedc9f24f1302cded8be0baa1e98a80e8a7589c9b40595b78ac25",
+    "closed": "515ac4bc266c295969b5d47c457cf7d1a7602e6826ec380f8a6fc7dfc887b55c",
+    "analysis": "9d6c285e2beca62cbac634a287d1a78e786deabe276c3a4a5856c74ddcbad379"
+  },
+  "configuration": "ea128428750f46f344374e7038f08a80f21c1dd858e1adfd02022ca8726a514e",
+  "protocol": "543f9e333e13c123d19bedde13479c115b6f1bede4f10efa5e76371387c1e67c",
+  "input": "61a7c6b54c5528509a3679c3ef77aa1f21b4ee6067d782756008aafad4562f8a",
+  "note": "报告阶段的表内时间截至生成报告及运行测试，完整耗时见 runs 下 report/status.json。"
+}
