@@ -1,0 +1,9 @@
+﻿group,method,pattern,bits,bit_errors,ber
+Full,bypass,iid,8192,180,0.02197265625
+Full,ls_fir,iid,8192,0,0.0
+Full,trainable_fir,iid,8192,0,0.0
+Full,zf_limited,iid,8192,3,0.0003662109375
+Regular,bypass,iid,8192,180,0.02197265625
+Regular,ls_fir,iid,8192,0,0.0
+Regular,trainable_fir,iid,8192,0,0.0
+Regular,zf_limited,iid,8192,3,0.0003662109375
