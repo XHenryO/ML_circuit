@@ -1,0 +1,95 @@
+{
+  "run_id": "E1-INIT-01-20261229T150927Z-d28c9683-0ef2eb",
+  "experiment_id": "E1-INIT-01",
+  "status": "completed",
+  "start": "20261229T150927Z",
+  "parent_run_id": "E1-INIT-01-20261229T150923Z-d28c9683-c14e6b",
+  "mode": "eval",
+  "profile": "smoke",
+  "version": "1.0",
+  "config_sha": "d28c968323083eddc18333abef1d72371181f08ed92e9b521969c8e3609f6082",
+  "head": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "source_sha": "ead3545d1da60a5165e23218a32e503ffb2b672fbd1b2f2737627dded518de94",
+  "environment": {
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "device": "cpu",
+    "cuda": null,
+    "packages": {
+      "torch": "2.11.0",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "matplotlib": "3.10.9"
+    }
+  },
+  "derived": {
+    "fs_hz": 448000000000,
+    "ui_s": 1.7857142857142857e-11,
+    "bits_s": 112000000000,
+    "taps": 65
+  },
+  "end": "20261229T150928Z",
+  "run_manifest_sha": "ccdc362c7019cb528e8238ff0e8144df2bf921fbd391305d13cbf169aa2b16e0",
+  "datasets": [
+    "d708b8afcec22aeab489d"
+  ],
+  "models": [],
+  "files": [
+    {
+      "path": "checks.csv",
+      "bytes": 560,
+      "sha256": "ed198f091b4d94f24e737305a6e27d710a42099ab484809f3a51dbe0b6b43d69"
+    },
+    {
+      "path": "eyes.png",
+      "bytes": 234319,
+      "sha256": "11ba932528ccda09203fae1b2b72677ff86e318bd5b693d3ea8cd2fde35d734c"
+    },
+    {
+      "path": "groups.csv",
+      "bytes": 118,
+      "sha256": "c77ff9942dfaca1bc24826e306b6a6404adddcde4b1a2ca646dbe3f546358ee2"
+    },
+    {
+      "path": "history.csv",
+      "bytes": 16,
+      "sha256": "94722cadf72c328e679c1ac98920caa8e3872eba9d30c18290eac67ee287a6e1"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 1939,
+      "sha256": "bf952d0a448fb842182ff9f2e227c1b132337e55faf9ceb6f3ffa1e448493042"
+    },
+    {
+      "path": "outliers.csv",
+      "bytes": 1490,
+      "sha256": "d671e629df8725f20368e53408e592260f66b7c85dc33e9f9c7a6476b35b0dfd"
+    },
+    {
+      "path": "pooled.csv",
+      "bytes": 288,
+      "sha256": "d08dda059c0cc686d7994efd4e07a30fb871e11fb1923879a2a6a0af8a13a9f1"
+    },
+    {
+      "path": "resolved_config.json",
+      "bytes": 1756,
+      "sha256": "ec0dada24fad6822704d567ac08fdc0b4d9aadde2966022ced9015c66e8a9716"
+    },
+    {
+      "path": "responses.csv",
+      "bytes": 1403544,
+      "sha256": "54e1db50a695a2c533bd8676c132b1ab19055c2da249d4dd2ee33a04f0a8a1af"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 3156,
+      "sha256": "6c3e7567636719f3180e026e6879ee1700535434bd16bb623471ce5295413529"
+    },
+    {
+      "path": "taps.csv",
+      "bytes": 11807,
+      "sha256": "29f5d11e1e89b082c512428096123c1e2dd6ed62724e714d23e000f76fc82b89"
+    }
+  ]
+}

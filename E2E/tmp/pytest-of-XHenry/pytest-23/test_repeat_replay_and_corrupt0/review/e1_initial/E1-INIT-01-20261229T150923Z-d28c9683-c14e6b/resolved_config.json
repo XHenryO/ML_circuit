@@ -1,0 +1,104 @@
+{
+  "profile": "smoke",
+  "experiment_id": "E1-INIT-01",
+  "version": "1.0",
+  "generator": "nrz-v1",
+  "model_version": "fir-v1",
+  "rs_hz": 56000000000,
+  "pulse": "nrz",
+  "sps": 8,
+  "guard": 64,
+  "p_ref": 5,
+  "seeds": [
+    42
+  ],
+  "symbols": {
+    "train": 4096,
+    "val": 2048,
+    "test": 4096
+  },
+  "patterns": {},
+  "main": [
+    20,
+    20
+  ],
+  "conditions": [
+    [
+      20,
+      20
+    ]
+  ],
+  "span_ui": 8,
+  "delay_ui": 4,
+  "phase_ui": 0.5,
+  "initial_tap_ui": 3.5,
+  "calibration": {
+    "max_ui": 9,
+    "mode": "val_affine_mse"
+  },
+  "zf": {
+    "band_ghz": 50,
+    "ridge": 0.025,
+    "delay_ui": 4
+  },
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.025,
+    "epochs": 90,
+    "batch": 0,
+    "lbfgs_steps": 70,
+    "grad_stop": 1e-08
+  },
+  "device": "cpu",
+  "threads": 3,
+  "checks": {
+    "atol": 1e-10,
+    "grad_tol": 1e-07,
+    "ls_abs": 1e-08,
+    "ls_rel": 0.01,
+    "ls_negative_tol": 1e-10,
+    "analog_db_tol": 0.03,
+    "digital_db_tol": 0.15,
+    "group_ps_tol": 0.2,
+    "cascade_rmse": 0.09,
+    "sps": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "sps_symbols": 512,
+    "sigmas": [
+      1,
+      0.75,
+      0.5,
+      0.4,
+      0.3,
+      0.25
+    ],
+    "awgn_counts": [
+      30000,
+      30000,
+      30000,
+      30000,
+      30000,
+      30000
+    ],
+    "z": 4,
+    "min_expected": 30,
+    "seed": 98765
+  },
+  "analysis": {
+    "regular_min_nyquist_ratio": 0.7,
+    "regular_min_snr": 20,
+    "block": 1024,
+    "sample_fraction": 0.01,
+    "block_factor": 4,
+    "min_blocks": 8,
+    "mad_z": 6,
+    "eye_min": 100,
+    "eye_q": 0.01,
+    "eye_traces": 240,
+    "isi_radius": 24
+  }
+}
