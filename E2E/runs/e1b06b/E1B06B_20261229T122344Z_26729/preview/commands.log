@@ -1,0 +1,42 @@
+20261229T122344Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py init
+20261229T122346Z completed audit
+20261229T122457Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py plan --run E1B06B_20261229T122344Z_26729
+20261229T122457Z completed plan
+20261229T122526Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py baseline --run E1B06B_20261229T122344Z_26729
+20261229T122542Z completed baseline
+20261229T122817Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py phase --run E1B06B_20261229T122344Z_26729
+20261229T122824Z completed phase
+20261229T123009Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py build --run E1B06B_20261229T122344Z_26729
+20261229T123011Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b06b.py", line 51, in run
+    getattr(mod,steps[k])(r,tmp)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b06b\tests.py", line 49, in build
+    def build(r,d):dump(d,'controller_tests',basic())
+                                             ~~~~~^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b06b\tests.py", line 45, in basic
+    test('recovery',z[-1,26]==1 and abs(z[-1,19]/64+.125-.5)<.05,z[-1,19])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b06b\tests.py", line 10, in test
+    assert ok,(name,value)
+           ^^
+AssertionError: ('recovery', np.float64(24.0))
+
+20261229T123036Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py build --run E1B06B_20261229T122344Z_26729
+20261229T123037Z completed build
+20261229T123142Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py develop --run E1B06B_20261229T122344Z_26729
+20261229T123151Z completed develop
+20261229T123200Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py freeze --run E1B06B_20261229T122344Z_26729
+20261229T123201Z completed freeze
+20261229T123516Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py acquisition --run E1B06B_20261229T122344Z_26729
+20261229T123530Z completed acquisition
+20261229T123532Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py frequency --run E1B06B_20261229T122344Z_26729
+20261229T123607Z completed frequency
+20261229T123611Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py noisy --run E1B06B_20261229T122344Z_26729
+20261229T123630Z completed noisy
+20261229T123631Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py matrix --run E1B06B_20261229T122344Z_26729
+20261229T123812Z completed matrix
+20261229T123859Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py analysis --run E1B06B_20261229T122344Z_26729
+20261229T123906Z completed analysis
+20261229T124506Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06b.py validation --run E1B06B_20261229T122344Z_26729
+20261229T124547Z completed validation

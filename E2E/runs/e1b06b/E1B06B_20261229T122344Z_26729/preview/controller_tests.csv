@@ -1,0 +1,77 @@
+test,passed,value
+vote_-3_-3_-0.5,True,0
+vote_-3_-3_0,True,0
+vote_-3_-3_0.5,True,0
+vote_-3_-1_-0.5,True,0
+vote_-3_-1_0,True,0
+vote_-3_-1_0.5,True,0
+vote_-3_1_-0.5,True,0
+vote_-3_1_0,True,0
+vote_-3_1_0.5,True,0
+vote_-3_3_-0.5,True,1
+vote_-3_3_0,True,0
+vote_-3_3_0.5,True,-1
+vote_-1_-3_-0.5,True,0
+vote_-1_-3_0,True,0
+vote_-1_-3_0.5,True,0
+vote_-1_-1_-0.5,True,0
+vote_-1_-1_0,True,0
+vote_-1_-1_0.5,True,0
+vote_-1_1_-0.5,True,1
+vote_-1_1_0,True,0
+vote_-1_1_0.5,True,-1
+vote_-1_3_-0.5,True,0
+vote_-1_3_0,True,0
+vote_-1_3_0.5,True,0
+vote_1_-3_-0.5,True,0
+vote_1_-3_0,True,0
+vote_1_-3_0.5,True,0
+vote_1_-1_-0.5,True,-1
+vote_1_-1_0,True,0
+vote_1_-1_0.5,True,1
+vote_1_1_-0.5,True,0
+vote_1_1_0,True,0
+vote_1_1_0.5,True,0
+vote_1_3_-0.5,True,0
+vote_1_3_0,True,0
+vote_1_3_0.5,True,0
+vote_3_-3_-0.5,True,-1
+vote_3_-3_0,True,0
+vote_3_-3_0.5,True,1
+vote_3_-1_-0.5,True,0
+vote_3_-1_0,True,0
+vote_3_-1_0.5,True,0
+vote_3_1_-0.5,True,0
+vote_3_1_0,True,0
+vote_3_1_0.5,True,0
+vote_3_3_-0.5,True,0
+vote_3_3_0,True,0
+vote_3_3_0.5,True,0
+equal threshold,True,1
+advance late clock,True,0.020080000000000001
+delay early clock,True,0.020080000000000001
+clamp,True,0.00044999999999999999
+unwind,True,0.00044999999999999999
+hold,True,0.00044999999999999999
+polarity_0.25,True,30
+control delay,True,0
+limit cycle,True,0
+polarity_0.75,True,-30
+control delay,True,0
+limit cycle,True,0
+track_-100,True,0.0017965501834690735
+wrap_-100,True,36
+open_-100,True,100.01000100001899
+track_-50,True,-0.0068106774162784763
+wrap_-50,True,31
+open_-50,True,50.002500125101271
+track_50,True,0.003957934968194075
+wrap_50,True,29
+open_50,True,-49.997500125132113
+track_100,True,-0.0015267801248545745
+wrap_100,True,34
+open_100,True,-99.990000999916518
+quiet,True,8000
+perfect_tie_no_false_lock,True,77039
+recovery,True,23
+ideal_zero,True,0

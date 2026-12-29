@@ -1,0 +1,4 @@
+D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B -m pytest -q -p e2e.e1b05.historical_tests
+........................................................................ [ 80%]
+..................                                                       [100%]
+90 passed in 23.66s

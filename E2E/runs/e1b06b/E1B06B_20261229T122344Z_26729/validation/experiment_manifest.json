@@ -1,0 +1,56 @@
+{
+  "run_id": "E1B06B_20261229T122344Z_26729",
+  "created": "20261229T122346Z",
+  "git": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "parents": {
+    "04C": [
+      "E1B04C_20261229T035351Z_44cd8",
+      "41c74a280eba922425f680129a37442f3566569f311f437ff5a2e13595eca976",
+      "f652d25eaff8710788157f46f62d1078dfebbe8acb7c2ae040aa5984bdbbe212"
+    ],
+    "05": [
+      "E1B05_20261229T080957Z_8c300",
+      "cd5a9fbed1109510a002b1857d60878338617486652cfdd9e7b665bf3d6b95b8",
+      "51e9d9c60bcdf98547d1415aee0648a0187d3c18ef07733a45e4aeecdf2d19cd"
+    ]
+  },
+  "source": "E1B06A_20261229T104740Z_1c6a9",
+  "Ps": 3.164603754827917,
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": "2.4.6",
+    "numba": "0.65.1",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "pytest": "9.2.0",
+    "markdown": "3.10.2"
+  },
+  "representatives": [
+    "05_003_00",
+    "05_003_50",
+    "04C_004_50",
+    "05_004_50",
+    "05_005_15",
+    "05_005_50",
+    "05_006_10",
+    "05_006_50"
+  ],
+  "formal": true,
+  "stages": {
+    "acquisition": "ea9d55a408a46d628f2b750b3d5059457c1d208b734353e1f4aaa906c5bab08d",
+    "analysis": "9f280851b399b143a09578ce6e415424b194eff9d0479fc1999e332bed11fc84",
+    "audit": "e0738ad00bf333c9b00c47c9b9af204ec3664b191038090914735f6f3777f1eb",
+    "baseline": "e286bdf5c2719cee083936ff6e54bac330093b841229d83f50d01ab2d8f12dd4",
+    "build": "b4bc4066804120e1458b6e35df6750ef5b596839e0eba078992477dd7a202cf4",
+    "develop": "a920834fa3c0030735724d160499fdea60f325a9d16fcd219b69829fc037fe54",
+    "diagnostic_replay": "af0e8d72f8912fc5c1470ef0bf6b43ed79dae21f7c43e3a0d139db417a62b4ef",
+    "freeze": "2d7579a270ff837a05c26c1ee05c37f789dcb506401922ce141a8efa0830a306",
+    "frequency": "e9eb1d456ea18340ac33d2e074c3c8d7b01e112863e6f75581e490e5c8171e1e",
+    "matrix": "5584aebe13c0f12e8b40ecbf26c099b44b7edb8627b7420465856af56a1b473c",
+    "noisy": "edea6639c1ec92df703469ffd708258b9b2b197f311e325b6beb9259a5e99509",
+    "phase": "cc9ba4f6a66a30d0d333ca73b7f40911eba1f7dc174e0f48b3c2d609e13ac927",
+    "plan": "a21077c6c50d7b5d06f23b306587c112ae15ce0758e63f5bb3924cc6b87a40d8"
+  }
+}
