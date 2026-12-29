@@ -1,0 +1,2 @@
+sample_id,run_status,ac_data_pass,op_data_pass,numeric_op_pass,electrical_feasibility,final_valid,warning_count
+143bdae3dfea5267f956705576720acb,completed,pass,pass,True,NOT_ASSESSED,unknown,8

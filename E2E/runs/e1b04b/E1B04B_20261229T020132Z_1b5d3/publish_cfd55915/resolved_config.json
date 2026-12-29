@@ -1,0 +1,163 @@
+{
+  "experiment": "E1-B-04B",
+  "version": 1,
+  "prior": "E1B04A-20261228T101842Z-836aa",
+  "prior_sha": [
+    "15dd65447282216b97966c47ae97d05ebace538d07502683c6e69525ca625e34",
+    "118a8355a16d9f47e593039e9e1dade0042be9a764555d751b1cc5e11baa94a3",
+    "82819255e341f6839c5b75d2b6cf7731208fc16750b28b6e308cd379410922d5"
+  ],
+  "anchors": [
+    "IND_4A_000177",
+    "IND_4B_000626",
+    "IND_4B_001841",
+    "IND_4B_001374",
+    "IND_4A_000243",
+    "IND_4B_002360"
+  ],
+  "model": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+  "coef": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+  "release": "a4b599cb4b7757642a4a946c9072d8fb06ac45350abd298aef0f2342415e90c8",
+  "protocol": 2,
+  "worker": "2.1.0",
+  "limit": 30,
+  "topology": "CTLE-IND",
+  "channel_GHz": 20,
+  "baud": 56000000000,
+  "sps": 8,
+  "guard": 80,
+  "seeds": {
+    "cal": 40401,
+    "grad": 40402,
+    "replay": [
+      40411,
+      40412,
+      40413
+    ],
+    "test": [
+      40511,
+      40512,
+      40513
+    ]
+  },
+  "valid": [
+    4096,
+    16384
+  ],
+  "period": [
+    5120,
+    18432
+  ],
+  "thresholds": [
+    -2,
+    0,
+    2
+  ],
+  "steps": 20,
+  "checkpoints": [
+    0,
+    1,
+    5,
+    10,
+    20
+  ],
+  "alpha": [
+    0.01,
+    0.005,
+    0.0025,
+    0.00125,
+    0.000625,
+    0.0003125
+  ],
+  "accept_abs": 1e-12,
+  "accept_rel": 1e-10,
+  "delta_abs": 1e-06,
+  "delta_rel": 0.001,
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "lhs_linear",
+      "step": 1e-08,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "lhs_linear",
+      "step": 1e-09,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 75,
+      "max": 600,
+      "distribution": "lhs_log",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 1000,
+      "distribution": "lhs_log",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 3e-13,
+      "distribution": "lhs_log",
+      "unit": "F",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "lhs_log",
+      "unit": "A",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ind_h",
+      "netlist": "IND",
+      "distribution": "lhs_log",
+      "min": 2e-10,
+      "max": 3.6e-09,
+      "unit": "H",
+      "sampling_scale": "log"
+    }
+  ],
+  "fixed": {
+    "Vdd": 0.9,
+    "Vin": 0.5,
+    "Vdc": 0.5,
+    "CL": 4e-14
+  },
+  "ports": {
+    "in_p": "net3",
+    "in_n": "net4",
+    "out_p": "Vout+",
+    "out_n": "Vout-"
+  },
+  "baseline": {
+    "complex": 0.001,
+    "mag_db": 0.01,
+    "phase_deg": 0.1,
+    "power_rel": 0.005,
+    "mse_abs": 1e-05,
+    "mse_rel": 0.01
+  }
+}

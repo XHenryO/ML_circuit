@@ -1,0 +1,13 @@
+20261229T020132.239578Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04b.py init
+20261229T020135.408134Z complete init
+20261229T020236.419858Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04b.py optimize --run E1B04B_20261229T020132Z_1b5d3
+20261229T020251.212967Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04b.py optimize --run E1B04B_20261229T020132Z_1b5d3
+20261229T020253.898504Z complete optimize
+20261229T020516.367978Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04b.py plan --run E1B04B_20261229T020132Z_1b5d3
+20261229T020617.670173Z complete plan
+20261229T020756.672366Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04b.py preflight --run E1B04B_20261229T020132Z_1b5d3
+20261229T020802.344238Z complete preflight
+20261229T020814.860988Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04b.py run --execute --run E1B04B_20261229T020132Z_1b5d3
+20261229T021359.407325Z e2e.e1b04b.reconcile.reconcile(r) READ ONLY by original ID
+20261229T021413.428225Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b04b.py evaluate --run E1B04B_20261229T020132Z_1b5d3
+20261229T021416.072002Z complete evaluate

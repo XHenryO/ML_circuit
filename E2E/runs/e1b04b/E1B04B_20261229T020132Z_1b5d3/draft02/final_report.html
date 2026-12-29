@@ -1,0 +1,1175 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E1-B-04B · 20 步优化与 Spectre AC 验证</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f2f6f8;color:#18334b;font:16px/1.85 "Microsoft YaHei",sans-serif}
+main{max-width:1460px;display:grid;grid-template-columns:234px minmax(0,1fr);margin:auto}
+nav{position:sticky;top:0;padding:36px 14px 20px;max-height:100vh;overflow:auto;font-size:14px}
+nav a{display:block;margin-bottom:6px;color:#3b5774}a{color:#007368;text-decoration:none}a:hover{text-decoration:underline}
+article{padding:3vw;background:#fff;min-width:0}h1{font-size:clamp(24px,3.1vw,40px);line-height:1.38;margin:0 0 18px}
+h2{font-size:24px;border-top:2px solid #dbe5ec;padding-top:24px;margin-top:42px}h3{font-size:19px}
+strong,nav b{color:#096960}img{width:100%;display:block;height:auto}section{padding-bottom:8px}
+.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+select,button{font:inherit;color:#134462;padding:5px 10px;border:1px solid #c3d3dd;background:#f6fafb;border-radius:5px;cursor:pointer;max-width:100%}
+button{font-weight:bold}.scroll{overflow-x:auto}table{font-size:14px;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px;border-bottom:1px solid #dce6ed;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}
+th{background:#164564;color:#fff}tr:nth-child(even){background:#f3f7fa}tr:hover{background:#ddf2ed}
+small{color:#59707f}li{margin:5px auto}
+@media(max-width:990px){main{display:block}nav{display:none}article{padding:5vw}}
+@media print{main{display:block}nav,.controls,#inspect{display:none}article{padding:0}table{font-size:10px}th,td{padding:3px;white-space:normal}tr,img{break-inside:avoid}h2,h3{break-after:avoid}}
+</style><body><main><nav><b>CTLE-IND　/　04B</b><br><br><a href="#01">01　实验约定与异常核查</a><a href="#02">02　五点配对结果</a><a href="#03">03　模型误差如何变化</a><a href="#04">04　采样与带宽诊断</a><a href="#05-isi-ber">05　眼图、ISI 与有限序列 BER</a><a href="#06">06　功耗与工作点</a><a href="#07">07　优化轨迹与物理参数</a><a href="#08">08　历史一致性与验收</a><a href="#09">09　下一步建议</a><a href="#10">10　图表索引</a><br><a href="README.md">独立复算说明</a><a href="FILES.csv">文件索引</a><a href="UPLOAD_GUIDE.md">GitHub 审查清单</a></nav><article><h1 id="20-ac">20 步优化能否持续降低真实 AC 参考的判决误差？</h1>
+<p><strong>E1-B-04B　·　CTLE-IND　·　E1B04B_20261229T020132Z_1b5d3</strong></p>
+<p>本轮 6 个起点全部改善。在固定接收机 F 下，五个已验证检查点的 P3 平均判决 MSE 依次为 <strong>0.220975、0.208396、0.173451、0.149594、0.122556</strong>。第 20 步按起点平均下降 <strong>48.17%</strong>。模型选对了这六条轨迹的最佳已验证点，但对改善量的估计出现偏移。005 对结论的影响最大。</p>
+<section id="inspect">
+<h2>逐点查看</h2>
+<div class="controls">
+<label>起点 <select id="anchor"><option value="0">全部</option><option value="1">001　IND_4A_000177</option><option value="2">002　IND_4B_000626</option><option value="3">003　IND_4B_001841</option><option value="4">004　IND_4B_001374</option><option value="5">005　IND_4A_000243</option><option value="6">006　IND_4B_002360</option></select></label>
+<label>接收机 <select id="mode"><option value="F">F 固定</option><option value="R">R 重校准</option></select></label>
+<label>步数 <select id="step"><option value="-1">全部</option><option>0</option><option>1</option><option>5</option><option>10</option><option selected>20</option></select></label>
+</div><div class="scroll"><table><thead><tr><th>候选 / 收据</th><th>P1</th><th>P2</th><th>P3</th><th>P3 降幅</th><th>眼高</th><th>眼宽 UI</th><th>BER</th><th>功耗 mW</th><th>距 VDD mV</th><th>时刻 UI</th></tr></thead>
+<tbody id="details"></tbody></table></div><small>只显示已验证检查点，点候选编号查看原收据。筛选只作用于本表。</small>
+</section>
+<section id="gallery"><h2>图表浏览</h2><div class="controls"><button id="prev" aria-label="上一图">←</button>
+<select id="view" aria-label="图号"><option value="01">01　六条优化轨迹与独立验证</option><option value="02">02　相对各自起点的判决误差</option><option value="03">03　预测和 AC 参考的相对改善率</option><option value="04">04　误差水平与改善幅度误差</option><option value="05">05　变化量配对</option><option value="06">06　冻结与重校准接收机</option><option value="07">07　最小眼高</option><option value="08">08　最小眼宽</option><option value="09">09　残余符号间干扰</option><option value="10">10　功耗与判决误差</option><option value="11">11　输出共模与静态压差</option><option value="12">12　七维设计参数</option><option value="13">13　优化步与梯度</option><option value="14">14　幅频响应</option><option value="15">15　相位和群时延</option><option value="16">16　复频响误差</option><option value="17">17　003 与 004 的 PAM4 眼图</option><option value="18">18　005 与 006 的误差来源</option><option value="19">19　分组和异常敏感性</option><option value="20">20　检查点硬件与通信表现</option></select><button id="next" aria-label="下一图">→</button><a id="large" href="figures/01.png">打开原图</a></div>
+<img alt="科研图表" id="plot" src="figures/01.png"></section>
+<p>只有第 0、1、5、10、20 步完成了真实 Spectre AC。曲线来自冻结模型，参考点来自 30 次独立网表仿真后的离线通信重建。只有 6 个独立电路起点，不能由这些数据推断其他电路的成功概率。</p>
+<h2 id="01">01　实验约定与异常核查</h2>
+<p>固定 56 GBd Gray PAM4、20 GHz 二阶低通、8 SPS、周期矩形保持、无外加噪声。模型为 CTLE-IND Model C V2 C6 A4，seed 42，epoch 3。对七维对数归一化参数求判决 MSE 梯度，全程未指定目标均衡器频响。W 和 L 按 10 nm 和 1 nm 量化。投影、回退、接受和持平规则见 <a href="protocol.md">冻结协议</a>。</p>
+<ul>
+<li>P1 将 Model C 连续时间状态空间接入 M3。P2 把 Model C 的 1201 点复频响送入和 P3 相同的重建链。P3 使用 Spectre 差分复频响。P2 和 P3 都用三次插值、实数 DC、80–100 GHz 渐消和共轭补全。</li>
+<li>F 只在每个起点的 P1 上用 40401 校准一次。R 在每个路径与检查点上独立重校准，保持同一电路轨迹。40402 只用于优化、回退和事前选择。40511–40513 在轨迹冻结后各计 16384 个符号。旧测试流另表报告。</li>
+<li>先用每检查点六个起点的有符号误差和改善量误差计算 1.5 IQR、MAD、平方占比与逐一起点留出。主结果保留全部起点。敏感性表按模式去除任一步误差标记的并集，其他物理量的统计标记不作为剔除依据。</li>
+</ul>
+<h3 id="_1">异常与失败清单</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>对象</th>
+<th>观测</th>
+<th>对解释的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001、002</td>
+<td>末态功耗增幅 27.37%、31.03%。002 的预测误差在第 5、10、20 步被标记</td>
+<td>通信改善有能耗代价。002 的三个种子最小眼宽均为零</td>
+</tr>
+<tr>
+<td>003、004</td>
+<td>第 1 步 P1 信号质量排序反转。003 眼宽减小。004 终点上侧静态压差 12.78 mV</td>
+<td>需要区分采样容限、带宽处理和电压摆幅</td>
+</tr>
+<tr>
+<td>005</td>
+<td>F 终点贡献改善量误差平方和的 95.93%。留出它后对应 MAE 从 0.008156 降到 0.002272</td>
+<td>排名仍靠后。时间重校准带来的改善显著</td>
+</tr>
+<tr>
+<td>006</td>
+<td>F 末态改善量误差被标记。最小方向余弦 0.102，10 到 20 步收益很小</td>
+<td>量化改变方向，接近平台。检查更长迭代的收益</td>
+</tr>
+<tr>
+<td>电路状态</td>
+<td>无技术失败、无 Numeric OP 失败、无触边、无编码变化、无不稳定模型状态</td>
+<td>工作区语义和大信号可行性未评估</td>
+</tr>
+<tr>
+<td>仿真警告</td>
+<td>各 8 条，SFE-1131 ×4、SPECTRE-8059 ×2、SPECTRE-8282 ×2</td>
+<td>回执仅提供代码和计数，不推定警告无害。已核对差分 AC 与偏置</td>
+</tr>
+<tr>
+<td>编排程序</td>
+<td>首次离线核验的路径基准错误。全部仿真返回后汇总器误读字符串 ID</td>
+<td>分别修复路径和列表解析。沿原 ID 只读对账，仿真无重投，见 <a href="validation.md">验收</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="outlier_analysis.csv">完整异常表</a>　·　<a href="seed_changes.csv">逐种子配对差</a>　·　<a href="spectre_validation.csv">技术和 OP 状态</a></p>
+<h2 id="02">02　五点配对结果</h2>
+<h3 id="spectre-ac-p3-f">Spectre AC 参考 P3 · F</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>样本 ID</th>
+<th>第 0 步</th>
+<th>第 1 步</th>
+<th>第 5 步</th>
+<th>第 10 步</th>
+<th>第 20 步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>IND_4A_000177</td>
+<td>0.249872</td>
+<td>0.230534</td>
+<td>0.177892</td>
+<td>0.136807</td>
+<td>0.085681</td>
+</tr>
+<tr>
+<td>002</td>
+<td>IND_4B_000626</td>
+<td>0.374114</td>
+<td>0.360870</td>
+<td>0.318473</td>
+<td>0.274180</td>
+<td>0.204350</td>
+</tr>
+<tr>
+<td>003</td>
+<td>IND_4B_001841</td>
+<td>0.014982</td>
+<td>0.013486</td>
+<td>0.013119</td>
+<td>0.012952</td>
+<td>0.012759</td>
+</tr>
+<tr>
+<td>004</td>
+<td>IND_4B_001374</td>
+<td>0.016022</td>
+<td>0.012606</td>
+<td>0.009104</td>
+<td>0.008652</td>
+<td>0.008545</td>
+</tr>
+<tr>
+<td>005</td>
+<td>IND_4A_000243</td>
+<td>0.619232</td>
+<td>0.592889</td>
+<td>0.507902</td>
+<td>0.456433</td>
+<td>0.415499</td>
+</tr>
+<tr>
+<td>006</td>
+<td>IND_4B_002360</td>
+<td>0.051628</td>
+<td>0.039991</td>
+<td>0.014214</td>
+<td>0.008537</td>
+<td>0.008499</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="model-c-v2-p1-f">Model C V2 · P1 · F</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>样本 ID</th>
+<th>第 0 步</th>
+<th>第 1 步</th>
+<th>第 5 步</th>
+<th>第 10 步</th>
+<th>第 20 步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>IND_4A_000177</td>
+<td>0.252413</td>
+<td>0.231686</td>
+<td>0.175272</td>
+<td>0.133839</td>
+<td>0.084936</td>
+</tr>
+<tr>
+<td>002</td>
+<td>IND_4B_000626</td>
+<td>0.368237</td>
+<td>0.354623</td>
+<td>0.311222</td>
+<td>0.267110</td>
+<td>0.199481</td>
+</tr>
+<tr>
+<td>003</td>
+<td>IND_4B_001841</td>
+<td>0.014145</td>
+<td>0.012503</td>
+<td>0.012089</td>
+<td>0.011992</td>
+<td>0.011835</td>
+</tr>
+<tr>
+<td>004</td>
+<td>IND_4B_001374</td>
+<td>0.015673</td>
+<td>0.012542</td>
+<td>0.009038</td>
+<td>0.008541</td>
+<td>0.008239</td>
+</tr>
+<tr>
+<td>005</td>
+<td>IND_4A_000243</td>
+<td>0.649761</td>
+<td>0.619695</td>
+<td>0.521470</td>
+<td>0.454639</td>
+<td>0.408450</td>
+</tr>
+<tr>
+<td>006</td>
+<td>IND_4B_002360</td>
+<td>0.044184</td>
+<td>0.033662</td>
+<td>0.011611</td>
+<td>0.007992</td>
+<td>0.007988</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="p3-0">P3 相对自身第 0 步的降幅（%）</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>样本 ID</th>
+<th>第 0 步</th>
+<th>第 1 步</th>
+<th>第 5 步</th>
+<th>第 10 步</th>
+<th>第 20 步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>IND_4A_000177</td>
+<td>-0.00</td>
+<td>7.74</td>
+<td>28.81</td>
+<td>45.25</td>
+<td>65.71</td>
+</tr>
+<tr>
+<td>002</td>
+<td>IND_4B_000626</td>
+<td>-0.00</td>
+<td>3.54</td>
+<td>14.87</td>
+<td>26.71</td>
+<td>45.38</td>
+</tr>
+<tr>
+<td>003</td>
+<td>IND_4B_001841</td>
+<td>-0.00</td>
+<td>9.99</td>
+<td>12.43</td>
+<td>13.55</td>
+<td>14.83</td>
+</tr>
+<tr>
+<td>004</td>
+<td>IND_4B_001374</td>
+<td>-0.00</td>
+<td>21.32</td>
+<td>43.18</td>
+<td>46.00</td>
+<td>46.67</td>
+</tr>
+<tr>
+<td>005</td>
+<td>IND_4A_000243</td>
+<td>-0.00</td>
+<td>4.25</td>
+<td>17.98</td>
+<td>26.29</td>
+<td>32.90</td>
+</tr>
+<tr>
+<td>006</td>
+<td>IND_4B_002360</td>
+<td>-0.00</td>
+<td>22.54</td>
+<td>72.47</td>
+<td>83.46</td>
+<td>83.54</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="20">第 20 步性能比较</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>P1 MSE</th>
+<th>P3 MSE</th>
+<th>P1 降幅</th>
+<th>P3 降幅</th>
+<th>P1 − P3</th>
+<th>变化量误差</th>
+<th>P3 种子标准差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>0.084936</td>
+<td>0.085681</td>
+<td>66.35%</td>
+<td>65.71%</td>
+<td>-0.000746</td>
+<td>-0.003287</td>
+<td>0.000348</td>
+</tr>
+<tr>
+<td>002</td>
+<td>0.199481</td>
+<td>0.204350</td>
+<td>45.83%</td>
+<td>45.38%</td>
+<td>-0.004869</td>
+<td>+0.001009</td>
+<td>0.001556</td>
+</tr>
+<tr>
+<td>003</td>
+<td>0.011835</td>
+<td>0.012759</td>
+<td>16.33%</td>
+<td>14.83%</td>
+<td>-0.000924</td>
+<td>-0.000088</td>
+<td>0.000122</td>
+</tr>
+<tr>
+<td>004</td>
+<td>0.008239</td>
+<td>0.008545</td>
+<td>47.43%</td>
+<td>46.67%</td>
+<td>-0.000306</td>
+<td>+0.000043</td>
+<td>0.000025</td>
+</tr>
+<tr>
+<td>005</td>
+<td>0.408450</td>
+<td>0.415499</td>
+<td>37.14%</td>
+<td>32.90%</td>
+<td>-0.007049</td>
+<td>-0.037578</td>
+<td>0.002521</td>
+</tr>
+<tr>
+<td>006</td>
+<td>0.007988</td>
+<td>0.008499</td>
+<td>81.92%</td>
+<td>83.54%</td>
+<td>-0.000511</td>
+<td>+0.006933</td>
+<td>0.000042</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="f">F 汇总与可信度</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>步</th>
+<th>改善/退化/持平</th>
+<th>平均降幅</th>
+<th>中位降幅</th>
+<th>均值之比降幅</th>
+<th>预测 MAE</th>
+<th>变化量 MAE</th>
+<th>Δ 相关系数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>6/0/0</td>
+<td>11.56%</td>
+<td>8.86%</td>
+<td>5.69%</td>
+<td>0.006930</td>
+<td>0.001171</td>
+<td>0.9954</td>
+</tr>
+<tr>
+<td>5</td>
+<td>6/0/0</td>
+<td>31.62%</td>
+<td>23.39%</td>
+<td>21.51%</td>
+<td>0.004523</td>
+<td>0.004802</td>
+<td>0.9959</td>
+</tr>
+<tr>
+<td>10</td>
+<td>6/0/0</td>
+<td>40.21%</td>
+<td>35.98%</td>
+<td>32.30%</td>
+<td>0.002242</td>
+<td>0.007714</td>
+<td>0.9932</td>
+</tr>
+<tr>
+<td>20</td>
+<td>6/0/0</td>
+<td>48.17%</td>
+<td>46.02%</td>
+<td>44.54%</td>
+<td>0.002401</td>
+<td>0.008156</td>
+<td>0.9922</td>
+</tr>
+</tbody>
+</table></div>
+<p>平均降幅先在每个起点除以自身基准，再等权平均。均值之比降幅先求 MSE 平均，再除以基准均值，因而受高初始误差的影响更大。三种子是重复测量。F、R 的 144 个逐种子相邻差均为负，未观察到先升后降的收益反转。</p>
+<h2 id="03">03　模型误差如何变化</h2>
+<p>定义 E = P1 − P3，变化量误差为 E 减去起点 E。第 20 步的 P1 在六个起点上均低估 MSE。平均绝对误差前期下降，在 10 到 20 步略回升。变化量误差的平均绝对值一直上升。005 的 E 从 +0.030529 变为 −0.007049，变化量误差 −0.037578，模型预测改善 37.14%，参考改善 32.90%。因此应分别核验末态和改善幅度。</p>
+<p>按 F 预设容差，与起点相比方向一致 24/24。相邻检查点一致 23/24。唯一分歧是 006 在 10 到 20 步 P1 判持平、P3 仍改善约 0.44%。未出现模型持续改善而参考退化的实例。对 24 个非零步配对，参数距起点的二范数和绝对变化量误差相关系数为 0.432，与绝对预测误差为 −0.071。上述重复观测仅做描述。无触边或 OP 编码变化，无法估计这两者和误差的相关性。</p>
+<p>优化流事前选择六个第 20 步。F、R 的五点事后最佳均是第 20 步，最差均是第 0 步。每个选择排名 1，绝对和相对后悔值均为 0，终点与已验证最佳的差均为 0。五点全部单调，尚不能检验模型识别中途最优或后期恶化的能力。全部中间步骤仅有 P1 预测。</p>
+<h3 id="_2">分组与异常敏感性</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>组别</th>
+<th>模式</th>
+<th>独立起点</th>
+<th>平均降幅</th>
+<th>中位降幅</th>
+<th>均值之比降幅</th>
+<th>预测 MAE</th>
+<th>变化量 MAE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full</td>
+<td>F</td>
+<td>6</td>
+<td>48.17%</td>
+<td>46.02%</td>
+<td>44.54%</td>
+<td>0.002401</td>
+<td>0.008156</td>
+</tr>
+<tr>
+<td>Difficult</td>
+<td>F</td>
+<td>2</td>
+<td>58.22%</td>
+<td>58.22%</td>
+<td>36.80%</td>
+<td>0.003780</td>
+<td>0.022255</td>
+</tr>
+<tr>
+<td>Regular</td>
+<td>F</td>
+<td>4</td>
+<td>43.15%</td>
+<td>46.02%</td>
+<td>52.47%</td>
+<td>0.001711</td>
+<td>0.001107</td>
+</tr>
+<tr>
+<td>Difficult_or_Boundary</td>
+<td>F</td>
+<td>2</td>
+<td>58.22%</td>
+<td>58.22%</td>
+<td>36.80%</td>
+<td>0.003780</td>
+<td>0.022255</td>
+</tr>
+<tr>
+<td>Excellent</td>
+<td>F</td>
+<td>2</td>
+<td>30.75%</td>
+<td>30.75%</td>
+<td>31.28%</td>
+<td>0.000615</td>
+<td>0.000065</td>
+</tr>
+<tr>
+<td>Ordinary</td>
+<td>F</td>
+<td>2</td>
+<td>55.54%</td>
+<td>55.54%</td>
+<td>53.52%</td>
+<td>0.002807</td>
+<td>0.002148</td>
+</tr>
+<tr>
+<td>Full 敏感性</td>
+<td>F</td>
+<td>3</td>
+<td>42.40%</td>
+<td>46.67%</td>
+<td>61.91%</td>
+<td>0.000659</td>
+<td>0.001139</td>
+</tr>
+<tr>
+<td>Full</td>
+<td>R</td>
+<td>6</td>
+<td>52.07%</td>
+<td>50.22%</td>
+<td>54.67%</td>
+<td>0.002628</td>
+<td>0.006914</td>
+</tr>
+<tr>
+<td>Difficult</td>
+<td>R</td>
+<td>2</td>
+<td>68.38%</td>
+<td>68.38%</td>
+<td>55.53%</td>
+<td>0.005520</td>
+<td>0.017775</td>
+</tr>
+<tr>
+<td>Regular</td>
+<td>R</td>
+<td>4</td>
+<td>43.91%</td>
+<td>47.23%</td>
+<td>53.80%</td>
+<td>0.001182</td>
+<td>0.001483</td>
+</tr>
+<tr>
+<td>Difficult_or_Boundary</td>
+<td>R</td>
+<td>2</td>
+<td>68.38%</td>
+<td>68.38%</td>
+<td>55.53%</td>
+<td>0.005520</td>
+<td>0.017775</td>
+</tr>
+<tr>
+<td>Excellent</td>
+<td>R</td>
+<td>2</td>
+<td>31.01%</td>
+<td>31.01%</td>
+<td>31.48%</td>
+<td>0.000556</td>
+<td>0.000056</td>
+</tr>
+<tr>
+<td>Ordinary</td>
+<td>R</td>
+<td>2</td>
+<td>56.81%</td>
+<td>56.81%</td>
+<td>54.91%</td>
+<td>0.001807</td>
+<td>0.002910</td>
+</tr>
+<tr>
+<td>Full 敏感性</td>
+<td>R</td>
+<td>4</td>
+<td>52.99%</td>
+<td>56.76%</td>
+<td>65.77%</td>
+<td>0.000548</td>
+<td>0.002623</td>
+</tr>
+</tbody>
+</table></div>
+<p>Regular 为 001–004，Difficult 为 005、006。Ordinary 为 001、002，Excellent 为 003、004。F 敏感性排除 002、005、006 后只余 3 个，困难组为空。R 排除 002、005 后余 4 个。组别相互重叠，不合并为额外样本。详见 <a href="summary_regular_difficult_full.csv">分组全表</a>。</p>
+<h2 id="04">04　采样与带宽诊断</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>F→R 时刻 (UI)</th>
+<th>F→R 增益</th>
+<th>F→R 偏置</th>
+<th>R 末态 MSE</th>
+<th>R 降幅</th>
+<th>F→R 排名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>1.500 → 1.500</td>
+<td>-4.3420 → -4.4111</td>
+<td>-0.00952 → -0.00188</td>
+<td>0.084048</td>
+<td>66.33%</td>
+<td>4 → 4</td>
+</tr>
+<tr>
+<td>002</td>
+<td>1.500 → 1.500</td>
+<td>-1.2551 → -1.3018</td>
+<td>-0.00906 → -0.00193</td>
+<td>0.196974</td>
+<td>47.28%</td>
+<td>5 → 5</td>
+</tr>
+<tr>
+<td>003</td>
+<td>1.250 → 1.250</td>
+<td>-5.3258 → -5.3197</td>
+<td>-0.00144 → -0.00054</td>
+<td>0.012761</td>
+<td>14.84%</td>
+<td>3 → 3</td>
+</tr>
+<tr>
+<td>004</td>
+<td>1.500 → 1.500</td>
+<td>-4.4384 → -4.4595</td>
+<td>-0.00284 → -0.00189</td>
+<td>0.008392</td>
+<td>47.18%</td>
+<td>2 → 1</td>
+</tr>
+<tr>
+<td>005</td>
+<td>1.625 → 1.500</td>
+<td>-1.3633 → -1.3201</td>
+<td>0.01718 → 0.00452</td>
+<td>0.286037</td>
+<td>53.16%</td>
+<td>6 → 6</td>
+</tr>
+<tr>
+<td>006</td>
+<td>1.750 → 1.750</td>
+<td>-4.7966 → -4.8065</td>
+<td>-0.00103 → -0.00183</td>
+<td>0.008463</td>
+<td>83.61%</td>
+<td>1 → 2</td>
+</tr>
+</tbody>
+</table></div>
+<p>P3 五点的 R 采样位置在各自轨迹内都没有跳变。003 保持 1.25 UI，006 保持 1.75 UI。005 在全部 P3 检查点都从 F 的 1.625 UI 改到 R 的 1.50 UI。其终点单独重拟合增益与偏置仅从 0.415499 改为 0.414704，允许重选时刻后降至 0.286037。P1、P2 的 005 重校准时刻在第 1 和 5 步之间从 1.625 UI 切换至 1.50 UI，详见 <a href="receiver_settings.csv">接收机设置</a>。</p>
+<p>F 和 R 相邻改善方向没有反转，004 与 006 的首位互换在三个新测试种子上分别一致。两者的终点差仅约 0.000045（F）和 0.000071（R）。R 是同一电路上的诊断，未生成另一条优化轨迹。</p>
+<p>第 1 步 003/004 在 P1 上为 0.012503 / 0.012542，在 P2 上为 0.013109 / 0.012009，在 P3 上为 0.013486 / 0.012606。统一频带处理已足以复现这次排序反转。全体 F 的 P1 与 P2 间 MAE 从 0.000897 降至 0.000648，P2 与 P3 从 0.007665 降至 0.002795。005 终点 P2 仍低估约 0.00842，仅调整带宽无法消除此差异。</p>
+<h2 id="05-isi-ber">05　眼图、ISI 与有限序列 BER</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>最小眼高（符号）</th>
+<th>最小眼宽（UI）</th>
+<th>ISI 能量比</th>
+<th>BER</th>
+<th>终点误比特数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>0.233 → 0.819</td>
+<td>0.042 → 0.125</td>
+<td>0.05226 → 0.01701</td>
+<td>0.002441 → 0.000000</td>
+<td>0</td>
+</tr>
+<tr>
+<td>002</td>
+<td>-0.542 → 0.054</td>
+<td>0.000 → 0.000</td>
+<td>0.08031 → 0.04079</td>
+<td>0.045736 → 0.008240</td>
+<td>810</td>
+</tr>
+<tr>
+<td>003</td>
+<td>1.442 → 1.549</td>
+<td>0.500 → 0.375</td>
+<td>0.00298 → 0.00254</td>
+<td>0.000000 → 0.000000</td>
+<td>0</td>
+</tr>
+<tr>
+<td>004</td>
+<td>1.430 → 1.716</td>
+<td>0.375 → 0.375</td>
+<td>0.00317 → 0.00167</td>
+<td>0.000000 → 0.000000</td>
+<td>0</td>
+</tr>
+<tr>
+<td>005</td>
+<td>-1.072 → -0.682</td>
+<td>0.000 → 0.000</td>
+<td>0.14059 → 0.08999</td>
+<td>0.109039 → 0.056112</td>
+<td>5516</td>
+</tr>
+<tr>
+<td>006</td>
+<td>0.980 → 1.707</td>
+<td>0.250 → 0.375</td>
+<td>0.01037 → 0.00169</td>
+<td>0.000000 → 0.000000</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>F 下每个种子取三眼最小值后求均值。最小眼高用相邻符号的 1% 与 99% 分位间隔，眼宽还要求在固定门限处留有余量。002 即使平均眼高转正，最小眼宽仍为零。005 仍有分位重叠。003 的 MSE 下降但采样容限收窄。ISI 为前后各 24 UI 的游标能量除以主抽头能量。每点共 98304 bit，零误码只适用于这段无外加噪声的测试序列。</p>
+<p><img alt="图 17　003 和 004 的眼图" src="figures/17.png" /></p>
+<h2 id="06">06　功耗与工作点</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>功耗 mW</th>
+<th>变化</th>
+<th>Vout 共模 V</th>
+<th>上侧静态压差 mV</th>
+<th>末态最小 Vds−Vdsat mV</th>
+<th>M2/M3 原码</th>
+<th>数值 OP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>0.2004 → 0.2553</td>
+<td>+27.37%</td>
+<td>0.8812 → 0.8769</td>
+<td>18.75 → 23.06</td>
+<td>646.15</td>
+<td>3/3</td>
+<td>通过</td>
+</tr>
+<tr>
+<td>002</td>
+<td>0.9957 → 1.3047</td>
+<td>+31.03%</td>
+<td>0.7756 → 0.7552</td>
+<td>124.35 → 144.82</td>
+<td>581.53</td>
+<td>2/2</td>
+<td>通过</td>
+</tr>
+<tr>
+<td>003</td>
+<td>0.7589 → 0.7181</td>
+<td>-5.38%</td>
+<td>0.8675 → 0.8681</td>
+<td>32.50 → 31.91</td>
+<td>674.17</td>
+<td>2/2</td>
+<td>通过</td>
+</tr>
+<tr>
+<td>004</td>
+<td>0.2709 → 0.2901</td>
+<td>+7.11%</td>
+<td>0.8877 → 0.8872</td>
+<td>12.28 → 12.78</td>
+<td>662.59</td>
+<td>3/3</td>
+<td>通过</td>
+</tr>
+<tr>
+<td>005</td>
+<td>2.6226 → 2.0839</td>
+<td>-20.54%</td>
+<td>0.3309 → 0.5320</td>
+<td>569.09 → 368.02</td>
+<td>271.54</td>
+<td>3/3</td>
+<td>通过</td>
+</tr>
+<tr>
+<td>006</td>
+<td>0.2421 → 0.2619</td>
+<td>+8.17%</td>
+<td>0.8859 → 0.8859</td>
+<td>14.07 → 14.10</td>
+<td>698.92</td>
+<td>3/3</td>
+<td>通过</td>
+</tr>
+</tbody>
+</table></div>
+<p>VDD 为 0.9 V，VSS 为 0 V，下侧压差等于共模电压。功耗按电源流出电流乘 VDD 复算。24 个非零步检查点中，功耗相对起点增加超过 5%、10%、20% 的分别有 9、3、2 个。功耗变化与 MSE 降幅的描述性相关系数为 0.489。003、005 在改善同时降功耗。只以功耗和 F 判决 MSE 两项比较，第 20 步非支配点为 001、006，未加入摆幅约束。</p>
+<h3 id="vdd-mw">各检查点的 VDD 功耗（mW）</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>样本 ID</th>
+<th>第 0 步</th>
+<th>第 1 步</th>
+<th>第 5 步</th>
+<th>第 10 步</th>
+<th>第 20 步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>IND_4A_000177</td>
+<td>0.20042</td>
+<td>0.20042</td>
+<td>0.20489</td>
+<td>0.21978</td>
+<td>0.25528</td>
+</tr>
+<tr>
+<td>002</td>
+<td>IND_4B_000626</td>
+<td>0.99566</td>
+<td>0.99825</td>
+<td>1.03151</td>
+<td>1.10727</td>
+<td>1.30465</td>
+</tr>
+<tr>
+<td>003</td>
+<td>IND_4B_001841</td>
+<td>0.75891</td>
+<td>0.75875</td>
+<td>0.74503</td>
+<td>0.73530</td>
+<td>0.71806</td>
+</tr>
+<tr>
+<td>004</td>
+<td>IND_4B_001374</td>
+<td>0.27088</td>
+<td>0.27380</td>
+<td>0.28372</td>
+<td>0.28910</td>
+<td>0.29013</td>
+</tr>
+<tr>
+<td>005</td>
+<td>IND_4A_000243</td>
+<td>2.62265</td>
+<td>2.61819</td>
+<td>2.58530</td>
+<td>2.49399</td>
+<td>2.08392</td>
+</tr>
+<tr>
+<td>006</td>
+<td>IND_4B_002360</td>
+<td>0.24208</td>
+<td>0.24383</td>
+<td>0.25610</td>
+<td>0.26113</td>
+<td>0.26186</td>
+</tr>
+</tbody>
+</table></div>
+<p>30 个电路的双管数值核查均通过。最小 Vds−Vdsat 为 104.96 mV，来自 005 起点。M2、M3 工作区编码未变化，保留原码，不推断器件物理工作区。003 上侧压差略缩，004、006 仍低于 20 mV 关注线。005 增益上升时共模向 VDD 移动，但末态上侧仍有 368 mV。偏置距离不能代替动态摆幅、压缩或线性度测量。Worker 返回的电气可行性和放行状态均未评估。</p>
+<h3 id="28-ghz">28 GHz 和复频响</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>P3 增益 dB</th>
+<th>P3 群时延 ps</th>
+<th>末态复数 NRMSE</th>
+<th>幅度 RMSE dB</th>
+<th>相位 RMSE °</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>-10.50 → -10.22</td>
+<td>9.213 → 9.254</td>
+<td>0.00825</td>
+<td>0.0461</td>
+<td>0.2889</td>
+</tr>
+<tr>
+<td>002</td>
+<td>-1.74 → -1.13</td>
+<td>6.844 → 7.204</td>
+<td>0.00703</td>
+<td>0.0444</td>
+<td>0.3444</td>
+</tr>
+<tr>
+<td>003</td>
+<td>-10.28 → -10.46</td>
+<td>5.614 → 5.631</td>
+<td>0.00625</td>
+<td>0.0385</td>
+<td>0.2590</td>
+</tr>
+<tr>
+<td>004</td>
+<td>-8.78 → -8.75</td>
+<td>8.495 → 8.334</td>
+<td>0.00787</td>
+<td>0.0378</td>
+<td>0.1938</td>
+</tr>
+<tr>
+<td>005</td>
+<td>-4.17 → -2.47</td>
+<td>3.459 → 4.649</td>
+<td>0.01277</td>
+<td>0.0894</td>
+<td>0.6738</td>
+</tr>
+<tr>
+<td>006</td>
+<td>-9.21 → -8.49</td>
+<td>8.160 → 9.190</td>
+<td>0.01306</td>
+<td>0.0294</td>
+<td>0.4990</td>
+</tr>
+</tbody>
+</table></div>
+<p>005 的 28 GHz 增益上升约 1.70 dB，群时延增加 1.19 ps。006 的增益上升约 0.72 dB，群时延增加 1.03 ps。二者的末态复频响相对误差都在 1.3% 左右。频响相近时，时间选择仍可能显著改变通信指标。</p>
+<h2 id="07">07　优化轨迹与物理参数</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>有效更新</th>
+<th>试探次数</th>
+<th>回退次数</th>
+<th>发生回退的轮数</th>
+<th>最小方向余弦</th>
+<th>累计路程</th>
+<th>离起点距离</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>20</td>
+<td>20</td>
+<td>0</td>
+<td>0</td>
+<td>0.988</td>
+<td>0.1987</td>
+<td>0.1863</td>
+</tr>
+<tr>
+<td>002</td>
+<td>20</td>
+<td>20</td>
+<td>0</td>
+<td>0</td>
+<td>0.982</td>
+<td>0.1972</td>
+<td>0.1922</td>
+</tr>
+<tr>
+<td>003</td>
+<td>20</td>
+<td>54</td>
+<td>34</td>
+<td>18</td>
+<td>0.714</td>
+<td>0.0624</td>
+<td>0.0293</td>
+</tr>
+<tr>
+<td>004</td>
+<td>20</td>
+<td>49</td>
+<td>29</td>
+<td>14</td>
+<td>0.848</td>
+<td>0.0922</td>
+<td>0.0550</td>
+</tr>
+<tr>
+<td>005</td>
+<td>20</td>
+<td>20</td>
+<td>0</td>
+<td>0</td>
+<td>0.949</td>
+<td>0.1952</td>
+<td>0.1615</td>
+</tr>
+<tr>
+<td>006</td>
+<td>20</td>
+<td>63</td>
+<td>43</td>
+<td>13</td>
+<td>0.102</td>
+<td>0.0825</td>
+<td>0.0702</td>
+</tr>
+</tbody>
+</table></div>
+<p>每条轨迹进行了 20 次更新和一次末态梯度诊断。共 226 个试探中，106 个因损失下降不足而回退，120 个被接受。没有整轮拒绝、停滞或物理参数重复，归一化参数未触边。余弦使用量化后实际位移与连续负梯度方向。006 的回退多且量化后方向偏离大，10 到 20 步相对起点仅多降低约 0.073 个百分点。</p>
+<h3 id="_3">末态相对起点变化（%）</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>起点</th>
+<th>单指 W</th>
+<th>L</th>
+<th>RL</th>
+<th>RS</th>
+<th>CS</th>
+<th>偏置电流</th>
+<th>电感</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>+0.00</td>
+<td>+0.00</td>
+<td>-3.44</td>
+<td>-21.95</td>
+<td>-8.27</td>
+<td>+27.37</td>
+<td>-32.82</td>
+</tr>
+<tr>
+<td>002</td>
+<td>-0.57</td>
+<td>+0.00</td>
+<td>-11.12</td>
+<td>-30.35</td>
+<td>-22.25</td>
+<td>+31.03</td>
+<td>-16.16</td>
+</tr>
+<tr>
+<td>003</td>
+<td>+0.00</td>
+<td>+1.67</td>
+<td>+3.78</td>
+<td>-0.64</td>
+<td>-2.30</td>
+<td>-5.38</td>
+<td>-0.14</td>
+</tr>
+<tr>
+<td>004</td>
+<td>-6.52</td>
+<td>-5.22</td>
+<td>-2.88</td>
+<td>-5.62</td>
+<td>-3.89</td>
+<td>+7.11</td>
+<td>-0.25</td>
+</tr>
+<tr>
+<td>005</td>
+<td>+12.08</td>
+<td>+0.00</td>
+<td>-18.61</td>
+<td>+14.89</td>
+<td>+22.63</td>
+<td>-20.54</td>
+<td>+7.40</td>
+</tr>
+<tr>
+<td>006</td>
+<td>-1.50</td>
+<td>-3.37</td>
+<td>-7.38</td>
+<td>-2.92</td>
+<td>+0.71</td>
+<td>+8.17</td>
+<td>+14.77</td>
+</tr>
+</tbody>
+</table></div>
+<p>001 的电感减少 32.82%，002 的 RS 减少 30.35%。005 的 CS 增加 22.63%，RL 减少 18.61%，偏置电流减少 20.54%。<a href="boundary_analysis.csv">七维汇总</a>列出各参数初值、终值、累计绝对变化、上下界停留、梯度平方占比和量化误差。<a href="checkpoint_parameters.csv">逐点实参</a>以 SI 为单位。</p>
+<h2 id="08">08　历史一致性与验收</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>历史专用对照</th>
+<th>覆盖</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 0 步 BASE 和第 1 步 NEG</td>
+<td>各 6 个起点</td>
+<td>参数、归一化坐标、起点梯度及优化损失复现，方向余弦偏差至多 1.12×10⁻¹⁶</td>
+</tr>
+<tr>
+<td>历史网表与本轮独立重跑</td>
+<td>12 组</td>
+<td>网表 SHA-256 相同，复数频响差和功耗相对差均为 0，OP 一致</td>
+</tr>
+<tr>
+<td>历史种子 40411–40413</td>
+<td>P1 和 P3 各 72 条 F/R</td>
+<td>MSE、最小眼高、眼宽、ISI 和 BER 差值为 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>上述历史流不参与新测试均值。详见 <a href="historical_replay.csv">历史回放</a>。本机 ctle-spectre 2.1.0 经协议 2 调用同版本 Worker，Spectre 23.1.0.242.isr1，OCEAN IC618。提交、受理、启动、成功均 30，失败和未决均 0。Worker 收尾在线空闲，队列为 0，本实验上限已用尽。没有人工 Linux 步骤。</p>
+<p>独立脚本用 30 组原始 AC 差分端口及 DC 核对身份、频率轴、复数响应、功耗和 MOS 读数，再用独立傅里叶折叠重建 P3 与 P2。180 条 P3 记录最大 MSE 差为 3.997e-15，180 条 P2 记录为 4.441e-15。误比特数一致，30 组 × 2048 个 P3 波形点最大绝对差 3.109e-15。<a href="independent_recheck.csv">独立复算表</a>　·　<a href="spectre_job_manifest.csv">任务清单</a>　·　<a href="README.md">复算方法</a></p>
+<h2 id="09">09　下一步建议</h2>
+<p>建议把 50 步作为有条件的小规模试验。001、002 的末段仍有收益，但先纳入功耗约束。005 优先核对采样适配和变化量误差。003、004、006 应优先判断收益平台、容限和线性度。下一阶段可预先定义额外验证点和停止规则，保留模型出现反转时的候选，验证是否能识别提前最优。现有证据不足以直接扩到 100 或 200 步。其他拓扑须先独立核对模型、参数范围、梯度与 AC 一致性。本轮没有扩展步数、拓扑或通信条件。</p>
+<h2 id="10">10　图表索引</h2>
+<p>点击图号打开原图。所有图均使用同一批电路，完整 UID 映射见 <a href="initial_candidates.csv">起点</a> 和 <a href="checkpoint_manifest.json">检查点</a>。</p>
+<ul>
+<li><a href="figures/01.png">图 01　六条优化轨迹与独立验证</a></li>
+<li><a href="figures/02.png">图 02　相对各自起点的判决误差</a></li>
+<li><a href="figures/03.png">图 03　预测和 AC 参考的相对改善率</a></li>
+<li><a href="figures/04.png">图 04　误差水平与改善幅度误差</a></li>
+<li><a href="figures/05.png">图 05　变化量配对</a></li>
+<li><a href="figures/06.png">图 06　冻结与重校准接收机</a></li>
+<li><a href="figures/07.png">图 07　最小眼高</a></li>
+<li><a href="figures/08.png">图 08　最小眼宽</a></li>
+<li><a href="figures/09.png">图 09　残余符号间干扰</a></li>
+<li><a href="figures/10.png">图 10　功耗与判决误差</a></li>
+<li><a href="figures/11.png">图 11　输出共模与静态压差</a></li>
+<li><a href="figures/12.png">图 12　七维设计参数</a></li>
+<li><a href="figures/13.png">图 13　优化步与梯度</a></li>
+<li><a href="figures/14.png">图 14　幅频响应</a></li>
+<li><a href="figures/15.png">图 15　相位和群时延</a></li>
+<li><a href="figures/16.png">图 16　复频响误差</a></li>
+<li><a href="figures/17.png">图 17　003 与 004 的 PAM4 眼图</a></li>
+<li><a href="figures/18.png">图 18　005 与 006 的误差来源</a></li>
+<li><a href="figures/19.png">图 19　分组和异常敏感性</a></li>
+<li><a href="figures/20.png">图 20　检查点硬件与通信表现</a></li>
+</ul></article></main><script>const dataset=[{"candidate_uid":"A001_S000","slot":1,"iteration":0,"mode":"F","P1":0.252412742958446,"P2":0.251680715148684,"P3":0.249871566800148,"pct":0.0,"eh":0.233295547722964,"ew":0.041666666666667,"ber":0.00244140625,"power_mW":0.20042486140469,"upper_mV":18.753113872344794,"time":1.5},{"candidate_uid":"A001_S001","slot":1,"iteration":1,"mode":"F","P1":0.231685806919684,"P2":0.230863720717726,"P3":0.230533611334125,"pct":7.739158045737306,"eh":0.319404373771609,"ew":0.125,"ber":0.000823974609375,"power_mW":0.200415420287088,"upper_mV":18.901024911993524,"time":1.5},{"candidate_uid":"A001_S005","slot":1,"iteration":5,"mode":"F","P1":0.175272296135171,"P2":0.174243875019738,"P3":0.177891509056889,"pct":28.806822106666548,"eh":0.471522232136784,"ew":0.125,"ber":0.0,"power_mW":0.204886731929768,"upper_mV":19.786730293986142,"time":1.5},{"candidate_uid":"A001_S010","slot":1,"iteration":10,"mode":"F","P1":0.133838641667518,"P2":0.132902155633117,"P3":0.13680743645994,"pct":45.248897979112201,"eh":0.581659208077983,"ew":0.125,"ber":0.0,"power_mW":0.219784289046319,"upper_mV":21.161089259838061,"time":1.5},{"candidate_uid":"A001_S020","slot":1,"iteration":20,"mode":"F","P1":0.084935683036665,"P2":0.08435754846161,"P3":0.085681362629105,"pct":65.709838967939021,"eh":0.819013751287166,"ew":0.125,"ber":0.0,"power_mW":0.255275767817128,"upper_mV":23.062523567240255,"time":1.5},{"candidate_uid":"A002_S000","slot":2,"iteration":0,"mode":"F","P1":0.36823659497267,"P2":0.367079098411979,"P3":0.374114208721016,"pct":0.0,"eh":-0.542424726436368,"ew":0.0,"ber":0.045735677083333,"power_mW":0.995655864308303,"upper_mV":124.352637874529549,"time":1.5},{"candidate_uid":"A002_S001","slot":2,"iteration":1,"mode":"F","P1":0.354622654145491,"P2":0.353415176677275,"P3":0.360869977810878,"pct":3.540157150249724,"eh":-0.475682803602014,"ew":0.0,"ber":0.043894449869792,"power_mW":0.99825494147566,"upper_mV":123.925592492635573,"time":1.5},{"candidate_uid":"A002_S005","slot":2,"iteration":5,"mode":"F","P1":0.311221531109489,"P2":0.309924947458626,"P3":0.318472937190514,"pct":14.872803607412314,"eh":-0.291677017468418,"ew":0.0,"ber":0.035308837890625,"power_mW":1.031511589444686,"upper_mV":125.333841218536307,"time":1.5},{"candidate_uid":"A002_S010","slot":2,"iteration":10,"mode":"F","P1":0.267109559854359,"P2":0.26584924311018,"P3":0.274180342400183,"pct":26.712128005636629,"eh":-0.155727588064258,"ew":0.0,"ber":0.024037679036458,"power_mW":1.10726570565856,"upper_mV":131.184423576857455,"time":1.5},{"candidate_uid":"A002_S020","slot":2,"iteration":20,"mode":"F","P1":0.199481201891954,"P2":0.198442932137827,"P3":0.204350062070647,"pct":45.37762605455211,"eh":0.054225420090648,"ew":0.0,"ber":0.00823974609375,"power_mW":1.304651000366394,"upper_mV":144.818475811548382,"time":1.5},{"candidate_uid":"A003_S000","slot":3,"iteration":0,"mode":"F","P1":0.014144998382127,"P2":0.014843895012843,"P3":0.014981635106475,"pct":0.0,"eh":1.441593311796821,"ew":0.5,"ber":0.0,"power_mW":0.758908873800175,"upper_mV":32.500992272080367,"time":1.25},{"candidate_uid":"A003_S001","slot":3,"iteration":1,"mode":"F","P1":0.012502507499035,"P2":0.013109193943399,"P3":0.013485678892982,"pct":9.985266647206981,"eh":1.520931690715383,"ew":0.5,"ber":0.0,"power_mW":0.758751997005327,"upper_mV":33.007300253022784,"time":1.25},{"candidate_uid":"A003_S005","slot":3,"iteration":5,"mode":"F","P1":0.012088651994445,"P2":0.012678446608171,"P3":0.013119489813694,"pct":12.429519738974012,"eh":1.554100869338568,"ew":0.375,"ber":0.0,"power_mW":0.745027513796252,"upper_mV":32.868112146071773,"time":1.25},{"candidate_uid":"A003_S010","slot":3,"iteration":10,"mode":"F","P1":0.011992198379017,"P2":0.012665755586567,"P3":0.012951650665792,"pct":13.549819003436431,"eh":1.547007393362193,"ew":0.375,"ber":0.0,"power_mW":0.735296653649884,"upper_mV":32.454372969160538,"time":1.25},{"candidate_uid":"A003_S020","slot":3,"iteration":20,"mode":"F","P1":0.011835170507069,"P2":0.01249373039612,"P3":0.012759398959715,"pct":14.83306815955512,"eh":1.548682597444914,"ew":0.375,"ber":0.0,"power_mW":0.718058579150354,"upper_mV":31.913176111595721,"time":1.25},{"candidate_uid":"A004_S000","slot":4,"iteration":0,"mode":"F","P1":0.015672569230418,"P2":0.014930809980538,"P3":0.016021805280193,"pct":0.0,"eh":1.429659937854213,"ew":0.375,"ber":0.0,"power_mW":0.270884655588421,"upper_mV":12.283059980414791,"time":1.5},{"candidate_uid":"A004_S001","slot":4,"iteration":1,"mode":"F","P1":0.012541917086308,"P2":0.012009358935881,"P3":0.012606067599729,"pct":21.319305912965294,"eh":1.529418987956755,"ew":0.375,"ber":0.0,"power_mW":0.273799363205529,"upper_mV":12.275810062571612,"time":1.5},{"candidate_uid":"A004_S005","slot":4,"iteration":5,"mode":"F","P1":0.009037988233548,"P2":0.008815811974609,"P3":0.009103964335152,"pct":43.177662092758418,"eh":1.678641344520067,"ew":0.375,"ber":0.0,"power_mW":0.283718376844465,"upper_mV":12.566020797198153,"time":1.5},{"candidate_uid":"A004_S010","slot":4,"iteration":10,"mode":"F","P1":0.008541023802525,"P2":0.008446520900585,"P3":0.008652359160295,"pct":45.996353038992908,"eh":1.721746599028522,"ew":0.375,"ber":0.0,"power_mW":0.289099582597883,"upper_mV":12.819087436910292,"time":1.5},{"candidate_uid":"A004_S020","slot":4,"iteration":20,"mode":"F","P1":0.00823869119675,"P2":0.008100676921534,"P3":0.008544779258544,"pct":46.667812340052194,"eh":1.716390801760168,"ew":0.375,"ber":0.0,"power_mW":0.290131123541021,"upper_mV":12.77737107343302,"time":1.5},{"candidate_uid":"A005_S000","slot":5,"iteration":0,"mode":"F","P1":0.649761113187655,"P2":0.648596932715361,"P3":0.619231617612888,"pct":0.0,"eh":-1.071564276464261,"ew":0.0,"ber":0.109039306640625,"power_mW":2.622649033870502,"upper_mV":569.090951639356263,"time":1.625},{"candidate_uid":"A005_S001","slot":5,"iteration":1,"mode":"F","P1":0.619695210563702,"P2":0.618507293182765,"P3":0.592888687148679,"pct":4.254132010532719,"eh":-1.038273259944202,"ew":0.0,"ber":0.104451497395833,"power_mW":2.618187166248336,"upper_mV":559.819664832550643,"time":1.625},{"candidate_uid":"A005_S005","slot":5,"iteration":5,"mode":"F","P1":0.52147023268347,"P2":0.520150634550642,"P3":0.507902187243066,"pct":17.978641142225921,"eh":-0.933619347237938,"ew":0.0,"ber":0.082183837890625,"power_mW":2.585304926098348,"upper_mV":521.247879992842172,"time":1.625},{"candidate_uid":"A005_S010","slot":5,"iteration":10,"mode":"F","P1":0.454638765291647,"P2":0.453155585081647,"P3":0.456432905987072,"pct":26.290439149957908,"eh":-0.785196212904199,"ew":0.0,"ber":0.068267822265625,"power_mW":2.493993082572611,"upper_mV":468.753182922935025,"time":1.625},{"candidate_uid":"A005_S020","slot":5,"iteration":20,"mode":"F","P1":0.408449792239663,"P2":0.407077834384351,"P3":0.41549866648898,"pct":32.900928397243405,"eh":-0.682141532702209,"ew":0.0,"ber":0.056111653645833,"power_mW":2.083921962978266,"upper_mV":368.02116350977667,"time":1.625},{"candidate_uid":"A006_S000","slot":6,"iteration":0,"mode":"F","P1":0.044184470564229,"P2":0.045074540152706,"P3":0.051628437044722,"pct":0.0,"eh":0.980326025869632,"ew":0.25,"ber":0.0,"power_mW":0.242082950164707,"upper_mV":14.074074294187056,"time":1.75},{"candidate_uid":"A006_S001","slot":6,"iteration":1,"mode":"F","P1":0.033662185046125,"P2":0.034259347376486,"P3":0.039991332674871,"pct":22.540105871828938,"eh":1.103779562393971,"ew":0.375,"ber":0.0,"power_mW":0.243834438097556,"upper_mV":13.987265467773069,"time":1.75},{"candidate_uid":"A006_S005","slot":6,"iteration":5,"mode":"F","P1":0.011611060945002,"P2":0.011785970842905,"P3":0.014214045041464,"pct":72.468573803326152,"eh":1.520506685980396,"ew":0.375,"ber":0.0,"power_mW":0.256097973588137,"upper_mV":14.152091832364988,"time":1.75},{"candidate_uid":"A006_S010","slot":6,"iteration":10,"mode":"F","P1":0.00799211350671,"P2":0.008103446012086,"P3":0.008536955596867,"pct":83.464625145495788,"eh":1.702946231886719,"ew":0.375,"ber":0.0,"power_mW":0.261132528630465,"upper_mV":14.073333284328694,"time":1.75},{"candidate_uid":"A006_S020","slot":6,"iteration":20,"mode":"F","P1":0.007988012039682,"P2":0.008092227549379,"P3":0.008499423275349,"pct":83.537322138985445,"eh":1.70674707382048,"ew":0.375,"ber":0.0,"power_mW":0.261856639074707,"upper_mV":14.099571578707447,"time":1.75},{"candidate_uid":"A001_S000","slot":1,"iteration":0,"mode":"R","P1":0.252412742958446,"P2":0.251710030791426,"P3":0.249607843635121,"pct":0.0,"eh":0.234392667209761,"ew":0.083333333333333,"ber":0.0018310546875,"power_mW":0.20042486140469,"upper_mV":18.753113872344794,"time":1.5},{"candidate_uid":"A001_S001","slot":1,"iteration":1,"mode":"R","P1":0.230940772192294,"P2":0.230238233658581,"P3":0.229156152279076,"pct":8.193529120800367,"eh":0.323885782995282,"ew":0.125,"ber":0.000132242838542,"power_mW":0.200415420287088,"upper_mV":18.901024911993524,"time":1.5},{"candidate_uid":"A001_S005","slot":1,"iteration":5,"mode":"R","P1":0.170255682556287,"P2":0.169538402621224,"P3":0.171837413854586,"pct":31.157045647259782,"eh":0.487267061142091,"ew":0.125,"ber":0.0,"power_mW":0.204886731929768,"upper_mV":19.786730293986142,"time":1.5},{"candidate_uid":"A001_S010","slot":1,"iteration":10,"mode":"R","P1":0.129793694719175,"P2":0.129153102278872,"P3":0.13214156143924,"pct":47.060332914695856,"eh":0.598467040123341,"ew":0.125,"ber":0.0,"power_mW":0.219784289046319,"upper_mV":21.161089259838061,"time":1.5},{"candidate_uid":"A001_S020","slot":1,"iteration":20,"mode":"R","P1":0.083438841553136,"P2":0.083061978612417,"P3":0.084047963200596,"pct":66.327995956946651,"eh":0.832052042941563,"ew":0.25,"ber":0.0,"power_mW":0.255275767817128,"upper_mV":23.062523567240255,"time":1.5},{"candidate_uid":"A002_S000","slot":2,"iteration":0,"mode":"R","P1":0.36823659497267,"P2":0.367108585804723,"P3":0.373647532450776,"pct":0.0,"eh":-0.545936495203398,"ew":0.0,"ber":0.044962565104167,"power_mW":0.995655864308303,"upper_mV":124.352637874529549,"time":1.5},{"candidate_uid":"A002_S001","slot":2,"iteration":1,"mode":"R","P1":0.353565781670535,"P2":0.352464592468362,"P3":0.358700086841429,"pct":4.000413306975714,"eh":-0.484176785069116,"ew":0.0,"ber":0.042195638020833,"power_mW":0.99825494147566,"upper_mV":123.925592492635573,"time":1.5},{"candidate_uid":"A002_S005","slot":2,"iteration":5,"mode":"R","P1":0.304022544539414,"P2":0.303007484986299,"P3":0.308872831011976,"pct":17.335776584402566,"eh":-0.3042054739351,"ew":0.0,"ber":0.028594970703125,"power_mW":1.031511589444686,"upper_mV":125.333841218536307,"time":1.5},{"candidate_uid":"A002_S010","slot":2,"iteration":10,"mode":"R","P1":0.257856965035287,"P2":0.256935578878934,"P3":0.262328445028737,"pct":29.79253915900107,"eh":-0.163276333278612,"ew":0.0,"ber":0.017720540364583,"power_mW":1.10726570565856,"upper_mV":131.184423576857455,"time":1.5},{"candidate_uid":"A002_S020","slot":2,"iteration":20,"mode":"R","P1":0.193968792759564,"P2":0.193225361605395,"P3":0.196974137574764,"pct":47.283436803984898,"eh":0.056244149033342,"ew":0.0,"ber":0.005645751953125,"power_mW":1.304651000366394,"upper_mV":144.818475811548382,"time":1.5},{"candidate_uid":"A003_S000","slot":3,"iteration":0,"mode":"R","P1":0.014144998382127,"P2":0.014776367620855,"P3":0.014983969373517,"pct":0.0,"eh":1.440506903318802,"ew":0.5,"ber":0.0,"power_mW":0.758908873800175,"upper_mV":32.500992272080367,"time":1.25},{"candidate_uid":"A003_S001","slot":3,"iteration":1,"mode":"R","P1":0.012461397354482,"P2":0.013111180547663,"P3":0.01341676554216,"pct":10.459203381233053,"eh":1.514015482458745,"ew":0.416666666666667,"ber":0.0,"power_mW":0.758751997005327,"upper_mV":33.007300253022784,"time":1.25},{"candidate_uid":"A003_S005","slot":3,"iteration":5,"mode":"R","P1":0.012044776873311,"P2":0.012680343749105,"P3":0.013012640740831,"pct":13.156251081039292,"eh":1.54562090662555,"ew":0.375,"ber":0.0,"power_mW":0.745027513796252,"upper_mV":32.868112146071773,"time":1.25},{"candidate_uid":"A003_S010","slot":3,"iteration":10,"mode":"R","P1":0.011994388754799,"P2":0.012623942068869,"P3":0.01294661807897,"pct":13.596873056537973,"eh":1.543921222885305,"ew":0.375,"ber":0.0,"power_mW":0.735296653649884,"upper_mV":32.454372969160538,"time":1.25},{"candidate_uid":"A003_S020","slot":3,"iteration":20,"mode":"R","P1":0.011837341130055,"P2":0.012450989055697,"P3":0.012760764300989,"pct":14.837223816391196,"eh":1.546913913523486,"ew":0.375,"ber":0.0,"power_mW":0.718058579150354,"upper_mV":31.913176111595721,"time":1.25},{"candidate_uid":"A004_S000","slot":4,"iteration":0,"mode":"R","P1":0.015672569230418,"P2":0.014931512111294,"P3":0.015889273662935,"pct":0.0,"eh":1.43595198573949,"ew":0.375,"ber":0.0,"power_mW":0.270884655588421,"upper_mV":12.283059980414791,"time":1.5},{"candidate_uid":"A004_S001","slot":4,"iteration":1,"mode":"R","P1":0.012537414656062,"P2":0.012012537210718,"P3":0.012452271852756,"pct":21.630956097109255,"eh":1.536854203985404,"ew":0.375,"ber":0.0,"power_mW":0.273799363205529,"upper_mV":12.275810062571612,"time":1.5},{"candidate_uid":"A004_S005","slot":4,"iteration":5,"mode":"R","P1":0.009012130045098,"P2":0.00881516021493,"P3":0.008938702347899,"pct":43.743795106563319,"eh":1.687108353379814,"ew":0.375,"ber":0.0,"power_mW":0.283718376844465,"upper_mV":12.566020797198153,"time":1.5},{"candidate_uid":"A004_S010","slot":4,"iteration":10,"mode":"R","P1":0.008513817459594,"P2":0.008366802331602,"P3":0.008650334794758,"pct":45.55865184110479,"eh":1.72156971615464,"ew":0.375,"ber":0.0,"power_mW":0.289099582597883,"upper_mV":12.819087436910292,"time":1.5},{"candidate_uid":"A004_S020","slot":4,"iteration":20,"mode":"R","P1":0.008203810216851,"P2":0.008096403290625,"P3":0.008392272652332,"pct":47.182779840285235,"eh":1.724548237719656,"ew":0.375,"ber":0.0,"power_mW":0.290131123541021,"upper_mV":12.77737107343302,"time":1.5},{"candidate_uid":"A005_S000","slot":5,"iteration":0,"mode":"R","P1":0.649761113187655,"P2":0.648593211333367,"P3":0.610609751163331,"pct":0.0,"eh":-0.839674984865253,"ew":0.0,"ber":0.106709798177083,"power_mW":2.622649033870502,"upper_mV":569.090951639356263,"time":1.5},{"candidate_uid":"A005_S001","slot":5,"iteration":1,"mode":"R","P1":0.619674186942156,"P2":0.618489261936629,"P3":0.568660733726403,"pct":6.870020886008882,"eh":-0.758550025477411,"ew":0.0,"ber":0.10205078125,"power_mW":2.618187166248336,"upper_mV":559.819664832550643,"time":1.5},{"candidate_uid":"A005_S005","slot":5,"iteration":5,"mode":"R","P1":0.458825785920073,"P2":0.456203000700762,"P3":0.423813350284255,"pct":30.59178149762468,"eh":-0.612886802179592,"ew":0.0,"ber":0.063385009765625,"power_mW":2.585304926098348,"upper_mV":521.247879992842172,"time":1.5},{"candidate_uid":"A005_S010","slot":5,"iteration":10,"mode":"R","P1":0.321267051962372,"P2":0.319203924670858,"P3":0.305355442967796,"pct":49.99171854264786,"eh":-0.465825311853217,"ew":0.0,"ber":0.031697591145833,"power_mW":2.493993082572611,"upper_mV":468.753182922935025,"time":1.5},{"candidate_uid":"A005_S020","slot":5,"iteration":20,"mode":"R","P1":0.296605097520299,"P2":0.294793788477623,"P3":0.286037467148465,"pct":53.155437396224372,"eh":-0.437975885490324,"ew":0.0,"ber":0.028096516927083,"power_mW":2.083921962978266,"upper_mV":368.02116350977667,"time":1.5},{"candidate_uid":"A006_S000","slot":6,"iteration":0,"mode":"R","P1":0.044184470564229,"P2":0.04507964906304,"P3":0.051623900087779,"pct":0.0,"eh":0.980664514873468,"ew":0.25,"ber":0.0,"power_mW":0.242082950164707,"upper_mV":14.074074294187056,"time":1.75},{"candidate_uid":"A006_S001","slot":6,"iteration":1,"mode":"R","P1":0.03289352884747,"P2":0.033644662363604,"P3":0.039132046130173,"pct":24.197811355527307,"eh":1.117330063435239,"ew":0.375,"ber":0.0,"power_mW":0.243834438097556,"upper_mV":13.987265467773069,"time":1.75},{"candidate_uid":"A006_S005","slot":6,"iteration":5,"mode":"R","P1":0.011296470376119,"P2":0.011557000933626,"P3":0.013752849620935,"pct":73.359529989887434,"eh":1.533904751321785,"ew":0.375,"ber":0.0,"power_mW":0.256097973588137,"upper_mV":14.152091832364988,"time":1.75},{"candidate_uid":"A006_S010","slot":6,"iteration":10,"mode":"R","P1":0.007994255977989,"P2":0.008106986252643,"P3":0.008495969125272,"pct":83.54256630974011,"eh":1.706769454100117,"ew":0.375,"ber":0.0,"power_mW":0.261132528630465,"upper_mV":14.073333284328694,"time":1.75},{"candidate_uid":"A006_S020","slot":6,"iteration":20,"mode":"R","P1":0.007991168543558,"P2":0.008094685373699,"P3":0.008463353870064,"pct":83.605744905608376,"eh":1.710285388606679,"ew":0.375,"ber":0.0,"power_mW":0.261856639074707,"upper_mV":14.099571578707447,"time":1.75}];
+const el=id=>document.getElementById(id);
+function refresh(){
+ const mode=el('mode').value, a=Number(el('anchor').value), n=Number(el('step').value);
+ const rows=dataset.filter(x=>x.mode===mode&&(!a||x.slot===a)&&(n<0||x.iteration===n));
+ el('details').innerHTML=rows.map(x=>'<tr><td><a href="spectre_receipts/'+x.candidate_uid+'.json">'+x.candidate_uid+'</a></td>'+
+ [x.P1.toFixed(6),x.P2.toFixed(6),x.P3.toFixed(6),x.pct.toFixed(2)+'%',x.eh.toFixed(3),x.ew.toFixed(3),x.ber.toFixed(6),x.power_mW.toFixed(4),x.upper_mV.toFixed(2),x.time.toFixed(3)].map(k=>'<td>'+k+'</td>').join('')+'</tr>').join('');
+}
+for(const s of ['mode','anchor','step'])el(s).onchange=refresh;
+refresh();
+function gallery(d){
+ const x=el('view');x.selectedIndex=(x.selectedIndex+x.length+d)%x.length;
+ el('plot').src=el('large').href='figures/'+x.value+'.png';el('plot').alt=x.selectedOptions[0].textContent;
+}
+el('view').onchange=()=>gallery(0);el('prev').onclick=()=>gallery(-1);el('next').onclick=()=>gallery(1);
+</script></body></html>

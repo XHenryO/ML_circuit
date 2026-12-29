@@ -1,0 +1,20 @@
+{
+  "utc": "20261229T020552.338030Z",
+  "args": [
+    "D:\\git_ML_circuit\\E2E\\.venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\XHenry\\.codex\\skills\\ctle-spectre\\scripts\\spectre.py",
+    "--project",
+    "D:\\git_ML_circuit\\Inverse-main",
+    "plan",
+    "--experiment",
+    "E1B04B_20261229T020132Z_1b5d3",
+    "--candidate",
+    "A005_S005",
+    "--params",
+    "D:\\git_ML_circuit\\E2E\\runs\\e1b04b\\E1B04B_20261229T020132Z_1b5d3\\checkpoints\\parameters\\A005_S005.json"
+  ],
+  "status": 0,
+  "stdout": "{\"action\": \"plan\", \"job_id\": \"a669a1a7f6538043c4cff2691025a7e4\", \"experiment_id\": \"E1B04B_20261229T020132Z_1b5d3\", \"candidate_id\": \"A005_S005\", \"parameter_hash\": \"9f51a00239a25ecd8b735bc33f61a03ff27ca62f00f8f587055023d861d99c85\", \"parameters\": {\"w_finger_m\": 2.38e-06, \"l_m\": 3.6e-08, \"rl_ohm\": 362.91509543637636, \"rs_ohm\": 459.6299578182249, \"cs_f\": 2.7835612954998176e-14, \"ibias_a\": 0.001436280560787365, \"ind_h\": 1.6049360343682556e-09}}\n",
+  "stderr": ""
+}

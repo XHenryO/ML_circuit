@@ -1,0 +1,27 @@
+20261229T020236.554162Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b04b.py", line 36, in main
+    for k,h in read(r/'manifest/inputs.json').items():check(root.parent/k,h)
+                                                      ~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\physical\audit.py", line 20, in check
+    if not p.is_file() or sha(p)!=h:raise ValueError(f'missing or incorrect signature {p}')
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: missing or incorrect signature D:\git_ML_circuit\infra\E1-INFRA-03\linux\control.sh
+
+20261229T021346.528358Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b04b.py", line 53, in main
+    job(r)
+    ~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04b\bridge.py", line 191, in batch
+    assert {x['job_id'] for x in rows}=={j['job_id'] for j in jobs}
+            ~^^^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+
+20261229T023332.795355Z Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b04b.py", line 53, in main
+    job(r)
+    ~~~^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b04b\report.py", line 368, in report
+    if not href.startswith('#'):assert (v/href).is_file(),href
+                                       ~~~~~~~~~~~~~~~~^^
+AssertionError: spectre_receipts/'+x.candidate_uid+'.json
+

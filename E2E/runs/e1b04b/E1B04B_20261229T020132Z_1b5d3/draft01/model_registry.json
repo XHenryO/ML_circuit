@@ -1,0 +1,36 @@
+{
+  "CTLE-IND": {
+    "run_id": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+    "sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+    "epoch": 3,
+    "version": "V2",
+    "architecture": "C6",
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "ind_h"
+    ],
+    "si_units": [
+      "m",
+      "m",
+      "ohm",
+      "ohm",
+      "F",
+      "A",
+      "H"
+    ],
+    "n": 91,
+    "origin": "CTLE-IND/coefficients.json",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "engine": {
+      "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+    }
+  }
+}
