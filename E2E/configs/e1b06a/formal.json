@@ -1,0 +1,60 @@
+{
+  "experiment": "E1-B-06A",
+  "version": 1,
+  "arms": {
+    "04C": [
+      "E1B04C_20261229T035351Z_44cd8",
+      "41c74a280eba922425f680129a37442f3566569f311f437ff5a2e13595eca976",
+      "f652d25eaff8710788157f46f62d1078dfebbe8acb7c2ae040aa5984bdbbe212"
+    ],
+    "05": [
+      "E1B05_20261229T080957Z_8c300",
+      "cd5a9fbed1109510a002b1857d60878338617486652cfdd9e7b665bf3d6b95b8",
+      "51e9d9c60bcdf98547d1415aee0648a0187d3c18ef07733a45e4aeecdf2d19cd"
+    ]
+  },
+  "model": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+  "coef": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+  "topology": "CTLE-IND",
+  "baud": 56000000000,
+  "sps": 8,
+  "fc": 20000000000,
+  "fs": 448000000000,
+  "guard": 80,
+  "period": 18432,
+  "valid": 16384,
+  "cal": 40401,
+  "power_ref": 40801,
+  "noise_root": 60601,
+  "generator": "numpy.PCG64 SeedSequence([60601,data_seed,repeat]) normal float64 v1",
+  "snr": [
+    "clean",
+    "35",
+    "30",
+    "25",
+    "20",
+    "15",
+    "10"
+  ],
+  "receivers": [
+    "RX0",
+    "RX1"
+  ],
+  "p1": "0<=f<224 GHz",
+  "matched": "0..100 GHz, cosine amplitude 80..100 once",
+  "base_reps": 6,
+  "p3_reps": 12,
+  "focus_reps": 32,
+  "focus": "P3 each design: all endpoints, slots 3..6 from step 15, slot 005 at all steps",
+  "awgn_seed": 60602,
+  "awgn_symbols": 2000000,
+  "check_seed": 60603,
+  "rel_tie": 0.001,
+  "abs_tie": 0.000001,
+  "clean_atol": 1e-8,
+  "power_rel_gate": 0.04,
+  "mse_rel_gate": 0.04,
+  "ber_min_errors": 100,
+  "mc_z_gate": 6,
+  "workers": 5
+}
