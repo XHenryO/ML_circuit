@@ -1,0 +1,10 @@
+[
+  "trajectory_p1.csv",
+  "focus_moments.csv",
+  "clean_regression.csv",
+  "independent_recheck.csv",
+  "receiver_calibration.csv",
+  "noise_power_metrics.csv",
+  "inputs.json",
+  "commands.log"
+]

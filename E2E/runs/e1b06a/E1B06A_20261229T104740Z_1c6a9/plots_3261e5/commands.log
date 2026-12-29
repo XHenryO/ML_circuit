@@ -1,0 +1,12 @@
+20261229T104740.606476Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06a.py init
+20261229T104743.130481Z completed init
+20261229T104837.853342Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06a.py baseline --run E1B06A_20261229T104740Z_1c6a9
+20261229T104844.382265Z completed baseline
+20261229T105111.135049Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06a.py analytic --run E1B06A_20261229T104740Z_1c6a9
+20261229T105202.415218Z completed analytic
+20261229T105223.488913Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06a.py mc --run E1B06A_20261229T104740Z_1c6a9
+20261229T105421.921279Z completed mc
+20261229T105451.147268Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06a.py analysis --run E1B06A_20261229T104740Z_1c6a9
+20261229T105459.107852Z completed analysis
+20261229T110016.406090Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe -B e1b06a.py validation --run E1B06A_20261229T104740Z_1c6a9
+20261229T110117.412626Z completed validation
