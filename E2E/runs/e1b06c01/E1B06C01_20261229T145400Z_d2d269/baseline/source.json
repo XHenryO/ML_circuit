@@ -1,0 +1,11 @@
+{
+  "src/e2e/e1b06c01/__init__.py": "ff58fec24b881e0f001f140b00db32b3aae2b93a5a63e55f82f37569e83a00c1",
+  "src/e2e/e1b06c01/common.py": "dd2a19be544cee4f77c58168321a51c61c68bf05e6804afeaec98a49bd5562f8",
+  "src/e2e/e1b06c01/feedback.py": "4d2600961e827e6135b5847042bd027359c319f85ea4bfe9cff896a48ccdc0da",
+  "src/e2e/e1b06c01/baseline.py": "d2e0b8e0c8c3457e50f6c7a0a3fd49bd9f3168f9fec50096cd933f17d4050456",
+  "configs/e1b06c01/formal.json": "03b5fb1016fed9a236e178ab2d21104b0ac21501bf77f640a5eb16be4fdbcde2",
+  "e1b06c01.py": "ed4f204fb06601785dbf824d9944f4817d02c3ade103733853c18610905a921e",
+  "docs/e1b06c01/protocol.md": "543f9e333e13c123d19bedde13479c115b6f1bede4f10efa5e76371387c1e67c",
+  "tests/e1b06c01/test_contract.py": "4be68fd263ccad249faa34e0d5e5a7d368790b8efa2632b951551a898a6e0daf",
+  "tests/e1b06c01/test_roots.py": "b1efabdd760f92284aa03810a7f3dbb82679aeecab342cfcbc9cab65a5a6d26f"
+}

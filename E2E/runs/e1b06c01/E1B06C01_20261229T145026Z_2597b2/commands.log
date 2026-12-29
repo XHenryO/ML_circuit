@@ -1,0 +1,6 @@
+20261229T145026Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py init
+20261229T145032Z OK init
+20261229T145105Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py baseline --run E1B06C01_20261229T145026Z_2597b2
+20261229T145109Z OK baseline
+20261229T145202Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py hard --run E1B06C01_20261229T145026Z_2597b2
+20261229T145207Z OK hard

@@ -1,0 +1,22 @@
+20261229T145400Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py init --parent E1B06C01_20261229T145026Z_2597b2
+20261229T145405Z OK init
+20261229T145414Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py baseline --run E1B06C01_20261229T145400Z_d2d269
+20261229T145418Z OK baseline
+20261229T145422Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py hard --run E1B06C01_20261229T145400Z_d2d269
+20261229T145428Z OK hard
+20261229T145454Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py soft --run E1B06C01_20261229T145400Z_d2d269
+20261229T145506Z OK soft
+20261229T145718Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py fd --run E1B06C01_20261229T145400Z_d2d269
+20261229T145754Z OK fd
+20261229T145802Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py gradients --run E1B06C01_20261229T145400Z_d2d269
+20261229T145817Z OK gradients
+20261229T145858Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py steps --run E1B06C01_20261229T145400Z_d2d269
+20261229T145912Z OK steps
+20261229T150121Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py closed --run E1B06C01_20261229T145400Z_d2d269
+20261229T150416Z OK closed
+20261229T150456Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py analysis --run E1B06C01_20261229T145400Z_d2d269
+20261229T150554Z OK analysis
+20261229T152153Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py report --run E1B06C01_20261229T145400Z_d2d269
+20261229T152241Z OK report
+20261229T152254Z D:\git_ML_circuit\E2E\.venv\Scripts\python.exe e1b06c01.py verify --run E1B06C01_20261229T145400Z_d2d269
+20261229T152256Z OK verify

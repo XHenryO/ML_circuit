@@ -1,0 +1,20 @@
+{
+  "run_id": "E1B06C01_20261229T145026Z_2597b2",
+  "utc": "20261229T145028Z",
+  "git": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu": 24,
+  "device": "cpu",
+  "cuda": false,
+  "packages": {
+    "numpy": "2.4.6",
+    "torch": "2.11.0",
+    "scipy": "1.17.1",
+    "numba": "0.65.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "markdown": "3.10.2",
+    "pytest": "9.2.0"
+  }
+}
