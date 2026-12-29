@@ -1,0 +1,18 @@
+file,title,csv,sha256
+figures/fig01.png,对称过零鉴相器的平均投票  ·  P3 / 20 dB，虚线为 R2 锁点,scurve_samples.csv|lock_point_comparison.csv,e6969d9dd6faf50a29a474e823d6e9a74e45c1870b2e1595c7cd4d990ad7be75
+figures/fig02.png,开环估计与实测闭环均值  ·  历史 AC，20 dB，60 个作业,lock_point_comparison.csv,16e6dbee7dc1c1fd7c3046b5ad850d0f05c6338da4076c0a3aafb5fb83d1740e
+figures/fig03.png,锁点绝对误差的分布  ·  1 mUI = 0.001 UI,lock_point_comparison.csv,032c3ffc0609b3d1b7f387f00905c9544521116e4c6919927d1644d7536b8dad
+figures/fig04.png,不同采样方式的稳态 MSE  ·  P3 / 20 dB,lock_point_comparison.csv,7084840e9d4c7c520d8b2d9e6cfd0ce46e3d2520b242e611b736c680a78e90ba
+figures/fig05.png,相同电路的名次变化  ·  P3 / 20 dB，数值小者靠前,lock_point_comparison.csv,e740c3e158b625d75a5f8fc4469672282e68f3d1bc6a2dd6961f8b673c2d0486
+figures/fig06.png,七维连续坐标上的导数交叉验证  ·  20 dB，161 个分量,implicit_gradient_validation.csv|gradient_validation.csv,7c6c434f26c088c790692cf0c170b4fca0378bd1849387eb9e00ad1103f9d48b
+figures/fig07.png,B 与 C 的梯度方向  ·  006 在第 5 步后明显分离,gradient_comparison.csv,a760c8d53ce910239ec38e89be0f24bf6445b6c6472c29449eeb8efaafce97ce
+figures/fig08.png,锁点梯度的相对强度  ·  P1 / 20 dB,gradient_comparison.csv,6def36aa64152d5c5c92acf6324178061009fb49d68682d28d3d73af7092f35b
+figures/fig09.png,方向分量热图  ·  每行按自身最大绝对值归一化，P1 / 20 dB,gradient_components.csv,90c56683b3ec9294fdbeaf6c90cb9917bbd8b63bd521d93dcdba2f00dab5368d
+figures/fig10.png,单步后 R2 的 MSE 降幅  ·  P2 / 20 dB，固定步长 0.01,one_step_comparison.csv,e276642a0562306e9e703eacdd1ed7739519bea3c2ad8ea7c6cda5bfe98f01d3
+figures/fig11.png,明确改善的位置数  ·  每组 23 点，拒绝和持平均不计改善,one_step_comparison.csv,8ae2800e795c98ba7c26c8f4865018a012e397a742321d8dc83cc52ab0c829a1
+figures/fig12.png,006 的期望 MSE 与平均锁点  ·  P3 / 40401，20 dB,case006_phase.csv|case006_locks.csv,1e84239b2cd0560f3aa6173e49be41fddf4ad5a0ab4550b304666d2bc2325352
+figures/fig13.png,006 的单符号响应及独立符号 MSE 分解  ·  P3 / 20 dB,case006_pulse.csv|case006_isi_decomposition.csv|case006_locks.csv,81137d49e2e89b99e6488c23e97fc3f0ca680f51c9d9c8fc59702394291eb115
+figures/fig14.png,006 的稳态延迟与参数变化  ·  05 历史轨迹，20 dB,case006_locks.csv,a4e6e76c6ab2de855e7a420e1e2c94030f5a48c06c6cf7d223c2fd313b7cd1bb
+figures/fig15.png,单进程预热后中位用时与峰值工作集  ·  CPU，九个代表点,runtime_comparison.csv,44921eb08d04ddbe8e29983f02fa1ae2289aa65f4b52a5c886afa6d3ea1d6e3a
+figures/fig16.png,006 的直接梯度与定时梯度  ·  P1 / 20 dB,gradient_components.csv,3beecb8d82453a53faed1ff019aac6fe3403ea8d131aeee1754f71785d6c6a51
+figures/fig17.png,正负实际位移的 MSE 差  ·  20 dB，三种尺度合并,gradient_direction_agreement.csv,490aaebe42eeae6ac877b3a0fb400e587fb554f3cda1f4ac68c664e44d63d6dc
