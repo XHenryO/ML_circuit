@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E1-B-06A · CTLE 前端噪声与历史参数选择</title>
+<style>
+:root{--deep:#0f2f41;--ink:#1d3846;--light:#d9e5ec;--teal:#006f68;--blue:#17629a;--warm:#b4491e}
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f6;color:var(--ink);font:16px/1.8 "Microsoft YaHei","PingFang SC",sans-serif}
+a{color:#00665f;text-underline-offset:4px;overflow-wrap:anywhere}
+header{background:var(--deep);color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;letter-spacing:1px}
+header b{font-size:19px}header a{color:#a6e5d9}
+main{max-width:1190px;padding:2% 4% 5%;margin:0 auto;background:white;box-shadow:0 0 24px #192f4108}
+h1,h2,h3{line-height:1.4;color:var(--deep);text-wrap:balance}
+h1{font-size:clamp(26px,4.2vw,42px);margin:28px 0 4px}
+h1+p{color:#457180;font:14px/1.6 Consolas,monospace;overflow-wrap:anywhere}
+h2{font-size:26px;border-top:1px solid var(--light);padding-top:30px;margin:48px 0 16px}
+h3{color:var(--teal);margin-top:30px;font-size:20px}
+strong{color:#113e50}
+p,li{overflow-wrap:anywhere}li{margin:8px 0}
+img{width:100%;height:auto;display:block;margin:24px auto 32px;border:1px solid var(--light);border-radius:6px}
+blockquote,nav{margin:20px 0;padding:10px 24px;border-left:4px solid var(--teal);background:#eef7f6}
+blockquote p{font:16px/1.8 Cambria,serif}
+nav{display:flex;gap:4px 21px;flex-wrap:wrap;font-size:14px}
+.panel{background:#f2f7f9;padding:16px 22px;border:1px solid var(--light);border-radius:8px}
+.panel h2{margin:0;padding:0;border:none;font-size:21px}
+.fields{display:flex;flex-wrap:wrap;gap:12px 18px;margin:12px 0}
+select{border:1px solid #a9becb;border-radius:4px;background:white;padding:7px 12px;color:var(--deep);font:inherit;font-weight:bold}
+label,small{font-size:14px}
+#status{color:var(--teal);font-weight:bold}
+.wrap{overflow:auto;margin:18px 0;border:1px solid var(--light);border-radius:6px}
+.panel .wrap{max-height:540px}
+table{border-collapse:collapse;width:100%;font:14px/1.55 Consolas,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+td,th{padding:9px 11px;border-bottom:1px solid #e0eaee}
+td:first-child,th:first-child{text-align:left}
+thead th{background:#1c4357;color:white;position:sticky;top:0}
+tbody tr{background:white}tbody tr:nth-child(even){background:#f3f7f9}
+tbody tr:hover{background:#fff2db}
+td.arm0{color:var(--blue);font-weight:bold}td.arm1{color:var(--warm);font-weight:bold}
+td.best{font-weight:bold;color:#07584f;background:#cfebe1}
+#toplink{position:fixed;bottom:16px;right:16px;background:var(--deep);color:white;border-radius:5px;font-size:13px;padding:7px 13px;text-decoration:none}
+@media(max-width:680px){main{padding:4%}body{font-size:15px}.panel{padding:13px}td,th{padding:7px}h2{font-size:22px}.fields{gap:6px}label{width:48%}select{display:block;width:100%}}
+@media print{body,main{background:white}main{max-width:none;padding:0}.panel,#toplink,nav,header{display:none}.wrap{overflow:visible}table{white-space:normal;font-size:9px}td,th{padding:2px}img,table,blockquote{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+</head><body>
+<header id="top"><b>E1-B-06A　 /　接收机研究</b><span>04C　×　05　　历史 AC 参考　·　离线复算</span><a href="#query">查询检查点 ↓</a></header>
+<main>
+@@INTRO@@
+<nav>@@NAV@@</nav>
+@@ABSTRACT@@
+<section id="query" class="panel">
+<h2>逐点查询　·　P3 历史 AC 参考</h2>
+<div class="fields">
+<label>输入 SNR　<select id="snr">@@SNR@@</select></label>
+<label>电路　<select id="slot">@@SLOT@@</select></label>
+<label>接收机　<select id="rx"><option>RX0</option><option>RX1</option></select></label>
+<label>码型　<select id="cohort"><option value="test">正式 405</option><option value="confirm">确认 406</option><option value="fresh">确认 407</option></select></label>
+</div>
+<p id="status" aria-live="polite"></p>
+<div class="wrap"><table><thead><tr><th>步</th><th>设计</th><th>期望 MSE</th><th>MC 均值</th><th>条件 BER</th><th>MC 错 bit / 总数</th><th>噪声项</th><th>时间 UI</th><th>增益</th><th>眼高</th><th>眼宽 UI</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>绿色为各代在已有 AC 点中的最低期望 MSE。眼高与眼宽取三眼最小值的实现平均。不同位置的重复数可不同。筛选只更新此表，下文采用各节标注的固定条件。</small>
+<noscript>浏览器已关闭脚本。可打开下方通信主表，正文、图表和结论均可离线阅读。</noscript>
+</section>
+@@BODY@@
+</main><a href="#top" id="toplink">↑ 顶部</a>
+<script>
+const entries=@@RECORDS@@
+const el=id=>document.getElementById(id)
+const fields=['snr','slot','rx','cohort']
+function render(){
+  const q=entries.filter(row=>fields.every(k=>String(row[k])===el(k).value))
+  const best=arm=>q.filter(row=>row.design===arm).reduce((a,b)=>a.expected<b.expected?a:b)
+  const a=best('04C'),b=best('05')
+  const end=arm=>q.find(row=>row.design===arm&&row.iteration===50).expected
+  const gain=100*(1-end('05')/end('04C'))
+  el('status').textContent='第 50 步　05 的期望 MSE 较 04C '+(gain>=0?'降低 ':'升高 ')+Math.abs(gain).toFixed(3)+'%　　最佳已验步数　04C 第 '+a.iteration+' 步　/　05 第 '+b.iteration+' 步'
+  el('rows').innerHTML=q.map(row=>{
+    const data=[row.iteration,row.design,row.expected.toFixed(7),row.mc_mse.toFixed(7),row.ber_theory?row.ber_theory.toExponential(3):'无错判',row.bit_errors.toLocaleString('en-US')+' / '+row.total_bits.toLocaleString('en-US'),row.noise_mse.toFixed(6),row.time.toFixed(3),row.gain.toFixed(4),row.noisy_eh.toFixed(4),row.noisy_ew.toFixed(4)]
+    return '<tr>'+data.map((v,j)=>'<td class="'+(j===2&&(row===a||row===b)?'best':j===1?(row.design==='05'?'arm1':'arm0'):'')+'">'+v+'</td>').join('')+'</tr>'
+  }).join('')
+}
+fields.forEach(k=>el(k).addEventListener('change',render))
+render()
+</script>
+</body></html>
