@@ -1,0 +1,26 @@
+{
+  "run_id": "E1A02_20261230T053323Z_c5166b",
+  "created": "20261230T053323Z",
+  "config_sha": "05fd929d48f88107c0b6139663afe768eb1dbbb71867fb654e01eb37527077ae",
+  "git": "d00665cd1c11bc5df1fa93ac65c30b7cf061362e",
+  "inputs": "12622cf61245adcb4b9e5c8a3a3bb4a4867e11c222409ddc2f00893c957131ae",
+  "route2": "E1B06C03PILOT_20261230T040734Z_6d893a",
+  "stages": [
+    "00_preflight",
+    "00_baseline",
+    "01_free_equalizer",
+    "02_target",
+    "03_gradient",
+    "003",
+    "004",
+    "005",
+    "006",
+    "03_freeze",
+    "04_endpoints",
+    "04_006",
+    "04_others",
+    "05_analysis",
+    "06_figures",
+    "07_reports"
+  ]
+}

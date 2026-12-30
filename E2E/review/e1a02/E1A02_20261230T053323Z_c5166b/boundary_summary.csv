@@ -1,0 +1,5 @@
+slot,boundary_steps,final,projection,delay_limit,both_wl_static,zero_grad,tiny_grad,zero_step,boundary_stall,max_consecutive_rejections,w_static,l_static
+3,49,rl_ohm=lower,49,0,50,0,0,0,0,0,50,50
+4,45,rl_ohm=lower,45,0,0,0,0,0,0,0,0,46
+5,34,ibias_a=upper,34,2,0,0,0,0,0,0,0,50
+6,23,rl_ohm=lower,23,14,3,0,0,0,0,0,3,17

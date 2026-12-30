@@ -1,0 +1,16 @@
+{
+  "cpu": "AMD Ryzen 9 9900X 12-Core Processor",
+  "logical": 24,
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "threads": 3,
+  "packages": {
+    "numpy": "2.4.6",
+    "torch": "2.11.0",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "numba": "0.65.1",
+    "pytest": "9.2.0",
+    "matplotlib": "3.10.9"
+  }
+}

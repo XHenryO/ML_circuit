@@ -1,0 +1,503 @@
+{
+  "joint": "a886071b44f0968594915cc7cf9e933b3d1e339773a7ea707423f1df70e75f8a",
+  "shared": {
+    "id": "E1-SHARED-IND4-v1",
+    "version": 1,
+    "topology": "CTLE-IND",
+    "sources": [
+      "E1B06C01_20261229T145400Z_d2d269",
+      "E1B05_20261229T080957Z_8c300"
+    ],
+    "parent_sha": "40f38a17ef01349acbcff55f014c22b8ab7f80794656ccee10d1084fcbf8c479",
+    "historical_sha": "cd5a9fbed1109510a002b1857d60878338617486652cfdd9e7b665bf3d6b95b8",
+    "model": {
+      "run_id": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+      "sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+      "epoch": 3,
+      "version": "V2",
+      "architecture": "C6",
+      "order": [
+        "w_finger_m",
+        "l_m",
+        "rl_ohm",
+        "rs_ohm",
+        "cs_f",
+        "ibias_a",
+        "ind_h"
+      ],
+      "si_units": [
+        "m",
+        "m",
+        "ohm",
+        "ohm",
+        "F",
+        "A",
+        "H"
+      ],
+      "n": 91,
+      "origin": "CTLE-IND/coefficients.json",
+      "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+      "engine": {
+        "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+        "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+        "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+        "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+      }
+    },
+    "samples": [
+      {
+        "slot": 3,
+        "case": "05_003_00",
+        "sample_id": "IND_4B_001841",
+        "difficulty": "Regular",
+        "parameter_hash": "6ca26008cbca39b965e0274c9c5fd7961e0c92c46443ba8237be188b17e55fed",
+        "w_finger_m": 3.2e-07,
+        "l_m": 6.000000000000001e-08,
+        "rl_ohm": 77.08670712572072,
+        "rs_ohm": 121.66196449767176,
+        "cs_f": 2.388252098183945e-14,
+        "ibias_a": 0.0004216160457764598,
+        "ind_h": 3.568061203733382e-10
+      },
+      {
+        "slot": 4,
+        "case": "05_004_00",
+        "sample_id": "IND_4B_001374",
+        "difficulty": "Regular",
+        "parameter_hash": "6aad5f8f5acb77e57621feb5e5675b954396c3418815d598718d63a79f0bf86a",
+        "w_finger_m": 2.3e-06,
+        "l_m": 1.1500000000000001e-07,
+        "rl_ohm": 81.6196396090431,
+        "rs_ohm": 108.40391986317871,
+        "cs_f": 7.498238022661804e-14,
+        "ibias_a": 0.00015049146044514097,
+        "ind_h": 3.1804343706212013e-10
+      },
+      {
+        "slot": 5,
+        "case": "05_005_00",
+        "sample_id": "IND_4A_000243",
+        "difficulty": "Difficult",
+        "parameter_hash": "1dd4caf21579694e64eaf213faa25fe9d517dfa95cb8b51da2fd022e54bce916",
+        "w_finger_m": 2.4000000000000003e-06,
+        "l_m": 3.6e-08,
+        "rl_ohm": 390.5836044859907,
+        "rs_ohm": 431.1945665738103,
+        "cs_f": 2.544645958554069e-14,
+        "ibias_a": 0.0014570272932466842,
+        "ind_h": 1.575685728556942e-09
+      },
+      {
+        "slot": 6,
+        "case": "05_006_00",
+        "sample_id": "IND_4B_002360",
+        "difficulty": "Difficult",
+        "parameter_hash": "de29a2a8bf92eee533a738c61eea47bb666179c13761f1d96e627c381bf40982",
+        "w_finger_m": 2e-06,
+        "l_m": 1.78e-07,
+        "rl_ohm": 104.64732734089901,
+        "rs_ohm": 182.30829731106874,
+        "cs_f": 1.8183001219619328e-14,
+        "ibias_a": 0.00013449057863972231,
+        "ind_h": 3.2540727900751964e-10
+      }
+    ],
+    "streams": [
+      {
+        "seed": 40401,
+        "source": "soft",
+        "bits_rng": [
+          40401,
+          1,
+          501
+        ],
+        "length": 5120,
+        "valid": [
+          80,
+          4176
+        ],
+        "guards": [
+          80,
+          944
+        ],
+        "capture": null
+      },
+      {
+        "seed": 40402,
+        "source": "loss",
+        "bits_rng": [
+          40402,
+          2,
+          501
+        ],
+        "length": 18432,
+        "valid": [
+          80,
+          16464
+        ],
+        "guards": [
+          80,
+          1968
+        ],
+        "capture": null
+      },
+      {
+        "seed": 68011,
+        "source": "test",
+        "bits_rng": [
+          60611,
+          68011,
+          26624
+        ],
+        "length": 26624,
+        "valid": [
+          8272,
+          24656
+        ],
+        "guards": [
+          80,
+          1968
+        ],
+        "capture": [
+          80,
+          8272
+        ]
+      },
+      {
+        "seed": 68012,
+        "source": "test",
+        "bits_rng": [
+          60611,
+          68012,
+          26624
+        ],
+        "length": 26624,
+        "valid": [
+          8272,
+          24656
+        ],
+        "guards": [
+          80,
+          1968
+        ],
+        "capture": [
+          80,
+          8272
+        ]
+      },
+      {
+        "seed": 68013,
+        "source": "test",
+        "bits_rng": [
+          60611,
+          68013,
+          26624
+        ],
+        "length": 26624,
+        "valid": [
+          8272,
+          24656
+        ],
+        "guards": [
+          80,
+          1968
+        ],
+        "capture": [
+          80,
+          8272
+        ]
+      },
+      {
+        "seed": 69011,
+        "source": "confirm",
+        "bits_rng": [
+          60611,
+          69011,
+          26624
+        ],
+        "length": 26624,
+        "valid": [
+          8272,
+          24656
+        ],
+        "guards": [
+          80,
+          1968
+        ],
+        "capture": [
+          80,
+          8272
+        ]
+      },
+      {
+        "seed": 69012,
+        "source": "confirm",
+        "bits_rng": [
+          60611,
+          69012,
+          26624
+        ],
+        "length": 26624,
+        "valid": [
+          8272,
+          24656
+        ],
+        "guards": [
+          80,
+          1968
+        ],
+        "capture": [
+          80,
+          8272
+        ]
+      },
+      {
+        "seed": 69013,
+        "source": "confirm",
+        "bits_rng": [
+          60611,
+          69013,
+          26624
+        ],
+        "length": 26624,
+        "valid": [
+          8272,
+          24656
+        ],
+        "guards": [
+          80,
+          1968
+        ],
+        "capture": [
+          80,
+          8272
+        ]
+      }
+    ],
+    "cal": 40401,
+    "optimization": 40402,
+    "test": [
+      68011,
+      68012,
+      68013
+    ],
+    "confirm": [
+      69011,
+      69012,
+      69013
+    ],
+    "noise_reps": 8,
+    "baud": 56000000000.0,
+    "sps": 8,
+    "ppm": 0,
+    "hold": "periodic NRZ",
+    "mapping": [
+      -3,
+      -1,
+      3,
+      1
+    ],
+    "bit_order": "2*b0+b1",
+    "channel": "Butterworth LP2",
+    "fc_hz": 20000000000.0,
+    "pass_hz": 80000000000.0,
+    "cut_hz": 100000000000.0,
+    "dc": "real first",
+    "interpolation": "cubic",
+    "phases": [
+      0,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875
+    ],
+    "controller": "controller.json",
+    "window": "zero-based half-open UI",
+    "extra_track_ui": 48,
+    "noise": {
+      "position": "before CTLE",
+      "snr_ref_db": 20,
+      "Ps": 3.164603754827917,
+      "power_seed": 40801,
+      "sigma": 0.17789333193877496,
+      "soft_root": 60618,
+      "loss_root": 60601,
+      "eval_root": 60612,
+      "shape": "P2 bandwidth-normalized front end",
+      "train": "analytic integrated power",
+      "temperature": 0.08
+    },
+    "numpy": "2.4.6",
+    "python": "3.13.13"
+  },
+  "source_sha": {
+    "E2E/dependencies/model_c/v2/mc_20261227T160758_297245Z/CTLE-IND/coefficients.json": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+    "demo/dataset/CTLE-IND/design.json": "78c3a494fb4f5d8b20868b8a48c0f6ce72216c5d78695d9c9f050233832c659f",
+    "E2E/review/e1b05/E1B05_20261229T080957Z_8c300/checksums.sha256": "cd5a9fbed1109510a002b1857d60878338617486652cfdd9e7b665bf3d6b95b8",
+    "E2E/review/e1b05/E1B05_20261229T080957Z_8c300/initial_candidates.csv": "d5201b479c09b114da40da1b6ebe27a1bc978c2ac9b0ff684daf0e57373e0154",
+    "E2E/review/e1b06c01/E1B06C01_20261229T145400Z_d2d269/checksums.sha256": "40f38a17ef01349acbcff55f014c22b8ab7f80794656ccee10d1084fcbf8c479",
+    "E2E/runs/e1b06c03pilot/E1B06C03PILOT_20261230T040734Z_6d893a/prepare/inputs.json": "701a3b63f15a7910831e44b4a038b512fb2fbad4b3dea3fce3e7808b6ff3277b",
+    "E2E/review/e1b06c01/E1B06C01_20261229T145400Z_d2d269/circuit_index.csv": "53efd34071dee1d1a69d7702200bb3f297d768a322d5c49d71137812c4e6d1a4",
+    "E2E/review/e1b06c01/E1B06C01_20261229T145400Z_d2d269/streams.csv": "649a974c0f9c95b0bf1723ec2822b7e11c64da6594f6fe9f77a272bed50f5264",
+    "E2E/review/e1b06c01/E1B06C01_20261229T145400Z_d2d269/paired_draws.csv": "bd3044dd222bfed785c13bd4b558368c3ab50c8daf8643f8bb8c8a9464fcf8d2",
+    "E2E/review/e1b06c01/E1B06C01_20261229T145400Z_d2d269/one_step_receiver_metrics.csv": "cfa69b85736c561031c626cc455ecb27a06c77dc60b861cd8603ce0e7a47e0a6",
+    "E2E/review/e1b06c01/E1B06C01_20261229T145400Z_d2d269/r2_failures.csv": "ece146e1ee35188600ab754b6fef7b84b0a04153693088ca5b7d9ca9cf5fca89",
+    "E2E/data/shared/E1-SHARED-IND4-v1/18432_butterworth.npy": "3300ac7dfd7a69a8d14f1d9e502d52d9a27342758b7b563542184021863be315",
+    "E2E/data/shared/E1-SHARED-IND4-v1/18432_frequency_hz.npy": "810973b7f2fcac323b0f6c134c5645acba1ca77d9e23c53f523f9f29a92d2124",
+    "E2E/data/shared/E1-SHARED-IND4-v1/18432_p2_band.npy": "8a41ec9a1bd6403516f2fba3ef946c0d677ba64d8250565909ad592eb9c9a1a8",
+    "E2E/data/shared/E1-SHARED-IND4-v1/18432_p2_hz.npy": "aa116b111ee95c8617dba27350d8502f8a7222dd739885cee5001a1f63a2b58d",
+    "E2E/data/shared/E1-SHARED-IND4-v1/18432_p2_noise.npy": "de923d689c58d2564cbf5291ed8dcc297f085c3fdf349c19ea4b3967c6f5f934",
+    "E2E/data/shared/E1-SHARED-IND4-v1/18432_p2_signal.npy": "26da344864915b6ff72bec7c611d1649eb645ec8495b6c5acfc27efdfd1fe4e3",
+    "E2E/data/shared/E1-SHARED-IND4-v1/26624_butterworth.npy": "fa0c4fa85b7bdcff4a3be7f2b128696196746cf980abc71e3b8da3ce2e310422",
+    "E2E/data/shared/E1-SHARED-IND4-v1/26624_frequency_hz.npy": "c08a1b45394ed9593fdc5a7f4a4c3a20f187fdcc22aedc8f7d04c9456d5a37dc",
+    "E2E/data/shared/E1-SHARED-IND4-v1/26624_p2_band.npy": "b92c9ec543794f649c54567a810961417876f23a9bb9415e622fbc9601a6ccdf",
+    "E2E/data/shared/E1-SHARED-IND4-v1/26624_p2_hz.npy": "a9d9bd1f93a98ae9b6083a797f61af146f39d616b5aa4ea7a12a1f7c598199b7",
+    "E2E/data/shared/E1-SHARED-IND4-v1/26624_p2_noise.npy": "c55041dd3182883a20788acf51f5060faeb72c5202a0a051af1facf5e5d8d738",
+    "E2E/data/shared/E1-SHARED-IND4-v1/26624_p2_signal.npy": "de61ccd05cf90eac996a04bc7f991fdb671ff921f7d0ce8801a84da8f959af3e",
+    "E2E/data/shared/E1-SHARED-IND4-v1/40401_bits.npy": "1b99bba725156f492e62eba4f1af2ce65f25828e48eb43e4fe9a21b7d38146ac",
+    "E2E/data/shared/E1-SHARED-IND4-v1/40401_symbols.npy": "7993f45cc38fd18699bab55cff97f91369fec40a28735db2f38874b037106486",
+    "E2E/data/shared/E1-SHARED-IND4-v1/40401_white.npy": "c566b25c00d4d744afb01a9588189bceaf8b9bbff5c3ff03fe11d031036f8dbc",
+    "E2E/data/shared/E1-SHARED-IND4-v1/40402_bits.npy": "0fcad14b75a7c6d9ef0f83e1a78bef0c6e135331eb3e3ea6e3aca37f4f95e24e",
+    "E2E/data/shared/E1-SHARED-IND4-v1/40402_symbols.npy": "de5f3f53b470b9e5fb46933203b0a304398101cb22343db617ca3303a7ff1995",
+    "E2E/data/shared/E1-SHARED-IND4-v1/40402_white.npy": "8745495fd5be3b950f247250097d2b97095640d1ced61a0f5e0a747464ac9107",
+    "E2E/data/shared/E1-SHARED-IND4-v1/5120_butterworth.npy": "98e0cb57b2b38c2615cac6638246e4845985211affb2f7d14a7631a1ba74729e",
+    "E2E/data/shared/E1-SHARED-IND4-v1/5120_frequency_hz.npy": "865fbd0421a7ed9f2581ab06d29518f96b840f5905f3ddea1b4ed8afaaa26ba1",
+    "E2E/data/shared/E1-SHARED-IND4-v1/5120_p2_band.npy": "07e14dccb3d62659cf68dfe6f057a142454aa328826143d8fc441be28d046ab1",
+    "E2E/data/shared/E1-SHARED-IND4-v1/5120_p2_hz.npy": "d0c371e4f753835b80ee14dc08e6d7a81bfdb3aa726b14772e222f3e615a9381",
+    "E2E/data/shared/E1-SHARED-IND4-v1/5120_p2_noise.npy": "279e37a543bb265b78570a8a984984ca9abb1fd3051ff67b49427bcff9661b84",
+    "E2E/data/shared/E1-SHARED-IND4-v1/5120_p2_signal.npy": "cf550726d39983d86cd638f0623880dca83044195da4e6af2c60876a1ba00e2f",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68011_bits.npy": "fddcabc547e3bd0a3bd6714409c77de4e1baba98012ac692568645f4a4e3c95f",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68011_symbols.npy": "c1d0fc71cf6f62eab82d02924860bd234ca069e1e90fc6ba79120ce0843740e3",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68011_white.npy": "91ce243c94d9b8cb30d546e0a21001047609e1a60339a827608a0aabd9ee1591",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68012_bits.npy": "2a5bde68e993f500d6b2ab21919af2392365967318cb7614b1cf6dce510abd89",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68012_symbols.npy": "2c13988f027885be4dac6e2c50e71493df81b2faf1c98a3646cc5b1d7101091e",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68012_white.npy": "0febeeb9a7e4a2dd9340660930fd0fb967960ac1205fac6e5d71b5c5061e7ffe",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68013_bits.npy": "96f32e351e9ac6a638a2cc9f035775b1a36c72ca1e7447ac384125bbc41731c7",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68013_symbols.npy": "69ae4d5d820bd0897d2e2155c12083e0ad88f307a3c0eb4a7dc27e229b60a2ba",
+    "E2E/data/shared/E1-SHARED-IND4-v1/68013_white.npy": "36a4adeabb4267eed436292c155e90afe7ca22be198c64e9817c3a10bcf2f9a7",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69011_bits.npy": "7a0bb402172e76935859f8e07a9da42570976acafa5803d9258ffc2d08c371c0",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69011_symbols.npy": "efb913bfa1a7079c78c11a550f1e7dce1baa698c069104e25c68eec5c5f26e5d",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69011_white.npy": "268dae73d7bffb043826a097c3c79508ebf003da1a4cfcc6854b964caa7da56a",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69012_bits.npy": "e1ebeceba84656da2ef2d8016a81f49300f8f2a86b4dd843c1edaf18ccda1020",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69012_symbols.npy": "e41d3644799f473fa54fd037e6f84932559ab60168240b05081b30522b54b666",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69012_white.npy": "28f08d7f1f1ad3c045550b88b14f5d4f4e9bd289806cc7dbf53af61863a60fc0",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69013_bits.npy": "2c82b367693ef04a5653489c1b4d1d67d582ea89a9b669d40c779b5dd2ec4d92",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69013_symbols.npy": "891cc9a1b5ff5b9f7acf4c484b8cd9cf32dfd57a5fb7c6530e18981e291e08c4",
+    "E2E/data/shared/E1-SHARED-IND4-v1/69013_white.npy": "9c60548fc3fbe95f7a9ea22450b210d0f24ef369efc51a72d748cfc23f69b400",
+    "E2E/data/shared/E1-SHARED-IND4-v1/bounds.json": "c9f3da626db609c6da3e88569971049c9609b3360021eed574c5f250ec453fd3",
+    "E2E/data/shared/E1-SHARED-IND4-v1/checksums.sha256": "12622cf61245adcb4b9e5c8a3a3bb4a4867e11c222409ddc2f00893c957131ae",
+    "E2E/data/shared/E1-SHARED-IND4-v1/controller.json": "5b554fe277e1ab11e9bc32c7f74ce0dae9cf64f50d0221d3e7317549240ac6aa",
+    "E2E/data/shared/E1-SHARED-IND4-v1/frequency.npy": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+    "E2E/data/shared/E1-SHARED-IND4-v1/initial_candidates.csv": "386e0dc7324ac75cf09de66b75626bcc01f9c3357efda10f5aaa251cda6e38b7",
+    "E2E/data/shared/E1-SHARED-IND4-v1/load_shared.py": "0d08be57a86428ddc08b7ec87978f7abcf1d9b2374a8dd450a83886ebcda1232",
+    "E2E/data/shared/E1-SHARED-IND4-v1/manifest.json": "f2817680646bced0401c4ea0a2f22bcc02cdf57f192fe5e24f29d238762c931f",
+    "E2E/data/shared/E1-SHARED-IND4-v1/model.json": "d4ccbeecd0298ccd4f08e58254319e007ce1fde6125ea03ff3b6383ec03f7909",
+    "E2E/data/shared/E1-SHARED-IND4-v1/p1_noise_weights.npy": "fecff3578932253192f7cfcf9afe082dcf1dad8a4b2bfcd859745af352d5577c",
+    "E2E/data/shared/E1-SHARED-IND4-v1/README.md": "9e960af03d7d509919f81643387c43cefd86eda825b25c6539e1c8535bbbb661",
+    "E2E/data/shared/E1-SHARED-IND4-v1/streams.csv": "70aef459216bec38a668147c7922e88b00c96271de112f60681e2ecd20f3814c",
+    "E2E/configs/e1b06a/formal.json": "9ab390e750f37da775bfca519e5598f9b50979a035a9667ffc17fd716abb5c98",
+    "E2E/configs/e1b06b/formal.json": "cbe746c444ece4052f36a45711d8e6630faca9d82c453a71881f9866ca8e3f44",
+    "E2E/configs/e1b06c01/formal.json": "03b5fb1016fed9a236e178ab2d21104b0ac21501bf77f640a5eb16be4fdbcde2",
+    "E2E/configs/e1b06c02a/formal.json": "89cd51a261f1d490127f9189c888d18ea3290a3f2d0efc9ec3667f7a5fb9bd6f",
+    "E2E/configs/e1b06c03pilot/formal.json": "27397b5b1d5ce4eda511299b8de82f83a18a4ae48841a38d459576489493de45",
+    "E2E/src/e2e/e1b06a/analysis.py": "235e4ac211e3f74da9f4be74e67cea594c836af697198944a289b59e9cb8326b",
+    "E2E/src/e2e/e1b06a/audit.py": "adfe4b88a7238d2bc6be431965b515d664fa190c6376b4bff2bf80bb428f9e60",
+    "E2E/src/e2e/e1b06a/baseline.py": "d81a068b476ff39dba65869f433726e3186bd93687f64a4fad2b4cfb21183947",
+    "E2E/src/e2e/e1b06a/common.py": "562abd7645db0b44324a6ec14526d8c523b893e1d217914b402539f50e663399",
+    "E2E/src/e2e/e1b06a/evaluate.py": "06725d42d17e1fd3bf0f0ce814a397a654ec62539c67fcb1ebbb657882aaf20f",
+    "E2E/src/e2e/e1b06a/figures.py": "0331968292641a34b772badbf6ff0878a4c6a425257d2857d96affc99cd6a4b8",
+    "E2E/src/e2e/e1b06a/monte.py": "fe7cabb32637c48ae740de12f6741976512e33a92d1c6f0120f228d61db5acf9",
+    "E2E/src/e2e/e1b06a/noise.py": "00d5b9c249356caf25d68a46497afc6869446ed71ca4fe27ce980bd3458b8918",
+    "E2E/src/e2e/e1b06a/recompute.py": "7bcdf220611f03155d86ba93f2d7ec3c4df10246ca2c5ae288a975dea52b7d93",
+    "E2E/src/e2e/e1b06a/report.py": "a4acbc6d4b6398cdff255899cc936b30dc679e753dd40aca9a17654bb46a13d6",
+    "E2E/src/e2e/e1b06a/validation.py": "6f39122c15139a7dd2385415a3e4f2c7214c893151e409bdefc585ba573f61b2",
+    "E2E/src/e2e/e1b06a/__init__.py": "7161a062605e80a6bf0d22307f06a41be359dd7886737b80835704568487f959",
+    "E2E/src/e2e/e1b06b/analysis.py": "7a57c541bef9e771ccfa6aa6eb153f1b2e7fc5b44260906f6f4cb1d9d97690ec",
+    "E2E/src/e2e/e1b06b/audit.py": "4fc9b3a139fb4533ee2ff83f8e38d1eb74f8ba3f3eb4726895d3eb92ef97f19f",
+    "E2E/src/e2e/e1b06b/baseline.py": "f08dfce618515af7027574d49f7edbfb5a7c2d622ed3de5969b33134979c0abf",
+    "E2E/src/e2e/e1b06b/cdr.py": "5aa6fbe368235c0ad4ab110669d117c52b5c513de98a173c1f2ed9ac7c6dafa5",
+    "E2E/src/e2e/e1b06b/common.py": "916c4f8a6a0556a74e834ca21404e49b0a07d4847dddfa07848531d4a641c7eb",
+    "E2E/src/e2e/e1b06b/controller.py": "be303ed87339f22284284738124fae3996d415c85f90df8154dcdfc3215ce280",
+    "E2E/src/e2e/e1b06b/development.py": "c2fe7ab020027c988ae87cb30147a50a85185918f9e03ebefbe787fd8c676807",
+    "E2E/src/e2e/e1b06b/diagnostics.py": "4e4542b178250877c839fecdb5d41d197935147f7f79c45770b999326fb25b7e",
+    "E2E/src/e2e/e1b06b/figures.py": "fd53e6c334319eed3274c56a5c8c31bda748e414dac1053f5a225db43597816c",
+    "E2E/src/e2e/e1b06b/interpolation.py": "babdafeb6e27682a9d68403a324a00f3fc9f6542da3db7a265ae18b28b40c199",
+    "E2E/src/e2e/e1b06b/metrics.py": "8413b0a5d1d3f24605c362d5fecfa52c2fd2c3bfb1d3504ecd59a08d7afb5f52",
+    "E2E/src/e2e/e1b06b/protocol.py": "bb0f03c6903f2eb460bf619441474102dfe2aaf818de47468da1db11c48fba94",
+    "E2E/src/e2e/e1b06b/receiver.py": "914ac93024722fa47df0e235ff07490bc9d348e3ed7d48b9093ccc321310c75c",
+    "E2E/src/e2e/e1b06b/recompute.py": "c7fb1930ab727d8387c2cf2e37ccf44e858fcc68c2edb84bd4e202c49b6b5f30",
+    "E2E/src/e2e/e1b06b/report.py": "e12a23469fd4bbcb13111c1fae402de1d66b6f509fa35b578976142b8c397422",
+    "E2E/src/e2e/e1b06b/scoring.py": "18d5075cf1ca1a8cb194fe280a047d5af3c8ab21d0c6b06db32779697ee1ad9b",
+    "E2E/src/e2e/e1b06b/signals.py": "9ac20ee03b073dae37a0ddc21fd09e09be27d7c47eeaf981bb4ee05af3f9a0ee",
+    "E2E/src/e2e/e1b06b/simulation.py": "13cc6cfc9a63fd0789491841a196c5dd5217ca62d26e2ca83ecfe81755316a46",
+    "E2E/src/e2e/e1b06b/tests.py": "a583070059a60c3ff03aa6b8bb9975b28712fc4732f09d7f85755cf6cb80de92",
+    "E2E/src/e2e/e1b06b/validation.py": "cec42d0bc16befe3b51f2ff89808c72285648756f20c3ef4847300a319d518ba",
+    "E2E/src/e2e/e1b06b/__init__.py": "01d51a38b9fe299b987d64b0e91be650df8463c1d013c7f2347795aea6e4eb98",
+    "E2E/src/e2e/e1b06c01/analysis.py": "f0675dbfcbfbe7e1343883f30e7cd96a4a410f7b0afa1d3a5de8f055ceb507c5",
+    "E2E/src/e2e/e1b06c01/autodiff.py": "91deef4b35753939db78798abe4e0f6c61b426af49fbd2cf265bb60a18989f14",
+    "E2E/src/e2e/e1b06c01/baseline.py": "d2e0b8e0c8c3457e50f6c7a0a3fd49bd9f3168f9fec50096cd933f17d4050456",
+    "E2E/src/e2e/e1b06c01/bench.py": "2efe9919a87729cc32953dfe31fa6842f6ebdd59f941da636971814ed82f2877",
+    "E2E/src/e2e/e1b06c01/cachetest.py": "f51c2717062839177596e313e8196aa61d0842e08c42cc4768b4a46818fb20f2",
+    "E2E/src/e2e/e1b06c01/case006.py": "0c5850f7cb19ebda91cccfd2ffd52f06f5f30bcaf35808110f4daa877933c055",
+    "E2E/src/e2e/e1b06c01/closed.py": "526026469bba1766ce1feb702d9fbf9574f531261210095de438ce43d1709605",
+    "E2E/src/e2e/e1b06c01/common.py": "dd2a19be544cee4f77c58168321a51c61c68bf05e6804afeaec98a49bd5562f8",
+    "E2E/src/e2e/e1b06c01/compare.py": "787fb1794849654bd6e7984dd3718bc20e8161b8af772a4904ae7e0ddf5cf305",
+    "E2E/src/e2e/e1b06c01/fd.py": "639c9c1632246ba308e300456c85f11b5070ca19c0250aac871fda6e6ceea059",
+    "E2E/src/e2e/e1b06c01/feedback.py": "4d2600961e827e6135b5847042bd027359c319f85ea4bfe9cff896a48ccdc0da",
+    "E2E/src/e2e/e1b06c01/figures.py": "7b4bd28648a8c111c2f91a7477e5d78c1626960a1d7a2b041aabca00110c18c3",
+    "E2E/src/e2e/e1b06c01/gradients.py": "05180d039d441a1c629ccbb3f5a607360f863a98a2f7bedb65722a39ca4f54d7",
+    "E2E/src/e2e/e1b06c01/hard.py": "395dcc0a130c3763041a9e659aec04ad4f22702c10523d75a2f1a393cd401a43",
+    "E2E/src/e2e/e1b06c01/init.py": "c74a9bab77918d2e7337b7152483d0fd04f281a27e4b695f948ee82e91bc77a7",
+    "E2E/src/e2e/e1b06c01/plant.py": "7f76052ee1bfd34b9fc7f3e20b69df8e6c5192efb37bd10be7b73bcc27a364d4",
+    "E2E/src/e2e/e1b06c01/publish.py": "d5655446a891b43d0945f60814533163dea24cc7a2438b7d1203cb4ccea212c0",
+    "E2E/src/e2e/e1b06c01/recheck.py": "ffe4679c2f23a00506da850ae1b42facf893d3c12c6df305213ec2ed1db87365",
+    "E2E/src/e2e/e1b06c01/report.py": "3cd7b8d2a2fd79430b5a28ccbc24a2ad239edb6146dad7f06db1880c582ad78e",
+    "E2E/src/e2e/e1b06c01/soft.py": "e041538713f7e1d7e48dc7f9acfe1f5307ee97a2c3eeadaa7bc2b158064d5f94",
+    "E2E/src/e2e/e1b06c01/steps.py": "1d023384c39e58d2bef56fbef9a96e8aa6792def04b2bb0bfcecfa8f4b881d45",
+    "E2E/src/e2e/e1b06c01/__init__.py": "ff58fec24b881e0f001f140b00db32b3aae2b93a5a63e55f82f37569e83a00c1",
+    "E2E/src/e2e/e1b06c02a/audit.py": "08a5238bad8cd4a7fda27a572cc14193014fb6044171627a7adfbcccbeb072ab",
+    "E2E/src/e2e/e1b06c02a/bridge.py": "978df5d6faa4ca3312b507f3e600845c3f419d01b33904ec1d4da0f35719da1c",
+    "E2E/src/e2e/e1b06c02a/common.py": "b5c76bfd078b97b3399f0a983c440b7d1ac8e4f6b6e26a37235486e9c59b8ca4",
+    "E2E/src/e2e/e1b06c02a/figures.py": "2126e526d5244eb3f391630ea237eb707beccdb4ee8964cb1421eb09695aa111",
+    "E2E/src/e2e/e1b06c02a/ingest.py": "c4e7aac73fda0fc8cf8b00e41727eaebd5fad44e95cde5843e97c49d992f43ee",
+    "E2E/src/e2e/e1b06c02a/main.py": "df936f578fd29d8e88cdc7bc4df369ff6903f9db1dad9836985828eab99a362e",
+    "E2E/src/e2e/e1b06c02a/receiver.py": "2f30be3f6870ab543dce15b06aef6b02d10fbfddaaee36f1662c008065f900d8",
+    "E2E/src/e2e/e1b06c02a/recheck.py": "13f1c655e656e72956f8df1b9e5e3999048c6fa2a29833af0c5d5d57eb6ea65d",
+    "E2E/src/e2e/e1b06c02a/replay.py": "2ceadcae687c8b98de9fb2cd98875b4ccd4ed3eeaf9a73c56ac90d4f60d3fb8b",
+    "E2E/src/e2e/e1b06c02a/report.py": "8ea9c2063205527d681795f7a596c2e8d3e6d79fe47555c0c340b05c05b46802",
+    "E2E/src/e2e/e1b06c02a/spectra.py": "b0b511659e7f5536445146a79afa05c6eecd4dc28d266964ee2f2484a21212d6",
+    "E2E/src/e2e/e1b06c02a/statistics.py": "37f701273ddb0a4ef71c59789a200b25de2313803d5eba1d3b0391d06e79244c",
+    "E2E/src/e2e/e1b06c02a/__init__.py": "88bba34ed690532a92aa8122b59b7e209f67d8cc6491639667a43d7662f4a9d8",
+    "E2E/src/e2e/e1b06c03pilot/analysis.py": "abf8be918836291cb43185157e4fead3a83cee64505786f7d6f077f4793184cc",
+    "E2E/src/e2e/e1b06c03pilot/common.py": "40fd06965a144bbf1a0564255e0b942bdfe969fea5b757de50701b05e0350582",
+    "E2E/src/e2e/e1b06c03pilot/evaluate.py": "6ba1eb72301c28e98a02adca37cea303396c635f99df24547a834cca76b70f3f",
+    "E2E/src/e2e/e1b06c03pilot/figures.py": "1f9c729b02d4b29b1125e482259c5fd9b576b7e2ffdcd617df89f1a9aeae0946",
+    "E2E/src/e2e/e1b06c03pilot/load_shared.py": "0d08be57a86428ddc08b7ec87978f7abcf1d9b2374a8dd450a83886ebcda1232",
+    "E2E/src/e2e/e1b06c03pilot/optimize.py": "200e1bfffb179c0446cb4a14ae8125687428fc0075e5695a616131de56ac57e2",
+    "E2E/src/e2e/e1b06c03pilot/recheck.py": "d485e93f88282a04c1e327c4fb75fc6cd6155633221d219eecb82cc5954d1530",
+    "E2E/src/e2e/e1b06c03pilot/report.py": "4b2883fef49dc33d8208593c0d406e861628b021493ead0d6046867fdb439f73",
+    "E2E/src/e2e/e1b06c03pilot/shared_inputs.py": "002e0545bf96fae6745eaa2d5836d59ab15dd2b75de8a80ae501c2b8fd2b9bc4",
+    "E2E/src/e2e/e1b06c03pilot/validation.py": "7a70b9fd4e4b4bbc384374d0cb79cd56bb9c6fb5172834d0f0f76636468e0fce",
+    "E2E/src/e2e/e1b06c03pilot/__init__.py": "70fa6088285e8e54e91d880f8b0b6aed8e2d43885a107f14604409465bf82c36",
+    "E2E/src/e2e/physical/audit.py": "381448c0193789157efb390602d15f49f9dc865953a6ebea351721dd517fb216",
+    "E2E/src/e2e/physical/base.py": "1be5656dedeb7fbb5622981d30a807dbaffa3fd3e94928b4e772e9c3e7f63ded",
+    "E2E/src/e2e/physical/benchmark.py": "13bd4c0f1377d82f24f53a221e9ea8faea2e41b28e8c3565d3c08152567ec775",
+    "E2E/src/e2e/physical/cases.py": "0dfc5be18e3ee801403b39cd3b77636c5420fe9bf8ff657d94b75bfc6316a2a0",
+    "E2E/src/e2e/physical/plots.py": "0a41212226ac0871b756b387eef8d469b2b43f94791ccf5112a07b472ba4c5b4",
+    "E2E/src/e2e/physical/publish.py": "5b47b7a3776d398d314b5186e41aa6947865002141b0e7e4a7f6a0226f080066",
+    "E2E/src/e2e/physical/reference.py": "0f868bc3c4a283fbaa97ef1e255d69311525410b448041111bd5b28d3b633a74",
+    "E2E/src/e2e/physical/refine.py": "38f5cac6c2fb21d192a9d13cb3b973bbdebf05499f731e8af88febdcbbbf5ba3",
+    "E2E/src/e2e/physical/report_a.py": "a6fea55554defca059c7a2640d5f4a6245fc4b34c16e29eba885010fac32bd34",
+    "E2E/src/e2e/physical/report_b.py": "9d4aa79131c583d4da97b83a0ea57b4dc6859cf2f8010c3f5cb3ee4a67cdc5aa",
+    "E2E/src/e2e/physical/rx.py": "b14b019ed55ea6cadfa231a9d4225978bf516c04c7dfe25e92cb84409b1587b1",
+    "E2E/src/e2e/physical/stage_a.py": "92d7925be9c56291124eab04fada53da94b8e39257293b3d4694d959b2614328",
+    "E2E/src/e2e/physical/stage_b.py": "68687f32d2e821553c8bfdc8f1bbd7d63b614b09abafbcfbdbf07634da069566",
+    "E2E/src/e2e/physical/store.py": "dfa60bbcfd6eeaf630330e5c0f955118d121cbf26a4754964efda6877e1137a4",
+    "E2E/src/e2e/physical/study.py": "e0ffb7f1a9fbaaf984b5e71c1929b31a8460d55d9ca4083b9e3079ca6bbcd7dc",
+    "E2E/src/e2e/physical/text_b.py": "557088183c5d4e183418595eeb6cf27e814cd845fabe687d91a3ef4781a29158",
+    "E2E/src/e2e/physical/__init__.py": "c8127ea792a3525c8d70d5298108291807aedafb40804372b2fc33fa4a284936"
+  }
+}

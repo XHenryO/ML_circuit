@@ -1,0 +1,121 @@
+{
+  "experiment": "E1-A-02-PILOT",
+  "version": 1,
+  "model_version": "free4-R3-Soft-v1 + MC V2 C6 A4",
+  "dataset": "E1-SHARED-IND4-v1",
+  "dataset_sha": "12622cf61245adcb4b9e5c8a3a3bb4a4867e11c222409ddc2f00893c957131ae",
+  "joint": "a886071b44f0968594915cc7cf9e933b3d1e339773a7ea707423f1df70e75f8a",
+  "freq_raw": "c90acda6b27adfa42a7c7a22bdad2a5896aefd148c9a4b7953dca46e9ce2e38c",
+  "model_sha": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+  "hashes": [
+    "6ca26008cbca39b965e0274c9c5fd7961e0c92c46443ba8237be188b17e55fed",
+    "6aad5f8f5acb77e57621feb5e5675b954396c3418815d598718d63a79f0bf86a",
+    "1dd4caf21579694e64eaf213faa25fe9d517dfa95cb8b51da2fd022e54bce916",
+    "de29a2a8bf92eee533a738c61eea47bb666179c13761f1d96e627c381bf40982"
+  ],
+  "route2": "E1B06C03PILOT_20261230T040734Z_6d893a",
+  "free": {
+    "initial": [
+      1.9798989873223332,
+      1.9599999999999997,
+      0,
+      40,
+      80,
+      0.7071067811865476,
+      0.7071067811865476
+    ],
+    "scale": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "coordinates": "b1/2,b2/2,b3,ln(f1_GHz),ln(f2_GHz),ln(zeta1),ln(zeta2)",
+    "frequency_GHz": [
+      5,
+      100
+    ],
+    "damping": [
+      0.4,
+      2
+    ],
+    "peak_db": 20,
+    "max_coefficient": 1000,
+    "peak_points": 22401,
+    "temperature": 0.08,
+    "steps": 20,
+    "alpha": 0.05,
+    "halvings": 6
+  },
+  "fit": {
+    "steps": 50,
+    "delay_UI": [
+      -0.5,
+      0.5
+    ],
+    "delay_grid": 1025,
+    "alpha": [
+      0.01,
+      0.005,
+      0.0025,
+      0.00125,
+      0.000625,
+      0.0003125
+    ],
+    "guard": 1e-24,
+    "step1_trials": 1
+  },
+  "thresholds": {
+    "accept_abs": 1e-12,
+    "accept_rel": 1e-10,
+    "forward": 1e-9,
+    "base": 1e-8,
+    "psd_relative": 0.0001,
+    "fd": [
+      0.001,
+      0.0003,
+      0.0001,
+      0.00003,
+      0.00001
+    ],
+    "abs": 0.000001,
+    "rel": 0.001,
+    "min_cos": 0.999,
+    "branch_ui": 0.05
+  },
+  "checkpoints": [
+    0,
+    1,
+    5,
+    10,
+    20,
+    50
+  ],
+  "eye": {
+    "seed": 68011,
+    "rep": 0,
+    "phase": 0,
+    "steady_ui": 1024
+  },
+  "baseline_test": [
+    0.05411622798558949,
+    0.06643984526530787,
+    0.6735110311942313,
+    0.1503600163055594
+  ],
+  "baseline_confirm": [
+    0.054248392327715535,
+    0.06634260444724166,
+    0.6708398670427994,
+    0.14885539891756752
+  ],
+  "errors": [
+    16,
+    150,
+    716288,
+    13831
+  ]
+}
