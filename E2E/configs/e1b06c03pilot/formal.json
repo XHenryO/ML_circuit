@@ -1,0 +1,18 @@
+{
+  "experiment": "E1-B-06C-03-PILOT", "version": 1,
+  "generator": "ctle-clock-606c01-v1", "model_version": "R3-S1-v1",
+  "dataset": "E1-SHARED-IND4-v1", "method": "C", "topology": "CTLE-IND",
+  "parent": "E1B06C01_20261229T145400Z_d2d269",
+  "parent_sha": "40f38a17ef01349acbcff55f014c22b8ab7f80794656ccee10d1084fcbf8c479",
+  "historical": "E1B05_20261229T080957Z_8c300",
+  "historical_sha": "cd5a9fbed1109510a002b1857d60878338617486652cfdd9e7b665bf3d6b95b8",
+  "model": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+  "coefficients_sha": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+  "frequency_sha": "9834a0775790d19c932226d97e7ab74e8e6668084ea9f0e106558cf1fd3509ec",
+  "samples": ["IND_4B_001841","IND_4B_001374","IND_4A_000243","IND_4B_002360"],
+  "difficulty": ["Regular","Regular","Difficult","Difficult"],
+  "temperature": 0.08, "iterations": 50, "checkpoints": [0,1,5,10,20,50],
+  "cal": 40401, "opt": 40402, "test": [68011,68012,68013], "confirm": [69011,69012,69013],
+  "reps": 8, "snr_db": 20, "ppm": 0, "gradient_atol": 1e-10, "metrics_atol": 1e-10,
+  "confirm_reference": [[0.05424839,0.05424839],[0.06634260,0.06421926],[0.67083987,0.63133504],[0.14885540,0.14365639]]
+}

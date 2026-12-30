@@ -1,0 +1,5 @@
+slot,parameter_hash,accepted,reason,max_grad_diff,parameter_match,history_match,loss_diff
+3,6ca26008cbca39b965e0274c9c5fd7961e0c92c46443ba8237be188b17e55fed,False,no_decrease,0,True,True,0
+4,bd7c5e75e0e3e6e7dd6c23642178e136f25be515044d7e0bf009be72f9f58efb,True,accepted,0,True,True,0
+5,546714e6547b6cd3eed1ae504efb96b8c2f65d40b3ad994ab4a2e66177906cb7,True,accepted,0,True,True,0
+6,ec06fed7b33cbd7ff00c42fff1c78bddd881008fa2d73701ab22ac6c1372593a,True,accepted,0,True,True,0

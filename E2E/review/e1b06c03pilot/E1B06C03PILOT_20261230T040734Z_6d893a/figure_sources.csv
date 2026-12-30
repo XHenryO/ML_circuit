@@ -1,0 +1,8 @@
+number,file,title,sources
+1,figures/Figure_01.png,P1 训练损失,optimization_trajectory.csv
+2,figures/Figure_02.png,动态 R2 稳态 MSE,receiver_metrics.csv
+3,figures/Figure_03.png,前后 BER 与误码计数,core_results.csv
+4,figures/Figure_04.png,004、006 恢复时钟眼图,eye_data.csv | core_results.csv
+5,figures/Figure_05.png,006 历史方案与方案 C 的同口径比较,case006.csv | paired_changes.csv
+6,figures/Figure_06.png,CTLE 幅频响应,frequency_response.csv
+7,figures/Figure_07.png,七维电路参数相对变化,parameters.csv
