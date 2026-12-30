@@ -1,0 +1,333 @@
+{
+  "id": "E1-SHARED-IND4-v1",
+  "version": 1,
+  "topology": "CTLE-IND",
+  "sources": [
+    "E1B06C01_20261229T145400Z_d2d269",
+    "E1B05_20261229T080957Z_8c300"
+  ],
+  "parent_sha": "40f38a17ef01349acbcff55f014c22b8ab7f80794656ccee10d1084fcbf8c479",
+  "historical_sha": "cd5a9fbed1109510a002b1857d60878338617486652cfdd9e7b665bf3d6b95b8",
+  "model": {
+    "run_id": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+    "sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+    "epoch": 3,
+    "version": "V2",
+    "architecture": "C6",
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "ind_h"
+    ],
+    "si_units": [
+      "m",
+      "m",
+      "ohm",
+      "ohm",
+      "F",
+      "A",
+      "H"
+    ],
+    "n": 91,
+    "origin": "CTLE-IND/coefficients.json",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "engine": {
+      "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+    }
+  },
+  "samples": [
+    {
+      "slot": 3,
+      "case": "05_003_00",
+      "sample_id": "IND_4B_001841",
+      "difficulty": "Regular",
+      "parameter_hash": "6ca26008cbca39b965e0274c9c5fd7961e0c92c46443ba8237be188b17e55fed",
+      "w_finger_m": 3.2e-07,
+      "l_m": 6.000000000000001e-08,
+      "rl_ohm": 77.08670712572072,
+      "rs_ohm": 121.66196449767176,
+      "cs_f": 2.388252098183945e-14,
+      "ibias_a": 0.0004216160457764598,
+      "ind_h": 3.568061203733382e-10
+    },
+    {
+      "slot": 4,
+      "case": "05_004_00",
+      "sample_id": "IND_4B_001374",
+      "difficulty": "Regular",
+      "parameter_hash": "6aad5f8f5acb77e57621feb5e5675b954396c3418815d598718d63a79f0bf86a",
+      "w_finger_m": 2.3e-06,
+      "l_m": 1.1500000000000001e-07,
+      "rl_ohm": 81.6196396090431,
+      "rs_ohm": 108.40391986317871,
+      "cs_f": 7.498238022661804e-14,
+      "ibias_a": 0.00015049146044514097,
+      "ind_h": 3.1804343706212013e-10
+    },
+    {
+      "slot": 5,
+      "case": "05_005_00",
+      "sample_id": "IND_4A_000243",
+      "difficulty": "Difficult",
+      "parameter_hash": "1dd4caf21579694e64eaf213faa25fe9d517dfa95cb8b51da2fd022e54bce916",
+      "w_finger_m": 2.4000000000000003e-06,
+      "l_m": 3.6e-08,
+      "rl_ohm": 390.5836044859907,
+      "rs_ohm": 431.1945665738103,
+      "cs_f": 2.544645958554069e-14,
+      "ibias_a": 0.0014570272932466842,
+      "ind_h": 1.575685728556942e-09
+    },
+    {
+      "slot": 6,
+      "case": "05_006_00",
+      "sample_id": "IND_4B_002360",
+      "difficulty": "Difficult",
+      "parameter_hash": "de29a2a8bf92eee533a738c61eea47bb666179c13761f1d96e627c381bf40982",
+      "w_finger_m": 2e-06,
+      "l_m": 1.78e-07,
+      "rl_ohm": 104.64732734089901,
+      "rs_ohm": 182.30829731106874,
+      "cs_f": 1.8183001219619328e-14,
+      "ibias_a": 0.00013449057863972231,
+      "ind_h": 3.2540727900751964e-10
+    }
+  ],
+  "streams": [
+    {
+      "seed": 40401,
+      "source": "soft",
+      "bits_rng": [
+        40401,
+        1,
+        501
+      ],
+      "length": 5120,
+      "valid": [
+        80,
+        4176
+      ],
+      "guards": [
+        80,
+        944
+      ],
+      "capture": null
+    },
+    {
+      "seed": 40402,
+      "source": "loss",
+      "bits_rng": [
+        40402,
+        2,
+        501
+      ],
+      "length": 18432,
+      "valid": [
+        80,
+        16464
+      ],
+      "guards": [
+        80,
+        1968
+      ],
+      "capture": null
+    },
+    {
+      "seed": 68011,
+      "source": "test",
+      "bits_rng": [
+        60611,
+        68011,
+        26624
+      ],
+      "length": 26624,
+      "valid": [
+        8272,
+        24656
+      ],
+      "guards": [
+        80,
+        1968
+      ],
+      "capture": [
+        80,
+        8272
+      ]
+    },
+    {
+      "seed": 68012,
+      "source": "test",
+      "bits_rng": [
+        60611,
+        68012,
+        26624
+      ],
+      "length": 26624,
+      "valid": [
+        8272,
+        24656
+      ],
+      "guards": [
+        80,
+        1968
+      ],
+      "capture": [
+        80,
+        8272
+      ]
+    },
+    {
+      "seed": 68013,
+      "source": "test",
+      "bits_rng": [
+        60611,
+        68013,
+        26624
+      ],
+      "length": 26624,
+      "valid": [
+        8272,
+        24656
+      ],
+      "guards": [
+        80,
+        1968
+      ],
+      "capture": [
+        80,
+        8272
+      ]
+    },
+    {
+      "seed": 69011,
+      "source": "confirm",
+      "bits_rng": [
+        60611,
+        69011,
+        26624
+      ],
+      "length": 26624,
+      "valid": [
+        8272,
+        24656
+      ],
+      "guards": [
+        80,
+        1968
+      ],
+      "capture": [
+        80,
+        8272
+      ]
+    },
+    {
+      "seed": 69012,
+      "source": "confirm",
+      "bits_rng": [
+        60611,
+        69012,
+        26624
+      ],
+      "length": 26624,
+      "valid": [
+        8272,
+        24656
+      ],
+      "guards": [
+        80,
+        1968
+      ],
+      "capture": [
+        80,
+        8272
+      ]
+    },
+    {
+      "seed": 69013,
+      "source": "confirm",
+      "bits_rng": [
+        60611,
+        69013,
+        26624
+      ],
+      "length": 26624,
+      "valid": [
+        8272,
+        24656
+      ],
+      "guards": [
+        80,
+        1968
+      ],
+      "capture": [
+        80,
+        8272
+      ]
+    }
+  ],
+  "cal": 40401,
+  "optimization": 40402,
+  "test": [
+    68011,
+    68012,
+    68013
+  ],
+  "confirm": [
+    69011,
+    69012,
+    69013
+  ],
+  "noise_reps": 8,
+  "baud": 56000000000.0,
+  "sps": 8,
+  "ppm": 0,
+  "hold": "periodic NRZ",
+  "mapping": [
+    -3,
+    -1,
+    3,
+    1
+  ],
+  "bit_order": "2*b0+b1",
+  "channel": "Butterworth LP2",
+  "fc_hz": 20000000000.0,
+  "pass_hz": 80000000000.0,
+  "cut_hz": 100000000000.0,
+  "dc": "real first",
+  "interpolation": "cubic",
+  "phases": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875
+  ],
+  "controller": "controller.json",
+  "window": "zero-based half-open UI",
+  "extra_track_ui": 48,
+  "noise": {
+    "position": "before CTLE",
+    "snr_ref_db": 20,
+    "Ps": 3.164603754827917,
+    "power_seed": 40801,
+    "sigma": 0.17789333193877496,
+    "soft_root": 60618,
+    "loss_root": 60601,
+    "eval_root": 60612,
+    "shape": "P2 bandwidth-normalized front end",
+    "train": "analytic integrated power",
+    "temperature": 0.08
+  },
+  "numpy": "2.4.6",
+  "python": "3.13.13"
+}
