@@ -1,0 +1,27 @@
+20261230T040734Z ['e1b06c03pilot.py', 'prepare']
+20261230T040837Z ['e1b06c03pilot.py', 'train', '--run', 'E1B06C03PILOT_20261230T040734Z_6d893a']
+20261230T041123Z ['e1b06c03pilot.py', 'ends', '--run', 'E1B06C03PILOT_20261230T040734Z_6d893a']
+20261230T041143Z ['e1b06c03pilot.py', 'middle', '--run', 'E1B06C03PILOT_20261230T040734Z_6d893a']
+20261230T041305Z ['e1b06c03pilot.py', 'analysis', '--run', 'E1B06C03PILOT_20261230T040734Z_6d893a']
+20261230T042137Z ['e1b06c03pilot.py', 'report', '--run', 'E1B06C03PILOT_20261230T040734Z_6d893a']
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\e1b06c03pilot.py", line 44, in main
+    getattr(module,name)(r,d)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b06c03pilot\report.py", line 139, in report
+    need(proc.returncode==0,proc.stderr)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\git_ML_circuit\E2E\src\e2e\e1b06c03pilot\common.py", line 22, in need
+    if not ok:raise ValueError(str(msg))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\runs\e1b06c03pilot\E1B06C03PILOT_20261230T040734Z_6d893a\tmp_report_dec508\review\recheck.py", line 81, in <module>
+    if __name__=='__main__':run()
+                            ~~~^^
+  File "D:\git_ML_circuit\E2E\runs\e1b06c03pilot\E1B06C03PILOT_20261230T040734Z_6d893a\tmp_report_dec508\review\recheck.py", line 48, in run
+    assert last.accepted and last.candidate==row.parameter_hash and last.dot<0
+                                                                    ^^^^^^^^^^
+TypeError: '<' not supported between instances of 'method' and 'int'
+
+20261230T042419Z ['e1b06c03pilot.py', 'report', '--run', 'E1B06C03PILOT_20261230T040734Z_6d893a']
+20261230T042509Z ['e1b06c03pilot.py', 'verify', '--run', 'E1B06C03PILOT_20261230T040734Z_6d893a']

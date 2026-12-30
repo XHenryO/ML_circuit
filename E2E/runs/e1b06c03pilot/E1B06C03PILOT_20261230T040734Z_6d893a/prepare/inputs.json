@@ -1,0 +1,62 @@
+{
+  "shared_sha256": "12622cf61245adcb4b9e5c8a3a3bb4a4867e11c222409ddc2f00893c957131ae",
+  "manifest_sha256": "f2817680646bced0401c4ea0a2f22bcc02cdf57f192fe5e24f29d238762c931f",
+  "samples": [
+    {
+      "slot": 3,
+      "case": "05_003_00",
+      "sample_id": "IND_4B_001841",
+      "difficulty": "Regular",
+      "parameter_hash": "6ca26008cbca39b965e0274c9c5fd7961e0c92c46443ba8237be188b17e55fed",
+      "w_finger_m": 3.2e-07,
+      "l_m": 6.000000000000001e-08,
+      "rl_ohm": 77.08670712572072,
+      "rs_ohm": 121.66196449767176,
+      "cs_f": 2.388252098183945e-14,
+      "ibias_a": 0.0004216160457764598,
+      "ind_h": 3.568061203733382e-10
+    },
+    {
+      "slot": 4,
+      "case": "05_004_00",
+      "sample_id": "IND_4B_001374",
+      "difficulty": "Regular",
+      "parameter_hash": "6aad5f8f5acb77e57621feb5e5675b954396c3418815d598718d63a79f0bf86a",
+      "w_finger_m": 2.3e-06,
+      "l_m": 1.1500000000000001e-07,
+      "rl_ohm": 81.6196396090431,
+      "rs_ohm": 108.40391986317871,
+      "cs_f": 7.498238022661804e-14,
+      "ibias_a": 0.00015049146044514097,
+      "ind_h": 3.1804343706212013e-10
+    },
+    {
+      "slot": 5,
+      "case": "05_005_00",
+      "sample_id": "IND_4A_000243",
+      "difficulty": "Difficult",
+      "parameter_hash": "1dd4caf21579694e64eaf213faa25fe9d517dfa95cb8b51da2fd022e54bce916",
+      "w_finger_m": 2.4000000000000003e-06,
+      "l_m": 3.6e-08,
+      "rl_ohm": 390.5836044859907,
+      "rs_ohm": 431.1945665738103,
+      "cs_f": 2.544645958554069e-14,
+      "ibias_a": 0.0014570272932466842,
+      "ind_h": 1.575685728556942e-09
+    },
+    {
+      "slot": 6,
+      "case": "05_006_00",
+      "sample_id": "IND_4B_002360",
+      "difficulty": "Difficult",
+      "parameter_hash": "de29a2a8bf92eee533a738c61eea47bb666179c13761f1d96e627c381bf40982",
+      "w_finger_m": 2e-06,
+      "l_m": 1.78e-07,
+      "rl_ohm": 104.64732734089901,
+      "rs_ohm": 182.30829731106874,
+      "cs_f": 1.8183001219619328e-14,
+      "ibias_a": 0.00013449057863972231,
+      "ind_h": 3.2540727900751964e-10
+    }
+  ]
+}

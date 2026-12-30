@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\git_ML_circuit\E2E\runs\e1b06c03pilot\E1B06C03PILOT_20261230T040734Z_6d893a\tmp_report_dec508\review\recheck.py", line 81, in <module>
+    if __name__=='__main__':run()
+                            ~~~^^
+  File "D:\git_ML_circuit\E2E\runs\e1b06c03pilot\E1B06C03PILOT_20261230T040734Z_6d893a\tmp_report_dec508\review\recheck.py", line 48, in run
+    assert last.accepted and last.candidate==row.parameter_hash and last.dot<0
+                                                                    ^^^^^^^^^^
+TypeError: '<' not supported between instances of 'method' and 'int'
