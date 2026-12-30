@@ -1,0 +1,2 @@
+﻿experiment_id,run_id,start,end,parent_run_id,status,profile,version,mode,base_run_id
+E1-INIT-01,E1-INIT-01-20261230T032327Z-f367bb07-8a4881,20261230T032327Z,20261230T032327Z,,failed,smoke,1.0,run,

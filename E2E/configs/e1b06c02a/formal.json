@@ -1,0 +1,99 @@
+{
+  "experiment": "E1-B-06C-02A",
+  "version": 1,
+  "generator": "ctle-clock-606c01-v1",
+  "topology": "CTLE-IND",
+  "limit": 16,
+  "scale": 0.01,
+  "sources": [
+    "E1B04C_20261229T035351Z_44cd8",
+    "E1B05_20261229T080957Z_8c300",
+    "E1B06A_20261229T104740Z_1c6a9",
+    "E1B06B_20261229T122344Z_26729",
+    "E1B06C01_20261229T145400Z_d2d269"
+  ],
+  "review_sha": "40f38a17ef01349acbcff55f014c22b8ab7f80794656ccee10d1084fcbf8c479",
+  "receipt_sha": "2eb81b108ce410e43fc454074a9dcd6c8800e77d6dbea69e8e56fc9fa8e6e8f7",
+  "release": "a3f4a2818388e001c9259534b963eff199e6d7ada9606f22da5ab2998fe92efc",
+  "worker": "2.6.0",
+  "protocol": 2,
+  "prefixes": {
+    "05_003_00": [
+      "fb86271fb9e9",
+      "bd6209bea330"
+    ],
+    "05_004_05": [
+      "c9e45697be3c",
+      "68cd2a75eb1c"
+    ],
+    "05_004_20": [
+      "bd55231899a5",
+      "d8940d5bc793"
+    ],
+    "05_005_00": [
+      "1c0ea279ac47",
+      "546714e6547b"
+    ],
+    "05_005_20": [
+      "062dfbf1e9d8",
+      "6ff98c48dd6a"
+    ],
+    "05_006_05": [
+      "7fda4cc0fa1f",
+      "df90024a468b"
+    ],
+    "05_006_10": [
+      "e252cd8ec0ba",
+      "5decc976e824"
+    ],
+    "05_006_50": [
+      "2ad63771d267",
+      "e68cb81c7b41"
+    ]
+  },
+  "conditions": {
+    "mos": "nmos_rf_ulvt_nw",
+    "corner": "top_tt",
+    "temperature_c": 27,
+    "tnom_c": 27,
+    "vdd_v": 0.9,
+    "vin_cm_v": 0.5,
+    "input_ac_v": [
+      0.5,
+      0.5
+    ],
+    "input_phase_deg": [
+      0,
+      180
+    ],
+    "cl_f": 4e-14,
+    "ac_hz": [
+      100000,
+      100000000000
+    ],
+    "dec": 200,
+    "points": 1201
+  },
+  "thresholds": {
+    "mse": 1e-8,
+    "gain": 1e-10,
+    "time": 1e-7,
+    "engineering": [
+      0.000001,
+      0.001
+    ],
+    "confidence": 0.95,
+    "robust": 3.5
+  },
+  "test": [
+    68011,
+    68012,
+    68013
+  ],
+  "confirm": [
+    69011,
+    69012,
+    69013
+  ],
+  "workers": 5
+}

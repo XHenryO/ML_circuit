@@ -1,0 +1,22 @@
+{
+  "e1b06c02a.py": "67f53dd1e5080645fc47ab39adbcc8490467a1d36bc320185867cb8c322b92d7",
+  "configs/e1b06c02a/formal.json": "89cd51a261f1d490127f9189c888d18ea3290a3f2d0efc9ec3667f7a5fb9bd6f",
+  "src/e2e/e1b06c02a/audit.py": "08a5238bad8cd4a7fda27a572cc14193014fb6044171627a7adfbcccbeb072ab",
+  "src/e2e/e1b06c02a/bridge.py": "978df5d6faa4ca3312b507f3e600845c3f419d01b33904ec1d4da0f35719da1c",
+  "src/e2e/e1b06c02a/common.py": "b5c76bfd078b97b3399f0a983c440b7d1ac8e4f6b6e26a37235486e9c59b8ca4",
+  "src/e2e/e1b06c02a/figures.py": "2126e526d5244eb3f391630ea237eb707beccdb4ee8964cb1421eb09695aa111",
+  "src/e2e/e1b06c02a/ingest.py": "c4e7aac73fda0fc8cf8b00e41727eaebd5fad44e95cde5843e97c49d992f43ee",
+  "src/e2e/e1b06c02a/main.py": "df936f578fd29d8e88cdc7bc4df369ff6903f9db1dad9836985828eab99a362e",
+  "src/e2e/e1b06c02a/receiver.py": "2f30be3f6870ab543dce15b06aef6b02d10fbfddaaee36f1662c008065f900d8",
+  "src/e2e/e1b06c02a/recheck.py": "13f1c655e656e72956f8df1b9e5e3999048c6fa2a29833af0c5d5d57eb6ea65d",
+  "src/e2e/e1b06c02a/replay.py": "2ceadcae687c8b98de9fb2cd98875b4ccd4ed3eeaf9a73c56ac90d4f60d3fb8b",
+  "src/e2e/e1b06c02a/report.py": "8ea9c2063205527d681795f7a596c2e8d3e6d79fe47555c0c340b05c05b46802",
+  "src/e2e/e1b06c02a/spectra.py": "b0b511659e7f5536445146a79afa05c6eecd4dc28d266964ee2f2484a21212d6",
+  "src/e2e/e1b06c02a/statistics.py": "37f701273ddb0a4ef71c59789a200b25de2313803d5eba1d3b0391d06e79244c",
+  "src/e2e/e1b06c02a/__init__.py": "88bba34ed690532a92aa8122b59b7e209f67d8cc6491639667a43d7662f4a9d8",
+  "docs/e1b06c02a/methods.md": "dd97e3c837f5385771fd8ac13cbd083655c9f77ad6a57667b6959704c9811f3a",
+  "docs/e1b06c02a/protocol.md": "3d496abdcb967dec70067724359178cab0cd6c37707e17d1823ba20365cfc731",
+  "docs/e1b06c02a/README.md": "cf0bd27a4ea752af17d4d291852b0634710e54c46c72caf8bf26895c142fc90b",
+  "tests/e1b06c02a/test_02a_contract.py": "4bcd8e2b6ba3daf036f30557cc611eeef65ea386c3a317e7b2d9ba2b64195ee8",
+  "tests/e1b06c02a/test_safety.py": "3cbf393440a286a02c09eae136c6d2a472387f93bfa70694812f82aaefd5a4c3"
+}

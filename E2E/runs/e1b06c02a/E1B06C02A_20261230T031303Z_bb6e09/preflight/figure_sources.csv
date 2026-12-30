@@ -1,0 +1,17 @@
+file,title,source
+figures/01.png,离线复核  ·  八个历史起点的模型与真实 AC 闭环对比,receiver_metrics.csv
+figures/02.png,离线复核  ·  P2 闭环稳态误差 · test,receiver_metrics.csv
+figures/03.png,离线复核  ·  固定步长下的相对降幅 · test,optimization_transfer.csv
+figures/04.png,离线复核  ·  C 相对 B 的优势与配对 95% 区间 · test,optimization_transfer.csv|paired_draws.csv
+figures/06.png,离线复核  ·  全频幅度误差,model_vs_spectre.csv
+figures/07.png,离线复核  ·  相位、群时延和复数频响偏差,model_vs_spectre.csv
+figures/08.png,离线复核  ·  P2 锁点移动 · test,receiver_metrics.csv
+figures/09.png,离线复核  ·  P2 错误率和眼图 · test,receiver_metrics.csv
+figures/10.png,离线复核  ·  直流功耗与工作点,power_comparison.csv
+figures/11.png,离线复核  ·  003 校准分支与误差 · test,receiver_metrics.csv
+figures/12.png,离线复核  ·  005 失配诊断 · test,receiver_metrics.csv
+figures/13.png,离线复核  ·  006 真实 AC 频响 · 仅历史起点,spectre_ac_complex.csv
+figures/14.png,离线复核  ·  006 P2 交叉锁点回放 · 静态 MSE · test,case006_cross_phase_replay.csv
+figures/15.png,离线复核  ·  006 P2 自身静态锁点误差分解 · test,case006_isi_decomposition.csv
+figures/16.png,离线复核  ·  006 Step 5 P2 眼图 · 68011 / 噪声 0 / 初相 0 / 稳态前 512 UI,eye_samples.csv
+figures/17.png,离线复核  ·  异常贡献与逐个位置剔除 · test,outlier_analysis.csv|leave_one_out.csv

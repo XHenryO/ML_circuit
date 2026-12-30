@@ -1,1 +1,3 @@
-{}
+{
+  "tests/e1b06c02a/test_contract.py": true
+}

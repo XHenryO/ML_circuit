@@ -1,0 +1,336 @@
+{
+  "experiment": "E1-B-06C-02A",
+  "version": 1,
+  "generator": "ctle-clock-606c01-v1",
+  "topology": "CTLE-IND",
+  "limit": 16,
+  "scale": 0.01,
+  "sources": [
+    "E1B04C_20261229T035351Z_44cd8",
+    "E1B05_20261229T080957Z_8c300",
+    "E1B06A_20261229T104740Z_1c6a9",
+    "E1B06B_20261229T122344Z_26729",
+    "E1B06C01_20261229T145400Z_d2d269"
+  ],
+  "review_sha": "40f38a17ef01349acbcff55f014c22b8ab7f80794656ccee10d1084fcbf8c479",
+  "receipt_sha": "2eb81b108ce410e43fc454074a9dcd6c8800e77d6dbea69e8e56fc9fa8e6e8f7",
+  "release": "a3f4a2818388e001c9259534b963eff199e6d7ada9606f22da5ab2998fe92efc",
+  "worker": "2.6.0",
+  "protocol": 2,
+  "prefixes": {
+    "05_003_00": [
+      "fb86271fb9e9",
+      "bd6209bea330"
+    ],
+    "05_004_05": [
+      "c9e45697be3c",
+      "68cd2a75eb1c"
+    ],
+    "05_004_20": [
+      "bd55231899a5",
+      "d8940d5bc793"
+    ],
+    "05_005_00": [
+      "1c0ea279ac47",
+      "546714e6547b"
+    ],
+    "05_005_20": [
+      "062dfbf1e9d8",
+      "6ff98c48dd6a"
+    ],
+    "05_006_05": [
+      "7fda4cc0fa1f",
+      "df90024a468b"
+    ],
+    "05_006_10": [
+      "e252cd8ec0ba",
+      "5decc976e824"
+    ],
+    "05_006_50": [
+      "2ad63771d267",
+      "e68cb81c7b41"
+    ]
+  },
+  "conditions": {
+    "mos": "nmos_rf_ulvt_nw",
+    "corner": "top_tt",
+    "temperature_c": 27,
+    "tnom_c": 27,
+    "vdd_v": 0.9,
+    "vin_cm_v": 0.5,
+    "input_ac_v": [
+      0.5,
+      0.5
+    ],
+    "input_phase_deg": [
+      0,
+      180
+    ],
+    "cl_f": 4e-14,
+    "ac_hz": [
+      100000,
+      100000000000
+    ],
+    "dec": 200,
+    "points": 1201
+  },
+  "thresholds": {
+    "mse": 1e-08,
+    "gain": 1e-10,
+    "time": 1e-07,
+    "engineering": [
+      1e-06,
+      0.001
+    ],
+    "confidence": 0.95,
+    "robust": 3.5
+  },
+  "test": [
+    68011,
+    68012,
+    68013
+  ],
+  "confirm": [
+    69011,
+    69012,
+    69013
+  ],
+  "workers": 5,
+  "model": {
+    "run_id": "mc_20261227T160758_297245Z_CTLE-IND_A4_s42",
+    "sha256": "612ea21b98f09420cceb8c2356775c834a1001b0b359f16d405870887985aec3",
+    "epoch": 3,
+    "version": "V2",
+    "architecture": "C6",
+    "order": [
+      "w_finger_m",
+      "l_m",
+      "rl_ohm",
+      "rs_ohm",
+      "cs_f",
+      "ibias_a",
+      "ind_h"
+    ],
+    "si_units": [
+      "m",
+      "m",
+      "ohm",
+      "ohm",
+      "F",
+      "A",
+      "H"
+    ],
+    "n": 91,
+    "origin": "CTLE-IND/coefficients.json",
+    "registry": "1b9264636d4e7a8a6bb5f1a27e1843588391ac7ff9a5661fca7d1d46ba69b24b",
+    "engine": {
+      "sd.py": "d41b8aee892faed4176764ead2b77ee91c10b4200a5d6588f8cf60ff6a46bc76",
+      "three.py": "aa19740bac47fdee3cf2cd0ed843fcbfb93b91921500bb5b4b400f62100477c0",
+      "__init__.py": "b42998d1221ac0607e2223cf741f88849e5a86698f5c8e3a0e8644d00b8818c1",
+      "model_registry.json": "99eafb970ecfba44ff729f90e936f8d5d7a9a042d2450d468cdab64578163e4e"
+    }
+  },
+  "cdr": {
+    "experiment": "E1-B-06B",
+    "version": 1,
+    "generator": "pam4-pcg-v606b1",
+    "model_version": "sym-zero-bb-pi-v1",
+    "baud": 56000000000,
+    "sps": 8,
+    "filter_GHz": 20,
+    "pass_GHz": [
+      80,
+      100
+    ],
+    "snr": [
+      "clean",
+      "25",
+      "20",
+      "15"
+    ],
+    "stress": "10",
+    "phases": [
+      0,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875
+    ],
+    "ppm": [
+      0,
+      50,
+      -50,
+      100,
+      -100
+    ],
+    "cal": 40401,
+    "history": [
+      40511,
+      40512,
+      40513
+    ],
+    "development": [
+      61001,
+      61002
+    ],
+    "test": [
+      62011,
+      62012,
+      62013
+    ],
+    "confirm": [
+      63011,
+      63012,
+      63013
+    ],
+    "bit_root": 60611,
+    "white_root": 60612,
+    "development_length": [
+      8192,
+      16384
+    ],
+    "short": [
+      8192,
+      16384
+    ],
+    "long": [
+      32768,
+      65536
+    ],
+    "guard": 80,
+    "extra": 2048,
+    "formal_reps": 8,
+    "confirm_reps": 8,
+    "long_reps": 8,
+    "long_secondary_reps": 2,
+    "extra_reps": 32,
+    "stress_reps": 2,
+    "workers": 6,
+    "fit_window": [
+      0,
+      9
+    ],
+    "interpolation_gate": 0.0001,
+    "history_mse_gate": 1e-08,
+    "history_ac_gate": 1e-10,
+    "code_count": 64,
+    "block": 16,
+    "delay_blocks": 1,
+    "kp_ki": [
+      [
+        0.015625,
+        4e-06
+      ],
+      [
+        0.0234375,
+        7e-06
+      ],
+      [
+        0.03125,
+        1.2e-05
+      ]
+    ],
+    "integrator_limit": 0.00045,
+    "lock_block": 1024,
+    "window_valid": 0.05,
+    "window_imbalance": 0.16,
+    "window_frequency_range": 0.00022,
+    "window_phase_span": 0.145,
+    "window_saturation": 0.1,
+    "confirm_windows": 2,
+    "offline_ppm": 4,
+    "offline_span": 0.32,
+    "offline_sigma": 0.07,
+    "min_corr": 0.72,
+    "too_slow_ui": 6144,
+    "slip_hysteresis": 0.08,
+    "frame": 2048,
+    "align_range": [
+      -12,
+      12
+    ],
+    "ci": 0.95,
+    "engineering_rel": 0.001,
+    "engineering_abs": 1e-06,
+    "kp": 0.03125,
+    "ki": 1.2e-05,
+    "frozen": "20261229T123201Z",
+    "choice": 2,
+    "selection_sha": "66c52fd4a9743afbd5ca35aa0c1fca479e0e220c1b04614446df82953977f86a",
+    "rule": "min failures, then mean jitter UI + 1e-6 * mean first lock UI",
+    "interpolation": "32 taps Kaiser beta13,4096 segments,linear"
+  },
+  "controller_source": "E1B06B_20261229T122344Z_26729",
+  "parameters": [
+    {
+      "field": "w_finger_m",
+      "netlist": "W",
+      "min": 3e-07,
+      "max": 2.7e-06,
+      "distribution": "lhs_linear",
+      "step": 1e-08,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "l_m",
+      "netlist": "L",
+      "min": 3e-08,
+      "max": 2.16e-07,
+      "distribution": "lhs_linear",
+      "step": 1e-09,
+      "unit": "m",
+      "sampling_scale": "linear"
+    },
+    {
+      "field": "rl_ohm",
+      "netlist": "RL",
+      "min": 75,
+      "max": 600,
+      "distribution": "lhs_log",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "rs_ohm",
+      "netlist": "Rs",
+      "min": 50,
+      "max": 1000,
+      "distribution": "lhs_log",
+      "unit": "ohm",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "cs_f",
+      "netlist": "CS",
+      "min": 1e-14,
+      "max": 3e-13,
+      "distribution": "lhs_log",
+      "unit": "F",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ibias_a",
+      "netlist": "ibias",
+      "min": 0.0001,
+      "max": 0.0015,
+      "distribution": "lhs_log",
+      "unit": "A",
+      "sampling_scale": "log"
+    },
+    {
+      "field": "ind_h",
+      "netlist": "IND",
+      "distribution": "lhs_log",
+      "min": 2e-10,
+      "max": 3.6e-09,
+      "unit": "H",
+      "sampling_scale": "log"
+    }
+  ],
+  "frame": 26624,
+  "Ps": 3.164603754827917
+}
